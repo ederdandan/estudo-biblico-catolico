@@ -31,7 +31,8 @@ globalThis.fetch = async (p, o) => {
 const B = await import(pathToFileURL(join(DOCS, 'js', 'bible.js')).href);
 const D = await import(pathToFileURL(join(DOCS, 'js', 'daily.js')).href);
 const ST = await import(pathToFileURL(join(DOCS, 'js', 'study.js')).href);
-await B.loadIndex();
+const V = await import(pathToFileURL(join(DOCS, 'js', 'versification.js')).href);
+await Promise.all([B.loadIndex(), V.load()]);
 
 const norm = (s) =>
   String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/[^\p{L}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
