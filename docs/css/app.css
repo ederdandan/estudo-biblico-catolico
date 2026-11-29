@@ -186,6 +186,9 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: var(--head-weight); lin
 body[data-view='reader'] .brand-name, body[data-view='study'] .brand-name { display: none; }
 .top-actions { margin-left: auto; display: flex; align-items: center; gap: 4px; }
 body:not([data-view='reader']) .reader-only { display: none; }
+/* Busca: lupa no topo, fora do leitor (lá o espaço é da referência e dos controles de leitura). */
+body[data-view='reader'] .search-top { display: none; }
+body[data-view='search'] .search-top { color: var(--accent-ink); }
 body[data-view='study'] #display-btn { display: inline-flex; }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;

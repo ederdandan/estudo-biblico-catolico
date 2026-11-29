@@ -347,6 +347,9 @@ async function route() {
       case 'estudo':
         await studyView(a, +b || 1, +c || 1, q, signal);
         break;
+      case 'hoje':
+        await todayView(a, signal);
+        break;
       case 'buscar':
         await searchView(q, signal);
         break;
@@ -550,6 +553,12 @@ function studyCardHtml(st) {
       <b>${ls ? esc(ls.t) : 'Comece pelas Bem-aventuranças'}</b>
       <small>${ls ? esc(ls.r || `${B.book(ls.b).name} ${ls.c},${ls.v}`) : 'Quatro sentidos, Lectio Divina e os Padres · Mt 5,1-12'}</small></span>
     ${icon('right')}</a>`;
+}
+
+// ---------- Hoje (leituras do dia) ----------
+async function todayView(dateStr, signal) {
+  setView('today', 'Hoje', 'today');
+  view.innerHTML = `<div class="page"><h1>Hoje</h1><p class="muted">As leituras do dia chegam na próxima etapa.</p></div>`;
 }
 
 // ---------- Livros ----------
