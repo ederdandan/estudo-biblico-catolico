@@ -349,7 +349,9 @@ async function route() {
         await studyView(a, +b || 1, +c || 1, q, signal);
         break;
       case 'hoje':
-        await todayView(a, signal);
+        if (b === 'leitura') await dayReadingView(a, +c || 0, q, signal);
+        else if (b === 'lectio') await lectioView(a, q, signal);
+        else await todayView(a, signal);
         break;
       case 'buscar':
         await searchView(q, signal);
@@ -622,7 +624,7 @@ async function todayView(dateStr, signal) {
 
   const rows = dia.leituras
     .map((l, i) => {
-      const href = l.pericopes?.length ? studyHash(l.ref.livro, D.mainPericope(l).ini) : l.ref ? readHash(l.ref.livro, l.ref.faixas[0].ini.c, l.ref.faixas[0].ini.v) : '';
+      const href = l.ref ? todayHash(key, 'leitura', i) : '';
       const forma = l.ref?.forma ? ` · ${l.ref.forma.replace('mais ', 'forma ').replace('longo', 'longa')}` : '';
       const inner = `<span class="rd-main"><span class="rd-top"><span class="rd-kind">${esc(l.rotulo)}${esc(forma)}</span>
           <span class="rd-ref">${esc(l.referencia)}</span></span>
@@ -680,6 +682,146 @@ async function todayView(dateStr, signal) {
     },
     { signal },
   );
+}
+
+// Leitura aberta a partir do Hoje: a perícope inteira, com os versículos do dia em destaque.
+const DAY_TABS = [
+  ['texto', 'Texto'],
+  ['sentidos', '4 Sentidos'],
+  ['padres', 'Padres & notas'],
+];
+const COLLAPSE_MIN = 4; // trechos fora da leitura com 4+ versículos ficam recolhidos
+
+async function loadDay(dateStr) {
+  const date = parseIsoDate(dateStr);
+  if (!date) return null;
+  const r = await D.day(date);
+  return r.ok ? { date, key: D.iso(date), dia: r.dia } : { date, key: D.iso(date), erro: r.erro };
+}
+
+async function dayReadingView(dateStr, n, q, signal) {
+  setView('today', 'Leitura do dia', 'today');
+  view.innerHTML = '<div class="loading">Carregando…</div>';
+  const day = await loadDay(dateStr);
+  if (signal.aborted) return;
+  if (!day) return location.replace('#/hoje');
+  if (!day.dia) return location.replace(todayHash(day.key));
+  const { dia, key } = day;
+  const l = dia.leituras[n];
+  if (!l?.ref) return location.replace(todayHash(key));
+  const id = l.ref.livro;
+  const bk = B.book(id);
+  const pers = l.pericopes || [];
+  const main = D.mainPericope(l);
+  const pk = Math.min(Math.max(q.has('p') ? +q.get('p') : pers.indexOf(main), 0), Math.max(pers.length - 1, 0));
+  const per = pers[pk] || null;
+  const tab = DAY_TABS.some(([k]) => k === q.get('aba')) ? q.get('aba') : 'texto';
+  const here = (over = {}) => {
+    const o = { p: pk, aba: tab, ...over };
+    const qs = new URLSearchParams();
+    if (pers.length > 1) qs.set('p', o.p);
+    if (o.aba !== 'texto') qs.set('aba', o.aba);
+    return `${todayHash(key, 'leitura', n)}${qs.toString() ? `?${qs}` : ''}`;
+  };
+
+  // Versículos do dia: "c:v" → parte?
+  const dayVs = new Map(D.versesOf(id, l.ref.faixas).map((x) => [`${x.c}:${x.v}`, x.parte]));
+  // O que mostrar: a perícope inteira (ou, sem estudo, só as faixas da leitura).
+  const span = per ? { ini: per.ini, fim: per.fim } : { ini: l.ref.faixas[0].ini, fim: l.ref.faixas[l.ref.faixas.length - 1].fim };
+  const chs = [];
+  for (let k = span.ini.c; k <= span.fim.c; k++) chs.push(k);
+  const [d, ...texts] = await Promise.all([per ? ST.pericope(id, per.ini.c, per.ini.v) : null, ...chs.map((k) => B.chapter(id, k))]);
+  if (signal.aborted) return;
+  const verses = [];
+  chs.forEach((k, j) => {
+    const a = k === span.ini.c ? span.ini.v : 1;
+    const z = k === span.fim.c ? span.fim.v : texts[j].length;
+    for (let v = a; v <= z; v++) verses.push({ c: k, v, t: texts[j][v - 1], day: dayVs.has(`${k}:${v}`), parte: dayVs.get(`${k}:${v}`) });
+  });
+  const multi = chs.length > 1;
+  body.style.setProperty('--band', `var(--g${groupIndex(bk.group)})`);
+  if (per) S.update((s) => (s.lastStudy = { b: id, c: per.ini.c, v: per.ini.v, t: per.titulo, r: per.referencia }), { silent: true });
+
+  const verseLine = (x) => {
+    const k = `${x.c}:${x.v}`;
+    const a = d?.ancoras?.[k];
+    const num = multi ? `${x.c},${x.v}` : x.v;
+    const cls = `sv ${x.day ? 'day' : 'out'}`;
+    const parte = x.parte ? ' <span class="parte">(parte)</span>' : '';
+    return a
+      ? `<button class="${cls} has" type="button" data-k="${k}" aria-expanded="false"><sup class="vn">${num}</sup>${esc(x.t)}${parte}<span class="anc-dot" aria-label="tem comentário"></span></button><div class="anc-box" data-for="${k}" hidden>${anchorHtml(a)}</div>`
+      : `<p class="${cls}"><sup class="vn">${num}</sup>${esc(x.t)}${parte}</p>`;
+  };
+
+  let content;
+  if (tab === 'texto' || !d) {
+    // Agrupa os versículos fora da leitura; trechos longos ficam recolhidos.
+    const out = [];
+    for (let i = 0; i < verses.length; ) {
+      if (verses[i].day) {
+        out.push(verseLine(verses[i++]));
+        continue;
+      }
+      let j = i;
+      while (j < verses.length && !verses[j].day) j++;
+      const run = verses.slice(i, j);
+      if (run.length >= COLLAPSE_MIN) {
+        const a = run[0], z = run[run.length - 1];
+        const lab = a.c === z.c ? `v. ${a.v}–${z.v}` : `${a.c},${a.v}–${z.c},${z.v}`;
+        out.push(`<button class="collapsed" type="button" aria-expanded="false" data-run="${i}">${lab} · fora da leitura · mostrar</button>
+          <div class="run" data-run-body="${i}" hidden>${run.map(verseLine).join('')}</div>`);
+      } else out.push(run.map(verseLine).join(''));
+      i = j;
+    }
+    content = `<p class="day-legend"><span class="day-key"></span>lido hoje <span class="muted">· Matos Soares: ${esc(D.fmtFaixas(id, l.ref.faixas))}</span></p>
+      ${d && Object.keys(d.ancoras || {}).length ? '<p class="small muted">Toque nos versículos marcados para ver os comentários.</p>' : ''}
+      <div class="study-verses day-verses">${out.join('')}</div>`;
+    if (!per) content += '<p class="small muted">Esta leitura ainda não tem estudo por perícope.</p>';
+  } else if (tab === 'sentidos') content = sensesHtml(d);
+  else content = fathersHtml(id, d);
+
+  const prev = dia.leituras[n - 1], next = dia.leituras[n + 1];
+  view.innerHTML = `<div class="page study day-reading">
+    <a class="back-link" href="${todayHash(key)}">${icon('left', 'ic sm')}Hoje</a>
+    <p class="eyebrow">${esc(l.rotulo)} · ${esc(l.referencia)}</p>
+    <h1>${esc(per?.titulo || bk.name)}</h1>
+    ${
+      pers.length > 1
+        ? `<div class="chips per-pick" role="group" aria-label="Perícopes desta leitura">${pers
+            .map((p, i) => `<a class="chip" href="${here({ p: i })}" data-replace aria-pressed="${i === pk}">${esc(p.referencia)}</a>`)
+            .join('')}</div><p class="small muted">Esta leitura toca ${pers.length} perícopes.</p>`
+        : ''
+    }
+    ${per ? `<p class="study-ref"><a href="${studyHash(id, per.ini)}">${esc(per.referencia)} · estudo completo</a></p>` : ''}
+    ${d ? `<nav class="tabs study-tabs" aria-label="Partes do estudo">${DAY_TABS.map(
+      ([k, lab]) => `<a href="${here({ aba: k })}" data-replace${k === tab ? ' aria-current="page"' : ''}>${lab}</a>`,
+    ).join('')}</nav>` : ''}
+    <div class="study-body">${content}</div>
+    ${d && !d.revisado ? '<p class="small muted study-flag">Conteúdo preparado com auxílio de IA a partir da Tradição; ainda sem revisão.</p>' : ''}
+    <nav class="chap-nav study-nav" aria-label="Leituras do dia">
+      ${prev ? `<a class="btn" href="${todayHash(key, 'leitura', n - 1)}" rel="prev">${icon('left')}${esc(prev.rotulo)}</a>` : `<a class="btn" href="${todayHash(key)}">${icon('left')}Leituras do dia</a>`}
+      ${next ? `<a class="btn" href="${todayHash(key, 'leitura', n + 1)}" rel="next">${esc(next.rotulo)}${icon('right')}</a>` : `<a class="btn" href="${todayHash(key)}">Leituras do dia${icon('right')}</a>`}
+    </nav>
+  </div>`;
+
+  bindAnchorToggles(signal);
+  view.addEventListener(
+    'click',
+    (e) => {
+      const b = e.target.closest('.collapsed');
+      if (!b) return;
+      const box = $(`[data-run-body="${b.dataset.run}"]`, view);
+      const open = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', open);
+      b.textContent = b.textContent.replace(open ? 'mostrar' : 'esconder', open ? 'esconder' : 'mostrar');
+      box.hidden = !open;
+    },
+    { signal },
+  );
+}
+
+async function lectioView(dateStr, q, signal) {
+  location.replace(todayHash(dateStr));
 }
 
 // ---------- Livros ----------
@@ -835,6 +977,45 @@ function anchorHtml(a) {
   return parts.join('');
 }
 
+function sensesHtml(d) {
+  const S4 = d.quatro_sentidos || {};
+  return `<p class="small muted">Os quatro sentidos da Escritura (Catecismo 115–118).</p>${SENSES.map(
+    ([k, h, sub]) => `<section class="card sense"><h3>${h} <small>${sub}</small></h3><p>${esc(S4[k])}</p></section>`,
+  ).join('')}`;
+}
+
+// Padres, CIC e notas de uma perícope, por versículo.
+function fathersHtml(id, d) {
+  const ab = B.book(id).abbrev;
+  const keys = Object.keys(d.ancoras || {}).sort((x, y) => {
+    const [a1, b1] = x.split(':').map(Number);
+    const [a2, b2] = y.split(':').map(Number);
+    return a1 - a2 || b1 - b2;
+  });
+  const hasFathers = keys.some((k) => d.ancoras[k].padres?.length);
+  let html = keys.length
+    ? keys.map((k) => `<section class="anc-item"><a class="anc-ref" href="${readHash(id, ...k.split(':').map(Number))}">${esc(`${ab} ${k.replace(':', ',')}`)}</a><div>${anchorHtml(d.ancoras[k])}</div></section>`).join('')
+    : '<p class="empty">Sem comentários para esta perícope.</p>';
+  if (hasFathers) html += '<p class="small muted">Fonte: <i>Catena Aurea</i>, de Santo Tomás de Aquino. Sínteses em português.</p>';
+  return html;
+}
+
+// Clique num versículo com comentário abre/fecha a caixa logo abaixo.
+function bindAnchorToggles(signal) {
+  view.addEventListener(
+    'click',
+    (e) => {
+      const sv = e.target.closest('.sv.has');
+      if (!sv) return;
+      const box = $(`.anc-box[data-for="${sv.dataset.k}"]`, view);
+      const open = sv.getAttribute('aria-expanded') !== 'true';
+      sv.setAttribute('aria-expanded', open);
+      box.hidden = !open;
+    },
+    { signal },
+  );
+}
+
 async function studyView(id, c, v, q, signal) {
   const bk = B.book(id);
   if (!bk) return notFound();
@@ -862,10 +1043,6 @@ async function studyView(id, c, v, q, signal) {
   const tab = STUDY_TABS.some(([k]) => k === q.get('aba')) ? q.get('aba') : 'texto';
   const gi = groupIndex(bk.group);
   body.style.setProperty('--band', `var(--g${gi})`);
-  const vref = (k) => {
-    const [cc, vv] = k.split(':');
-    return `${bk.abbrev} ${cc},${vv}`;
-  };
 
   let content;
   if (!d) {
@@ -884,10 +1061,7 @@ async function studyView(id, c, v, q, signal) {
         })
         .join('')}</div>`;
   } else if (tab === 'sentidos') {
-    const S4 = d.quatro_sentidos || {};
-    content = `<p class="small muted">Os quatro sentidos da Escritura (Catecismo 115–118).</p>${SENSES.map(
-      ([k, h, sub]) => `<section class="card sense"><h3>${h} <small>${sub}</small></h3><p>${esc(S4[k])}</p></section>`,
-    ).join('')}`;
+    content = sensesHtml(d);
   } else if (tab === 'lectio') {
     const Lc = d.lectio_divina || {};
     content = `<ol class="lectio">
@@ -899,15 +1073,7 @@ async function studyView(id, c, v, q, signal) {
         <blockquote class="jac">“${esc(Lc.contemplatio_foco?.texto)}”<cite>${esc(Lc.contemplatio_foco?.ref)}</cite></blockquote></li>
     </ol>`;
   } else {
-    const keys = Object.keys(d.ancoras || {}).sort((x, y) => {
-      const [a1, b1] = x.split(':').map(Number);
-      const [a2, b2] = y.split(':').map(Number);
-      return a1 - a2 || b1 - b2;
-    });
-    content = keys.length
-      ? keys.map((k) => `<section class="anc-item"><a class="anc-ref" href="${readHash(id, ...k.split(':').map(Number))}">${esc(vref(k))}</a><div>${anchorHtml(d.ancoras[k])}</div></section>`).join('')
-      : '<p class="empty">Sem comentários dos Padres para esta perícope.</p>';
-    content += '<p class="small muted">Fonte: <i>Catena Aurea</i>, de Santo Tomás de Aquino. Sínteses em português.</p>';
+    content = fathersHtml(id, d);
   }
 
   const usos = d?.liturgia?.usos || [];
@@ -928,18 +1094,7 @@ async function studyView(id, c, v, q, signal) {
     </nav>
   </div>`;
 
-  view.addEventListener(
-    'click',
-    (e) => {
-      const sv = e.target.closest('.sv.has');
-      if (!sv) return;
-      const box = $(`.anc-box[data-for="${sv.dataset.k}"]`, view);
-      const open = sv.getAttribute('aria-expanded') !== 'true';
-      sv.setAttribute('aria-expanded', open);
-      box.hidden = !open;
-    },
-    { signal },
-  );
+  bindAnchorToggles(signal);
 }
 
 async function readerView(id, c, v, signal) {

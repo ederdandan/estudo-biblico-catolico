@@ -737,3 +737,17 @@ button.sv:hover, button.sv[aria-expanded='true'] { background: var(--surface-2);
 .sk-card.short { height: 90px; }
 @keyframes sk { 50% { opacity: 0.55; } }
 @media (prefers-reduced-motion: reduce) { .sk { animation: none; } }
+
+/* Leitura no contexto do dia */
+.back-link { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-weight: 700; color: var(--accent-ink); text-decoration: none; }
+.per-pick { margin: 4px 0 6px; }
+.per-pick + .small { margin: 0 0 8px; }
+.day-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; margin: 4px 0 10px; }
+.day-key { width: 14px; height: 14px; border-radius: 4px; background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.day-verses .sv.day { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); border-radius: 0; margin: 0; padding: 6px 10px 6px 14px; }
+.day-verses .sv.out { color: var(--muted); }
+.day-verses .parte { font-family: var(--font-ui); font-size: 0.75rem; font-weight: 700; color: var(--accent-ink); }
+.day-verses .collapsed {
+  display: block; width: 100%; margin: 6px 0; min-height: 40px; padding: 0 14px; text-align: left;
+  border: 1px dashed var(--border); border-radius: 14px; background: transparent; color: var(--muted); font-weight: 600; font-size: 0.85rem;
+}
