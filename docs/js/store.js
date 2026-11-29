@@ -33,6 +33,7 @@ const empty = () => ({
   activePlan: null,
   searches: [], // buscas recentes
   lastStudy: null, // { b, c, v, t, r } última perícope estudada (r = referência)
+  diary: {}, // "AAAA-MM-DD": { text, ref, titulo, done, t } Lectio do dia (aba Hoje)
 });
 
 function load() {
@@ -59,7 +60,7 @@ function normalize(data) {
     if (out.settings.readMode === 'off') out.settings.readMode = { on: 'night', auto: 'auto' }[out.settings.nightMode] || 'off';
     delete out.settings.nightMode;
   }
-  for (const k of ['highlights', 'bookmarks', 'notes', 'read', 'plans']) {
+  for (const k of ['highlights', 'bookmarks', 'notes', 'read', 'plans', 'diary']) {
     if (!out[k] || typeof out[k] !== 'object' || Array.isArray(out[k])) out[k] = {};
   }
   if (!Array.isArray(out.history)) out.history = [];

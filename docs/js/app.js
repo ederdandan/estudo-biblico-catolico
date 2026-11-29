@@ -621,6 +621,8 @@ async function todayView(dateStr, signal) {
   const focoRef = foco?.ref && B.parseRef(foco.ref);
   const lectioTitle = study?.liturgia?.tema_central || readingTheme(ev || {}) || 'Rezar com as leituras do dia';
   const cor = dia.cor && LIT_HEX[dia.cor] ? dia.cor : '';
+  const done = !!S.get().diary[key]?.done;
+  const diary = diaryEntries();
 
   const rows = dia.leituras
     .map((l, i) => {
@@ -639,11 +641,11 @@ async function todayView(dateStr, signal) {
 
     ${
       ev
-        ? `<a class="lectio-card" href="${todayHash(key, 'lectio')}">
+        ? `<a class="lectio-card${done ? ' done' : ''}" href="${todayHash(key, 'lectio')}">
       <span class="lc-eyebrow">Lectio Divina do dia</span>
       <span class="lc-title">${esc(lectioTitle)}</span>
-      <span class="lc-info">Montada com as leituras do dia · cerca de 10 min</span>
-      <span class="lc-go">Começar ${icon('right', 'ic sm')}</span></a>`
+      <span class="lc-info">${done ? `${icon('check', 'ic sm')} Lectio ${isToday ? 'de hoje' : 'deste dia'} feita` : 'Montada com as leituras do dia · cerca de 10 min'}</span>
+      <span class="lc-go">${done ? 'Rezar de novo' : 'Começar'} ${icon('right', 'ic sm')}</span></a>`
         : ''
     }
 
@@ -664,6 +666,14 @@ async function todayView(dateStr, signal) {
 
     <h2>As leituras</h2>
     <div class="reading-list">${rows || '<p class="muted">Sem leituras para este dia.</p>'}</div>
+
+    ${
+      diary.length
+        ? `<div class="row diary-head"><h2>Minhas Lectios</h2><span class="spacer"></span><a class="small" href="#/salvos?tab=diario">Ver todas</a></div>
+      <div class="card diary-list">${diary.slice(0, 3).map(diaryRowHtml).join('')}</div>
+      <p class="small muted">Ficam só neste aparelho e entram no backup.</p>`
+        : ''
+    }
 
     <p class="small muted today-src">Referências: Liturgia Diária (CNBB). Texto bíblico: Matos Soares, na numeração da Vulgata.</p>
   </div>`;
@@ -935,9 +945,57 @@ async function lectioView(dateStr, q, signal) {
   );
 }
 
-// Diário (etapa 5.7): o campo da Contemplatio e o registro "Lectio feita".
-function mountDiary() {}
-function finishLectio() {}
+// Diário: "O que tocou o meu coração hoje", salvo por data (Salvos › Diário, backup).
+const diaryMeta = (ev) => ({ ref: ev.l.referencia, titulo: D.mainPericope(ev.l)?.titulo || '' });
+
+function mountDiary(key, ev, signal) {
+  const box = $('#lx-diary', view);
+  if (!box) return;
+  const cur = S.get().diary[key];
+  box.innerHTML = `<label class="field lx-diary" for="lx-diary-text"><span>O que tocou o meu coração hoje</span>
+      <textarea id="lx-diary-text" rows="4" placeholder="Opcional.">${esc(cur?.text || '')}</textarea></label>
+    <p class="small muted">Fica salvo só neste aparelho, em Salvos › Diário, e entra no backup.</p>`;
+  const ta = $('#lx-diary-text', box);
+  let timer = null;
+  const save = () => {
+    clearTimeout(timer);
+    const text = ta.value.trim();
+    S.update((s) => {
+      const prev = s.diary[key] || {};
+      if (!text && !prev.done) delete s.diary[key];
+      else s.diary[key] = { ...prev, ...diaryMeta(ev), text, t: Date.now() };
+    }, { silent: true });
+  };
+  ta.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(save, 600);
+  }, { signal });
+  signal.addEventListener('abort', save); // saindo da tela: grava o que faltou
+}
+
+function finishLectio(key, ev) {
+  const ta = $('#lx-diary-text', view);
+  S.update((s) => {
+    const prev = s.diary[key] || {};
+    s.diary[key] = { ...prev, ...diaryMeta(ev), text: ta ? ta.value.trim() : prev.text || '', done: true, t: Date.now() };
+  });
+  toast('Lectio do dia concluída');
+}
+
+const fmtShortDay = (iso) => {
+  const d = parseIsoDate(iso);
+  return d ? new Intl.DateTimeFormat('pt-BR', { weekday: 'short', day: 'numeric', month: 'short' }).format(d) : iso;
+};
+const diaryEntries = () =>
+  Object.entries(S.get().diary)
+    .filter(([k, e]) => parseIsoDate(k) && (e.done || e.text))
+    .sort((a, b) => (a[0] < b[0] ? 1 : -1));
+
+function diaryRowHtml([k, e]) {
+  return `<a class="diary-row" href="${todayHash(k)}">
+    <span class="dr-top"><b>${esc(fmtShortDay(k))}</b><span class="muted">${esc(e.ref || '')}</span></span>
+    <span class="dr-text">${e.text ? esc(e.text) : '<i class="muted">Lectio feita, sem anotação.</i>'}</span></a>`;
+}
 
 // ---------- Livros ----------
 function readInBook(id) {
@@ -1967,6 +2025,7 @@ const SAVED_TABS = [
   ['favoritos', 'Favoritos'],
   ['destaques', 'Destaques'],
   ['notas', 'Notas'],
+  ['diario', 'Diário'],
   ['historico', 'Histórico'],
 ];
 
@@ -1985,6 +2044,18 @@ async function savedView(q, signal) {
   const tabsHtml = `<nav class="tabs">${SAVED_TABS.map(
     ([k, n]) => `<a href="#/salvos?tab=${k}" data-replace${k === tab ? ' aria-current="page"' : ''}>${n}</a>`,
   ).join('')}</nav>`;
+
+  if (tab === 'diario') {
+    const items = diaryEntries();
+    view.innerHTML = `<div class="page"><h1>Salvos</h1>${tabsHtml}
+      ${
+        items.length
+          ? `<p class="small muted">O que tocou o seu coração na Lectio do dia (aba Hoje).</p>
+             <div class="card diary-list">${items.map(diaryRowHtml).join('')}</div>`
+          : '<div class="empty"><p>Nenhuma Lectio registrada ainda.</p><a class="btn" href="#/hoje">Ir para Hoje</a></div>'
+      }</div>`;
+    return;
+  }
 
   if (tab === 'historico') {
     const items = st.history.filter((h) => B.book(h.b));
