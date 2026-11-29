@@ -19,6 +19,7 @@ export const DEFAULT_SETTINGS = {
   ttsRate: 1,
   ttsVoice: '',
   ttsContinue: true,
+  startTab: 'home', // home | today: tela ao abrir o app
 };
 
 const empty = () => ({

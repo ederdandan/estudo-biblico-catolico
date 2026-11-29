@@ -2414,6 +2414,7 @@ async function settingsView(signal) {
 
     <h2>Leitura</h2>
     <div class="card">
+      <div class="setting"><div class="label">Abrir o app em<small>Início: continuar lendo · Hoje: leituras e Lectio do dia</small></div>${segHtml('startTab', [['home', 'Início'], ['today', 'Hoje']], s.startTab)}</div>
       <label class="setting"><span class="label">Modo imersivo<small>Esconde as barras ao rolar o texto</small></span><input type="checkbox" data-opt="immersive"${s.immersive ? ' checked' : ''}></label>
       <label class="setting"><span class="label">Manter tela ligada<small>Durante a leitura (se o aparelho permitir)</small></span><input type="checkbox" data-opt="keepAwake"${s.keepAwake ? ' checked' : ''}></label>
     </div>
@@ -2475,6 +2476,16 @@ async function settingsView(signal) {
   </div>`;
 
   bindDisplayControls($('#display-controls'), true);
+  view.addEventListener(
+    'click',
+    (e) => {
+      const sg = e.target.closest('[data-seg="startTab"]');
+      if (!sg) return;
+      S.update((st) => (st.settings.startTab = sg.dataset.val), { silent: true });
+      view.querySelectorAll('[data-seg="startTab"]').forEach((b) => b.setAttribute('aria-pressed', String(b === sg)));
+    },
+    { signal },
+  );
 
   // Ajustes de leitura e voz.
   const fillVoices = () => {
@@ -2632,6 +2643,8 @@ async function start() {
     trackView();
   };
   window.addEventListener('hashchange', navigate);
+  // "Abrir o app em: Hoje" vale só para a abertura sem endereço (não para links diretos).
+  if (S.settings().startTab === 'today' && (!location.hash || location.hash === '#/' || location.hash === '#')) location.replace('#/hoje');
   await navigate();
   registerSW();
 }
