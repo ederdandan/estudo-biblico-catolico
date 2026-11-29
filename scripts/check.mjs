@@ -143,7 +143,12 @@ assert.equal(lit('Ap 18,1-2.21-23; 19,1-3.9'), 'REV 18,1-18,2 18,21-18,23 19,1-1
 assert.equal(lit('Ecl 1,2; 2,21-23'), 'ECC 1,2-1,2 2,21-2,23');
 assert.equal(lit('At 2,1-11 ou At 2,1-13').startsWith('ACT 2,1-2,11'), true);
 assert.equal(lit(''), null);
-assert.equal(lit('Sl Lc 1'), 'LUK 1,1-1,80');
+assert.equal(lit('Sl Lc 1'), 'LUK 1,46-1,55'); // Magnificat
+assert.equal(lit('Sl 1Sm 2'), '1SA 2,1-2,10');
+const dd = new Date(2026, 10, 29);
+assert.equal(D.cycle(dd), 'B');
+assert.equal(D.cycle(new Date(2026, 10, 28)), 'A');
+assert.equal(D.lectioKey({ liturgia: '1º Domingo do Advento' }, dd), '1o-domingo-do-advento-B');
 assert.equal(lit('Sl 9B'), 'PSA 9,22-9,39');
 assert.equal(lit('Sl 9A(9)'), 'PSA 9,1-9,21');
 assert.equal(lit('Sl 113b'), 'PSA 113,9-113,26');

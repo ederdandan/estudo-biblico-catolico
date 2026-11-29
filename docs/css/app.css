@@ -798,3 +798,10 @@ body[data-view='lectio'] { padding-top: 0 !important; padding-bottom: 0 !importa
 .diary-row + .diary-row { border-top: 1px solid var(--border); }
 .dr-top { display: flex; justify-content: space-between; gap: 8px; font-size: 0.85rem; }
 .dr-text { font-family: var(--font-text); font-size: 0.98rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Lectio escrita */
+.lx-fio p { margin: 0 0 10px; font-family: var(--font-text); font-size: 1.05rem; line-height: 1.65; }
+.lx-other { background: var(--surface); border-radius: 16px; padding: 4px 14px; box-shadow: var(--soft-shadow); }
+.lx-other summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; font-size: 0.9rem; color: var(--accent-ink); }
+.lx-other .lx-text { font-size: 1.02rem; padding-bottom: 10px; }
+.lx-purpose p { font-size: 1.05rem; }

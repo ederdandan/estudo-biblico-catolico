@@ -27,6 +27,9 @@ const CNBB = {
 // "Jó" e "Jo" só diferem no acento: Jó é tratado antes; a forma sem acento fica com João.
 const CNBB_FOLD = new Map(Object.entries(CNBB).map(([k, v]) => [B.fold(k), v]));
 
+// Cânticos usados como salmo responsorial, quando a API dá só o capítulo (numeração do Matos Soares).
+const CANTICOS = { 'LUK 1': [46, 55], '1SA 2': [1, 10], 'EXO 15': [1, 18], 'ISA 12': [1, 6] };
+
 // Salmos que a Vulgata une e o Lecionário divide em A/B (numeração da Vulgata).
 const PSA_PARTES = { '9A': [1, 21], '9B': [22, 39], '18A': [1, 7], '18B': [8, 15], '113A': [1, 8], '113B': [9, 26] };
 
@@ -70,6 +73,7 @@ export function parseLiturgicalRef(raw) {
   // Versículo do refrão, quando a API o traz: "(R. 11b)", "(R. cf. 6)". "(R. cf. 1Cor 10,16)" não serve.
   const rr = s.match(/\(R\.\s*(?:cf\.\s*)?(\d+)([a-z]*)\)/);
   // Cânticos no lugar do salmo: "Sl Lc 1", "Sl 1Sm 2" → o livro de verdade.
+  const cantico = /^Sl\s+(?=[1-3]?\s?\p{L})/u.test(s);
   s = s.replace(/^Sl\s+(?=[1-3]?\s?\p{L})/u, '');
   // Parênteses: só o número hebraico do salmo interessa ("79(80)", "115(116B)"); o resto
   // ("(mais longo)", "(R. cf. 7c)", "(Forma Longa)") sai.
@@ -115,10 +119,11 @@ export function parseLiturgicalRef(raw) {
     return { livro, referencia: String(raw).trim(), forma, alternativa: alts.join(' ou ') || '', faixas };
   }
 
-  // Só capítulo(s): "Sl 26", "Sl 79(80)".
+  // Só capítulo(s): "Sl 26", "Sl 79(80)". Cântico sem versículos ("Sl Lc 1"): o trecho do cântico.
   if (/^\d+$/.test(rest)) {
     const c = +rest;
-    push({ c, v: 1 }, { c, v: versesIn(livro, c) });
+    const k = cantico && CANTICOS[`${livro} ${c}`];
+    push({ c, v: k ? k[0] : 1 }, { c, v: k ? k[1] : versesIn(livro, c) });
     return faixas.length ? { livro, referencia: String(raw).trim(), forma, alternativa: alts.join(' ou ') || '', faixas } : null;
   }
   const psalm = livro === 'PSA' ? +rest.match(/^\d+/)?.[0] || null : null;
@@ -375,6 +380,47 @@ export async function day(date = new Date()) {
     if (hit) return { ok: true, dia: hit.dia, velho: true };
     return { ok: false, erro: 'offline' };
   }
+}
+
+// ---------------------------------------------------------------------------
+// Lectio escrita (domingos e solenidades): data/lectio/{chave}.json
+// ---------------------------------------------------------------------------
+
+// Ano litúrgico (A/B/C) de uma data: o ano que termina no Advento seguinte. 2025-26 = A, 2026-27 = B.
+export function cycle(d) {
+  const y = d.getFullYear();
+  const adv = adventStartOf(y);
+  const n = d >= adv ? y + 1 : y;
+  return 'ABC'[(((n - 2026) % 3) + 3) % 3];
+}
+function adventStartOf(y) {
+  const xmas = new Date(y, 11, 25);
+  const fourth = new Date(y, 11, 25 - (xmas.getDay() || 7));
+  return new Date(fourth.getFullYear(), fourth.getMonth(), fourth.getDate() - 21);
+}
+
+// Chave da celebração: o título da API normalizado; aos domingos, + ciclo ("1o-domingo-do-advento-B").
+// Vale para todos os anos em que a mesma celebração cair (no domingo, com o mesmo ciclo).
+export function lectioKey(dia, d) {
+  const slug = B.fold(String(dia.liturgia || ''))
+    .replace(/[º°ª]/g, 'o')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+  if (!slug) return null;
+  return d.getDay() === 0 ? `${slug}-${cycle(d)}` : slug;
+}
+
+const lectioCache = new Map();
+export function writtenLectio(key) {
+  if (!key) return Promise.resolve(null);
+  if (!lectioCache.has(key)) {
+    const p = fetch(`data/lectio/${key}.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+    p.then((x) => x || lectioCache.delete(key));
+    lectioCache.set(key, p);
+  }
+  return lectioCache.get(key);
 }
 
 // A perícope principal de uma leitura: a que contém mais versículos dela.

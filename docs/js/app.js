@@ -615,11 +615,12 @@ async function todayView(dateStr, signal) {
     return;
   }
   const dia = r.dia;
-  const { ev, study } = await gospelOf(dia);
+  const [{ ev, study }, written] = await Promise.all([gospelOf(dia), D.writtenLectio(D.lectioKey(dia, date))]);
   if (signal.aborted) return;
   const foco = study?.lectio_divina?.contemplatio_foco;
   const focoRef = foco?.ref && B.parseRef(foco.ref);
-  const lectioTitle = study?.liturgia?.tema_central || readingTheme(ev || {}) || 'Rezar com as leituras do dia';
+  const lectioTitle = written?.tema || study?.liturgia?.tema_central || readingTheme(ev || {}) || 'Rezar com as leituras do dia';
+  const lectioInfo = written ? 'Preparada para esta celebração · cerca de 15 min' : 'Montada com as leituras do dia · cerca de 10 min';
   const cor = dia.cor && LIT_HEX[dia.cor] ? dia.cor : '';
   const done = !!S.get().diary[key]?.done;
   const diary = diaryEntries();
@@ -644,7 +645,7 @@ async function todayView(dateStr, signal) {
         ? `<a class="lectio-card${done ? ' done' : ''}" href="${todayHash(key, 'lectio')}">
       <span class="lc-eyebrow">Lectio Divina do dia</span>
       <span class="lc-title">${esc(lectioTitle)}</span>
-      <span class="lc-info">${done ? `${icon('check', 'ic sm')} Lectio ${isToday ? 'de hoje' : 'deste dia'} feita` : 'Montada com as leituras do dia · cerca de 10 min'}</span>
+      <span class="lc-info">${done ? `${icon('check', 'ic sm')} Lectio ${isToday ? 'de hoje' : 'deste dia'} feita` : lectioInfo}</span>
       <span class="lc-go">${done ? 'Rezar de novo' : 'Começar'} ${icon('right', 'ic sm')}</span></a>`
         : ''
     }
@@ -851,6 +852,90 @@ async function lectioPlan(dia) {
   return items;
 }
 
+// Versículos de uma leitura em texto corrido: capítulo no 1º versículo e ao mudar; "…" nos saltos.
+function readingTextHtml(it) {
+  let prev = null;
+  const parts = [];
+  for (const x of it.vs) {
+    if (prev && !(x.c === prev.c && x.v === prev.v + 1) && !(x.c === prev.c + 1 && x.v === 1)) parts.push('<span class="lx-gap">…</span> ');
+    const num = !prev || x.c !== prev.c ? `${x.c},${x.v}` : x.v;
+    parts.push(`<sup class="vn">${num}</sup>${esc(x.t)}${x.parte ? ' <span class="parte">(parte)</span>' : ''} `);
+    prev = x;
+  }
+  return parts.join('');
+}
+
+function lectioFrame({ key, phase, bars, counter, content, prevHref, nextHref, nextLabel }) {
+  const NAMES = ['Lectio · ler', 'Meditatio · meditar', 'Oratio · rezar', 'Contemplatio · contemplar'];
+  return `<div class="lectio-flow">
+    <header class="lx-head">
+      <a class="icon-btn" href="${todayHash(key)}" aria-label="Fechar e voltar ao Hoje">${icon('x')}</a>
+      <div class="lx-steps"><b>${NAMES[phase]}</b><div class="lx-bars" role="progressbar" aria-label="Progresso da Lectio">${bars}</div></div>
+      <span class="small muted lx-count">${counter}</span>
+    </header>
+    <div class="lx-body">${content}</div>
+    <footer class="lx-foot">
+      ${prevHref ? `<a class="btn" href="${prevHref}" data-replace>Voltar</a>` : `<a class="btn" href="${todayHash(key)}">Sair</a>`}
+      ${nextHref ? `<a class="btn lx-next" href="${nextHref}" data-replace>${nextLabel}</a>` : `<button class="btn lx-next" type="button" data-finish>${nextLabel}</button>`}
+    </footer>
+  </div>`;
+}
+
+function bindLectioFinish(key, ev, signal) {
+  view.addEventListener(
+    'click',
+    (e) => {
+      if (!e.target.closest('[data-finish]')) return;
+      finishLectio(key, ev);
+      location.replace(todayHash(key));
+    },
+    { signal },
+  );
+}
+
+// Lectio escrita (domingos e solenidades): 4 passos, um por fase.
+async function writtenLectioView({ key, items, ev, written: w, q, signal }) {
+  const step = Math.min(Math.max(+q.get('s') || 0, 0), 3);
+  const stepHash = (k) => `${todayHash(key, 'lectio')}${k ? `?s=${k}` : ''}`;
+  const others = items.filter((x) => x !== ev);
+  let content;
+  if (step === 0) {
+    content = `<p class="lx-hint">Leia o fio que une as leituras; depois, devagar, o Evangelho.</p>
+      <div class="lx-fio">${w.fio.split(/\n+/).map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+      <p class="eyebrow">${esc(ev.l.rotulo)} · ${esc(D.fmtFaixas(ev.l.ref.livro, ev.l.ref.faixas))}</p>
+      <p class="lx-text">${readingTextHtml(ev)}</p>
+      ${others.map((x) => `<details class="lx-other"><summary>${esc(x.l.rotulo)} · ${esc(D.fmtFaixas(x.l.ref.livro, x.l.ref.faixas))}</summary><p class="lx-text">${readingTextHtml(x)}</p></details>`).join('')}
+      <p class="small"><a href="${todayHash(key, 'lectio')}?modo=montada" data-replace>Prefiro a Lectio montada, uma leitura por tela</a></p>`;
+  } else if (step === 1) {
+    content = `<p class="lx-hint">Perguntas que atravessam as leituras. Fique com a que tocar você.</p>
+      ${w.perguntas.map((t, i) => `<div class="${i ? 'lx-q' : 'lx-main-q'}"><p>${esc(t)}</p></div>`).join('')}`;
+  } else if (step === 2) {
+    const ps = items.find((x) => x.l.tipo === 'salmo');
+    let refrao = '';
+    if (ps?.l.refrao) {
+      const t = await B.verseText('PSA', ps.l.refrao.c, ps.l.refrao.v);
+      if (signal.aborted) return;
+      refrao = `<div class="lx-refrain"><span class="eyebrow">Refrão · Sl ${ps.l.refrao.c},${ps.l.refrao.v}</span><p>${esc(t)}</p><small>Repita entre as frases da oração.</small></div>`;
+    }
+    content = `${refrao}<p class="lx-prayer">${esc(w.oracao)}</p>`;
+  } else {
+    content = `<div class="lx-contemplatio"><p class="lx-hint">Fique em silêncio com uma destas palavras.</p>
+      ${w.focos.map((f) => `<p class="lx-foco">${esc(f.texto)}</p><p class="small muted">${esc(f.ref)}</p>`).join('')}</div>
+      <div class="lx-refrain lx-purpose"><span class="eyebrow">Propósito</span><p>${esc(w.proposito)}</p></div>
+      <div id="lx-diary"></div>`;
+  }
+  const bars = [0, 1, 2, 3].map((k) => `<span class="lx-bar"><i style="width:${k <= step ? 100 : 0}%"></i></span>`).join('');
+  view.innerHTML = lectioFrame({
+    key, phase: step, bars, counter: `${step + 1} de 4`, content,
+    prevHref: step > 0 ? stepHash(step - 1) : null,
+    nextHref: step < 3 ? stepHash(step + 1) : null,
+    nextLabel: step < 3 ? 'Seguir' : 'Concluir',
+  });
+  if (w.revisado === false && step === 0) $('.lx-body', view).insertAdjacentHTML('beforeend', '<p class="small muted">Texto preparado com auxílio de IA; ainda sem revisão.</p>');
+  if (step === 3) mountDiary(key, ev, signal);
+  bindLectioFinish(key, ev, signal);
+}
+
 async function lectioView(dateStr, q, signal) {
   setView('lectio', 'Lectio Divina do dia', 'today');
   view.innerHTML = '<div class="loading">Preparando a Lectio…</div>';
@@ -864,6 +949,9 @@ async function lectioView(dateStr, q, signal) {
   if (!items.length) return location.replace(todayHash(key));
   const ev = items.find((x) => x.l.tipo === 'evangelho') || items[items.length - 1];
   const ld = ev.study?.lectio_divina || {};
+  const written = q.get('modo') === 'montada' ? null : await D.writtenLectio(D.lectioKey(dia, day.date));
+  if (signal.aborted) return;
+  if (written) return writtenLectioView({ key, items, ev, written, q, signal });
   const nR = items.length;
   const total = nR + 3;
   const step = Math.min(Math.max(+q.get('s') || 0, 0), total - 1);
