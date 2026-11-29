@@ -2,6 +2,7 @@
 // Lectio escrita para domingos e solenidades (aba Hoje): docs/data/lectio/{chave}.json
 //
 //   node scripts/lectio.mjs contexto 2026-11-29   chave do dia + texto Matos Soares das leituras + estudo do Evangelho
+//   node scripts/lectio.mjs lista 2027-01-01 2027-12-31   domingos e solenidades, com a chave e se já há arquivo
 //   node scripts/lectio.mjs check                 valida todos os arquivos (formato e citações literais)
 //
 // Formato:
@@ -45,7 +46,8 @@ async function contexto(dateStr) {
   if (!r.ok) throw new Error(r.erro);
   const dia = r.dia;
   console.log(`# ${dateStr} · ${dia.liturgia} · cor ${dia.cor}`);
-  console.log(`chave: ${D.lectioKey(dia, date)}   (arquivo docs/data/lectio/<chave>.json)`);
+  const key = D.lectioKey(dia, date);
+  console.log(`chave: ${key}${/-[ABC]$/.test(key) ? `   (se as leituras não mudam com o ano A/B/C, use: ${key.slice(0, -2)})` : ''}   (arquivo docs/data/lectio/<chave>.json)`);
   for (const l of dia.leituras) {
     if (!l.ref) { console.log(`\n## ${l.rotulo} ${l.referencia} — NÃO LIDA`); continue; }
     console.log(`\n## ${l.rotulo} · ${l.referencia} → MS ${D.fmtFaixas(l.ref.livro, l.ref.faixas)}${l.refrao ? ` · refrão MS ${l.refrao.c},${l.refrao.v}` : ''}`);
@@ -99,7 +101,24 @@ async function check() {
   if (bad) process.exit(1);
 }
 
-const [cmd, arg] = process.argv.slice(2);
+// Domingos e solenidades (e festas que caem no domingo) entre duas datas, com a chave e se já há arquivo.
+async function lista(a, b) {
+  const [y1, m1, d1] = a.split('-').map(Number);
+  const [y2, m2, d2] = b.split('-').map(Number);
+  const end = new Date(y2, m2 - 1, d2);
+  for (let d = new Date(y1, m1 - 1, d1); d <= end; d.setDate(d.getDate() + 1)) {
+    const r = await D.day(new Date(d));
+    if (!r.ok) { console.log(`${D.iso(d)} ERRO ${r.erro}`); continue; }
+    const t = r.dia.liturgia || '';
+    if (d.getDay() !== 0 && !/solenidade|ceia do senhor|paix[aã]o do senhor|vig[ií]lia pascal/i.test(t)) continue;
+    const k = D.lectioKey(r.dia, new Date(d));
+    const ok = existsSync(join(DIR, k + '.json')) || existsSync(join(DIR, k.replace(/-[ABC]$/, '') + '.json'));
+    console.log(`${D.iso(d)} ${ok ? '✅' : '⏳'} ${k}  · ${t}`);
+  }
+}
+
+const [cmd, arg, arg2] = process.argv.slice(2);
 if (cmd === 'contexto' && arg) await contexto(arg);
+else if (cmd === 'lista' && arg && arg2) await lista(arg, arg2);
 else if (cmd === 'check') await check();
-else console.log('Uso: node scripts/lectio.mjs contexto AAAA-MM-DD | check');
+else console.log('Uso: node scripts/lectio.mjs contexto AAAA-MM-DD | lista AAAA-MM-DD AAAA-MM-DD | check');

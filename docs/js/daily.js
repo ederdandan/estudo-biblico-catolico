@@ -86,7 +86,7 @@ export function parseLiturgicalRef(raw) {
   if (!m) return null;
   const livro = bookOf(m[1]) || B.findBook(m[1])?.id; // "2Samuel" por extenso
   if (!livro || !B.book(livro)) return null;
-  let rest = m[2].replace(/\s+/g, '').replace(/(\d+[a-z]*)-(\d+[a-z]*)-/g, '$1-'); // "1a-2-3ab" → "1a-3ab"
+  let rest = m[2].replace(/\s+/g, '').replace(/-(?=[.;]|$)/g, '').replace(/(\d+[a-z]*)-(\d+[a-z]*)-/g, '$1-'); // "1a-2-3ab" → "1a-3ab"
   if (livro === 'PSA') rest = rest.replace(/;\d+(\(\d+\))?$/, ''); // "70(71); 12(13)": fica o primeiro salmo
   if (B.book(livro).verses.length === 1 && /^\d/.test(rest) && !rest.includes(',')) rest = `1,${rest}`; // "Fm 7-20"
 
@@ -399,7 +399,8 @@ function adventStartOf(y) {
   return new Date(fourth.getFullYear(), fourth.getMonth(), fourth.getDate() - 21);
 }
 
-// Chave da celebração: o título da API normalizado; aos domingos, + ciclo ("1o-domingo-do-advento-B").
+// Chave da celebração: o título da API normalizado; aos domingos (e em CICLICAS), + ciclo ("1o-domingo-do-advento-B").
+// Sem arquivo com o ciclo, writtenLectio tenta a chave sem ele.
 // Vale para todos os anos em que a mesma celebração cair (no domingo, com o mesmo ciclo).
 export function lectioKey(dia, d) {
   const slug = B.fold(String(dia.liturgia || ''))
@@ -407,15 +408,20 @@ export function lectioKey(dia, d) {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
   if (!slug) return null;
-  return d.getDay() === 0 ? `${slug}-${cycle(d)}` : slug;
+  return d.getDay() === 0 || CICLICAS.test(slug) ? `${slug}-${cycle(d)}` : slug;
 }
+// Celebrações fora do domingo cujas leituras mudam com o ano A/B/C.
+const CICLICAS = /corpo-e-sangue-de-cristo|sagrado-coracao-de-jesus|vigilia-pascal/;
 
 const lectioCache = new Map();
 export function writtenLectio(key) {
   if (!key) return Promise.resolve(null);
   if (!lectioCache.has(key)) {
-    const p = fetch(`data/lectio/${key}.json`)
-      .then((r) => (r.ok ? r.json() : null))
+    // "…-B" sem arquivo → a chave sem o ano: solenidades de leituras fixas que caem no domingo.
+    const get = (k) => fetch(`data/lectio/${k}.json`).then((r) => (r.ok ? r.json() : null));
+    const plain = key.replace(/-[ABC]$/, '');
+    const p = get(key)
+      .then((x) => x || (plain !== key ? get(plain) : null))
       .catch(() => null);
     p.then((x) => x || lectioCache.delete(key));
     lectioCache.set(key, p);
