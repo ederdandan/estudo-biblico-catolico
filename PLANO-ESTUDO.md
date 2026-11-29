@@ -3,7 +3,7 @@
 > Documento de continuidade. Se a conversa com o Claude for limpa (`/clear`), comece por:
 > **"Leia PLANO-ESTUDO.md e continue da próxima fase pendente."**
 
-Última atualização: 2026-11-22 (revisão por episódio dos Lotes 7–9 concluída: 69 + 71 + 91; Judite, Ester, Atos, Jó, Baruc e Ap 17–18 divididos por capítulo; total 1828)
+Última atualização: 2026-11-22 (revisão por episódio dos Lotes 7–9 concluída: 69 + 71 + 93; Judite, Ester, Atos, Jó, Baruc e Ap 17–18 divididos por capítulo; total 1828)
 
 ---
 
