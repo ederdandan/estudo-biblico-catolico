@@ -7,7 +7,7 @@ import * as S from './study.js';
 
 const API = 'https://liturgia.up.railway.app/v2/';
 const TIMEOUT = 8000;
-const CACHE = 'hoje:v1:';
+const CACHE = 'hoje:v2:';
 const MAX_DIAS = 60;
 const HORAS_HOJE = 6;
 
@@ -333,7 +333,14 @@ export async function normalize(j) {
       }
       if (ref) anterior = ref;
       const item = { ...info, referencia: String(l.referencia || '').trim(), ref };
-      if (ref) item.pericopes = (await pericopesOf(ref.livro, ref.faixas)).map((p) => ({ id: p.id, ini: p.ini, fim: p.fim, titulo: p.titulo, referencia: p.referencia }));
+      if (ref) {
+        const vs = versesOf(ref.livro, ref.faixas);
+        // n = quantos versículos da leitura caem na perícope (a principal é a de maior n).
+        item.pericopes = (await pericopesOf(ref.livro, ref.faixas)).map((p) => ({
+          id: p.id, ini: p.ini, fim: p.fim, titulo: p.titulo, referencia: p.referencia,
+          n: vs.filter((x) => cmp(p.ini, x) <= 0 && cmp(x, p.fim) <= 0).length,
+        }));
+      }
       if (info.tipo === 'salmo' && ref?.livro === 'PSA') item.refrao = ref.refrao || (await refrainVerse(ref.faixas[0].ini.c, l.refrao));
       leituras.push(item);
     }
@@ -369,5 +376,8 @@ export async function day(date = new Date()) {
     return { ok: false, erro: 'offline' };
   }
 }
+
+// A perícope principal de uma leitura: a que contém mais versículos dela.
+export const mainPericope = (l) => (l.pericopes || []).reduce((m, p) => (!m || p.n > m.n ? p : m), null);
 
 export { iso };

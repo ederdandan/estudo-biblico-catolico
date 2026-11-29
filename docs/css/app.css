@@ -691,3 +691,49 @@ button.sv:hover, button.sv[aria-expanded='true'] { background: var(--surface-2);
 .jac cite { display: block; margin-top: 6px; font-family: var(--font-ui); font-style: normal; font-size: 0.8rem; color: var(--muted); }
 .study-flag { margin-top: 24px; }
 .study-nav { margin-top: 16px; display: flex; gap: 10px; justify-content: space-between; }
+
+/* ===== Aba Hoje ===== */
+.day-nav { display: flex; align-items: center; gap: 6px; margin: 8px 0 4px; }
+.day-nav .icon-btn { flex: none; background: var(--surface); box-shadow: var(--soft-shadow); }
+.day-title { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+.page .day-title h1 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
+.day-today { font-size: 0.8rem; font-weight: 700; color: var(--accent-ink); }
+.day-back {
+  font-size: 0.8rem; font-weight: 700; color: var(--accent-ink); text-decoration: none;
+  background: var(--accent-soft); border-radius: 999px; padding: 3px 10px;
+}
+.day-lit { display: flex; justify-content: center; flex-wrap: wrap; text-align: center; margin: 4px 0 14px; }
+.day-old { text-align: center; }
+.lectio-card {
+  display: flex; flex-direction: column; gap: 10px; margin: 14px 0; padding: 20px; border-radius: 26px;
+  text-decoration: none; color: #fff; box-shadow: var(--shadow);
+  background: color-mix(in srgb, var(--accent) 45%, #1b1530);
+}
+.lc-eyebrow { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; }
+.lc-title { font-family: var(--font-text); font-size: 1.4rem; line-height: 1.25; }
+.lc-info { font-size: 0.85rem; opacity: 0.85; }
+.lc-go {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 18px;
+  border-radius: 22px; background: #fff; color: #1b1530; font-weight: 700; font-size: 0.95rem;
+}
+.lectio-card.done .lc-go { background: rgb(255 255 255 / 0.2); color: #fff; }
+.reading-list { display: flex; flex-direction: column; gap: 8px; }
+.reading-row {
+  display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 14px 16px; border-radius: 18px;
+  background: var(--surface); box-shadow: var(--soft-shadow); color: var(--text); text-decoration: none;
+}
+[data-style='noturno'] .reading-row { background: var(--surface-2); }
+.reading-row > .ic { flex: none; color: var(--muted); }
+.rd-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.rd-top { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.rd-kind { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); }
+.rd-ref { font-size: 0.85rem; color: var(--muted); }
+.rd-theme { font-family: var(--font-text); font-size: 1.02rem; line-height: 1.3; }
+.today-src { margin-top: 22px; }
+.today-loading { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.sk { background: var(--surface-2); border-radius: 18px; animation: sk 1.4s ease-in-out infinite; }
+.sk-line { height: 18px; width: 60%; align-self: center; }
+.sk-card { height: 150px; }
+.sk-card.short { height: 90px; }
+@keyframes sk { 50% { opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { .sk { animation: none; } }

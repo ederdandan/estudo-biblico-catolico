@@ -4,6 +4,7 @@ import * as P from './plans.js';
 import * as T from './tts.js';
 import * as L from './liturgy.js';
 import * as ST from './study.js';
+import * as D from './daily.js';
 import { trackView, trackEvent } from './analytics.js';
 
 const APP_VERSION = '1.8.0';
@@ -556,9 +557,129 @@ function studyCardHtml(st) {
 }
 
 // ---------- Hoje (leituras do dia) ----------
+const todayHash = (iso, ...rest) => `#/hoje/${iso}${rest.length ? `/${rest.join('/')}` : ''}`;
+const fmtLongDay = (d) => {
+  const s = new Intl.DateTimeFormat('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }).format(d);
+  return s.charAt(0).toUpperCase() + s.slice(1);
+};
+function parseIsoDate(s) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+  if (!m) return null;
+  const d = new Date(+m[1], +m[2] - 1, +m[3]);
+  return d.getMonth() === +m[2] - 1 ? d : null;
+}
+const addDaysIso = (d, n) => D.iso(new Date(d.getFullYear(), d.getMonth(), d.getDate() + n));
+
+// Título de uma leitura: o da perícope que tem mais versículos dela.
+const readingTheme = (l) => D.mainPericope(l)?.titulo || '';
+
+// O Evangelho do dia e o estudo da sua (primeira) perícope.
+async function gospelOf(dia) {
+  const ev = dia.leituras.find((l) => l.tipo === 'evangelho' && l.pericopes?.length);
+  if (!ev) return { ev: null, study: null };
+  const p = D.mainPericope(ev);
+  return { ev, study: await ST.pericope(ev.ref.livro, p.ini.c, p.ini.v) };
+}
+
 async function todayView(dateStr, signal) {
-  setView('today', 'Hoje', 'today');
-  view.innerHTML = `<div class="page"><h1>Hoje</h1><p class="muted">As leituras do dia chegam na próxima etapa.</p></div>`;
+  const parsed = parseIsoDate(dateStr);
+  if (dateStr && !parsed) return location.replace('#/hoje');
+  const date = parsed || new Date();
+  const key = D.iso(date);
+  const isToday = key === D.iso(new Date());
+  const label = fmtLongDay(date);
+  setView('today', isToday ? 'Hoje' : label, 'today');
+
+  const head = `<div class="day-nav">
+      <a class="icon-btn" href="${todayHash(addDaysIso(date, -1))}" data-replace aria-label="Dia anterior">${icon('left')}</a>
+      <div class="day-title"><h1>${esc(label)}</h1>
+        ${isToday ? '<span class="day-today">Hoje</span>' : `<a class="day-back" href="#/hoje" data-replace>Voltar para hoje</a>`}</div>
+      <a class="icon-btn" href="${todayHash(addDaysIso(date, 1))}" data-replace aria-label="Próximo dia">${icon('right')}</a>
+    </div>`;
+  view.innerHTML = `<div class="page today">${head}<div class="today-loading" role="status">
+      <div class="sk sk-line"></div><div class="sk sk-card"></div><div class="sk sk-card short"></div>
+      <p class="small muted">Carregando as leituras…</p></div></div>`;
+
+  const r = await D.day(date);
+  if (signal.aborted) return;
+  if (!r.ok) {
+    const msg =
+      r.erro === 'offline'
+        ? '<p><b>Sem conexão.</b></p><p class="small">As leituras do dia vêm da internet. Os dias já abertos ficam guardados neste aparelho.</p>'
+        : '<p><b>Não encontramos as leituras desta data.</b></p><p class="small">A fonte (Liturgia Diária) não tem este dia.</p>';
+    view.innerHTML = `<div class="page today">${head}<div class="empty">${msg}
+      <p><button class="btn" type="button" data-retry>Tentar novamente</button></p></div></div>`;
+    $('[data-retry]', view)?.addEventListener('click', () => route(), { signal });
+    return;
+  }
+  const dia = r.dia;
+  const { ev, study } = await gospelOf(dia);
+  if (signal.aborted) return;
+  const foco = study?.lectio_divina?.contemplatio_foco;
+  const focoRef = foco?.ref && B.parseRef(foco.ref);
+  const lectioTitle = study?.liturgia?.tema_central || readingTheme(ev || {}) || 'Rezar com as leituras do dia';
+  const cor = dia.cor && LIT_HEX[dia.cor] ? dia.cor : '';
+
+  const rows = dia.leituras
+    .map((l, i) => {
+      const href = l.pericopes?.length ? studyHash(l.ref.livro, D.mainPericope(l).ini) : l.ref ? readHash(l.ref.livro, l.ref.faixas[0].ini.c, l.ref.faixas[0].ini.v) : '';
+      const forma = l.ref?.forma ? ` · ${l.ref.forma.replace('mais ', 'forma ').replace('longo', 'longa')}` : '';
+      const inner = `<span class="rd-main"><span class="rd-top"><span class="rd-kind">${esc(l.rotulo)}${esc(forma)}</span>
+          <span class="rd-ref">${esc(l.referencia)}</span></span>
+          ${readingTheme(l) ? `<span class="rd-theme">${esc(readingTheme(l))}</span>` : ''}</span>${href ? icon('right') : ''}`;
+      return href ? `<a class="reading-row" href="${href}">${inner}</a>` : `<div class="reading-row">${inner}</div>`;
+    })
+    .join('');
+
+  view.innerHTML = `<div class="page today">${head}
+    <p class="season day-lit">${cor ? `<i style="background:${LIT_HEX[cor]}"></i>` : ''}${esc(dia.liturgia)}${cor ? ` · ${esc(cor)}` : ''}</p>
+    ${r.velho ? '<p class="small muted day-old">Sem conexão: mostrando o que estava guardado.</p>' : ''}
+
+    ${
+      ev
+        ? `<a class="lectio-card" href="${todayHash(key, 'lectio')}">
+      <span class="lc-eyebrow">Lectio Divina do dia</span>
+      <span class="lc-title">${esc(lectioTitle)}</span>
+      <span class="lc-info">Montada com as leituras do dia · cerca de 10 min</span>
+      <span class="lc-go">Começar ${icon('right', 'ic sm')}</span></a>`
+        : ''
+    }
+
+    ${
+      foco?.texto
+        ? `<section class="card votd">
+      <p class="eyebrow">Palavra do dia</p>
+      <p class="verse-quote">“${esc(foco.texto)}”</p>
+      <div class="row">
+        ${focoRef ? `<a class="ref" href="${readHash(focoRef.b, focoRef.c, focoRef.v)}">${esc(foco.ref)}</a>` : `<span class="ref">${esc(foco.ref || '')}</span>`}
+        <span class="spacer"></span>
+        <button class="btn primary" type="button" data-word="listen">${icon('play')}Ouvir</button>
+        <button class="icon-btn" type="button" data-word="copy" aria-label="Copiar a palavra do dia">${icon('copy')}</button>
+        <button class="icon-btn" type="button" data-word="share" aria-label="Compartilhar a palavra do dia">${icon('share')}</button>
+      </div></section>`
+        : ''
+    }
+
+    <h2>As leituras</h2>
+    <div class="reading-list">${rows || '<p class="muted">Sem leituras para este dia.</p>'}</div>
+
+    <p class="small muted today-src">Referências: Liturgia Diária (CNBB). Texto bíblico: Matos Soares, na numeração da Vulgata.</p>
+  </div>`;
+
+  view.addEventListener(
+    'click',
+    (e) => {
+      const w = e.target.closest('[data-word]');
+      if (!w || !foco) return;
+      const txt = `“${foco.texto}”\n— ${foco.ref} (Bíblia Matos Soares)`;
+      if (w.dataset.word === 'copy') copyText(txt);
+      else if (w.dataset.word === 'listen') {
+        if (!T.supported()) toast('Seu navegador não oferece leitura em voz alta');
+        else T.play([foco.texto], 0, { rate: S.settings().ttsRate, voiceURI: S.settings().ttsVoice });
+      } else shareText('Palavra do dia', txt, appUrl(focoRef ? readHash(focoRef.b, focoRef.c, focoRef.v) : todayHash(key)));
+    },
+    { signal },
+  );
 }
 
 // ---------- Livros ----------
