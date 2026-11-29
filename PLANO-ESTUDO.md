@@ -3,7 +3,7 @@
 > Documento de continuidade. Se a conversa com o Claude for limpa (`/clear`), comece por:
 > **"Leia PLANO-ESTUDO.md e continue da próxima fase pendente."**
 
-Última atualização: 2026-11-22 (revisão por episódio dos Lotes 7–9 concluída: 69 + 71 + 93; Judite, Ester, Atos, Jó, Baruc e Ap 17–18 divididos por capítulo; total 1828)
+Última atualização: 2026-11-29 (conteúdo completo: 1828 perícopes. Nova **Fase 5: aba Hoje / Leitura do dia**, com o desenho aprovado e dividida em etapas 5.0–5.9; ver §3 e §8)
 
 ---
 
@@ -40,6 +40,12 @@ Uso pessoal, não comercial.
 | Catena local usada **sem licença**, por decisão do usuário (uso pessoal). | Ver §6 |
 | **CIC e usos litúrgicos ficam para o FINAL** (decisão de 2026-11-20). Até lá: `cic: []` e `liturgia.usos: []`. O validador recusa `cic` preenchido. | Priorizar os 4 sentidos, a Lectio e os Padres |
 | Cada síntese patrística aponta o trecho exato da Catena (`"catena": "1:4–8#15"`). O validador confere se o autor confere com o trecho. | Atribuição verificável |
+| **Aba Hoje** (2026-11-29): nova aba com as leituras do dia e uma Lectio que une todas as leituras. O **Início fica como está**. | Separar "ler" (Início) de "rezar com a liturgia" (Hoje) |
+| Barra inferior: **Início · Hoje · Bíblia · Salvos · Planos**. **Buscar vira lupa na barra superior** (ao lado de Ajustes), escondida dentro do leitor. | Busca é ação (topo); Salvos é lugar (barra) |
+| Leituras do dia vêm da **Liturgia Diária API** (só as **referências**). O texto exibido é sempre o **Matos Soares**, convertido para a numeração da Vulgata. | O texto da CNBB tem direitos; fidelidade ao Matos Soares |
+| Lectio do dia em duas camadas: **montada por script** (todo dia, sem IA) e, quando existir, **escrita com IA** para domingos e solenidades, que substitui a montada. | Cobertura total já; qualidade extra onde rende mais |
+| A aba Hoje é um **roteiro**: uma linha por leitura, que abre o estudo já existente. Nada do estudo é duplicado. | Evitar poluição |
+| Protótipo aprovado: https://claude.ai/artifact/KUMPvbYvdZtW4EjtbrPmuf (fileira 4 = decisão final; fileiras 1–3 = histórico). | Referência visual para implementar |
 
 ---
 
@@ -57,7 +63,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ pendente
 | 1.1 | **Catena Aurea** → JSON na numeração do Matos Soares | ✅ | `scripts/build-catena.mjs` → `docs/data/catena/{MAT,MRK,LUK,JHN}.json` |
 | 1.2 | **Índice de citações bíblicas do CIC** → `{ "MRK 10:47": [2616, ...] }` | ⏸ adiado para o fim | `scripts/build-cic.mjs` → `docs/data/cic-index.json` |
 | 1.3 | **Lecionário Romano** (domingos A/B/C, solenidades, dias de semana) → tabela | ⏸ adiado para o fim | `docs/data/lecionario.json` |
-| 1.4 | **Mapa de versificação** Vulgata ↔ moderna (para cruzar CIC e Lecionário) | 🔄 | Evangelhos prontos dentro de `build-catena.mjs`; falta extrair para um módulo comum e cobrir Salmos e o AT |
+| 1.4 | **Mapa de versificação** Vulgata ↔ moderna (para cruzar CIC e Lecionário) | 🔄 | Evangelhos prontos dentro de `build-catena.mjs`; falta extrair para um módulo comum e cobrir Salmos e o AT. **Vai ser feita como etapa 5.1** |
 | 1.5 | **Validador**: schema, cobertura contínua, atribuição à Catena, ausência de texto bíblico (falta: CIC no índice) | ✅ | `node scripts/estudo.mjs check` |
 
 ### Fase 2: Piloto de Marcos (IA no Claude Pro) 🔄
@@ -95,7 +101,7 @@ Itens originais desta fase:
 - Service worker: guardar em cache os arquivos de estudo só quando forem abertos.
 - Corrigir o bug do protótipo: âncoras em perícopes que cruzam capítulos.
 
-### Fase 4: Expansão 🔄
+### Fase 4: Expansão ✅ (Bíblia inteira: 1828 perícopes)
 Ordem: Evangelhos ✅ → resto do Novo Testamento em lotes (curtos e mais lidos primeiro) → Salmos → demais livros do AT.
 Lotes do NT (contagens estimadas; o número real sai ao criar cada `scripts/pericopes/{ID}.txt`):
 - **Lote 1** (curtas e muito lidas, ~60): Filipenses PHP (~8) · Efésios EPH (~10) · Colossenses COL (~8) · 1 Tessalonicenses 1TH (~7) · Tiago JAS (~8) · 1 Pedro 1PE (~9) · 1 João 1JN (~10) — ✅ 66 perícopes
@@ -128,6 +134,35 @@ No AT também não há Catena: `padres: []`. Salmos seguem a numeração da Vulg
 
 Fluxo fora dos Evangelhos: criar `scripts/pericopes/{ID}.txt` → `index {ID}` → escrever o conteúdo num módulo `{ID}.mjs` (array de `{k, tema, literal, alegorico, moral, anagogico, lectio, perguntas, oratio, foco:[texto, ref], notas:{"c:v": texto}}`) → `node scripts/gen-estudo.mjs {ID} <caminho>/{ID}.mjs` (o módulo fica no scratchpad; o gerador preenche id/título/seção/ref/ini/fim do índice, `padres: []`, `cic: []`, `origem: "ia"`) → `check {ID}`. Nas notas, não citar números do CIC (fica para a fase 1.2). `estudo.mjs` agora tira as abreviaturas de `docs/data/index.json`.
 Fora dos Evangelhos não há Catena. **Decisão:** nesses livros, `padres` fica `[]`; as âncoras levam só `nota` (IA) quando houver algo útil.
+
+### Fase 5: Aba Hoje / Leitura do dia ⏳ (desenho aprovado em 2026-11-29)
+
+Protótipo: https://claude.ai/artifact/KUMPvbYvdZtW4EjtbrPmuf (telas "Aba Hoje" e "Início como está + lupa no topo" na fileira 4; "1ª leitura: 2 perícopes" e as duas Lectios na fileira 2).
+Pedir **uma etapa por vez**: "Faça a etapa 5.N do PLANO-ESTUDO.md". Ao concluir cada etapa: marcar ✅ aqui, `VERSION` do `docs/sw.js` +1 quando mexer no app, commit + push.
+
+| # | Etapa | Status |
+|---|---|---|
+| 5.0 | **Pendências rápidas.** (a) Commit da correção já feita no disco: Sl 79,16 "a lua dextra" → "a tua dextra" (`docs/data/books/PSA.json`, lista `ERRATA` em `scripts/build-data.mjs`, `DATA_VERSION` 2 no `sw.js`). (b) `build-data.mjs` faz `rm(docs/data)` inteiro e apagaria `estudo/` e `catena/`: restringir a `docs/data/books` e `index.json`. | ✅ (a `ERRATA` agora é aplicada de fato na geração e falha se não casar) |
+| 5.1 | **Mapa de versificação moderna → Vulgata** (é a fase 1.4). Módulo único usado pelo app e pelos scripts (ex.: `docs/js/versification.js`). Fonte candidata: `vul.vrs` de [ubsicap/versification_json](https://github.com/ubsicap/versification_json) (MIT; o projeto vizinho `catechism-cross-reference` já usa o `org.vrs` dele). Tirar o mapa dos Evangelhos de dentro do `build-catena.mjs`. Testes: Is 64,2-7 → 64,3-8; Is 63,19b → 64,1; Sl 80 → 79 (mesmos versículos); Jo 6,51b → 6,52; Mt 5,4↔5,5; Jl 3 / Ml 4. | ⏳ |
+| 5.2 | **Leituras do dia: API + referências.** Cliente da Liturgia Diária API v2 (`https://liturgia.up.railway.app/v2/?dia=&mes=&ano=`), timeout de 8 s, cache por data no `localStorage`, sem conexão = estado "Sem conexão". Parser de referência litúrgica adaptado de `lerReferencia()` do projeto `liturgia-do-dia` (`js/catenaService.js`), estendido a **todos os livros** (siglas CNBB de `liturgia-do-dia/js/utils/books.js`): aceita "ou", "16b", "63,16-17.19; 64,2-7", "(mais longo)", lixo e espaços (lista em `liturgia-do-dia/spec.md` §5.1). Saída: faixas na numeração do Matos Soares e as perícopes que elas tocam. **Regras de exibição** (abaixo da tabela). | ⏳ |
+| 5.3 | **Barras.** Lupa no topo (ao lado de Ajustes; escondida no leitor), Buscar sai da barra inferior, Hoje entra: Início · Hoje · Bíblia · Salvos · Planos. Rota `#/hoje`. Atalho `/` continua abrindo a busca. | ⏳ |
+| 5.4 | **Tela Hoje.** Seletor de data (‹ dia ›, "Voltar para hoje", data na URL `#/hoje/AAAA-MM-DD`); dia litúrgico + cor; cartão da Lectio do dia; **Palavra do dia** (foco da Contemplatio da perícope do Evangelho) com Ouvir/Copiar/Compartilhar (reaproveitar o código do Versículo do dia); lista das leituras (tipo, referência litúrgica, tema da perícope); estados carregando / sem conexão. | ⏳ |
+| 5.5 | **Leitura no contexto do dia.** Abrir a perícope a partir do Hoje: versículos do dia destacados, contexto fora da leitura em cinza e trechos longos recolhidos ("v. 1–14 · mostrar"), versículo parcial marcado; seletor quando a leitura toca 2+ perícopes; abas Texto · 4 Sentidos · Padres & CIC (**sem a aba Lectio** neste contexto); navegação inferior entre as leituras do dia. | ⏳ |
+| 5.6 | **Lectio montada (opção 1).** Fluxo guiado em tela cheia, barra de progresso: Lectio = **uma leitura por tela** (Evangelho por último) → Meditatio = pergunta do Evangelho em destaque + uma de cada outra leitura → Oratio = refrão do salmo (versículo do Matos Soares) + `oratio_guia` do Evangelho → Contemplatio = `contemplatio_foco` do Evangelho. Tudo tirado dos JSON de estudo; nenhum texto novo. | ⏳ |
+| 5.7 | **Diário.** Campo "O que tocou o meu coração hoje" na Contemplatio; salvo por data no `localStorage`, em Salvos › Diário (nova aba) e no backup; seção "Minhas Lectios" (3 últimas + "Ver todas") na tela Hoje; estado "Lectio de hoje feita". | ⏳ |
+| 5.8 | **Lectio escrita (opção 2), domingos e solenidades.** Definir o formato (ex.: `docs/data/lectio/{chave}.json` com tema, fio entre as leituras, 3 perguntas cruzadas, oração, 2 focos e propósito) e a **chave**: por data (simples, mas vale só um ano) ou por dia litúrgico (ex.: `ADV1-B`, vale para sempre, mas exige calcular o calendário litúrgico; o app já tem `L.season()`). Validador: citações literais do Matos Soares. Passo de Lectio = fio + **Evangelho completo** + outras leituras recolhidas. Gerar primeiro Advento e Natal (ano B), depois o resto do ano. | ⏳ |
+| 5.9 | **Acabamento.** Ajuste "Abrir o app em: Início / Hoje"; decidir se o Versículo do dia do Início continua (hoje: continua, e serve de reserva offline); modo escuro das telas novas; teste no celular. | ⏳ |
+
+**Regras de exibição das leituras do dia** (decididas em 2026-11-29; valem para as etapas 5.2, 5.5 e 5.6):
+- Da API usa-se **só a referência**. O texto da CNBB que a API devolve é descartado; o texto exibido é sempre o Matos Soares, na numeração da Vulgata.
+- **Lectio montada:** mostra só os versículos da leitura, na ordem; onde a leitura salta versículos, aparece "…".
+- **Tela da leitura:** mostra a perícope inteira, com os versículos do dia destacados e o resto em cinza (trechos longos recolhidos), porque o estudo é sobre a perícope.
+- **Meio versículo** ("16b", "2b"): não se corta o texto. Mostra-se o versículo inteiro, marcado "(parte)".
+- **Numeração divergente:** o mapa da 5.1 resolve; em caso ambíguo, inclui-se o versículo vizinho inteiro, nunca um pedaço.
+- **Introduções do Lecionário** ("Naquele tempo, disse Jesus…", "Irmãos:") não aparecem: o texto começa como está na Bíblia.
+- **Refrão do salmo:** o refrão da API (texto da CNBB, às vezes de fora do salmo) não é exibido. Usa-se o versículo do Matos Soares que corresponde a ele (ex.: Sl 79,4); se não houver correspondente, mostra-se só a referência.
+
+Depois da Fase 5: fase 1.2 (CIC, provavelmente usando `catechism-cross-reference/etl/output/catechism_by_chapter.json`, que já liga parágrafos do CIC a capítulos e versículos; só cobre citações no corpo do texto, não nas notas de rodapé) e 1.3 (o campo `usos` pode ser preenchido a partir da mesma API, em vez de uma tabela do Lecionário).
 
 ---
 
@@ -231,6 +266,7 @@ Aviso esperado do script: `JHN 6:47–51 sobrepõe 6:51`. A sobreposição já e
    **NT em lotes (ver Fase 4): Lotes 1, 2, 3 e 4 ✅: NT completo (561 perícopes).** **AT: Lote 5 (Salmos) ✅ 171 · Lote 6 (Rute, Tobias, Judite, Ester) ✅ 40 · Lote 7 (profetas menores) ✅ 69 · Lote 8 (sapienciais curtos) ✅ 71 · Lote 9 (Isaías, Lamentações, Baruc, Daniel) ✅ 93 · Lote 10 (Gênesis, Êxodo) ✅ 130 · Lote 11 (Jeremias, Ezequiel) ✅ 115 · Lote 12 (Jó, Eclesiástico) ✅ 139 · Lote 13 (Josué, Juízes, 1–2 Samuel) ✅ 123 · Lote 14 (1–2 Reis, 1–2 Macabeus) ✅ 110 · Lote 15 (Levítico, Números, Deuteronômio) ✅ 100 · Lote 16 (1–2 Crônicas, Esdras, Neemias) ✅ 84, por episódio. Bíblia inteira coberta por episódio (1828; Judite 16, Ester 16, Atos 36, Jó 45, Baruc 7 e Apocalipse 23 refeitos por capítulo em 2026-11-22); revisão de granularidade dos Lotes 7 a 9 concluída.** Fora dos Evangelhos não há Catena: `padres` fica `[]` (decidido). Para cada livro: criar `scripts/pericopes/{ID}.txt`, rodar `index {ID}`, escrever os JSON e `check {ID}`.
 2. Dica de fidelidade: os excertos de `contexto` com MAX vêm truncados; para sintetizar um excerto além do trecho visível, conferir o texto integral em `docs/data/catena/{ID}.json` (blocos[].trechos[i].texto).
    - **Atenção (Mateus)**: a Catena de MAT usa a numeração moderna, sem mapa. Divergências com Matos Soares: 5,4↔5,5 (mansos/choram invertidos) e o capítulo 17 a partir de ~17,15 (Vulgata une versículos). Ancorar cada Padre pelo conteúdo, não pelo número do bloco.
-3. No fim (depois do conteúdo): fase 1.2 (CIC) e 1.3 (Lecionário, campo `usos`).
+3. **Agora: Fase 5 (aba Hoje), uma etapa por pedido, começando pela 5.0.** Ver a tabela da Fase 5 em §3.
+4. Depois: fase 1.2 (CIC) e 1.3 (Lecionário, campo `usos`).
 
 Fase 1.2, quando chegar a hora: encontrar uma fonte confiável do "Index of Citations" do Catecismo (vatican.va ou equivalente), extrair por script, aplicar o mapa de versificação e validar com casos conhecidos: Lc 15,11-32 → 1439; Mt 5,8 → 2518–2519; Mt 5,9 → 2305.

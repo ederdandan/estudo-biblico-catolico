@@ -54,6 +54,11 @@ async function load() {
   return res.json();
 }
 
+// Erros de digitação da fonte, corrigidos na geração: "LIVRO c:v" → [errado, certo].
+const ERRATA = {
+  'PSA 79:16': ['a lua dextra', 'a tua dextra'],
+};
+
 const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 async function main() {
@@ -61,11 +66,13 @@ async function main() {
   const groupOf = {};
   for (const [g, ids] of GROUPS) for (const id of ids.split(' ')) groupOf[id] = g;
 
-  await rm(OUT, { recursive: true, force: true });
+  // Só books/ e index.json: estudo/, catena/ etc. moram em docs/data e não podem ser apagados.
+  await rm(join(OUT, 'books'), { recursive: true, force: true });
   await mkdir(join(OUT, 'books'), { recursive: true });
 
   const books = [];
   let verses = 0;
+  let used = 0;
   for (const b of src.books) {
     if (!groupOf[b.id]) throw new Error(`Livro sem grupo: ${b.id}`);
     const nums = Object.keys(b.chapters).map(Number).sort((x, y) => x - y);
@@ -75,7 +82,13 @@ async function main() {
         if (v.v !== i + 1) throw new Error(`Numeração inesperada em ${b.id} ${n},${v.v}`);
       });
       return vs.map((v) => {
-        const t = v.t.normalize('NFC').replace(/\s+/g, ' ').trim();
+        let t = v.t.normalize('NFC').replace(/\s+/g, ' ').trim();
+        const fix = ERRATA[`${b.id} ${n}:${v.v}`];
+        if (fix) {
+          if (!t.includes(fix[0])) throw new Error(`Errata não encontrada: ${b.id} ${n}:${v.v}`);
+          t = t.replace(fix[0], fix[1]);
+          used++;
+        }
         // A busca depende de fold() preservar o comprimento do texto.
         if (fold(t).length !== t.length) throw new Error(`fold altera comprimento: ${b.id} ${n},${v.v}`);
         return t;
@@ -108,6 +121,7 @@ async function main() {
     totalVerses: verses,
     books,
   };
+  if (used !== Object.keys(ERRATA).length) throw new Error('Alguma errata não foi aplicada');
   await writeFile(join(OUT, 'index.json'), JSON.stringify(index));
   console.log(`OK: ${index.totalBooks} livros, ${index.totalChapters} capítulos, ${verses} versículos -> docs/data/`);
 }
