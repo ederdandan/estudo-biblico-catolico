@@ -820,9 +820,124 @@ async function dayReadingView(dateStr, n, q, signal) {
   );
 }
 
-async function lectioView(dateStr, q, signal) {
-  location.replace(todayHash(dateStr));
+// Lectio Divina do dia, montada com os estudos das leituras (nenhum texto novo).
+// Passos: uma tela por leitura (Evangelho por último) → Meditatio → Oratio → Contemplatio.
+async function lectioPlan(dia) {
+  // Uma forma por leitura (a primeira: "mais longo"); o Evangelho vai para o fim.
+  const seen = new Set();
+  const ls = dia.leituras.filter((l) => l.ref && !seen.has(l.tipo) && seen.add(l.tipo));
+  const ordered = [...ls.filter((l) => l.tipo !== 'evangelho'), ...ls.filter((l) => l.tipo === 'evangelho')];
+  const items = await Promise.all(
+    ordered.map(async (l) => {
+      const vs = D.versesOf(l.ref.livro, l.ref.faixas);
+      const chs = [...new Set(vs.map((x) => x.c))];
+      const texts = await Promise.all(chs.map((c) => B.chapter(l.ref.livro, c)));
+      const byC = new Map(chs.map((c, i) => [c, texts[i]]));
+      const mp = D.mainPericope(l);
+      const study = mp ? await ST.pericope(l.ref.livro, mp.ini.c, mp.ini.v) : null;
+      return { l, vs: vs.map((x) => ({ ...x, t: byC.get(x.c)?.[x.v - 1] || '' })), study };
+    }),
+  );
+  return items;
 }
+
+async function lectioView(dateStr, q, signal) {
+  setView('lectio', 'Lectio Divina do dia', 'today');
+  view.innerHTML = '<div class="loading">Preparando a Lectio…</div>';
+  const day = await loadDay(dateStr);
+  if (signal.aborted) return;
+  if (!day) return location.replace('#/hoje');
+  if (!day.dia) return location.replace(todayHash(day.key));
+  const { dia, key } = day;
+  const items = await lectioPlan(dia);
+  if (signal.aborted) return;
+  if (!items.length) return location.replace(todayHash(key));
+  const ev = items.find((x) => x.l.tipo === 'evangelho') || items[items.length - 1];
+  const ld = ev.study?.lectio_divina || {};
+  const nR = items.length;
+  const total = nR + 3;
+  const step = Math.min(Math.max(+q.get('s') || 0, 0), total - 1);
+  const stepHash = (k) => `${todayHash(key, 'lectio')}${k ? `?s=${k}` : ''}`;
+  const phase = step < nR ? 0 : step - nR + 1; // 0 Lectio, 1 Meditatio, 2 Oratio, 3 Contemplatio
+  const NAMES = ['Lectio · ler', 'Meditatio · meditar', 'Oratio · rezar', 'Contemplatio · contemplar'];
+  const shortBook = (l) => (l.tipo === 'salmo' ? 'Salmo' : B.book(l.ref.livro)?.name || l.rotulo);
+
+  let content = '';
+  if (phase === 0) {
+    const it = items[step];
+    let prev = null;
+    const parts = [];
+    for (const x of it.vs) {
+      // Salto dentro da leitura: "…"
+      if (prev && !(x.c === prev.c && x.v === prev.v + 1) && !(x.c === prev.c + 1 && x.v === 1)) parts.push('<span class="lx-gap">…</span> ');
+      const num = !prev || x.c !== prev.c ? `${x.c},${x.v}` : x.v; // capítulo no 1º versículo e ao mudar
+      parts.push(`<sup class="vn">${num}</sup>${esc(x.t)}${x.parte ? ' <span class="parte">(parte)</span>' : ''} `);
+      prev = x;
+    }
+    content = `${step === 0 ? '<p class="lx-hint">Leia devagar, uma leitura de cada vez. Pare na palavra que chamar a sua atenção.</p>' : ''}
+      <p class="eyebrow">${esc(it.l.rotulo)} · ${esc(D.fmtFaixas(it.l.ref.livro, it.l.ref.faixas))}</p>
+      <p class="lx-text">${parts.join('')}</p>`;
+  } else if (phase === 1) {
+    const others = items.filter((x) => x !== ev && x.study?.lectio_divina?.meditatio_perguntas?.length);
+    content = `<p class="lx-hint">Comece pela pergunta do Evangelho. As outras ajudam, se quiser ir mais fundo.</p>
+      ${ld.meditatio_perguntas?.length ? `<div class="lx-main-q"><span class="eyebrow">Evangelho</span><p>${esc(ld.meditatio_perguntas[0])}</p></div>` : ''}
+      ${others.map((x) => `<div class="lx-q"><span class="eyebrow">${esc(shortBook(x.l))}</span><p>${esc(x.study.lectio_divina.meditatio_perguntas[0])}</p></div>`).join('')}
+      ${(ld.meditatio_perguntas || []).slice(1).map((t) => `<div class="lx-q"><span class="eyebrow">Evangelho</span><p>${esc(t)}</p></div>`).join('')}`;
+  } else if (phase === 2) {
+    const ps = items.find((x) => x.l.tipo === 'salmo');
+    let refrao = '';
+    if (ps?.l.refrao) {
+      const t = await B.verseText('PSA', ps.l.refrao.c, ps.l.refrao.v);
+      if (signal.aborted) return;
+      refrao = `<div class="lx-refrain"><span class="eyebrow">Refrão · Sl ${ps.l.refrao.c},${ps.l.refrao.v}</span><p>${esc(t)}</p><small>Repita entre as frases da oração.</small></div>`;
+    } else if (ps) {
+      refrao = `<div class="lx-refrain"><span class="eyebrow">Salmo do dia</span><p class="small">${esc(ps.l.referencia)}</p><small>Reze o salmo e volte ao seu refrão entre as frases da oração.</small></div>`;
+    }
+    content = `${refrao}${ld.oratio_guia ? `<p class="lx-prayer">${esc(ld.oratio_guia)}</p>` : ''}`;
+  } else {
+    const f = ld.contemplatio_foco;
+    content = `<div class="lx-contemplatio"><p class="lx-hint">Fique em silêncio com esta palavra.</p>
+      ${f?.texto ? `<p class="lx-foco">${esc(f.texto)}</p><p class="small muted">${esc(f.ref || '')}</p>` : ''}</div>
+      <div id="lx-diary"></div>`;
+  }
+
+  const bars = [0, 1, 2, 3]
+    .map((k) => {
+      const fill = k < phase ? 100 : k > phase ? 0 : phase === 0 ? Math.round(((step + 1) / nR) * 100) : 100;
+      return `<span class="lx-bar"><i style="width:${fill}%"></i></span>`;
+    })
+    .join('');
+  const counter = phase === 0 ? `${step + 1} de ${nR} leituras` : `${phase + 1} de 4`;
+  const nextLabel = step === total - 1 ? 'Concluir' : step < nR - 1 ? 'Próxima leitura' : 'Seguir';
+
+  view.innerHTML = `<div class="lectio-flow">
+    <header class="lx-head">
+      <a class="icon-btn" href="${todayHash(key)}" aria-label="Fechar e voltar ao Hoje">${icon('x')}</a>
+      <div class="lx-steps"><b>${NAMES[phase]}</b><div class="lx-bars" role="progressbar" aria-label="Progresso da Lectio" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${step + 1}">${bars}</div></div>
+      <span class="small muted lx-count">${counter}</span>
+    </header>
+    <div class="lx-body">${content}</div>
+    <footer class="lx-foot">
+      ${step > 0 ? `<a class="btn" href="${stepHash(step - 1)}" data-replace>Voltar</a>` : `<a class="btn" href="${todayHash(key)}">Sair</a>`}
+      ${step < total - 1 ? `<a class="btn lx-next" href="${stepHash(step + 1)}" data-replace>${nextLabel}</a>` : `<button class="btn lx-next" type="button" data-finish>${nextLabel}</button>`}
+    </footer>
+  </div>`;
+
+  if (phase === 3) mountDiary(key, ev, signal);
+  view.addEventListener(
+    'click',
+    (e) => {
+      if (!e.target.closest('[data-finish]')) return;
+      finishLectio(key, ev);
+      location.replace(todayHash(key));
+    },
+    { signal },
+  );
+}
+
+// Diário (etapa 5.7): o campo da Contemplatio e o registro "Lectio feita".
+function mountDiary() {}
+function finishLectio() {}
 
 // ---------- Livros ----------
 function readInBook(id) {

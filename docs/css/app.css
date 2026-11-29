@@ -751,3 +751,39 @@ button.sv:hover, button.sv[aria-expanded='true'] { background: var(--surface-2);
   display: block; width: 100%; margin: 6px 0; min-height: 40px; padding: 0 14px; text-align: left;
   border: 1px dashed var(--border); border-radius: 14px; background: transparent; color: var(--muted); font-weight: 600; font-size: 0.85rem;
 }
+
+/* Lectio do dia: fluxo guiado em tela cheia */
+body[data-view='lectio'] .topbar, body[data-view='lectio'] .tabbar { display: none; }
+body[data-view='lectio'] { padding-top: 0 !important; padding-bottom: 0 !important; }
+@media (min-width: 1000px) { body[data-view='lectio'] { padding-left: 0; } }
+.lectio-flow { min-height: 100dvh; max-width: 40rem; margin: 0 auto; display: flex; flex-direction: column; }
+.lx-head {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px;
+  padding: calc(8px + env(safe-area-inset-top)) 14px 12px; background: var(--bg); border-bottom: 1px solid var(--border);
+}
+.lx-steps { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.lx-bars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.lx-bar { height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; }
+.lx-bar i { display: block; height: 100%; background: var(--accent); }
+.lx-count { min-width: 4.5rem; text-align: right; }
+.lx-body { flex: 1; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 14px; }
+.lx-hint { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+.lx-text { margin: 0; font-family: var(--font-text); font-size: 1.15rem; line-height: 1.75; }
+.lx-text .vn { font-family: var(--font-ui); font-size: 0.7rem; font-weight: 700; color: var(--accent-ink); margin: 0 3px 0 2px; }
+.lx-gap { color: var(--muted); font-weight: 700; }
+.lx-text .parte { font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; color: var(--accent-ink); }
+.lx-main-q { background: var(--surface); border-radius: 18px; padding: 16px; box-shadow: var(--soft-shadow); }
+.lx-main-q p { margin: 0; font-family: var(--font-text); font-size: 1.2rem; line-height: 1.45; }
+.lx-q p { margin: 0; font-family: var(--font-text); font-size: 1.02rem; line-height: 1.45; color: var(--muted); }
+.lx-q .eyebrow, .lx-main-q .eyebrow, .lx-refrain .eyebrow { display: block; margin-bottom: 6px; }
+.lx-refrain { background: var(--accent-soft); border-radius: 18px; padding: 16px; }
+.lx-refrain p { margin: 0 0 6px; font-family: var(--font-text); font-size: 1.2rem; line-height: 1.45; }
+.lx-refrain small { color: var(--muted); }
+.lx-prayer { margin: 0; font-family: var(--font-text); font-style: italic; font-size: 1.08rem; line-height: 1.65; }
+.lx-contemplatio { text-align: center; padding-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+.lx-foco { margin: 0; font-family: var(--font-text); font-size: 1.6rem; line-height: 1.35; }
+.lx-foot {
+  position: sticky; bottom: 0; display: flex; justify-content: space-between; gap: 8px;
+  padding: 10px 14px calc(14px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--border);
+}
+.lx-next { background: color-mix(in srgb, var(--accent) 45%, #1b1530); color: #fff; }
