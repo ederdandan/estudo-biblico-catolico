@@ -68,9 +68,42 @@ for (const p of P.PLANS) {
 }
 
 for (const k of P.VOTD) {
-  const [b, c, v] = k.split('.');
-  const t = await B.verseText(b, +c, +v);
-  assert.ok(t, `VOTD inexistente: ${k}`);
+  const [b, c, vv] = k.split('.');
+  const [v1, v2 = v1] = vv.split('-').map(Number);
+  for (let v = v1; v <= v2; v++) assert.ok(await B.verseText(b, +c, v), `VOTD inexistente: ${k}`);
 }
 console.log('VOTD ok:', P.VOTD.length);
+// Versificação moderna (Lecionário/CNBB) → Matos Soares.
+const V = await import('../docs/js/versification.js');
+await V.load();
+const ms = (b, c, v) => V.toMS(b, c, v).map((x) => `${x.c},${x.v}`).join(' ');
+const rg = (b, c1, v1, c2, v2, pa, pb) => {
+  const r = V.rangeToMS(b, { c: c1, v: v1 }, { c: c2, v: v2 }, pa, pb);
+  return `${r.ini.c},${r.ini.v}-${r.fim.c},${r.fim.v}`;
+};
+assert.equal(rg('ISA', 64, 2, 64, 7), '64,3-64,8'); // 1º Advento B
+assert.equal(rg('ISA', 63, 19, 63, 19, 'b'), '64,1-64,1'); // Is 63,19b
+assert.equal(ms('ISA', 9, 1), '9,2'); // Natal: "O povo que andava nas trevas"
+assert.equal(ms('PSA', 80, 4), '79,4');
+assert.equal(ms('PSA', 80, 20), '79,20');
+assert.equal(ms('PSA', 116, 10), '115,1');
+assert.equal(ms('PSA', 147, 12), '147,1');
+assert.equal(ms('JHN', 6, 51), '6,51 6,52');
+assert.equal(rg('JHN', 6, 51, 6, 51, 'b'), '6,52-6,52'); // Jo 6,51b
+assert.equal(ms('JHN', 6, 58), '6,59');
+assert.equal(ms('MAT', 5, 4), '5,5');
+assert.equal(ms('MAT', 5, 5), '5,4');
+assert.equal(rg('MAT', 5, 1, 5, 12), '5,1-5,12');
+assert.equal(rg('MAT', 5, 4, 5, 5), '5,4-5,5');
+assert.equal(ms('JOE', 3, 1), '2,28'); // Jl 3,1 (efusão do Espírito)
+assert.equal(rg('JOE', 4, 12, 4, 21), '3,12-3,21');
+assert.equal(rg('MAL', 3, 19, 3, 20), '4,1-4,2'); // 33º Domingo C
+assert.equal(ms('MIC', 5, 1), '5,2'); // Belém
+assert.equal(ms('GEN', 32, 23), '32,22');
+assert.equal(ms('MRK', 9, 1), '8,39');
+assert.equal(ms('DAN', 3, 91), '3,91'); // Dn 3 já na numeração da Vulgata
+assert.equal(ms('SIR', 27, 5), '27,5'); // Eclo: a CNBB usa a Vulgata
+assert.equal(ms('WIS', 6, 1), '6,2'); // "Escutai, ó reis"
+assert.equal(ms('LUK', 15, 11), '15,11');
+console.log('Versificação ok');
 console.log('Tudo certo.');

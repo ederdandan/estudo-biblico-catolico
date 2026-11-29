@@ -1,6 +1,6 @@
 // Service worker: app offline.
 // Ao publicar mudanças no app, aumente VERSION. Ao regenerar os dados (docs/data/books), aumente DATA_VERSION.
-const VERSION = '1.8.0';
+const VERSION = '1.9.0';
 const DATA_VERSION = '2';
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${DATA_VERSION}`;
@@ -20,8 +20,10 @@ const SHELL_FILES = [
   'js/liturgy.js',
   'js/analytics.js',
   'js/study.js',
+  'js/versification.js',
   'manifest.webmanifest',
   'data/index.json',
+  'data/versificacao.json',
   'icons/favicon-32.png',
   'icons/icon-192.png',
   'icons/icon-512.png',

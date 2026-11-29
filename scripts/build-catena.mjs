@@ -10,8 +10,10 @@
 //   node scripts/build-catena.mjs C:/caminho/catena-aurea
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { setData, toMS as versToMS } from '../docs/js/versification.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = resolve(process.argv[2] || join(ROOT, '..', '..', '..', 'catena-aurea'));
@@ -20,23 +22,13 @@ const OUT = join(ROOT, 'docs', 'data', 'catena');
 const GOSPELS = { MAT: 'mateus', MRK: 'marcos', LUK: 'lucas', JHN: 'joao' };
 
 // Versificação: a Catena usa a numeração moderna; o Matos Soares, a da Vulgata.
-// Cada regra devolve o intervalo [c, v1, v2] do Matos Soares para um versículo da Catena.
-const MAP = {
-  MAT: (c, v) => (c === 17 && v >= 15 ? [17, v - 1, v - 1] : null), // MS 17,14 = Catena 17,14-15
-  MRK: (c, v) => {
-    if (c === 4 && v === 41) return [4, 40, 40]; // MS 4,40 = Catena 4,40-41
-    if (c === 9 && v === 1) return [8, 39, 39]; // MS 8,39 = Catena 9,1
-    if (c === 9) return [9, v - 1, v - 1];
-    return null;
-  },
-  JHN: (c, v) => {
-    if (c === 6 && v === 51) return [6, 51, 52]; // Catena 6,51 = MS 6,51-52
-    if (c === 6 && v > 51) return [6, v + 1, v + 1];
-    return null;
-  },
-  LUK: () => null,
+// O mapa é o mesmo do app (docs/js/versification.js, dados em docs/data/versificacao.json).
+// Devolve o intervalo [c, v1, v2] do Matos Soares para um versículo da Catena.
+setData(JSON.parse(readFileSync(join(ROOT, 'docs', 'data', 'versificacao.json'), 'utf8')));
+const toMS = (id, c, v) => {
+  const r = versToMS(id, c, v);
+  return [r[0].c, r[0].v, r[r.length - 1].v];
 };
-const toMS = (id, c, v) => MAP[id](c, v) || [c, v, v];
 
 // Nomes que abrem cada trecho ("Santo Agostinho. (obra) texto…"). Lista fechada:
 // uma linha que comece com outro nome é tratada como continuação do trecho anterior.
