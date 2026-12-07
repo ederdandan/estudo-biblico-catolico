@@ -1,0 +1,51 @@
+{
+  "id": "LUK.19.11",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Zacchaeus Converted and Parable of the Pounds"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A mina",
+      "texto": "O \"marco de prata\" da parábola é a mina grega, que valia 100 dracmas.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Pound 2",
+        "ms:LUK 19:13"
+      ],
+      "original": "It was equal to 100 drachmas"
+    },
+    {
+      "titulo": "Minas e talentos",
+      "texto": "Em Lucas, dez servos recebem uma mina cada um; em Mateus, os servos recebem cinco, dois e um talento.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 19:13",
+        "ms:MAT 25:15"
+      ],
+      "original": "Deu a um cinco talentos, a outro dois, a outro um"
+    },
+    {
+      "titulo": "Um reino distante",
+      "texto": "Só Lucas fala do nobre que vai a um país distante tomar posse de um reino e dos concidadãos que não o querem como rei.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 19:12",
+        "ms:LUK 19:14"
+      ],
+      "original": "Não queremos que este reine sobre nós"
+    },
+    {
+      "titulo": "Embrulhado num lenço",
+      "texto": "O terceiro servo guardou a mina embrulhada num lenço.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 19:20",
+      "original": "guardei embrulhado num lenço"
+    }
+  ],
+  "revisado": false
+}

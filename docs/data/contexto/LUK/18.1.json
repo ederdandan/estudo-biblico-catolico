@@ -1,0 +1,42 @@
+{
+  "id": "LUK.18.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Discourse on the Kingdom and Other Parables"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A viúva insistente",
+      "texto": "Só Lucas traz a parábola do juiz que não temia a Deus e da viúva que o importunava até conseguir justiça.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:5",
+      "original": "visto que esta viúva me importuna"
+    },
+    {
+      "titulo": "Jejum duas vezes",
+      "texto": "O fariseu diz que jejua duas vezes por semana e paga o dízimo de tudo.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:12",
+      "original": "Jejuo duas vezes na semana"
+    },
+    {
+      "titulo": "Batia no peito",
+      "texto": "O publicano fica à distância, sem levantar os olhos, e bate no peito.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:13",
+      "original": "mas batia no peito"
+    },
+    {
+      "titulo": "O que era um publicano",
+      "texto": "Publicano era quem arrendava a cobrança de impostos de uma cidade ou distrito. Os impostos iam para os romanos, e os cobradores, muitas vezes judeus, eram odiados.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Publican",
+      "original": "One who farmed the taxes (e.g., Zacchaeus, Luke 19:2) to be levied from a town or district"
+    }
+  ],
+  "revisado": false
+}

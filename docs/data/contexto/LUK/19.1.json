@@ -1,0 +1,67 @@
+{
+  "id": "LUK.19.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Zacchaeus Converted and Parable of the Pounds"
+  },
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "19:1"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Zaqueu",
+      "versos": [
+        "19:2"
+      ],
+      "resumo": "O nome quer dizer \"puro\"; superintendente da alfândega, chefe dos publicanos em Jericó.",
+      "original": "Pure, a superintendant of customs; a chief tax-gather (publicanus) at Jericho",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zacchaeus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Por que era rico",
+      "texto": "O Easton cita que a alfândega de Jericó, que então produzia e exportava muito bálsamo, era um posto importante, o que explicaria a riqueza de Zaqueu.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zacchaeus",
+      "original": "which at this time produced and exported a considerable quantity of balsam, was undoubtedly an important post"
+    },
+    {
+      "titulo": "O sicômoro",
+      "texto": "A árvore em que Zaqueu subiu é o sicômoro, parecido com a figueira, com folhas como as da amoreira; não é o \"sycamore\" inglês, que é um tipo de bordo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Sycamore",
+        "ms:LUK 19:4"
+      ],
+      "original": "a tree which in its general character resembles the fig-tree, while its leaves resemble those of the mulberry"
+    },
+    {
+      "titulo": "Restituir quatro vezes",
+      "texto": "Zaqueu dá metade dos bens aos pobres e promete devolver quatro vezes o que defraudou.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 19:8",
+      "original": "restituir-lhe-ei no quádruplo"
+    },
+    {
+      "titulo": "Filho de Abraão",
+      "texto": "Jesus diz que a salvação entrou naquela casa, porque Zaqueu também é filho de Abraão.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 19:9",
+      "original": "este também é filho de Abraão"
+    }
+  ],
+  "revisado": false
+}

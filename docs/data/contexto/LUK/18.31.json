@@ -1,0 +1,70 @@
+{
+  "id": "LUK.18.31",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Healing Blind Bartimaeus"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "18:31"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "18:35"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Não compreenderam",
+      "texto": "Lucas insiste: os doze não entenderam nada do anúncio; o discurso era obscuro para eles.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:34",
+      "original": "Eles, porém, nada disto compreenderam"
+    },
+    {
+      "titulo": "Ao chegar ou ao sair",
+      "texto": "Em Lucas, a cura acontece quando se aproximam de Jericó; em Mateus, ao saírem, e são dois cegos.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 18:35",
+        "ms:MAT 20:29",
+        "ms:MAT 20:30"
+      ],
+      "original": "Eis que dois cegos"
+    },
+    {
+      "titulo": "Filho de David",
+      "texto": "O cego chama Jesus de \"Filho de David\" e grita cada vez mais quando o mandam calar.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:39",
+      "original": "cada vez gritava mais"
+    },
+    {
+      "titulo": "Subida a Jerusalém",
+      "texto": "Pelas coordenadas do OpenBible, de Jericó a Jerusalém são 22,5 km.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jericho 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

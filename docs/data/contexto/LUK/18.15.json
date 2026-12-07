@@ -1,0 +1,53 @@
+{
+  "id": "LUK.18.15",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Jesus Teaches in Perea"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "18:28"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um dos principais",
+      "texto": "Em Lucas, quem pergunta sobre a vida eterna é \"um dos principais\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:18",
+      "original": "um dos principais fez-lhe esta pergunta"
+    },
+    {
+      "titulo": "Era muito rico",
+      "texto": "Ao ouvir que devia vender tudo, entristeceu-se, porque era muito rico.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:23",
+      "original": "porque era muito rico"
+    },
+    {
+      "titulo": "O camelo e a agulha",
+      "texto": "É mais fácil um camelo passar pelo fundo de uma agulha do que um rico entrar no reino de Deus.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:25",
+      "original": "passar um camelo pelo fundo de uma agulha"
+    },
+    {
+      "titulo": "Deixámos tudo",
+      "texto": "Pedro lembra: \"Eis que deixámos tudo para te seguir.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:28",
+      "original": "Eis que deixámos tudo para te seguir"
+    }
+  ],
+  "revisado": false
+}
