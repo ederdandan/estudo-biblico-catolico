@@ -1,0 +1,16 @@
+{
+  "id": "MRK.5.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Gadarene Demoniacs" },
+  "lugares": [
+    { "nome": "Gerasa", "versos": ["5:1"], "ident": "Jerash", "lat": 32.272281, "lon": 35.891397, "fonte": "openbible:Gerasa" },
+    { "nome": "Decápole", "versos": ["5:20"], "ident": "Decapolis", "lat": 32.716667, "lon": 35.8, "fonte": "openbible:Decapolis" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Gerasenos, gadarenos, gergesenos", "texto": "Marcos e Lucas falam do território dos gerasenos; Mateus, dos gadarenos. O Easton registra ainda a forma \"gergesenos\" em Mt 8,28.", "origem": "ia+fonte", "fonte": ["easton:Gadarenes", "ms:MAT 8:28"], "original": "In Matt. 8:28 they are called Gergesenes" },
+    { "titulo": "Onde fica o lugar?", "texto": "O OpenBible identifica Gerasa com Jerash e Gergesa com Kursi. Os dois sítios ficam a 65,6 km um do outro.", "origem": "calculo", "fonte": ["openbible:Gerasa", "openbible:Gergesa"], "original": null },
+    { "titulo": "Gadara", "texto": "Gadara, a leitura de Mateus, é identificada com Umm Qais, a 19,1 km de Kursi.", "origem": "calculo", "fonte": ["openbible:Gadara", "openbible:Gergesa"], "original": null },
+    { "titulo": "Decápole", "texto": "O Easton descreve a Decápole como um distrito a leste e a sudeste do mar da Galileia, com \"dez cidades\", habitadas sobretudo por gregos.", "origem": "ia+fonte", "fonte": "easton:Decapolis", "original": "a district on the east and south-east of the Sea of Galilee containing “ten cities,” which were chiefly inhabited by Greeks" }
+  ],
+  "revisado": false
+}

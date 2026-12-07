@@ -129,6 +129,7 @@ function obInfo(x) {
     lat: Number.isFinite(lat) ? lat : null,
     lon: Number.isFinite(lon) ? lon : null,
     outras: (x.identifications || []).slice(1, 4).map((i) => cleanDict(i.description)),
+    alternativa_de: x.alternativa_de || null,
   };
 }
 
@@ -155,11 +156,20 @@ async function base(ID) {
     msKeysOf.set(ref, keys);
     for (const k of keys) (msOf.get(k) || msOf.set(k, []).get(k)).push(v);
   }
-  // OpenBible por versículo (osis moderno).
-  const obOf = new Map();
+  // OpenBible por versículo (osis moderno); obOfAll cobre os quatro Evangelhos, para os paralelos.
+  // Leituras alternativas do OpenBible (alternate_roots) entram com `alternativa_de`.
+  const obOfAll = new Map();
   for (const x of S.openbible)
-    for (const v of x.verses || [])
-      if (v.osis?.startsWith(osis + '.')) (obOf.get(v.osis) || obOf.set(v.osis, []).get(v.osis)).push(x);
+    for (const v of x.verses || []) {
+      if (!/^(Matt|Mark|Luke|John)\./.test(v.osis || '')) continue;
+      const arr = obOfAll.get(v.osis) || obOfAll.set(v.osis, []).get(v.osis);
+      arr.push(x);
+      for (const alt of Object.keys(v.alternate_roots || {})) {
+        const a = S.obById.get(alt);
+        if (a) arr.push({ ...a, alternativa_de: x.friendly_id });
+      }
+    }
+  const obOf = obOfAll;
 
   const faltam = new Map(); // nome inglês → tipo, para a tabela de nomes
   const ptName = (tipo, en) => {
@@ -221,6 +231,7 @@ async function base(ID) {
         versos: sortK(vs), openbible: obx ? obInfo(obx) : null, easton: easton(f.eastons),
       };
     });
+    const obPar = new Map();
     const eventos = [...eventosM].map(([id, vs]) => {
       const f = S.events.get(id)?.fields || {};
       // Paralelos: versículos do mesmo evento nos outros Evangelhos, já no Matos Soares.
@@ -230,7 +241,14 @@ async function base(ID) {
         const [bk, c, v] = ref.split('.');
         const B = OSIS_ID[bk];
         if (!B || B === ID) continue;
-        for (const x of toMS(B, +c, +v)) (par[B] ||= new Set()).add(`${x.c}:${x.v}`);
+        const msRefs = toMS(B, +c, +v).map((x) => `${x.c}:${x.v}`);
+        for (const k of msRefs) (par[B] ||= new Set()).add(k);
+        // Lugares do OpenBible nos paralelos (ex.: Gadara e Gergesa só em Mt 8,28).
+        for (const x of obOfAll.get(ref) || []) {
+          const key = x.id + (x.alternativa_de ? '~alt' : '');
+          const o = obPar.get(key) || obPar.set(key, { x, refs: new Set() }).get(key);
+          for (const k of msRefs) o.refs.add(`${B} ${k}`);
+        }
       }
       const paralelos = Object.fromEntries(Object.entries(par).map(([B, s]) => [B, sortK(s)]));
       return { titulo: f.title, ano: f.startDate != null ? Number(f.startDate) : null, duracao: f.duration || null, fonte: `theographic:event/${f.title}`, versos: sortK(vs), total_versos: (f.verses || []).length, paralelos };
@@ -239,7 +257,8 @@ async function base(ID) {
     const obM = new Map();
     for (const r of recs)
       for (const x of obOf.get(r.fields.osisRef) || []) {
-        const e = obM.get(x.id) || obM.set(x.id, { x, vs: new Set() }).get(x.id);
+        const key = x.id + (x.alternativa_de ? '~alt' : '');
+        const e = obM.get(key) || obM.set(key, { x, vs: new Set() }).get(key);
         for (const k of versosDe(r)) e.vs.add(k);
       }
     const openbible = [...obM.values()].map(({ x, vs }) => {
@@ -252,6 +271,9 @@ async function base(ID) {
       kjv: recs.map((r) => r.fields.osisRef),
       anos_versos: Object.fromEntries([...anos].map(([a, vs]) => [a, sortK(vs)])),
       eventos, pessoas, lugares, openbible,
+      openbible_paralelos: [...obPar].filter(([k]) => !obM.has(k) && !obM.has(k.replace('~alt', ''))).map(([, v]) => v).map(({ x, refs }) => ({
+        ...obInfo(x), en: x.friendly_id, nome: ptName('lugares', x.friendly_id.replace(/ \d+$/, ''))?.[0] ?? null, refs: [...refs],
+      })),
     });
   }
 

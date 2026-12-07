@@ -1,0 +1,17 @@
+{
+  "id": "MRK.10.46",
+  "quando": { "ano": 30, "aprox": true, "nota": "O evento está datado de c. 30; os versículos, de c. 29.", "fonte": "theographic:event/Healing Blind Bartimaeus" },
+  "lugares": [
+    { "nome": "Jericó", "versos": ["10:46"], "ident": "Tell el Alayiq", "lat": 31.851872, "lon": 35.436238, "fonte": "openbible:Jericho 2" }
+  ],
+  "pessoas": [
+    { "nome": "Bartimeu", "versos": ["10:46"], "resumo": "Filho de Timeu, um dos dois mendigos cegos de Jericó.", "original": "Son of Timaeus, one of the two blind beggars of Jericho", "origem": "ia+fonte", "fonte": "easton:Bartimaeus" },
+    { "nome": "Timeu", "versos": ["10:46"], "resumo": "Pai do cego Bartimeu. O Easton traduz o nome por \"contaminado\".", "original": "Defiled, the father of blind Bartimaeus", "origem": "ia+fonte", "fonte": "easton:Timaeus" }
+  ],
+  "curiosidades": [
+    { "titulo": "Duas Jericós", "texto": "Para este versículo, o OpenBible aponta Tell el Alayiq; para a Jericó do Antigo Testamento, Tell es Sultan. Os dois sítios ficam a 2,3 km um do outro.", "origem": "calculo", "fonte": ["openbible:Jericho 1", "openbible:Jericho 2"], "original": null },
+    { "titulo": "Ao sair ou ao chegar?", "texto": "Marcos e Mateus situam a cura quando Jesus sai de Jericó; Lucas, quando ele se aproxima da cidade.", "origem": "fonte", "fonte": ["ms:MRK 10:46", "ms:MAT 20:29", "ms:LUK 18:35"], "original": "aproximando-se eles de Jericó" },
+    { "titulo": "Dois cegos em Mateus", "texto": "No relato de Mateus são dois cegos. Marcos e Lucas falam de um só, e só Marcos diz o seu nome.", "origem": "fonte", "fonte": ["ms:MAT 20:30", "ms:LUK 18:35"], "original": "Eis que dois cegos" }
+  ],
+  "revisado": false
+}

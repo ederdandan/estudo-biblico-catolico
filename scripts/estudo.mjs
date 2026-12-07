@@ -6,6 +6,7 @@
 //   node scripts/estudo.mjs check [MRK]        valida índice e arquivos de estudo
 //   node scripts/estudo.mjs status [MRK]       lista perícopes feitas / pendentes / revisadas
 //   node scripts/estudo.mjs contexto-hist MRK 5.1   base histórica da perícope (Theographic, OpenBible, Easton, Josefo)
+//   node scripts/estudo.mjs check-contexto [MRK]    valida docs/data/contexto/ (status-contexto mostra a próxima)
 
 import { readFile, writeFile, readdir, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -186,9 +187,12 @@ async function cmdContextoHist(id, key) {
     for (const e of l.easton) out(`    [${e.fonte}] «${cut(e.texto, MAX)}»`);
   }
   const jaOB = new Set(per.lugares.map((l) => l.openbible?.fonte).filter(Boolean));
-  for (const o of per.openbible.filter((x) => !jaOB.has(x.fonte)))
-    out(`- ${o.nome ?? '?'} [${o.fonte}] · versos ${o.versos.join(' ')} · identificação: ${o.ident ?? '—'} · lat ${o.lat} lon ${o.lon}${o.outras.length ? ` · outras: ${o.outras.join('; ')}` : ''}`);
+  const alt = (o) => (o.alternativa_de ? ` (leitura alternativa ao lugar ${o.alternativa_de}, segundo o OpenBible)` : '');
+  for (const o of per.openbible.filter((x) => !jaOB.has(x.fonte) || x.alternativa_de))
+    out(`- ${o.nome ?? '?'}${alt(o)} [${o.fonte}] · versos ${o.versos.join(' ')} · identificação: ${o.ident ?? '—'} · lat ${o.lat} lon ${o.lon}${o.outras.length ? ` · outras: ${o.outras.join('; ')}` : ''}`);
   if (!per.lugares.length && !per.openbible.length) out('- (nenhum lugar)');
+  for (const o of per.openbible_paralelos || [])
+    out(`- (só nos paralelos ${o.refs.join(', ')}) ${o.nome ?? '?'}${alt(o)} [${o.fonte}] · identificação: ${o.ident ?? '—'} · lat ${o.lat} lon ${o.lon}`);
 
   out('\n## Quem');
   for (const p of per.pessoas) {
@@ -216,7 +220,9 @@ async function cmdContextoHist(id, key) {
       score.set(pid, s);
     }
   }
-  const top = [...score].sort((a, b) => b[1].ks.length - a[1].ks.length || b[1].n - a[1].n).slice(0, JOS);
+  // Desempate: parágrafos da época do NT (Antiguidades 14–20 e Guerra) antes dos demais.
+  const era = (pid) => (pid.startsWith('Guerra') || +pid.split(/[ .]/)[1] >= 14 ? 1 : 0);
+  const top = [...score].sort((a, b) => b[1].ks.length - a[1].ks.length || era(b[0]) - era(a[0]) || b[1].n - a[1].n).slice(0, JOS);
   out(`\n## Josefo (Whiston; chaves: ${[...chaves].join(', ') || '—'}) · [colchetes] = acréscimo do tradutor`);
   // Parágrafo longo: recortes (substrings exatas) em volta de cada chave, separados por " … ".
   const trechos = (t, ks) => {
@@ -239,6 +245,186 @@ async function cmdContextoHist(id, key) {
   for (const [pid, s] of top) out(`- [josefo:${pid}] (${s.ks.join(', ')}) ${trechos(jos.paragrafos[pid], s.ks)}`);
   if (!top.length) out('- (nenhum parágrafo)');
   out(`\nArquivo: docs/data/contexto/${id}/${per.versos[0].replace(':', '.')}.json · depois: node scripts/estudo.mjs check-contexto ${id}`);
+}
+
+// Validador da aba Contexto (etapa 6.5). Confere cada fato contra as fontes baixadas.
+const ORIGENS_CTX = new Set(['fonte', 'calculo', 'ia+fonte']);
+let FONTES = null;
+async function fontesCtx() {
+  if (FONTES) return FONTES;
+  const { VENDOR, cleanDict } = await import('./build-contexto.mjs');
+  if (!existsSync(join(VENDOR, 'theographic', 'people.json'))) throw new Error('faltam as fontes: node scripts/build-contexto.mjs fetch');
+  const th = async (f) => json(join(VENDOR, 'theographic', `${f}.json`));
+  const [people, places, events, easton] = await Promise.all(['people', 'places', 'events', 'easton'].map(th));
+  const count = {};
+  for (const e of easton) count[e.fields.dictLookup] = (count[e.fields.dictLookup] || 0) + 1;
+  const ob = (await readFile(join(VENDOR, 'openbible', 'ancient.jsonl'), 'utf8')).trim().split('\n').map((l) => JSON.parse(l));
+  const jos = await json(join(CBASE, 'josefo.json'));
+  FONTES = {
+    cleanDict,
+    event: new Map(events.map((e) => [e.fields.title, e.fields])),
+    person: new Map(people.map((p) => [p.fields.slug, p.fields])),
+    place: new Map(places.map((p) => [p.fields.slug, p.fields])),
+    easton: new Map(easton.map((e) => [count[e.fields.dictLookup] > 1 ? `${e.fields.dictLookup}#${e.fields.itemNum}` : e.fields.dictLookup, cleanDict(e.fields.dictText)])),
+    openbible: new Map(ob.map((x) => {
+      const r = x.identifications?.[0]?.resolutions?.[0];
+      const [lon, lat] = (r?.lonlat || '').split(',').map(Number);
+      return [x.friendly_id, { lat, lon, ident: cleanDict(x.identifications?.[0]?.description || '') }];
+    })),
+    josefo: jos.paragrafos,
+  };
+  return FONTES;
+}
+
+const haversine = (a, b) => {
+  const R = 6371, rad = (x) => (x * Math.PI) / 180;
+  const dLat = rad(b.lat - a.lat), dLon = rad(b.lon - a.lon);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+};
+
+async function checkContexto(id, errs, stats) {
+  const dir = join(CTX, id);
+  const idx = await json(join(EST, id, 'index.json'));
+  const files = new Set(existsSync(dir) ? (await readdir(dir)).filter((f) => f.endsWith('.json')) : []);
+  if (!files.size) { stats.pendentes = idx.pericopes.length; return; }
+  const F = await fontesCtx();
+  const bibles = {};
+  const verse = async (B, c, v) => {
+    if (!existsSync(join(DATA, 'books', `${B}.json`))) return null;
+    bibles[B] ||= await json(join(DATA, 'books', `${B}.json`));
+    return bibles[B][c - 1]?.[v - 1] ?? null;
+  };
+  // Texto de uma fonte citada, ou null se ela não existe.
+  const textoFonte = async (src) => {
+    const m = /^([a-z]+):(.+)$/.exec(String(src));
+    if (!m) return null;
+    const [, tipo, ref] = m;
+    if (tipo === 'easton') return F.easton.get(ref) ?? null;
+    if (tipo === 'josefo') return F.josefo[ref] ?? null;
+    if (tipo === 'openbible') { const o = F.openbible.get(ref); return o ? o.ident : null; }
+    if (tipo === 'ms') { const r = /^([1-3A-Z]{3}) (\d+):(\d+)$/.exec(ref); return r ? verse(r[1], +r[2], +r[3]) : null; }
+    if (tipo === 'theographic') {
+      const [kind, ...rest] = ref.split('/');
+      const k = rest.join('/');
+      const rec = kind === 'event' ? F.event.get(k) : kind === 'person' ? F.person.get(k) : kind === 'place' ? F.place.get(k) : null;
+      return rec ? (rec.title || rec.displayTitle || k) : null;
+    }
+    return null;
+  };
+  const fold12 = (s) => foldPt(String(s)).replace(/[^\p{L}\s]/gu, ' ').split(/\s+/).filter(Boolean);
+
+  for (const per of idx.pericopes) {
+    const f = `${per.ini.c}.${per.ini.v}.json`;
+    if (!files.has(f)) { stats.pendentes++; continue; }
+    files.delete(f);
+    stats.feitas++;
+    const e = (msg) => errs.push(`contexto ${per.id}: ${msg}`);
+    let d;
+    try { d = await json(join(dir, f)); } catch (x) { e(`JSON inválido (${x.message})`); continue; }
+    if (d.revisado === true) stats.revisadas++;
+    if (d.id !== per.id) e(`id "${d.id}" ≠ "${per.id}"`);
+    if (typeof d.revisado !== 'boolean') e('revisado deve ser boolean');
+    const extra = Object.keys(d).filter((k) => !['id', 'quando', 'lugares', 'pessoas', 'curiosidades', 'revisado'].includes(k));
+    if (extra.length) e(`campos desconhecidos: ${extra.join(', ')}`);
+
+    // 12 palavras seguidas iguais ao texto bíblico da perícope = cópia do texto (não permitido).
+    const msWords = [];
+    for (let c = per.ini.c; c <= per.fim.c; c++) {
+      const last = c === per.fim.c ? per.fim.v : (bibles[id] ||= await json(join(DATA, 'books', `${id}.json`)))[c - 1].length;
+      for (let v = c === per.ini.c ? per.ini.v : 1; v <= last; v++) msWords.push(...fold12(await verse(id, c, v)));
+    }
+    const grams = new Set();
+    for (let i = 0; i + 12 <= msWords.length; i++) grams.add(msWords.slice(i, i + 12).join(' '));
+    const semCopia = (campo, s) => {
+      const w = fold12(s);
+      for (let i = 0; i + 12 <= w.length; i++) if (grams.has(w.slice(i, i + 12).join(' '))) return e(`${campo}: copia o texto bíblico (12+ palavras seguidas)`);
+    };
+    const versosOk = (campo, vs) => {
+      if (!Array.isArray(vs) || !vs.length) return e(`${campo}: versos ausentes`);
+      for (const k of vs) {
+        const m = /^(\d+):(\d+)$/.exec(k);
+        if (!m || !inRange(per, +m[1], +m[2])) e(`${campo}: verso ${k} fora da perícope`);
+      }
+    };
+    const fontesOk = async (campo, fonte) => {
+      const list = [fonte].flat();
+      if (!list.length || list.some((x) => typeof x !== 'string')) { e(`${campo}: fonte ausente`); return []; }
+      const txts = [];
+      for (const s of list) {
+        const t = await textoFonte(s);
+        if (t == null) e(`${campo}: fonte inexistente "${s}"`);
+        else txts.push(t);
+      }
+      return txts;
+    };
+    const originalOk = (campo, original, txts, exigido) => {
+      if (original == null) { if (exigido) e(`${campo}: falta "original" (origem ia+fonte/fonte)`); return; }
+      if (typeof original !== 'string' || original.length < 8) return e(`${campo}: original inválido`);
+      if (!txts.some((t) => t.includes(original))) e(`${campo}: original não é trecho exato da fonte: «${original.slice(0, 80)}»`);
+    };
+
+    // Quando
+    if (d.quando != null) {
+      const q = d.quando;
+      if (!Number.isInteger(q.ano) || typeof q.aprox !== 'boolean') e('quando: ano (inteiro) e aprox (boolean)');
+      const ev = /^theographic:event\/(.+)$/.exec(q.fonte || '');
+      const rec = ev && F.event.get(ev[1]);
+      if (!rec) e(`quando: fonte deve ser um evento do Theographic ("${q.fonte}")`);
+      else if (Number(rec.startDate) !== q.ano) e(`quando: ano ${q.ano} ≠ ${rec.startDate} da fonte`);
+      if (q.nota != null && typeof q.nota !== 'string') e('quando.nota: texto ou null');
+    }
+
+    // Onde
+    for (const [i, l] of (d.lugares || []).entries()) {
+      const campo = `lugares[${i}] ${l.nome}`;
+      if (!l.nome) e(`${campo}: nome ausente`);
+      versosOk(campo, l.versos);
+      await fontesOk(campo, l.fonte);
+      const ob = /^openbible:(.+)$/.exec(l.fonte || '');
+      if (ob) {
+        const o = F.openbible.get(ob[1]);
+        if (o && (l.lat !== o.lat || l.lon !== o.lon)) e(`${campo}: coordenadas ≠ OpenBible (${o.lat}, ${o.lon})`);
+        if (o && l.ident != null && l.ident !== o.ident) e(`${campo}: ident "${l.ident}" ≠ "${o.ident}"`);
+      } else if (l.lat != null || l.lon != null) e(`${campo}: coordenadas só com fonte openbible`);
+    }
+
+    // Quem
+    for (const [i, p] of (d.pessoas || []).entries()) {
+      const campo = `pessoas[${i}] ${p.nome}`;
+      if (!p.nome) e(`${campo}: nome ausente`);
+      versosOk(campo, p.versos);
+      if (!ORIGENS_CTX.has(p.origem) || p.origem === 'calculo') e(`${campo}: origem deve ser fonte ou ia+fonte`);
+      if (typeof p.resumo !== 'string' || p.resumo.length < 10) e(`${campo}: resumo ausente`);
+      const txts = await fontesOk(campo, p.fonte);
+      originalOk(campo, p.original, txts, true);
+      semCopia(campo, p.resumo);
+    }
+
+    // Curiosidades
+    const cur = d.curiosidades || [];
+    if (!Array.isArray(cur) || cur.length > 4) e('curiosidades: lista de 0 a 4');
+    for (const [i, c] of cur.entries()) {
+      const campo = `curiosidades[${i}] ${c.titulo}`;
+      if (!c.titulo || typeof c.texto !== 'string' || c.texto.length < 20) e(`${campo}: titulo e texto`);
+      if (!ORIGENS_CTX.has(c.origem)) e(`${campo}: origem "${c.origem}" (use fonte, calculo ou ia+fonte)`);
+      const txts = await fontesOk(campo, c.fonte);
+      originalOk(campo, c.original, txts, c.origem !== 'calculo');
+      semCopia(campo, c.texto);
+      // Distância: confere com as coordenadas de duas fontes openbible.
+      const km = /(\d+(?:,\d)?)\s*km/.exec(c.texto || '');
+      const obs = [c.fonte].flat().map((s) => /^openbible:(.+)$/.exec(s)?.[1]).filter(Boolean).map((x) => F.openbible.get(x)).filter(Boolean);
+      if (c.origem === 'calculo' && km) {
+        if (obs.length !== 2) e(`${campo}: distância precisa de exatamente duas fontes openbible`);
+        else {
+          const real = Math.round(haversine(obs[0], obs[1]) * 10) / 10;
+          if (Math.abs(real - Number(km[1].replace(',', '.'))) > 0.05) e(`${campo}: distância ${km[1]} km ≠ ${String(real).replace('.', ',')} km`);
+        }
+      }
+    }
+    if (!d.quando && !(d.lugares || []).length && !(d.pessoas || []).length && !cur.length) e('arquivo vazio: sem dado nenhum, não crie o arquivo');
+  }
+  for (const f of files) errs.push(`contexto ${id}: arquivo sem perícope no índice: ${f}`);
 }
 
 const ORIGENS = new Set(['ia', 'ia+fonte', 'fonte', 'tabela', 'indice']);
@@ -313,6 +499,22 @@ const [cmd, a1, a2] = process.argv.slice(2);
 if (cmd === 'index') await cmdIndex(a1);
 else if (cmd === 'contexto') await cmdContexto(a1, a2);
 else if (cmd === 'contexto-hist') await cmdContextoHist(a1, a2);
+else if (cmd === 'check-contexto' || cmd === 'status-contexto') {
+  const errs = [];
+  const ids = a1 ? [a1] : ['MRK', 'MAT', 'LUK', 'JHN'];
+  for (const id of ids) {
+    const stats = { feitas: 0, pendentes: 0, revisadas: 0 };
+    await checkContexto(id, errs, stats);
+    console.log(`contexto ${id}: ${stats.feitas} feitas · ${stats.pendentes} pendentes · ${stats.revisadas} revisadas`);
+    if (cmd === 'status-contexto') {
+      const idx = await json(join(EST, id, 'index.json'));
+      const next = idx.pericopes.find((p) => !existsSync(join(CTX, id, `${p.ini.c}.${p.ini.v}.json`)));
+      if (next) console.log(`  próxima: ${next.id} · ${next.referencia} · ${next.titulo}`);
+    }
+  }
+  if (errs.length) { errs.forEach((e) => console.error('✗', e)); process.exit(1); }
+  console.log('Contexto: tudo certo.');
+}
 else if (cmd === 'check' || cmd === 'status') {
   const errs = [];
   for (const id of await books(a1)) {

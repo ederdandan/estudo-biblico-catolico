@@ -1,0 +1,20 @@
+{
+  "id": "MRK.6.14",
+  "quando": { "ano": 29, "aprox": true, "nota": "O Theographic data a prisão de João de c. 27 e a sua morte de c. 29.", "fonte": "theographic:event/John Beheaded" },
+  "lugares": [
+    { "nome": "Galileia", "versos": ["6:21"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" }
+  ],
+  "pessoas": [
+    { "nome": "Herodes (Antipas)", "versos": ["6:14", "6:16", "6:17", "6:18", "6:20", "6:21", "6:22"], "resumo": "Filho de Herodes e de Maltace.", "original": "Herod’s son by Malthace", "origem": "ia+fonte", "fonte": "easton:Herod Antipas" },
+    { "nome": "João Batista", "versos": ["6:14", "6:16", "6:17", "6:18", "6:20", "6:24", "6:25"], "resumo": "O precursor do Senhor; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" },
+    { "nome": "Herodíades", "versos": ["6:19", "6:22"], "resumo": "Filha de Aristóbulo e de Berenice.", "original": "the daughter of Aristobulus and Bernice", "origem": "ia+fonte", "fonte": "easton:Herodias" },
+    { "nome": "Filipe", "versos": ["6:17"], "resumo": "Filho de Herodes, o Grande; primeiro marido de Herodíades e pai de Salomé.", "original": "He was the son of Herod the Great, and the first husband of Herodias, and the father of Salome", "origem": "ia+fonte", "fonte": "easton:Philip 3" }
+  ],
+  "curiosidades": [
+    { "titulo": "Maqueronte", "texto": "Josefo conta que, pela desconfiança de Herodes, João foi levado preso ao castelo de Maqueronte e ali morto.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.5.2", "original": "he was sent a prisoner, out of Herod's suspicious temper, to Macherus, the castle I before mentioned, and was there put to death" },
+    { "titulo": "O nome da moça", "texto": "Marcos diz só \"a filha de Herodíades\". O nome Salomé vem de Josefo.", "origem": "ia+fonte", "fonte": ["josefo:Ant 18.5.4", "ms:MRK 6:22"], "original": "who had a daughter, Salome" },
+    { "titulo": "O acordo com Herodíades", "texto": "Segundo Josefo, uma das condições do casamento com Herodíades era que Herodes repudiasse a filha de Aretas.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.5.1", "original": "one article of this marriage also was this, that he should divorce Aretas's daughter" },
+    { "titulo": "Um castigo de Deus", "texto": "Josefo registra que alguns judeus viram na derrota do exército de Herodes um castigo justo de Deus pelo que ele fizera a João.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.5.2", "original": "some of the Jews thought that the destruction of Herod's army came from God, and that very justly, as a punishment of what he did against John" }
+  ],
+  "revisado": false
+}
