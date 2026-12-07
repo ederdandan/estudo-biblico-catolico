@@ -1,0 +1,14 @@
+{
+  "id": "MRK.14.66",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["14:66", "14:72"], "resumo": "Era natural de Betsaida, junto ao mar da Galileia, onde foi criado.", "original": "His native town was Bethsaida, on the western coast of the Sea of Galilee, to which also Philip belonged. Here he was brought up by the shores of the Sea of Galilee", "origem": "ia+fonte", "fonte": "easton:Peter" }
+  ],
+  "curiosidades": [
+    { "titulo": "O sotaque", "texto": "Em Mateus, Pedro é reconhecido pelo modo de falar.", "origem": "fonte", "fonte": "ms:MAT 26:73", "original": "até o teu modo de falar te dá a conhecer" },
+    { "titulo": "O olhar do Senhor", "texto": "Só Lucas conta que o Senhor se voltou e olhou para Pedro.", "origem": "fonte", "fonte": "ms:LUK 22:61", "original": "tendo-se voltado, o Senhor olhou para Pedro" },
+    { "titulo": "Duas vezes o galo", "texto": "Coerente com o anúncio, Marcos faz o galo cantar logo depois da primeira negação e outra vez no fim.", "origem": "fonte", "fonte": ["ms:MRK 14:68", "ms:MRK 14:30"], "original": "E saiu fora para a entrada do pátio, e o galo cantou" }
+  ],
+  "revisado": false
+}

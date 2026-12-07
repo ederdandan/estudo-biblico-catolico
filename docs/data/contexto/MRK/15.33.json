@@ -1,0 +1,18 @@
+{
+  "id": "MRK.15.33",
+  "quando": null,
+  "lugares": [
+    { "nome": "Galileia", "versos": ["15:41"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" },
+    { "nome": "Jerusalém", "versos": ["15:41"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [
+    { "nome": "Maria Madalena", "versos": ["15:40"], "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.", "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character", "origem": "ia+fonte", "fonte": "easton:Magdalene" },
+    { "nome": "Salomé", "versos": ["15:40"], "resumo": "Esposa de Zebedeu e mãe de Tiago e João; provavelmente irmã de Maria, a mãe do Senhor.", "original": "The wife of Zebedee and mother of James and John (Mat. 27:56), and probably the sister of Mary, the mother of our Lord", "origem": "ia+fonte", "fonte": "easton:Salome 1" }
+  ],
+  "curiosidades": [
+    { "titulo": "Eloí, Eloí", "texto": "Marcos conserva o grito de Jesus em aramaico e o traduz.", "origem": "fonte", "fonte": "ms:MRK 15:34", "original": "Eloí, Eloí, lamma sabachtani?" },
+    { "titulo": "A última palavra em Lucas", "texto": "Em Lucas, a última palavra de Jesus é a entrega ao Pai, com o Salmo 30.", "origem": "fonte", "fonte": "ms:LUK 23:46", "original": "Pai, nas tuas mãos encomendo o meu espírito (Sl 30, 6)" },
+    { "titulo": "O véu do Templo", "texto": "Josefo descreve o véu diante das portas do santuário: uma cortina babilônica bordada de azul, linho fino, escarlate e púrpura.", "origem": "ia+fonte", "fonte": "josefo:Guerra 5.5.4", "original": "It was a Babylonian curtain, embroidered with blue, and fine linen, and scarlet, and purple" }
+  ],
+  "revisado": false
+}

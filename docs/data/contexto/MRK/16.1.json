@@ -1,0 +1,18 @@
+{
+  "id": "MRK.16.1",
+  "quando": null,
+  "lugares": [
+    { "nome": "Galileia", "versos": ["16:7"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" }
+  ],
+  "pessoas": [
+    { "nome": "Maria Madalena", "versos": ["16:1"], "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.", "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character", "origem": "ia+fonte", "fonte": "easton:Magdalene" },
+    { "nome": "Salomé", "versos": ["16:1"], "resumo": "Assistiu à crucifixão e esteve com as outras mulheres no sepulcro.", "original": "She witnessed the crucifixion (Mark 15:40), and was present with the other women at the sepulchre", "origem": "ia+fonte", "fonte": "easton:Salome 1" },
+    { "nome": "Pedro", "versos": ["16:7"], "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.", "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture", "origem": "ia+fonte", "fonte": "easton:Peter" }
+  ],
+  "curiosidades": [
+    { "titulo": "Um jovem, dois homens, um anjo", "texto": "Marcos fala de um jovem vestido de branco; Lucas, de dois homens com vestes resplandecentes; Mateus, de um anjo do Senhor.", "origem": "fonte", "fonte": ["ms:MRK 16:5", "ms:LUK 24:4", "ms:MAT 28:2"], "original": "apareceram junto delas dois homens com vestidos resplandecentes" },
+    { "titulo": "E a Pedro", "texto": "Só Marcos registra que o anúncio devia ser levado aos discípulos \"e a Pedro\".", "origem": "fonte", "fonte": "ms:MRK 16:7", "original": "e a Pedro" },
+    { "titulo": "O terremoto", "texto": "Mateus conta que houve um grande terremoto e que o anjo rolou a pedra e se sentou sobre ela.", "origem": "fonte", "fonte": "ms:MAT 28:2", "original": "Eis que se deu um grande terremoto" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "MRK.15.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Pilatos", "versos": ["15:1", "15:15"], "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.", "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem", "origem": "ia+fonte", "fonte": "easton:Pilate, Pontius" },
+    { "nome": "Barrabás", "versos": ["15:7", "15:15"], "resumo": "O nome quer dizer \"filho de Abba\", ou \"de um pai\"; um ladrão famoso.", "original": "I.e., son of Abba or of a father, a notorious robber", "origem": "ia+fonte", "fonte": "easton:Barabbas" }
+  ],
+  "curiosidades": [
+    { "titulo": "O sonho da mulher", "texto": "Mateus conta que a mulher de Pilatos lhe mandou dizer que nada tivesse a ver com aquele justo, por causa de um sonho.", "origem": "fonte", "fonte": "ms:MAT 27:19", "original": "Nada haja entre ti e esse justo" },
+    { "titulo": "Enviado a Herodes", "texto": "Só Lucas conta que Pilatos, sabendo que Jesus era da jurisdição de Herodes, o enviou a ele.", "origem": "fonte", "fonte": "ms:LUK 23:7", "original": "remeteu-o a Herodes" },
+    { "titulo": "As insígnias de César", "texto": "Josefo conta que Pilatos foi o primeiro procurador a levar para Jerusalém as insígnias com a efígie de César, contra a lei judaica que proíbe imagens.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.3.1", "original": "Pilate was the first who brought those images" },
+    { "titulo": "Dez anos na Judeia", "texto": "Segundo Josefo, depois de dez anos na Judeia, Pilatos foi chamado a Roma para responder às acusações dos judeus.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.4.2", "original": "So Pilate, when he had tarried ten years in Judea, made haste" }
+  ],
+  "revisado": false
+}

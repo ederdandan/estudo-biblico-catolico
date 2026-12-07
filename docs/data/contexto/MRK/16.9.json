@@ -1,0 +1,14 @@
+{
+  "id": "MRK.16.9",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Maria Madalena", "versos": ["16:9"], "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.", "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character", "origem": "ia+fonte", "fonte": "easton:Magdalene" }
+  ],
+  "curiosidades": [
+    { "titulo": "A caminho de Emaús", "texto": "Os dois a quem Jesus apareceu \"sob outra forma\" correspondem aos dois de Lucas, que iam para Emaús, a sessenta estádios de Jerusalém.", "origem": "fonte", "fonte": ["ms:MRK 16:12", "ms:LUK 24:13"], "original": "caminhavam dois deles para uma aldeia, chamada Emaús" },
+    { "titulo": "Sessenta estádios", "texto": "Pelas coordenadas do OpenBible, Emaús fica a 6,9 km de Jerusalém.", "origem": "calculo", "fonte": ["openbible:Emmaus", "openbible:Jerusalem"], "original": null },
+    { "titulo": "Sete demônios", "texto": "Marcos lembra que de Maria Madalena Jesus tinha expulsado sete demônios.", "origem": "fonte", "fonte": "ms:MRK 16:9", "original": "da qual tinha expulsado sete demônios" }
+  ],
+  "revisado": false
+}

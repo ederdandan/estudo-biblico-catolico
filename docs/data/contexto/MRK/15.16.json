@@ -1,0 +1,19 @@
+{
+  "id": "MRK.15.16",
+  "quando": null,
+  "lugares": [
+    { "nome": "Cirene", "versos": ["15:21"], "ident": "Cyrene", "lat": 32.820946, "lon": 21.851229, "fonte": "openbible:Cyrene" },
+    { "nome": "Gólgota", "versos": ["15:22"], "ident": "Church of the Holy Sepulchre", "lat": 31.778444, "lon": 35.22975, "fonte": "openbible:Golgotha" }
+  ],
+  "pessoas": [
+    { "nome": "Simão de Cirene", "versos": ["15:21"], "resumo": "Judeu de Cirene, no norte da África. Os judeus dessa província tinham uma sinagoga em Jerusalém para os que iam às festas anuais.", "original": "They had a synagogue in Jerusalem for such of their number as went thither to the annual feasts", "origem": "ia+fonte", "fonte": "easton:Simon 6" },
+    { "nome": "Alexandre", "versos": ["15:21"], "resumo": "Filho de Simão de Cirene, que levou a cruz de Cristo.", "original": "A man whose father, Simon the Cyrenian, bore the cross of Christ", "origem": "ia+fonte", "fonte": "easton:Alexander 2" }
+  ],
+  "curiosidades": [
+    { "titulo": "Lugar da caveira", "texto": "Gólgota representa em letras gregas a palavra aramaica Gulgaltha, que quer dizer \"caveira\".", "origem": "ia+fonte", "fonte": "easton:Golgotha", "original": "This name represents in Greek letters the Aramaic word Gulgaltha" },
+    { "titulo": "Vindo de longe", "texto": "Pelas coordenadas do OpenBible, Cirene fica a 1261,9 km do Gólgota.", "origem": "calculo", "fonte": ["openbible:Cyrene", "openbible:Golgotha"], "original": null },
+    { "titulo": "A hora tércia", "texto": "Marcos é o único que dá a hora da crucifixão: a hora tércia.", "origem": "fonte", "fonte": "ms:MRK 15:25", "original": "Era a hora tércia quando o crucificaram" },
+    { "titulo": "Em três línguas", "texto": "João conta que o título da cruz estava escrito em hebraico, em latim e em grego.", "origem": "fonte", "fonte": "ms:JHN 19:20", "original": "Estava redigido em hebraico, em latim e em grego" }
+  ],
+  "revisado": false
+}
