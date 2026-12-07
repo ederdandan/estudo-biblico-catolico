@@ -164,7 +164,7 @@ Pedir **uma etapa por vez**: "Faça a etapa 5.N do PLANO-ESTUDO.md". Ao concluir
 
 Depois da Fase 5: fase 1.2 (CIC, provavelmente usando `catechism-cross-reference/etl/output/catechism_by_chapter.json`, que já liga parágrafos do CIC a capítulos e versículos; só cobre citações no corpo do texto, não nas notas de rodapé) e 1.3 (o campo `usos` pode ser preenchido a partir da mesma API, em vez de uma tabela do Lecionário).
 
-### Fase 6: Contexto histórico e curiosidades: Evangelhos ⏳ (aprovada em 2026-12-07)
+### Fase 6: Contexto histórico e curiosidades: Evangelhos 🔄 (aprovada em 2026-12-07; 6.0–6.10 feitas, falta a 6.11)
 
 Esboço aprovado: https://claude.ai/artifact/T65zZY8uABasRhx4hCDkNy (painel + 3 exemplos reais: Mc 5,1-20 · Mc 6,14-29 · Mc 10,46-52).
 Escopo: **só os 4 Evangelhos (308 perícopes)**, nesta ordem: Marcos 75 → Mateus 107 → Lucas 78 → João 48. Resto do NT e AT ficam para depois.
