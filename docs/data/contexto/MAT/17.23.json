@@ -1,0 +1,68 @@
+{
+  "id": "MAT.17.23",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Tax Coin in a Fish's Mouth"
+  },
+  "lugares": [
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "17:23"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "17:23",
+        "17:24"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Só em Mateus",
+      "texto": "O episódio do imposto do Templo e da moeda na boca do peixe só aparece em Mateus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 17:26",
+      "original": "acharás dentro um stater"
+    },
+    {
+      "titulo": "O didracma",
+      "texto": "O didracma era a taxa do Templo, o meio siclo que todo judeu com mais de vinte anos devia pagar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tribute",
+      "original": "the temple rate (the “didrachma,” the “half-shekel,” as rendered by the R.V.) which was required to be paid for the support of the temple by every Jew above twenty years of age"
+    },
+    {
+      "titulo": "Um stater para dois",
+      "texto": "O stater valia dois didracmas: dava para pagar por Jesus e por Pedro.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Stater",
+        "ms:MAT 17:26"
+      ],
+      "original": "It was equal to two didrachmas"
+    },
+    {
+      "titulo": "O meio siclo em Josefo",
+      "texto": "Josefo atribui a Moisés a oferta de meio siclo por pessoa e diz que o siclo valia quatro dracmas atenienses.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.2",
+      "original": "he ordained that they should offer half a shekel for every man, as an oblation to God; which shekel is a piece among the Hebrews, and is equal to four Athenian drachmae"
+    }
+  ],
+  "revisado": false
+}

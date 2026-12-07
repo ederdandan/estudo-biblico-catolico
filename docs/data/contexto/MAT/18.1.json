@@ -1,0 +1,48 @@
+{
+  "id": "MAT.18.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Teachings on Humility/Temptation/Reconciliation"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Como meninos",
+      "texto": "Jesus coloca um menino no meio dos discípulos: quem não se tornar como menino não entrará no reino.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 18:3",
+      "original": "se vos não converterdes e vos não tornardes como meninos"
+    },
+    {
+      "titulo": "Os seus anjos",
+      "texto": "Só Mateus traz o dito sobre os anjos dos pequeninos, que veem a face do Pai.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 18:10",
+      "original": "os seus anjos nos céus vêem incessantemente a face de meu Pai"
+    },
+    {
+      "titulo": "A mó de um moinho",
+      "texto": "Mateus fala da \"mó de um moinho\"; Marcos, da mó \"que um asno faz girar\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 18:6",
+        "ms:MRK 9:41"
+      ],
+      "original": "a mó que um asno faz girar"
+    },
+    {
+      "titulo": "Noventa e nove no monte",
+      "texto": "Em Mateus, o pastor deixa as noventa e nove no monte; em Lucas, no deserto.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 18:12",
+        "ms:LUK 15:4"
+      ],
+      "original": "não deixa as noventa e nove no deserto"
+    }
+  ],
+  "revisado": false
+}

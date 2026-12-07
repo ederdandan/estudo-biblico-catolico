@@ -1,0 +1,39 @@
+{
+  "id": "MAT.17.21",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Second Foretelling of Death and Resurrection"
+  },
+  "lugares": [
+    {
+      "nome": "Galileia",
+      "versos": [
+        "17:21"
+      ],
+      "ident": "Galilee",
+      "lat": 32.76,
+      "lon": 35.527,
+      "fonte": "openbible:Galilee 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Entristecidos",
+      "texto": "Mateus diz que os discípulos ficaram muito tristes.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 17:22",
+      "original": "E eles entristeceram-se em extremo"
+    },
+    {
+      "titulo": "Não entendiam",
+      "texto": "Lucas diz que eles não entendiam e tinham medo de perguntar.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:45",
+      "original": "tinham medo de o interrogar acerca dela"
+    }
+  ],
+  "revisado": false
+}

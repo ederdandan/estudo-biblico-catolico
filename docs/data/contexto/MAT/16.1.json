@@ -1,0 +1,49 @@
+{
+  "id": "MAT.16.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Discourse with Pharisees and Sadducees"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Jonas",
+      "versos": [
+        "16:4"
+      ],
+      "resumo": "O nome quer dizer \"pomba\"; filho de Amati, de Gat-Hefer, profeta de Israel.",
+      "original": "A dove, the son of Amittai of Gath-hepher. He was a prophet of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O céu vermelho",
+      "texto": "Jesus cita o ditado do tempo: céu vermelho ao anoitecer, tempo sereno.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 16:2",
+      "original": "Haverá tempo sereno, porque o céu está vermelho"
+    },
+    {
+      "titulo": "Fariseus e saduceus juntos",
+      "texto": "Só Mateus junta saduceus aos fariseus. Josefo descreve os saduceus como os que negavam a sobrevivência da alma.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:MAT 16:1",
+        "josefo:Ant 18.1.4"
+      ],
+      "original": "But the doctrine of the Sadducees is this: That souls die with the bodies"
+    },
+    {
+      "titulo": "Que fermento",
+      "texto": "Mateus explica que o fermento era a doutrina dos fariseus e dos saduceus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 16:12",
+      "original": "da doutrina dos fariseus e dos saduceus"
+    }
+  ],
+  "revisado": false
+}

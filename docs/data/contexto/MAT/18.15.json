@@ -1,0 +1,38 @@
+{
+  "id": "MAT.18.15",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Teachings on Humility/Temptation/Reconciliation"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Dize-o à Igreja",
+      "texto": "A palavra Igreja, que apareceu em 16,18, volta aqui como a instância que decide.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 18:17",
+        "ms:MAT 16:18"
+      ],
+      "original": "dize-o à Igreja"
+    },
+    {
+      "titulo": "Gentio e publicano",
+      "texto": "Quem não ouve a Igreja deve ser tratado como gentio e publicano.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 18:17",
+      "original": "considera-o como um gentio e um publicano"
+    },
+    {
+      "titulo": "Dois ou três",
+      "texto": "Jesus promete estar presente onde dois ou três se reúnem em seu nome.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 18:20",
+      "original": "onde se acham dois ou três congregados em meu nome"
+    }
+  ],
+  "revisado": false
+}

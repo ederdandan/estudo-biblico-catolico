@@ -1,0 +1,97 @@
+{
+  "id": "MAT.17.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/The Transfiguration"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "17:1",
+        "17:4"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Tiago",
+      "versos": [
+        "17:1"
+      ],
+      "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.",
+      "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 1"
+    },
+    {
+      "nome": "João",
+      "versos": [
+        "17:1"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "17:3"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Elias",
+      "versos": [
+        "17:3"
+      ],
+      "resumo": "\"O Tesbita\", o Elias do Novo Testamento.",
+      "original": "“The Tishbite,” the “Elias” of the New Testament",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Como o sol",
+      "texto": "Só Mateus compara o rosto de Jesus ao sol.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 17:2",
+      "original": "O seu rosto ficou refulgente como o sol"
+    },
+    {
+      "titulo": "Seis ou oito dias",
+      "texto": "Mateus e Marcos falam de seis dias depois; Lucas, de cerca de oito.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 17:1",
+        "ms:LUK 9:28"
+      ],
+      "original": "Cerca de oito dias depois destas palavras"
+    },
+    {
+      "titulo": "Do que falavam",
+      "texto": "Lucas conta o assunto da conversa: a morte que Jesus devia sofrer em Jerusalém.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:31",
+      "original": "falavam da morte que ele devia sofrer em Jerusalém"
+    },
+    {
+      "titulo": "Três tabernáculos",
+      "texto": "Pedro propõe armar três tabernáculos: para Jesus, Moisés e Elias.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 17:4",
+      "original": "farei aqui três tabernáculos"
+    }
+  ],
+  "revisado": false
+}

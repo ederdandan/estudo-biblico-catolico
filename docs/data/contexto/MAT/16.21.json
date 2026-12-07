@@ -1,0 +1,66 @@
+{
+  "id": "MAT.16.21",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Foretelling the Death and Resurrection"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "16:22"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Satanás",
+      "versos": [
+        "16:23"
+      ],
+      "resumo": "O nome quer dizer adversário, acusador.",
+      "original": "Adversary; accuser",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Pedro repreende Jesus",
+      "texto": "Pedro toma Jesus à parte e o repreende: \"Deus tal não permita\".",
+      "origem": "fonte",
+      "fonte": "ms:MAT 16:22",
+      "original": "Deus tal não permita"
+    },
+    {
+      "titulo": "Pedra de tropeço",
+      "texto": "Logo depois de chamá-lo de pedra, Jesus chama Pedro de escândalo, isto é, pedra de tropeço.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 16:18",
+        "ms:MAT 16:23"
+      ],
+      "original": "Tu serves-me de escândalo"
+    },
+    {
+      "titulo": "Todos os dias",
+      "texto": "Lucas acrescenta: tomar a cruz todos os dias.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:23",
+      "original": "tome a sua cruz todos os dias"
+    },
+    {
+      "titulo": "Segundo as obras",
+      "texto": "Só Mateus diz que o Filho do homem dará a cada um segundo as suas obras.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 16:27",
+      "original": "dará a cada um segundo as suas obras"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,35 @@
+{
+  "id": "MAT.17.14",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Healing a Boy with a Demon"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "No fogo e na água",
+      "texto": "O pai conta que o filho muitas vezes caía no fogo e na água.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 17:14",
+      "original": "muitas vezes cai no fogo, e muitas na água"
+    },
+    {
+      "titulo": "Filho único",
+      "texto": "Lucas acrescenta que era o filho único.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:38",
+      "original": "porque é o único que tenho"
+    },
+    {
+      "titulo": "Fé como um grão de mostarda",
+      "texto": "Só Mateus traz aqui o dito da fé como um grão de mostarda, capaz de mover montanhas.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 17:19",
+      "original": "se tiverdes fé como um grão de mostarda"
+    }
+  ],
+  "revisado": false
+}

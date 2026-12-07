@@ -1,0 +1,55 @@
+{
+  "id": "MAT.18.21",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Teachings on Humility/Temptation/Reconciliation"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "18:21"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Setenta vezes sete",
+      "texto": "Em Mateus, perdoar setenta vezes sete; em Lucas, sete vezes no dia.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 18:22",
+        "ms:LUK 17:4"
+      ],
+      "original": "se pecar sete vezes no dia contra ti"
+    },
+    {
+      "titulo": "Dez mil talentos",
+      "texto": "A dívida era de dez mil talentos; o talento de prata, segundo o Easton, valia 3.000 siclos.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Talent",
+        "ms:MAT 18:24"
+      ],
+      "original": "Of silver contained 3,000 shekels"
+    },
+    {
+      "titulo": "Cem denários",
+      "texto": "O denário era o pagamento diário de um soldado romano no tempo de Cristo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Penny",
+        "ms:MAT 18:28"
+      ],
+      "original": "It was the daily pay of a Roman soldier in the time of Christ"
+    }
+  ],
+  "revisado": false
+}
