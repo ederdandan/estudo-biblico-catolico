@@ -1,0 +1,30 @@
+{
+  "id": "MAT.24.36",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Nem o Filho",
+      "texto": "Ninguém sabe o dia nem a hora: nem os anjos, nem o Filho, mas só o Pai.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 13:32",
+      "original": "nem os anjos do céu, nem o Filho, mas só o Pai"
+    },
+    {
+      "titulo": "Como nos dias de Noé",
+      "texto": "A vinda do Filho do homem será como nos dias de Noé.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 24:37",
+      "original": "Assim como foi nos dias de Noé"
+    },
+    {
+      "titulo": "Moendo com a mó",
+      "texto": "Duas mulheres moendo com a mó: uma será tomada, a outra deixada.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 24:41",
+      "original": "De duas mulheres que estiverem moendo com a mó"
+    }
+  ],
+  "revisado": false
+}

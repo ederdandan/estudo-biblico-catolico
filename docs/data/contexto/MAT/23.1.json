@@ -1,0 +1,44 @@
+{
+  "id": "MAT.23.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "23:2"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A cadeira de Moisés",
+      "texto": "Jesus diz que os escribas e fariseus se sentaram na cadeira de Moisés.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 23:2",
+      "original": "Sobre a cadeira de Moisés sentaram-se os escribas e os fariseus"
+    },
+    {
+      "titulo": "Filactérias",
+      "texto": "As filactérias (\"defesas\", \"proteções\"), que os judeus chamam tefilin, só são mencionadas em Mt 23,5. Eram tiras de pergaminho com textos da Lei.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Phylacteries",
+        "ms:MAT 23:5"
+      ],
+      "original": "(Gr. phulakteria; i.e., “defences” or “protections”), called by modern Jews tephillin (i.e., “prayers”) are mentioned only in Matt. 23:5. They consisted of strips of parchment"
+    },
+    {
+      "titulo": "As franjas",
+      "texto": "Jesus critica também as franjas mais compridas nos vestidos.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 23:5",
+      "original": "mais compridas as franjas dos vestidos"
+    }
+  ],
+  "revisado": false
+}

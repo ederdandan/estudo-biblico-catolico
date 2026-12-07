@@ -1,0 +1,54 @@
+{
+  "id": "MAT.23.13",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "23:37"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Hortelã, endro e cominho",
+      "texto": "Os fariseus pagavam o dízimo até das ervas da horta, como a hortelã; o endro só aparece em Mt 23,23.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Mint",
+        "easton:Anise"
+      ],
+      "original": "This word is found only in Matt. 23:23"
+    },
+    {
+      "titulo": "O mosquito e o camelo",
+      "texto": "Os fariseus filtram o mosquito e engolem o camelo.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 23:24",
+      "original": "que filtrais um mosquito e engulis um camelo"
+    },
+    {
+      "titulo": "Prosélitos",
+      "texto": "Prosélito, no Novo Testamento, é o convertido ao judaísmo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Proselyte",
+        "ms:MAT 23:15"
+      ],
+      "original": "in the New Testament for a convert to Judaism"
+    },
+    {
+      "titulo": "Como a galinha",
+      "texto": "O lamento sobre Jerusalém usa a imagem da galinha que recolhe os pintos debaixo das asas.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 23:37",
+      "original": "como a galinha recolhe debaixo das asas os seus pintos"
+    }
+  ],
+  "revisado": false
+}

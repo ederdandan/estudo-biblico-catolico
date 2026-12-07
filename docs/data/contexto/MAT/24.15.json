@@ -1,0 +1,37 @@
+{
+  "id": "MAT.24.15",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Predita por Daniel",
+      "texto": "Só Mateus atribui a \"abominação da desolação\" ao profeta Daniel.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 24:15",
+      "original": "que foi predita pelo profeta Daniel"
+    },
+    {
+      "titulo": "Nem em dia de sábado",
+      "texto": "Só Mateus pede que a fuga não seja em dia de sábado.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 24:20",
+      "original": "ou em dia de sábado"
+    },
+    {
+      "titulo": "Jerusalém sitiada",
+      "texto": "Lucas fala diretamente de Jerusalém sitiada por exércitos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 21:20",
+      "original": "Jerusalém é sitiada por exércitos"
+    },
+    {
+      "titulo": "Falsos profetas",
+      "texto": "Josefo registra que, no cerco, havia muitos falsos profetas a serviço dos tiranos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 6.5.2",
+      "original": "Now there was then a great number of false prophets suborned by the tyrants to impose on the people"
+    }
+  ],
+  "revisado": false
+}

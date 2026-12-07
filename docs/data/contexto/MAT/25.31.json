@@ -1,0 +1,30 @@
+{
+  "id": "MAT.25.31",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Ovelhas e cabritos",
+      "texto": "O Rei separa as nações como o pastor separa as ovelhas dos cabritos.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 25:32",
+      "original": "como o pastor separa as ovelhas dos cabritos"
+    },
+    {
+      "titulo": "A mim o fizestes",
+      "texto": "O que se faz a um dos irmãos mais pequeninos, faz-se ao Rei.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 25:40",
+      "original": "a um destes meus irmãos mais pequeninos, a mim o fizestes"
+    },
+    {
+      "titulo": "Só em Mateus",
+      "texto": "A cena do Juízo final, com o Filho do homem sentado no trono, só aparece em Mateus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 25:31",
+      "original": "se sentará sobre o trono de sua majestade"
+    }
+  ],
+  "revisado": false
+}

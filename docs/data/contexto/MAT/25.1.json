@@ -1,0 +1,23 @@
+{
+  "id": "MAT.25.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Só em Mateus",
+      "texto": "A parábola das dez virgens só aparece em Mateus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 25:1",
+      "original": "semelhante o reino dos céus a dez virgens"
+    },
+    {
+      "titulo": "Sem azeite",
+      "texto": "As cinco loucas levaram as lâmpadas, mas não o azeite.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 25:3",
+      "original": "não levaram azeite consigo"
+    }
+  ],
+  "revisado": false
+}

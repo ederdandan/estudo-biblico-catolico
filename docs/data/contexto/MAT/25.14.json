@@ -1,0 +1,33 @@
+{
+  "id": "MAT.25.14",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Talentos e marcos",
+      "texto": "Em Mateus, os servos recebem talentos; na parábola parecida de Lucas, dez marcos de prata.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 25:15",
+        "ms:LUK 19:13"
+      ],
+      "original": "deu-lhes dez marcos de prata"
+    },
+    {
+      "titulo": "Quanto valia um talento",
+      "texto": "O Easton diz que o talento de prata valia 3.000 siclos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Talent",
+      "original": "Of silver contained 3,000 shekels"
+    },
+    {
+      "titulo": "Os banqueiros",
+      "texto": "O senhor diz que o servo devia ao menos ter dado o dinheiro aos banqueiros, a juros.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 25:27",
+      "original": "dar o meu dinheiro aos banqueiros"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,41 @@
+{
+  "id": "MAT.24.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "24:3"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Uma montanha de neve",
+      "texto": "Josefo diz que o Templo, visto de longe, parecia uma montanha coberta de neve.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 5.5.6",
+      "original": "this temple appeared to strangers, when they were coming to it at a distance, like a mountain covered with snow"
+    },
+    {
+      "titulo": "Pedra sobre pedra",
+      "texto": "Josefo conta que, depois da tomada de Jerusalém, César mandou demolir a cidade e o Templo inteiros.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 7.1.1",
+      "original": "Caesar gave orders that they should now demolish the entire city and temple"
+    },
+    {
+      "titulo": "Falsos cristos",
+      "texto": "Josefo conta de um falso profeta egípcio que levou uma multidão ao monte das Oliveiras para tomar Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.13.5",
+      "original": "these he led round about from the wilderness to the mount which was called the Mount of Olives, and was ready to break into Jerusalem by force"
+    }
+  ],
+  "revisado": false
+}
