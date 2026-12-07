@@ -1,0 +1,109 @@
+{
+  "id": "ACT.14.1",
+  "quando": {
+    "ano": 45,
+    "aprox": true,
+    "nota": "O evento está datado de c. 45; os versículos, de c. 46.",
+    "fonte": "theographic:event/First Missionary Journey"
+  },
+  "lugares": [
+    {
+      "nome": "Icónio",
+      "versos": [
+        "14:1"
+      ],
+      "ident": "Konya",
+      "lat": 37.872202,
+      "lon": 32.492331,
+      "fonte": "openbible:Iconium"
+    },
+    {
+      "nome": "Listra",
+      "versos": [
+        "14:6",
+        "14:7",
+        "14:20"
+      ],
+      "ident": "Tel Lystra",
+      "lat": 37.6017,
+      "lon": 32.3384,
+      "fonte": "openbible:Lystra"
+    },
+    {
+      "nome": "Derbe",
+      "versos": [
+        "14:6",
+        "14:19"
+      ],
+      "ident": "Kerti Hüyük",
+      "lat": 37.348569,
+      "lon": 33.361453,
+      "fonte": "openbible:Derbe"
+    },
+    {
+      "nome": "Licaónia",
+      "versos": [
+        "14:6"
+      ],
+      "ident": "Lycaonia",
+      "lat": 38,
+      "lon": 33,
+      "fonte": "openbible:Lycaonia"
+    },
+    {
+      "nome": "Atália",
+      "versos": [
+        "14:24"
+      ],
+      "ident": "Antalya",
+      "lat": 36.881272,
+      "lon": 30.703614,
+      "fonte": "openbible:Attalia"
+    },
+    {
+      "nome": "Antioquia",
+      "versos": [
+        "14:25"
+      ],
+      "ident": "Antioch on the Orontes",
+      "lat": 36.226691,
+      "lon": 36.171743,
+      "fonte": "openbible:Antioch 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Mercúrio e Júpiter",
+      "texto": "Em Listra, depois da cura do coxo, o povo tomou Paulo por Mercúrio, por ser ele quem falava, e Barnabé por Júpiter.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lystra",
+      "original": "they took him for Mercury, because he was the “chief speaker,” and his companion Barnabas for Jupiter"
+    },
+    {
+      "titulo": "A língua licaônica",
+      "texto": "A \"língua licaônica\" era provavelmente a antiga língua assíria ou, segundo outros, um grego corrompido misturado com palavras siríacas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lycaonia",
+      "original": "was probably the ancient Assyrian language, or perhaps, as others think, a corrupt Greek intermingled with Syriac words"
+    },
+    {
+      "titulo": "Derbe",
+      "texto": "O Easton descreve Derbe como uma pequena cidade a umas 20 milhas de Listra; foi a terra natal de Gaio, companheiro de Paulo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Derbe",
+      "original": "A small town on the eastern part of the upland plain of Lycaonia, about 20 miles from Lystra."
+    },
+    {
+      "titulo": "Outra identificação",
+      "texto": "Pelas coordenadas do OpenBible, que identifica Derbe com Kerti Hüyük, Listra fica a 94,6 km de Derbe.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lystra",
+        "openbible:Derbe"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

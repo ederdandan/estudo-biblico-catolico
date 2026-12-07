@@ -1,0 +1,141 @@
+{
+  "id": "ACT.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:5"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Mesopotâmia",
+      "versos": [
+        "2:9"
+      ],
+      "ident": "Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Mesopotamia"
+    },
+    {
+      "nome": "Capadócia",
+      "versos": [
+        "2:9"
+      ],
+      "ident": "Cappadocia",
+      "lat": 38.670556,
+      "lon": 34.839167,
+      "fonte": "openbible:Cappadocia"
+    },
+    {
+      "nome": "Ponto",
+      "versos": [
+        "2:9"
+      ],
+      "ident": "Pontus",
+      "lat": 40.68,
+      "lon": 37.83,
+      "fonte": "openbible:Pontus"
+    },
+    {
+      "nome": "Ásia",
+      "versos": [
+        "2:9"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    },
+    {
+      "nome": "Frígia",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "Phrygia",
+      "lat": 39,
+      "lon": 31,
+      "fonte": "openbible:Phrygia"
+    },
+    {
+      "nome": "Panfília",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "Pamphylia",
+      "lat": 37,
+      "lon": 31,
+      "fonte": "openbible:Pamphylia"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Cirene",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "Cyrene",
+      "lat": 32.820946,
+      "lon": 21.851229,
+      "fonte": "openbible:Cyrene"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Judeus em Cirene",
+      "texto": "Cirene tinha muitos judeus, levados para lá por Ptolomeu, filho de Lagos, que achava que eles ajudariam na segurança da cidade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cyrene",
+      "original": "who were introduced into the city by Ptolemy, the son of Lagus, because he thought they would contribute to the security of the place"
+    },
+    {
+      "titulo": "A \"Ásia\" de Atos",
+      "texto": "A Ásia de que fala o texto é a província romana no oeste da Ásia Menor, com capital em Éfeso; nela ficavam as sete Igrejas do Apocalipse.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asia",
+      "original": "a Roman province which embraced the western parts of Asia Minor, and of which Ephesus was the capital"
+    },
+    {
+      "titulo": "A Roma daquele tempo",
+      "texto": "Segundo o Easton, Roma tinha então cerca de 1.200.000 habitantes, metade deles escravos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rome",
+      "original": "contained a population estimated at 1,200,000, of which the half were slaves"
+    },
+    {
+      "titulo": "Os vindos de mais longe",
+      "texto": "Pelas coordenadas do OpenBible, Roma fica a 2305,6 km de Jerusalém em linha reta.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Rome",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

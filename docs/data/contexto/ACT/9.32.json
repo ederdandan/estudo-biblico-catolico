@@ -1,0 +1,104 @@
+{
+  "id": "ACT.9.32",
+  "quando": {
+    "ano": 38,
+    "aprox": true,
+    "nota": "O evento está datado de c. 38; os versículos, de c. 35.",
+    "fonte": "theographic:event/Peter heals Aeneas and Dorcas"
+  },
+  "lugares": [
+    {
+      "nome": "Lida",
+      "versos": [
+        "9:32",
+        "9:35",
+        "9:38"
+      ],
+      "ident": "Lod",
+      "lat": 31.95,
+      "lon": 34.9,
+      "fonte": "openbible:Lod"
+    },
+    {
+      "nome": "Saron",
+      "versos": [
+        "9:35"
+      ],
+      "ident": "Sharon Plain",
+      "lat": 32.4,
+      "lon": 34.883,
+      "fonte": "openbible:Sharon 1"
+    },
+    {
+      "nome": "Jope",
+      "versos": [
+        "9:36",
+        "9:38",
+        "9:42",
+        "9:43"
+      ],
+      "ident": "Jaffa",
+      "lat": 32.054481,
+      "lon": 34.753039,
+      "fonte": "openbible:Joppa"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tabita",
+      "versos": [
+        "9:36",
+        "9:39",
+        "9:40"
+      ],
+      "resumo": "Em grego, Dorcas; o nome quer dizer \"gazela\". Discípula de Jope, conhecida pelas esmolas e boas obras.",
+      "original": "She was distinguished for her alms-deeds and good works.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabitha"
+    },
+    {
+      "nome": "Simão, o curtidor",
+      "versos": [
+        "9:43"
+      ],
+      "resumo": "Cristão de Jope, curtidor de ofício, em cuja casa Pedro se hospedou.",
+      "original": "A Christian at Joppa, a tanner by trade, with whom Peter on one occasion lodged",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 8"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De Lida a Jope",
+      "texto": "Pelas coordenadas do OpenBible, Lida fica a 18,1 km de Jope.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lod",
+        "openbible:Joppa"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Lida, depois Dióspolis",
+      "texto": "Lida foi queimada pelos romanos e depois reconstruída com o nome de Dióspolis.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lydda",
+      "original": "It was burned by the Romans, but was afterwards rebuilt, and was known by the name of Diospolis."
+    },
+    {
+      "titulo": "Uma aldeia grande",
+      "texto": "Josefo chama Lida de aldeia, mas \"não menor que uma cidade\" em tamanho.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.6.2",
+      "original": "a certain village called Lydda, which was not less than a city in largeness"
+    },
+    {
+      "titulo": "O porto da Judeia",
+      "texto": "Jope, uma das cidades mais antigas da Ásia, era o principal porto da Judeia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joppa",
+      "original": "It was and still is the chief sea-port of Judea."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,158 @@
+{
+  "id": "ACT.27.1",
+  "quando": {
+    "ano": 56,
+    "aprox": true,
+    "nota": "A partida está datada de c. 56 e o naufrágio, de c. 57; os versículos, de c. 62.",
+    "fonte": "theographic:event/Journey to Rome begins"
+  },
+  "lugares": [
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "27:3"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    },
+    {
+      "nome": "Mira",
+      "versos": [
+        "27:5"
+      ],
+      "ident": "Myra",
+      "lat": 36.259167,
+      "lon": 29.985278,
+      "fonte": "openbible:Myra"
+    },
+    {
+      "nome": "Gnido",
+      "versos": [
+        "27:7"
+      ],
+      "ident": "Cnidus",
+      "lat": 36.685833,
+      "lon": 27.375,
+      "fonte": "openbible:Cnidus"
+    },
+    {
+      "nome": "Salmone",
+      "versos": [
+        "27:7"
+      ],
+      "ident": "Cape Sideros",
+      "lat": 35.31603,
+      "lon": 26.31155,
+      "fonte": "openbible:Salmone"
+    },
+    {
+      "nome": "Bons Portos",
+      "versos": [
+        "27:8"
+      ],
+      "ident": "Kaloi Limenes",
+      "lat": 34.929694,
+      "lon": 24.800306,
+      "fonte": "openbible:Fair Havens"
+    },
+    {
+      "nome": "Lasaia",
+      "versos": [
+        "27:8"
+      ],
+      "ident": "Lasaea",
+      "lat": 34.940556,
+      "lon": 24.811111,
+      "fonte": "openbible:Lasea"
+    },
+    {
+      "nome": "Fenice",
+      "versos": [
+        "27:12"
+      ],
+      "ident": "Finikas",
+      "lat": 35.2,
+      "lon": 24.072222,
+      "fonte": "openbible:Phoenix"
+    },
+    {
+      "nome": "Cauda",
+      "versos": [
+        "27:16"
+      ],
+      "ident": "Gavdos",
+      "lat": 34.833333,
+      "lon": 24.083333,
+      "fonte": "openbible:Cauda"
+    },
+    {
+      "nome": "Creta",
+      "versos": [
+        "27:7",
+        "27:12",
+        "27:13",
+        "27:21"
+      ],
+      "ident": "Crete",
+      "lat": 35.309722,
+      "lon": 24.893333,
+      "fonte": "openbible:Crete"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Júlio",
+      "versos": [
+        "27:1",
+        "27:3"
+      ],
+      "resumo": "Centurião da coorte Augusta, a guarda do imperador, encarregado de levar Paulo preso a Roma. Tratou Paulo com bondade e mostrou-lhe amizade de muitos modos.",
+      "original": "He entreated Paul “courteously,” showing in many ways a friendly regard for him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Julius"
+    },
+    {
+      "nome": "Aristarco",
+      "versos": [
+        "27:2"
+      ],
+      "resumo": "Natural de Tessalônica, companheiro de Paulo e seu \"companheiro de prisão\" em Roma.",
+      "original": "He was Paul’s “fellow-prisoner” at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aristarchus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sem navio direto",
+      "texto": "Era raro um navio sair de um porto da Palestina direto para a Itália. Paulo embarcou num navio de Adramíteo, na costa da Mísia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adramyttium",
+      "original": "It was a rare thing for a ship to sail from any port of Palestine direct for Italy."
+    },
+    {
+      "titulo": "Troca de navio em Mira",
+      "texto": "Em Mira, na Lícia, Paulo passou para o navio alexandrino que depois naufragou em Malta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Myra",
+      "original": "Here Paul removed from the Adramyttian ship in which he had sailed from Caesarea, and entered into the Alexandrian ship"
+    },
+    {
+      "titulo": "O medo da Sirte",
+      "texto": "Na costa norte da África havia dois lugares perigosos para os navegantes, a Grande e a Pequena Sirte. A do texto é provavelmente a Grande, entre Trípoli e Barca.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Quicksands",
+      "original": "On the north coast of Africa were two localities dangerous to sailors, called the Greater and Lesser Syrtis."
+    },
+    {
+      "titulo": "O mar Adriático",
+      "texto": "No tempo de Paulo, \"Adriático\" incluía todo o Mediterrâneo entre Creta e a Sicília.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adria",
+      "original": "including in Paul’s time the whole of the Mediterranean lying between Crete and Sicily"
+    }
+  ],
+  "revisado": false
+}

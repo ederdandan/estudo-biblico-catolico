@@ -75,7 +75,7 @@ export const readJson = async (f) => JSON.parse(await readFile(join(VENDOR, f), 
 
 export const BASE = join(ROOT, 'scripts', 'contexto-base');
 const NOMES = join(ROOT, 'scripts', 'contexto-nomes.json');
-const OSIS = { MAT: 'Matt', MRK: 'Mark', LUK: 'Luke', JHN: 'John' };
+const OSIS = { MAT: 'Matt', MRK: 'Mark', LUK: 'Luke', JHN: 'John', ACT: 'Acts' };
 const OSIS_ID = Object.fromEntries(Object.entries(OSIS).map(([k, v]) => [v, k]));
 export const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
@@ -161,7 +161,7 @@ async function base(ID) {
   const obOfAll = new Map();
   for (const x of S.openbible)
     for (const v of x.verses || []) {
-      if (!/^(Matt|Mark|Luke|John)\./.test(v.osis || '')) continue;
+      if (!/^(Matt|Mark|Luke|John|Acts)./.test(v.osis || '')) continue;
       const arr = obOfAll.get(v.osis) || obOfAll.set(v.osis, []).get(v.osis);
       arr.push(x);
       for (const alt of Object.keys(v.alternate_roots || {})) {
@@ -309,6 +309,11 @@ export const JOSEFO_CHAVES = [
   'Trachonitis', 'Iturea', 'Siloam', 'Olives', 'Cedron', 'Antonia', 'Passover', 'feast of tabernacles',
   'Lights', 'publican', 'tribute', 'taxing', 'high priest', 'Sanhedrim', 'Jesus', 'James', 'Christ', 'Tyre',
   'Sidon', 'Cesarea', 'Cana', 'Emmaus', 'Jordan', 'Bethlehem',
+  // Atos
+  'Agrippa', 'Felix', 'Festus', 'Claudius', 'Theudas', 'Judas the Galilean', 'Judas of Galilee', 'Gaulonite', 'Ananias',
+  'Drusilla', 'Bernice', 'Egyptian', 'famine', 'Joppa', 'Damascus', 'Tarsus', 'Lydda', 'Gaza', 'Azotus', 'Antipatris',
+  'Cyprus', 'Antioch', 'Alexandria', 'Ptolemais', 'Gamaliel', 'Sicarii', 'Helena', 'Seleucia', 'Puteoli', 'Dicearchia',
+  'Crete', 'Athens', 'Ephesus', 'Rome',
 ];
 
 function parseJosefo(txt, sigla) {

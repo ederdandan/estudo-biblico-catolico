@@ -1,0 +1,123 @@
+{
+  "id": "ACT.8.26",
+  "quando": {
+    "ano": 32,
+    "aprox": true,
+    "nota": "O evento está datado de c. 32; os versículos, de c. 34.",
+    "fonte": "theographic:event/Conversion of Ethiopian Eunuch"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "8:26",
+        "8:27"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gaza",
+      "versos": [
+        "8:26"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    },
+    {
+      "nome": "Etiópia",
+      "versos": [
+        "8:27"
+      ],
+      "ident": "Ethiopia",
+      "lat": 16.935139,
+      "lon": 33.75075,
+      "fonte": "openbible:Ethiopia"
+    },
+    {
+      "nome": "Azoto",
+      "versos": [
+        "8:40"
+      ],
+      "ident": "Tel Ashdod",
+      "lat": 31.7572,
+      "lon": 34.6578,
+      "fonte": "openbible:Ashdod"
+    },
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "8:40"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Cândace",
+      "versos": [
+        "8:27"
+      ],
+      "resumo": "Rainha dos etíopes. O país que governava, que os gregos chamavam Meroé, na Alta Núbia, foi por muito tempo centro de comércio entre a África e o sul da Ásia e ficou famoso pela riqueza.",
+      "original": "The country which she ruled was called by the Greeks Meroe, in Upper Nubia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Candace"
+    },
+    {
+      "nome": "Isaías",
+      "versos": [
+        "8:28",
+        "8:30"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A estrada de Gaza",
+      "texto": "Pelas coordenadas do OpenBible, Gaza fica a 78,9 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jerusalem",
+        "openbible:Gaza"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Gaza",
+      "texto": "Gaza, na costa do Mediterrâneo, é uma das cidades mais antigas do mundo e foi desde cedo o grande centro do comércio com o Egito.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaza",
+      "original": "remarkable for its early importance as the chief centre of a great commercial traffic with Egypt"
+    },
+    {
+      "titulo": "Azoto",
+      "texto": "Azoto é a forma grega do nome de Asdod.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Azotus",
+      "original": "The Grecized form (Acts 8:40, etc.) of Ashdod"
+    },
+    {
+      "titulo": "Até Cesareia",
+      "texto": "Cesareia foi construída por Herodes, o Grande, que lhe deu o nome em honra de César Augusto. Pelas coordenadas do OpenBible, fica a 85,5 km de Azoto.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Caesarea",
+        "openbible:Ashdod",
+        "openbible:Caesarea"
+      ],
+      "original": "It was built by Herod the Great (B.C. 10), who named it after Caesar Augustus"
+    }
+  ],
+  "revisado": false
+}

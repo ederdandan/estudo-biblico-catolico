@@ -130,6 +130,13 @@ const WHISTON = {
   Jericho: 'Jericho', Samaria: 'Samaria', Idumea: 'Idumea', Trachonitis: 'Trachonitis', Ituraea: 'Iturea',
   Siloam: 'Siloam', 'Mount of Olives': 'Olives', Kidron: 'Cedron', 'Brook Kidron': 'Cedron', Tyre: 'Tyre',
   Sidon: 'Sidon', 'Caesarea Philippi': 'Cesarea', Cana: 'Cana', Emmaus: 'Emmaus', Bethlehem: 'Bethlehem',
+  // Atos
+  'Herod Agrippa I': 'Agrippa', Agrippa: 'Agrippa', Felix: 'Felix', 'Portius Festus': 'Festus', 'Claudius (4th Roman Emperor)': 'Claudius',
+  Theudas: 'Theudas', 'Judas (of Galilee)': 'Judas the Galilean', 'Ananias (High Priest)': 'Ananias', Drusilla: 'Drusilla',
+  Bernice: 'Bernice', Gamaliel: 'Gamaliel', Caesarea: 'Cesarea', Joppa: 'Joppa', Damascus: 'Damascus', Tarsus: 'Tarsus',
+  Lydda: 'Lydda', Lod: 'Lydda', Gaza: 'Gaza', Azotus: 'Azotus', Ashdod: 'Azotus', Antipatris: 'Antipatris', Aphek: 'Antipatris',
+  Cyprus: 'Cyprus', 'Antioch (Syria)': 'Antioch', Antioch: 'Antioch', Alexandria: 'Alexandria', Ptolemais: 'Ptolemais',
+  Seleucia: 'Seleucia', Puteoli: 'Puteoli', Crete: 'Crete', Athens: 'Athens', Ephesus: 'Ephesus', Rome: 'Rome',
 };
 // Palavras do Matos Soares (já sem acento) → chave de Josefo.
 const TEMAS = [
@@ -138,6 +145,7 @@ const TEMAS = [
   [/\btabernaculos\b/, 'feast of tabernacles'], [/\bdedicacao\b/, 'Lights'], [/\bpontific|sumo sacerdote|principe dos sacerdotes/, 'high priest'],
   [/\bsinedrio|\bconselho\b/, 'Sanhedrim'], [/\bcesar\b/, 'Caesar'], [/\btemplo\b/, 'Temple'], [/\bpretorio\b/, 'Antonia'],
   [/\bherodian/, 'Herod'],
+  [/\bfome\b/, 'famine'], [/\begipcio\b/, 'Egyptian'], [/\bsicarios\b/, 'Sicarii'],
 ];
 const foldPt = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
@@ -240,6 +248,10 @@ async function cmdContextoHist(id, key) {
     Pharisees: ['Ant 18.1.3', 'Guerra 2.8.14'], Sadducees: ['Ant 18.1.4', 'Guerra 2.8.14'], Essens: ['Ant 18.1.5'],
     Samaritans: ['Ant 11.8.6'], taxing: ['Ant 18.1.1'], Cyrenius: ['Ant 18.1.1'], Pilate: ['Ant 18.3.1', 'Ant 18.3.2', 'Guerra 2.9.2'],
     Caiaphas: ['Ant 18.2.2', 'Ant 18.4.3'], Ananus: ['Ant 18.2.1', 'Ant 18.2.2'], Archelaus: ['Ant 17.13.2'],
+    // Atos
+    Theudas: ['Ant 20.5.1'], 'Judas the Galilean': ['Ant 18.1.1', 'Ant 20.5.2'], famine: ['Ant 20.2.5', 'Ant 20.5.2'],
+    Egyptian: ['Ant 20.8.6', 'Guerra 2.13.5'], Sicarii: ['Guerra 2.13.3'], Felix: ['Ant 20.7.1', 'Ant 20.8.5'],
+    Festus: ['Ant 20.8.9'], Drusilla: ['Ant 20.7.2'], Ananias: ['Ant 20.5.2', 'Ant 20.9.2'], Agrippa: ['Ant 19.8.2'],
   };
   const pref = new Set([...chaves].flatMap((k) => PREFER[k] || []));
   for (const pid of pref) if (jos.paragrafos[pid] && !score.has(pid)) score.set(pid, { n: 0, ks: [...chaves].filter((k) => PREFER[k]?.includes(pid)) });
@@ -525,7 +537,7 @@ else if (cmd === 'contexto') await cmdContexto(a1, a2);
 else if (cmd === 'contexto-hist') await cmdContextoHist(a1, a2);
 else if (cmd === 'check-contexto' || cmd === 'status-contexto') {
   const errs = [];
-  const ids = a1 ? [a1] : ['MRK', 'MAT', 'LUK', 'JHN'];
+  const ids = a1 ? [a1] : ['MRK', 'MAT', 'LUK', 'JHN', 'ACT'];
   for (const id of ids) {
     const stats = { feitas: 0, pendentes: 0, revisadas: 0 };
     await checkContexto(id, errs, stats);

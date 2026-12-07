@@ -1,0 +1,150 @@
+{
+  "id": "ACT.12.1",
+  "quando": {
+    "ano": 40,
+    "aprox": true,
+    "nota": "A prisão de Pedro está datada de c. 40 e a morte de Herodes, de c. 45; os versículos, de c. 44.",
+    "fonte": "theographic:event/An angel rescues Peter from prison"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "12:25"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "12:19"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    },
+    {
+      "nome": "Tiro",
+      "versos": [
+        "12:20"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "12:20"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Herodes (Agripa I)",
+      "versos": [
+        "12:1",
+        "12:6",
+        "12:11",
+        "12:19",
+        "12:20",
+        "12:21"
+      ],
+      "resumo": "Filho de Aristobulo e Berenice, neto de Herodes, o Grande. Acabou por possuir todo o reino do avô, com o título de rei. Mandou matar Tiago e prender Pedro.",
+      "original": "ultimately possessed the entire kingdom of his grandfather, Herod the Great, with the title of king",
+      "origem": "ia+fonte",
+      "fonte": "easton:Herod Agrippa I."
+    },
+    {
+      "nome": "Tiago",
+      "versos": [
+        "12:2"
+      ],
+      "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.",
+      "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 1"
+    },
+    {
+      "nome": "Maria",
+      "versos": [
+        "12:12"
+      ],
+      "resumo": "Mãe de João Marcos e uma das primeiras discípulas do Senhor. A sua casa em Jerusalém era o lugar de reunião dos discípulos.",
+      "original": "Her house in Jerusalem was the common meeting-place for the disciples there.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 5"
+    },
+    {
+      "nome": "João Marcos",
+      "versos": [
+        "12:12",
+        "12:25"
+      ],
+      "resumo": "O evangelista. Marcos era o seu nome romano, que aos poucos substituiu o judaico, João.",
+      "original": "Mark (Marcus, Col. 4:10, etc.) was his Roman name, which gradually came to supersede his Jewish name John.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mark"
+    },
+    {
+      "nome": "Rode",
+      "versos": [
+        "12:13"
+      ],
+      "resumo": "O nome quer dizer \"rosa\". A criada da casa de Maria, mãe de João Marcos, que veio atender quando Pedro bateu à porta.",
+      "original": "A rose, the damsel in the house of Mary, the mother of John Mark.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rhoda"
+    },
+    {
+      "nome": "Blasto",
+      "versos": [
+        "12:20"
+      ],
+      "resumo": "Camareiro do rei Herodes Agripa I. Quem tinha esse cargo costumava ter grande influência sobre o senhor.",
+      "original": "Such persons generally had great influence with their masters.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Blastus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma veste de prata",
+      "texto": "Josefo conta que, em Cesareia, durante jogos em honra de César, Agripa entrou no teatro de manhã com uma veste toda de prata, que brilhava ao sol; os bajuladores gritaram que ele era um deus.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 19.8.2",
+      "original": "he put on a garment made wholly of silver"
+    },
+    {
+      "titulo": "Não os repreendeu",
+      "texto": "Segundo Josefo, o rei não repreendeu os bajuladores nem recusou a lisonja ímpia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 19.8.2",
+      "original": "Upon this the king did neither rebuke them, nor reject their impious flattery."
+    },
+    {
+      "titulo": "Cinco dias",
+      "texto": "Atacado por uma dor violenta no ventre, Agripa morreu depois de cinco dias, aos 54 anos, no sétimo ano do seu reinado.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 19.8.2",
+      "original": "when he had been quite worn out by the pain in his belly for five days, he departed this life, being in the fifty-fourth year of his age, and in the seventh year of his reign"
+    },
+    {
+      "titulo": "Tiro",
+      "texto": "Tiro, cidade fenícia, foi um dos grandes centros de comércio do mundo antigo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tyre",
+      "original": "The commerce of the whole world was gathered into the warehouses of Tyre."
+    }
+  ],
+  "revisado": false
+}

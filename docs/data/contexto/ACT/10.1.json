@@ -1,0 +1,105 @@
+{
+  "id": "ACT.10.1",
+  "quando": {
+    "ano": 38,
+    "aprox": true,
+    "nota": "O evento está datado de c. 38; os versículos, de c. 41.",
+    "fonte": "theographic:event/Peter meets Cornelius"
+  },
+  "lugares": [
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "10:1",
+        "10:24"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    },
+    {
+      "nome": "Jope",
+      "versos": [
+        "10:5",
+        "10:8",
+        "10:23",
+        "10:32"
+      ],
+      "ident": "Jaffa",
+      "lat": 32.054481,
+      "lon": 34.753039,
+      "fonte": "openbible:Joppa"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "10:39"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Cornélio",
+      "versos": [
+        "10:1",
+        "10:3",
+        "10:7",
+        "10:17",
+        "10:21",
+        "10:22",
+        "10:24",
+        "10:25",
+        "10:30",
+        "10:31"
+      ],
+      "resumo": "Centurião, \"homem piedoso\" que, como o centurião de Cafarnaum, cria no Deus de Israel. Foi o primeiro fruto do mundo gentio para Cristo.",
+      "original": "He became the first fruit of the Gentile world to Christ.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cornelius"
+    },
+    {
+      "nome": "Simão, o curtidor",
+      "versos": [
+        "10:6",
+        "10:17",
+        "10:32"
+      ],
+      "resumo": "Cristão de Jope, curtidor de ofício, em cuja casa Pedro se hospedou.",
+      "original": "A Christian at Joppa, a tanner by trade, with whom Peter on one occasion lodged",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 8"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De Jope a Cesareia",
+      "texto": "Pelas coordenadas do OpenBible, Jope fica a 51,2 km de Cesareia.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Joppa",
+        "openbible:Caesarea"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "A Torre de Estratão",
+      "texto": "Josefo conta que Cesareia se chamava antes Torre de Estratão e que o rei Herodes a reconstruiu com edifícios magníficos e lhe mudou o nome.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 1.7.7",
+      "original": "anciently called Strato's Tower, but was afterward rebuilt with the most magnificent edifices, and had its name changed to Cesarea, by king Herod"
+    },
+    {
+      "titulo": "Cesareia Sebaste",
+      "texto": "Por causa de Augusto, a cidade também se chamava Cesareia Sebaste: Sebastos é o nome grego de Augusto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caesarea",
+      "original": "hence called Caesarea Sebaste (Gr. Sebastos = “Augustus”)"
+    }
+  ],
+  "revisado": false
+}

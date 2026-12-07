@@ -1,0 +1,146 @@
+{
+  "id": "ACT.11.1",
+  "quando": {
+    "ano": 40,
+    "aprox": true,
+    "nota": "O evento está datado de c. 40; os versículos, de c. 41.",
+    "fonte": "theographic:event/Disciples first called Christians"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "11:2",
+        "11:22",
+        "11:27"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Fenícia",
+      "versos": [
+        "11:19"
+      ],
+      "ident": "Phoenicia",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Phoenicia"
+    },
+    {
+      "nome": "Chipre",
+      "versos": [
+        "11:19",
+        "11:20"
+      ],
+      "ident": "Cyprus",
+      "lat": 35,
+      "lon": 33,
+      "fonte": "openbible:Cyprus"
+    },
+    {
+      "nome": "Antioquia",
+      "versos": [
+        "11:19",
+        "11:20",
+        "11:22",
+        "11:26",
+        "11:27"
+      ],
+      "ident": "Antioch on the Orontes",
+      "lat": 36.226691,
+      "lon": 36.171743,
+      "fonte": "openbible:Antioch 1"
+    },
+    {
+      "nome": "Cirene",
+      "versos": [
+        "11:20"
+      ],
+      "ident": "Cyrene",
+      "lat": 32.820946,
+      "lon": 21.851229,
+      "fonte": "openbible:Cyrene"
+    },
+    {
+      "nome": "Tarso",
+      "versos": [
+        "11:25"
+      ],
+      "ident": "Tarsus",
+      "lat": 36.913028,
+      "lon": 34.892056,
+      "fonte": "openbible:Tarsus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Barnabé",
+      "versos": [
+        "11:22",
+        "11:25",
+        "11:30"
+      ],
+      "resumo": "Lucas o chama \"homem bom\". Era de família judia da tribo de Levi, natural de Chipre.",
+      "original": "Luke speaks of him as a “good man” (11:24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barnabas"
+    },
+    {
+      "nome": "Agabo",
+      "versos": [
+        "11:28"
+      ],
+      "resumo": "Profeta, provavelmente um dos setenta discípulos. Anos depois encontrou Paulo em Cesareia e o avisou das prisões que o esperavam em Jerusalém.",
+      "original": "Many years afterwards he met Paul at Caesarea, and warned him of the bonds and affliction that awaited him at Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Agabus"
+    },
+    {
+      "nome": "Cláudio",
+      "versos": [
+        "11:28"
+      ],
+      "resumo": "O quarto imperador romano; sucedeu a Calígula em 41 d.C.",
+      "original": "The fourth Roman emperor. He succeeded Caligula (A.D. 41).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Claudius 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A grande fome",
+      "texto": "Josefo registra que, no tempo dos procuradores Fado e Tibério Alexandre houve uma grande fome na Judeia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.5.2",
+      "original": "Under these procurators that great famine happened in Judea"
+    },
+    {
+      "titulo": "Trigo e figos",
+      "texto": "Na mesma fome, segundo Josefo, a rainha Helena mandou comprar trigo em Alexandria e figos secos em Chipre para distribuir aos necessitados de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.2.5",
+      "original": "queen Helena sent some of her servants to Alexandria with money to buy a great quantity of corn, and others of them to Cyprus, to bring a cargo of dried figs"
+    },
+    {
+      "titulo": "Terra das palmeiras",
+      "texto": "Fenícia vem do grego phoinix, \"palmeira\": era uma faixa de terra de umas 20 milhas de largura ao longo do Mediterrâneo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phenicia",
+      "original": "Gr. phoinix, “a palm”, the land of palm-trees"
+    },
+    {
+      "titulo": "Buscar Saulo em Tarso",
+      "texto": "Pelas coordenadas do OpenBible, Tarso fica a 137,4 km de Antioquia.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Antioch 1",
+        "openbible:Tarsus"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

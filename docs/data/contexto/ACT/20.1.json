@@ -1,0 +1,184 @@
+{
+  "id": "ACT.20.1",
+  "quando": {
+    "ano": 50,
+    "aprox": true,
+    "nota": "O evento está datado de c. 50; os versículos, de c. 60.",
+    "fonte": "theographic:event/Third Missionary Journey"
+  },
+  "lugares": [
+    {
+      "nome": "Tróade",
+      "versos": [
+        "20:5",
+        "20:6"
+      ],
+      "ident": "Alexandria Troas",
+      "lat": 39.751944,
+      "lon": 26.158611,
+      "fonte": "openbible:Troas"
+    },
+    {
+      "nome": "Filipos",
+      "versos": [
+        "20:6"
+      ],
+      "ident": "Philippi",
+      "lat": 41.012072,
+      "lon": 24.284576,
+      "fonte": "openbible:Philippi"
+    },
+    {
+      "nome": "Asso",
+      "versos": [
+        "20:13",
+        "20:14"
+      ],
+      "ident": "Assos",
+      "lat": 39.490556,
+      "lon": 26.336667,
+      "fonte": "openbible:Assos"
+    },
+    {
+      "nome": "Mitilene",
+      "versos": [
+        "20:14"
+      ],
+      "ident": "ancient theater at Mitylene",
+      "lat": 39.110475,
+      "lon": 26.547048,
+      "fonte": "openbible:Mitylene"
+    },
+    {
+      "nome": "Quio",
+      "versos": [
+        "20:15"
+      ],
+      "ident": "Chios",
+      "lat": 38.3725,
+      "lon": 26.1375,
+      "fonte": "openbible:Chios"
+    },
+    {
+      "nome": "Samos",
+      "versos": [
+        "20:15"
+      ],
+      "ident": "Samos",
+      "lat": 37.75,
+      "lon": 26.8333,
+      "fonte": "openbible:Samos"
+    },
+    {
+      "nome": "Mileto",
+      "versos": [
+        "20:15",
+        "20:17"
+      ],
+      "ident": "Miletus",
+      "lat": 37.531111,
+      "lon": 27.275556,
+      "fonte": "openbible:Miletus"
+    },
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "20:16",
+        "20:17"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sopatro",
+      "versos": [
+        "20:4"
+      ],
+      "resumo": "Cristão de Bereia que acompanhou Paulo à Ásia; provavelmente o mesmo Sosípatro, parente de Paulo.",
+      "original": "probably the same as Sosipater, a kinsman of Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sopater"
+    },
+    {
+      "nome": "Secundo",
+      "versos": [
+        "20:4"
+      ],
+      "resumo": "O nome quer dizer \"segundo\". Cristão de Tessalônica que acompanhou Paulo à Ásia.",
+      "original": "Second, a Christian of Thessalonica who accompanied Paul into Asia",
+      "origem": "ia+fonte",
+      "fonte": "easton:Secundus"
+    },
+    {
+      "nome": "Gaio",
+      "versos": [
+        "20:4"
+      ],
+      "resumo": "Homem de Derbe que acompanhou Paulo na sua última viagem a Jerusalém.",
+      "original": "A man of Derbe who accompanied Paul into Asia on his last journey to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaius 2"
+    },
+    {
+      "nome": "Tíquito",
+      "versos": [
+        "20:4"
+      ],
+      "resumo": "Cristão da Ásia, \"fiel ministro no Senhor\". Com Trofimo, acompanhou Paulo em parte da viagem da Macedônia a Jerusalém.",
+      "original": "an Asiatic Christian, a “faithful minister in the Lord”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tychicus"
+    },
+    {
+      "nome": "Trofimo",
+      "versos": [
+        "20:4"
+      ],
+      "resumo": "Cristão de Éfeso que acompanhou Paulo em parte da terceira viagem.",
+      "original": "an Ephesian who accompanied Paul during a part of his third missionary journey",
+      "origem": "ia+fonte",
+      "fonte": "easton:Trophimus"
+    },
+    {
+      "nome": "Eutico",
+      "versos": [
+        "20:9"
+      ],
+      "resumo": "O nome quer dizer \"afortunado\". Jovem de Tróade que, vencido pelo sono, caiu da janela do terceiro andar enquanto Paulo pregava; Paulo o restituiu à vida.",
+      "original": "a young man of Troas who fell through drowsiness from the open window of the third floor",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eutychus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A pé até Asso",
+      "texto": "Paulo foi de Tróade a Asso a pé, pela estrada romana: umas 20 milhas. Por mar seriam cerca de 30.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Assos",
+      "original": "Paul came hither on foot along the Roman road from Troas (Acts 20:13, 14), a distance of 20 miles."
+    },
+    {
+      "titulo": "Os anciãos vêm a Mileto",
+      "texto": "Pelas coordenadas do OpenBible, Mileto fica a 45,7 km de Éfeso.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Miletus",
+        "openbible:Ephesus"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Um porto longe do mar",
+      "texto": "Mileto era porto e antiga capital da Jônia; hoje as suas ruínas ficam a umas 10 milhas da costa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Miletus",
+      "original": "The site of Miletus is now some 10 miles from the coast."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,140 @@
+{
+  "id": "ACT.15.36",
+  "quando": {
+    "ano": 47,
+    "aprox": true,
+    "nota": "O evento está datado de c. 47; os versículos, de c. 53.",
+    "fonte": "theographic:event/Paul and Barnabas part ways"
+  },
+  "lugares": [
+    {
+      "nome": "Derbe",
+      "versos": [
+        "16:1"
+      ],
+      "ident": "Kerti Hüyük",
+      "lat": 37.348569,
+      "lon": 33.361453,
+      "fonte": "openbible:Derbe"
+    },
+    {
+      "nome": "Listra",
+      "versos": [
+        "16:1",
+        "16:2"
+      ],
+      "ident": "Tel Lystra",
+      "lat": 37.6017,
+      "lon": 32.3384,
+      "fonte": "openbible:Lystra"
+    },
+    {
+      "nome": "Frígia",
+      "versos": [
+        "16:6"
+      ],
+      "ident": "Phrygia",
+      "lat": 39,
+      "lon": 31,
+      "fonte": "openbible:Phrygia"
+    },
+    {
+      "nome": "Galácia",
+      "versos": [
+        "16:6"
+      ],
+      "ident": "Galatia",
+      "lat": 39.266667,
+      "lon": 32.983333,
+      "fonte": "openbible:Galatia"
+    },
+    {
+      "nome": "Mísia",
+      "versos": [
+        "16:7",
+        "16:8"
+      ],
+      "ident": "Mysia",
+      "lat": 40,
+      "lon": 28.5,
+      "fonte": "openbible:Mysia"
+    },
+    {
+      "nome": "Bitínia",
+      "versos": [
+        "16:7"
+      ],
+      "ident": "Bithynia",
+      "lat": 40.5,
+      "lon": 31,
+      "fonte": "openbible:Bithynia"
+    },
+    {
+      "nome": "Tróade",
+      "versos": [
+        "16:8"
+      ],
+      "ident": "Alexandria Troas",
+      "lat": 39.751944,
+      "lon": 26.158611,
+      "fonte": "openbible:Troas"
+    },
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "16:9",
+        "16:10"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "16:1"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens. A mãe, Eunice, e a avó, Loide, eram conhecidas pela piedade; do pai só se sabe que era grego.",
+      "original": "We know nothing of his father but that he was a Greek",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gauleses na Ásia",
+      "texto": "Os gálatas eram uma mistura de gauleses e gregos; por isso eram chamados gallo-graeci, e a região, a \"Gália do Oriente\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Galatia",
+      "original": "They were an intermixture of Gauls and Greeks, and hence were called Gallo-Graeci"
+    },
+    {
+      "titulo": "A Bitínia de Plínio",
+      "texto": "A Bitínia, onde o Espírito não deixou Paulo entrar, foi mais tarde governada por Plínio, que ficou perplexo com os muitos cristãos levados ao seu tribunal.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bithynia",
+      "original": "It is noted in church history as the province ruled over by Pliny as Roman proconsul"
+    },
+    {
+      "titulo": "Perto de Troia",
+      "texto": "Tróade, no litoral da Mísia, tem o nome da antiga Troia, que ficava a umas 4 milhas ao norte.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Troas",
+      "original": "named after ancient Troy, which was at some little distance from it (about 4 miles) to the north"
+    },
+    {
+      "titulo": "De Listra ao mar",
+      "texto": "Pelas coordenadas do OpenBible, Tróade fica a 587,1 km de Listra em linha reta.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lystra",
+        "openbible:Troas"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

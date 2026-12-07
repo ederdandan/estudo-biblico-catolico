@@ -1,0 +1,67 @@
+{
+  "id": "ACT.28.17",
+  "quando": {
+    "ano": 57,
+    "aprox": true,
+    "nota": "O evento está datado de c. 57; os versículos, de c. 62.",
+    "fonte": "theographic:event/Paul's First Roman imprisonment"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "28:17"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "28:30"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Isaías",
+      "versos": [
+        "28:25"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Com um soldado",
+      "texto": "Em Roma, Paulo pôde morar onde quisesse, \"com um soldado a guardá-lo\".",
+      "origem": "fonte",
+      "fonte": "ms:ACT 28:16",
+      "original": "com um soldado a guardá-lo"
+    },
+    {
+      "titulo": "Dois anos numa casa alugada",
+      "texto": "\"Dois anos inteiros permaneceu Paulo num aposento que alugara.\"",
+      "origem": "fonte",
+      "fonte": "ms:ACT 28:30",
+      "original": "Dois anos inteiros permaneceu Paulo num aposento que alugara"
+    },
+    {
+      "titulo": "Sem proibição",
+      "texto": "O livro termina com Paulo anunciando o reino de Deus \"com toda a liberdade, sem proibição\".",
+      "origem": "fonte",
+      "fonte": "ms:ACT 28:31",
+      "original": "com toda a liberdade, sem proibição"
+    }
+  ],
+  "revisado": false
+}

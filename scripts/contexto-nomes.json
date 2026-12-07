@@ -196,7 +196,125 @@
     "Zebulun": "Zabulon",
     "Zerah": "Zara",
     "Zerubbabel": "Zorobabel",
-    "Zorobabel": "Zorobabel"
+    "Zorobabel": "Zorobabel",
+    "Barsabas Justus": "José Barsabas",
+    "Matthias": "Matias",
+    "Joel": "Joel",
+    "Samuel": "Samuel",
+    "John (Relative of the High Priest)": "João",
+    "Alexander (family of Annas)": "Alexandre",
+    "Barnabas": "Barnabé",
+    "Ananias (Husband of Sapphira)": "Ananias",
+    "Sapphira": "Safira",
+    "Gamaliel": "Gamaliel",
+    "Theudas": "Teudas",
+    "Judas (of Galilee)": "Judas Galileu",
+    "Stephen": "Estêvão",
+    "Philip the Evangelist": "Filipe",
+    "Prochorus": "Prócoro",
+    "Nicanor": "Nicanor",
+    "Timon": "Timão",
+    "Parmenas": "Parmenas",
+    "Nicolas": "Nicolau",
+    "Pharaoh (of Joseph)": "Faraó",
+    "Shechem": [
+      "Siquém",
+      "Siquem",
+      "Siquiem"
+    ],
+    "Hamor": "Hemor",
+    "Pharaoh (of the Exodus)": "Faraó",
+    "Daughter of Pharaoh": [
+      "Filha de Faraó",
+      "Faraó"
+    ],
+    "Joshua": "Josué",
+    "Paul": [
+      "Paulo",
+      "Saulo"
+    ],
+    "Simon the Sorcerer": "Simão",
+    "Candace": "Cândace",
+    "Ananias (Disciple at Damascus)": "Ananias",
+    "Judas (Jew of Damascus)": "Judas",
+    "Aeneas": "Eneias",
+    "Dorcas": [
+      "Tabita",
+      "Dorcas"
+    ],
+    "Simon the Tanner": "Simão",
+    "Cornelius": "Cornélio",
+    "Agabus": "Agabo",
+    "Claudius (4th Roman Emperor)": "Cláudio",
+    "Herod Agrippa I": "Herodes",
+    "Mary (Mother of John Mark)": "Maria",
+    "John Mark": [
+      "João Marcos",
+      "Marcos"
+    ],
+    "Rhoda": "Rode",
+    "Blastus": "Blasto",
+    "Lucius": "Lúcio",
+    "Manaen": "Manahen",
+    "Elymas": [
+      "Elimas",
+      "Barjesus"
+    ],
+    "Sergius Paulus": "Sérgio Paulo",
+    "Kish": "Cis",
+    "Benjamin (patriarch)": "Benjamim",
+    "Judas Barsabas": [
+      "Judas Barsabas",
+      "Judas"
+    ],
+    "Silas": "Silas",
+    "Timotheus": "Timóteo",
+    "Lydia": "Lídia",
+    "Jason": "Jasão",
+    "Dionysius": "Dionísio",
+    "Damaris": "Damaris",
+    "Aquila": "Áquila",
+    "Priscilla": "Priscila",
+    "Justus": "Justo",
+    "Crispus": "Crispo",
+    "Gallio": "Galião",
+    "Sosthenes": "Sóstenes",
+    "Apollos": "Apolo",
+    "Tyrannus": "Tirano",
+    "Sceva": "Scevas",
+    "Erastus": "Erasto",
+    "Demetrius": "Demétrio",
+    "Diana": [
+      "Diana",
+      "Ártemis"
+    ],
+    "Gaius (of Macedonia)": "Gaio",
+    "Aristarchus": "Aristarco",
+    "Alexander (Jew of Ephesus)": "Alexandre",
+    "Sopater": "Sopatro",
+    "Secundus": "Secundo",
+    "Gaius (of Derbe)": "Gaio",
+    "Tychicus": "Tíquito",
+    "Trophimus": "Trofimo",
+    "Eutychus": "Eutico",
+    "Mnason": "Mnáson",
+    "Ananias (High Priest)": "Ananias",
+    "Felix": "Félix",
+    "Claudius Lysias": [
+      "Cláudio Lísias",
+      "Lísias",
+      "Lisias"
+    ],
+    "Tertullus": "Tertulo",
+    "Drusilla": "Drusila",
+    "Portius Festus": [
+      "Pórcio Festo",
+      "Festo"
+    ],
+    "Agrippa": "Agripa",
+    "Bernice": "Berenice",
+    "Julius": "Júlio",
+    "Publius": "Públio"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -281,6 +399,190 @@
     "Tyre": "Tiro",
     "Zarephath": "Sarepta",
     "Zebulun": "Zabulon",
-    "Zion": "Sião"
+    "Zion": "Sião",
+    "Pontus": "Ponto",
+    "Mesopotamia": "Mesopotâmia",
+    "Asia": [
+      "Ásia",
+      "Asia"
+    ],
+    "Cappadocia": "Capadócia",
+    "Pamphylia": [
+      "Panfília",
+      "Panfilia"
+    ],
+    "Rome": [
+      "Roma",
+      "Romanos"
+    ],
+    "Libya": "Líbia",
+    "Phrygia": [
+      "Frígia",
+      "Frigia"
+    ],
+    "Beautiful Gate": [
+      "Porta Formosa",
+      "Formosa"
+    ],
+    "Solomon's Portico": [
+      "Pórtico de Salomão",
+      "Salomão"
+    ],
+    "Cyprus": "Chipre",
+    "Antioch (Syria)": "Antioquia",
+    "Cilicia": [
+      "Cilícia",
+      "Cilicia"
+    ],
+    "Antioch": "Antioquia",
+    "Alexandria": [
+      "Alexandria",
+      "Alexandrinos"
+    ],
+    "Mount Sinai": [
+      "Monte Sinai",
+      "Sinai"
+    ],
+    "Red Sea": [
+      "Mar Vermelho",
+      "Vermelho"
+    ],
+    "Haran": "Caran",
+    "Chaldea": [
+      "Caldeia",
+      "Caldeus"
+    ],
+    "Shechem": [
+      "Siquém",
+      "Siquem",
+      "Siquiem"
+    ],
+    "Nile": "Nilo",
+    "Midian": "Madian",
+    "Gaza": "Gaza",
+    "Azotus": "Azoto",
+    "Caesarea": [
+      "Cesareia"
+    ],
+    "Ethiopia": [
+      "Etiópia",
+      "Etíope"
+    ],
+    "Ashdod": "Azoto",
+    "Damascus": "Damasco",
+    "Straight Gate": [
+      "rua Direita",
+      "Direita"
+    ],
+    "Tarsus": "Tarso",
+    "Straight Street": [
+      "rua Direita",
+      "Direita"
+    ],
+    "Lydda": "Lida",
+    "Saron": "Saron",
+    "Joppa": "Jope",
+    "Lod": "Lida",
+    "Sharon": "Saron",
+    "Phenicia": [
+      "Fenícia",
+      "Fenicia"
+    ],
+    "Seleucia": "Selêucia",
+    "Salamis": "Salamina",
+    "Paphos": "Pafos",
+    "Perga": "Perge",
+    "Antioch (Pisidia)": "Antioquia da Pisídia",
+    "Pisidia": "Pisídia",
+    "Iconium": "Icónio",
+    "Lystra": "Listra",
+    "Derbe": "Derbe",
+    "Lycaonia": "Licaónia",
+    "Attalia": "Atália",
+    "Galatia": "Galácia",
+    "Mysia": "Mísia",
+    "Bithynia": "Bitínia",
+    "Troas": "Tróade",
+    "Macedonia": "Macedônia",
+    "Greece": "Grécia",
+    "Samothrace": "Samotrácia",
+    "Neapolis": "Neápolis",
+    "Philippi": "Filipos",
+    "Thyatira": "Tiatira",
+    "Amphipolis": "Anfípolis",
+    "Apollonia": "Apolónia",
+    "Thessalonica": "Tessalonica",
+    "Berea": "Bereia",
+    "Athens": "Atenas",
+    "Areopagus": [
+      "Areópago",
+      "Aréopago",
+      "Areopagita"
+    ],
+    "Corinth": "Corinto",
+    "Italy": [
+      "Itália",
+      "Itálica"
+    ],
+    "Achaia": "Acaia",
+    "Cenchreae": "Cêncreas",
+    "Ephesus": [
+      "Éfeso",
+      "Êfeso",
+      "Efésios"
+    ],
+    "Assos": "Asso",
+    "Mitylene": "Mitilene",
+    "Samos": "Samos",
+    "Miletus": "Mileto",
+    "Chios": "Quio",
+    "Trogyllium": "Trogílio",
+    "Coos": "Cós",
+    "Rhodes": "Rodes",
+    "Patara": "Pátara",
+    "Ptolemais": "Ptolemaida",
+    "Cos": "Cós",
+    "Antipatris": "Antípatris",
+    "Aphek": "Antípatris",
+    "Adramyttium": [
+      "Adramíteo"
+    ],
+    "Myra": "Mira",
+    "Lycia": "Lícia",
+    "Salmone": "Salmone",
+    "Cnidus": "Gnido",
+    "Crete": [
+      "Creta",
+      "Cretenses"
+    ],
+    "Fair Havens": [
+      "Bons Portos",
+      "Portos"
+    ],
+    "Lasea": "Lasaia",
+    "Phenice": "Fenice",
+    "Clauda": "Cauda",
+    "Syrtis": "Sirte",
+    "Adria": "Adriático",
+    "Phoenix": "Fenice",
+    "Cauda": "Cauda",
+    "Adriatic Sea": "Adriático",
+    "Melita": "Malta",
+    "Syracuse": "Siracusa",
+    "Rhegium": "Régio",
+    "Puteoli": "Putéolos",
+    "Appii Forum": [
+      "Foro de Ápio",
+      "Ápio"
+    ],
+    "Three Taverns": [
+      "Três Tabernas",
+      "Tabernas"
+    ],
+    "Malta": "Malta",
+    "Forum of Appius": [
+      "Foro de Ápio",
+      "Ápio"
+    ]
   }
 }

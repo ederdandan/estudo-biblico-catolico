@@ -1,0 +1,162 @@
+{
+  "id": "ACT.6.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Seven chosen to serve"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "6:7"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Antioquia",
+      "versos": [
+        "6:5"
+      ],
+      "ident": "Antioch on the Orontes",
+      "lat": 36.226691,
+      "lon": 36.171743,
+      "fonte": "openbible:Antioch 1"
+    },
+    {
+      "nome": "Cilícia",
+      "versos": [
+        "6:9"
+      ],
+      "ident": "Cilicia",
+      "lat": 36.913028,
+      "lon": 34.892056,
+      "fonte": "openbible:Cilicia"
+    },
+    {
+      "nome": "Ásia",
+      "versos": [
+        "6:9"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    },
+    {
+      "nome": "Alexandria",
+      "versos": [
+        "6:9"
+      ],
+      "ident": "Alexandria",
+      "lat": 31.1825,
+      "lon": 29.8965,
+      "fonte": "openbible:Alexandria"
+    },
+    {
+      "nome": "Cirene",
+      "versos": [
+        "6:9"
+      ],
+      "ident": "Cyrene",
+      "lat": 32.820946,
+      "lon": 21.851229,
+      "fonte": "openbible:Cyrene"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Estêvão",
+      "versos": [
+        "6:5",
+        "6:8",
+        "6:9"
+      ],
+      "resumo": "Um dos sete diáconos, que se tornou pregador do Evangelho. Foi o primeiro mártir cristão.",
+      "original": "One of the seven deacons, who became a preacher of the gospel. He was the first Christian martyr.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Stephen"
+    },
+    {
+      "nome": "Filipe",
+      "versos": [
+        "6:5"
+      ],
+      "resumo": "Um dos Sete, chamado também \"o evangelista\".",
+      "original": "One of the “seven” (Acts 6:5), called also “the evangelist”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 2"
+    },
+    {
+      "nome": "Nicanor",
+      "versos": [
+        "6:5"
+      ],
+      "resumo": "O nome quer dizer \"vencedor\". Um dos sete diáconos; nada mais se sabe dele.",
+      "original": "Conqueror, one of the seven deacons appointed in the apostolic Church",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicanor"
+    },
+    {
+      "nome": "Timão",
+      "versos": [
+        "6:5"
+      ],
+      "resumo": "O nome quer dizer \"que honra\". Um dos sete diáconos; nada mais se sabe dele.",
+      "original": "Honouring, one of the seven deacons at Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timon"
+    },
+    {
+      "nome": "Parmenas",
+      "versos": [
+        "6:5"
+      ],
+      "resumo": "O nome quer dizer \"constante\". Um dos sete diáconos.",
+      "original": "Constant, one of the seven “deacons”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Parmenas"
+    },
+    {
+      "nome": "Nicolau",
+      "versos": [
+        "6:5"
+      ],
+      "resumo": "O nome quer dizer \"vitória do povo\". Prosélito de Antioquia, um dos sete diáconos.",
+      "original": "The victory of the people, a proselyte of Antioch",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicolas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Antioquia",
+      "texto": "Antioquia, no rio Orontes, era a terceira cidade do Império Romano em importância, depois de Roma e Alexandria. Chamavam-lhe \"a primeira cidade do Oriente\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Antioch 1",
+      "original": "It ranked third, after Rome and Alexandria, in point of importance, of the cities of the Roman empire."
+    },
+    {
+      "titulo": "A sinagoga da Cilícia",
+      "texto": "Os judeus da Cilícia tinham uma sinagoga em Jerusalém. Tarso, a terra de Paulo, era uma das principais cidades da província.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cilicia",
+      "original": "Tarsus, the birth-place of Paul, was one of its chief towns"
+    },
+    {
+      "titulo": "De Antioquia a Jerusalém",
+      "texto": "Pelas coordenadas do OpenBible, Antioquia fica a 502,3 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Antioch 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

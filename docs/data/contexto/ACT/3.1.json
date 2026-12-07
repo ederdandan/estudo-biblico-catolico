@@ -1,0 +1,88 @@
+{
+  "id": "ACT.3.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Lame man healed"
+  },
+  "lugares": [
+    {
+      "nome": "Porta Formosa",
+      "versos": [
+        "3:2",
+        "3:10"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Beautiful Gate"
+    },
+    {
+      "nome": "Pórtico de Salomão",
+      "versos": [
+        "3:11"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Solomon’s Portico"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "3:13"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "3:22"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Samuel",
+      "versos": [
+        "3:24"
+      ],
+      "resumo": "O nome quer dizer \"ouvido por Deus\".",
+      "original": "Heard of God.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Samuel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Bronze de Corinto",
+      "texto": "Supõe-se que a Porta Formosa levava do átrio dos gentios ao átrio das mulheres. Era maciça e coberta de placas de bronze de Corinto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beautiful gate",
+      "original": "It was of massive structure, and covered with plates of Corinthian brass."
+    },
+    {
+      "titulo": "O pórtico de Salomão",
+      "texto": "Era uma colunata, provavelmente no lado oriental do templo. Não aparece no primeiro templo, mas Josefo fala de um pórtico com esse nome no templo de Herodes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon’s Porch",
+      "original": "a colonnade, or cloister probably, on the eastern side of the temple"
+    },
+    {
+      "titulo": "A hora da oração",
+      "texto": "Pedro e João subiam ao templo \"para a oração da hora nona\".",
+      "origem": "fonte",
+      "fonte": "ms:ACT 3:1",
+      "original": "para a oração da hora nona"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,162 @@
+{
+  "id": "ACT.21.1",
+  "quando": {
+    "ano": 54,
+    "aprox": true,
+    "nota": "O evento está datado de c. 54; os versículos, de c. 60.",
+    "fonte": "theographic:event/Paul arrested in the Temple"
+  },
+  "lugares": [
+    {
+      "nome": "Cós",
+      "versos": [
+        "21:1"
+      ],
+      "ident": "Kos",
+      "lat": 36.815278,
+      "lon": 27.110278,
+      "fonte": "openbible:Cos"
+    },
+    {
+      "nome": "Rodes",
+      "versos": [
+        "21:1"
+      ],
+      "ident": "Rhodes",
+      "lat": 36.4402,
+      "lon": 28.2109,
+      "fonte": "openbible:Rhodes 1"
+    },
+    {
+      "nome": "Pátara",
+      "versos": [
+        "21:1"
+      ],
+      "ident": "Patara",
+      "lat": 36.260278,
+      "lon": 29.314167,
+      "fonte": "openbible:Patara"
+    },
+    {
+      "nome": "Tiro",
+      "versos": [
+        "21:3",
+        "21:7"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Ptolemaida",
+      "versos": [
+        "21:7"
+      ],
+      "ident": "Acre",
+      "lat": 32.9214,
+      "lon": 35.0692,
+      "fonte": "openbible:Ptolemais"
+    },
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "21:8",
+        "21:16"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "21:4",
+        "21:11",
+        "21:12",
+        "21:13",
+        "21:15",
+        "21:17",
+        "21:31"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Agabo",
+      "versos": [
+        "21:10"
+      ],
+      "resumo": "Profeta que já tinha anunciado em Antioquia a fome que vinha. Anos depois, em Cesareia, avisou Paulo das prisões que o esperavam em Jerusalém.",
+      "original": "He prophesied at Antioch of an approaching famine",
+      "origem": "ia+fonte",
+      "fonte": "easton:Agabus"
+    },
+    {
+      "nome": "Mnáson",
+      "versos": [
+        "21:16"
+      ],
+      "resumo": "Cristão de Jerusalém, provavelmente natural de Chipre, em cuja casa Paulo se hospedou. Era \"discípulo antigo\": fizera-se cristão logo no começo da Igreja de Jerusalém.",
+      "original": "he had become a Christian in the beginning of the formation of the Church in Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mnason"
+    },
+    {
+      "nome": "Tiago, filho de Alfeu",
+      "versos": [
+        "21:18"
+      ],
+      "resumo": "Filho de Alfeu, ou Cléofas, \"irmão\" (parente próximo) do Senhor; chamado Tiago \"o Menor\", provavelmente por ser de baixa estatura.",
+      "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord (Gal. 1:18, 19), called James “the Less,” or “the Little,” probably because he was of low stature",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    },
+    {
+      "nome": "Trofimo",
+      "versos": [
+        "21:29"
+      ],
+      "resumo": "Cristão de Éfeso. Os judeus pensaram que Paulo o levara ao templo, e daí veio o tumulto que acabou na prisão de Paulo.",
+      "original": "the Jews, supposing that the apostle had brought him with him into the temple, raised a tumult which resulted in Paul’s imprisonment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Trophimus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O egípcio",
+      "texto": "O tribuno pergunta a Paulo se ele não é o egípcio. Josefo fala de um falso profeta egípcio que reuniu trinta mil homens e os levou do deserto ao monte das Oliveiras; Félix o enfrentou, e o egípcio fugiu.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.13.5",
+      "original": "got together thirty thousand men that were deluded by him"
+    },
+    {
+      "titulo": "Os sicários",
+      "texto": "Josefo descreve os sicários como bandidos que matavam em pleno dia, no meio de Jerusalém, sobretudo nas festas, com punhais escondidos sob a roupa.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.13.3",
+      "original": "who slew men in the day time, and in the midst of the city; this they did chiefly at the festivals"
+    },
+    {
+      "titulo": "Mar aberto",
+      "texto": "Em Pátara, Paulo achou um navio maior, que ia atravessar o mar aberto até a costa da Fenícia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Patara",
+      "original": "Here he found a larger vessel, which was about to sail across the open sea to the coast of Phoenicia."
+    },
+    {
+      "titulo": "Ptolemaida",
+      "texto": "Ptolemaida chamava-se antes Aco; recebeu o novo nome de Ptolomeu Sóter.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ptolemais",
+      "original": "It was originally called “Accho” (q.v.), and received the name Ptolemais from Ptolemy Soter"
+    }
+  ],
+  "revisado": false
+}

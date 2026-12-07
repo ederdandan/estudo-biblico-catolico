@@ -1,0 +1,95 @@
+{
+  "id": "ACT.24.1",
+  "quando": {
+    "ano": 56,
+    "aprox": true,
+    "nota": "O evento está datado de c. 56; os versículos, de c. 60.",
+    "fonte": "theographic:event/Paul sent to Felix"
+  },
+  "lugares": [
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "24:1"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "24:11"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tertulo",
+      "versos": [
+        "24:1",
+        "24:2"
+      ],
+      "resumo": "Advogado romano que os judeus contrataram para acusar Paulo diante de Félix.",
+      "original": "a Roman advocate, whom the Jews employed to state their case against Paul in the presence of Felix",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tertullus"
+    },
+    {
+      "nome": "Drusila",
+      "versos": [
+        "24:24"
+      ],
+      "resumo": "Filha mais nova de Herodes Agripa I. Félix a convenceu a deixar o marido, Aziz, rei de Emesa, e a casar com ele. Ela e o filho morreram na erupção do Vesúvio, em 79 d.C.",
+      "original": "She and her son perished in the eruption of Mount Vesuvius, A.D. 79.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Drusilla"
+    },
+    {
+      "nome": "Pórcio Festo",
+      "versos": [
+        "24:27"
+      ],
+      "resumo": "Sucessor de Félix como procurador da Judeia.",
+      "original": "The successor of Felix (A.D. 60) as procurator of Judea",
+      "origem": "ia+fonte",
+      "fonte": "easton:Festus, Porcius"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O irmão de Palas",
+      "texto": "Josefo conta que Cláudio mandou Félix, irmão de Palas, para governar a Judeia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.7.1",
+      "original": "So Claudius sent Felix, the brother of Pallas, to take care of the affairs of Judea"
+    },
+    {
+      "titulo": "Félix e Drusila",
+      "texto": "Segundo Josefo, Félix se apaixonou por Drusila, que \"excedia todas as outras mulheres em beleza\", e mandou um mago cipriota convencê-la a deixar o marido.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.7.2",
+      "original": "he saw this Drusilla, and fell in love with her; for she did indeed exceed all other women in beauty"
+    },
+    {
+      "titulo": "As \"boas obras\" de Félix",
+      "texto": "Os elogios de Tertulo ao governo de Félix referem-se à limpeza do país de bandidos e impostores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Felix",
+      "original": "The “worthy deeds” referred to in 24:2 was his clearing the country of banditti and impostors."
+    },
+    {
+      "titulo": "Salvo por Palas",
+      "texto": "Quando Félix deixou o cargo, os judeus de Cesareia foram a Roma acusá-lo; segundo Josefo, só escapou do castigo porque o irmão Palas pediu por ele a Nero.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.8.9",
+      "original": "he had certainly been brought to punishment, unless Nero had yielded to the importunate solicitations of his brother Pallas"
+    }
+  ],
+  "revisado": false
+}

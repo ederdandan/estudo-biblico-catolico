@@ -1,0 +1,108 @@
+{
+  "id": "ACT.16.11",
+  "quando": {
+    "ano": 47,
+    "aprox": true,
+    "nota": "O evento está datado de c. 47; os versículos, de c. 53.",
+    "fonte": "theographic:event/Lydia's Conversion"
+  },
+  "lugares": [
+    {
+      "nome": "Tróade",
+      "versos": [
+        "16:11"
+      ],
+      "ident": "Alexandria Troas",
+      "lat": 39.751944,
+      "lon": 26.158611,
+      "fonte": "openbible:Troas"
+    },
+    {
+      "nome": "Samotrácia",
+      "versos": [
+        "16:11"
+      ],
+      "ident": "Samothraki",
+      "lat": 40.45,
+      "lon": 25.583333,
+      "fonte": "openbible:Samothrace"
+    },
+    {
+      "nome": "Neápolis",
+      "versos": [
+        "16:11"
+      ],
+      "ident": "Kavala",
+      "lat": 40.935,
+      "lon": 24.415,
+      "fonte": "openbible:Neapolis"
+    },
+    {
+      "nome": "Filipos",
+      "versos": [
+        "16:12"
+      ],
+      "ident": "Philippi",
+      "lat": 41.012072,
+      "lon": 24.284576,
+      "fonte": "openbible:Philippi"
+    },
+    {
+      "nome": "Tiatira",
+      "versos": [
+        "16:14"
+      ],
+      "ident": "Akhisar",
+      "lat": 38.92021,
+      "lon": 27.83655,
+      "fonte": "openbible:Thyatira"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Lídia",
+      "versos": [
+        "16:14",
+        "16:40"
+      ],
+      "resumo": "Mulher de Tiatira, \"vendedora de púrpura\", que morava em Filipos. Não era judia, mas prosélita. Foi a primeira pessoa na Europa a abraçar o cristianismo.",
+      "original": "She thus became the first in Europe who embraced Christianity.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lydia 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Primeiro passo na Europa",
+      "texto": "Neápolis, porto de Filipos, foi o lugar onde Paulo desembarcou pela primeira vez na Europa. É a atual Kavala.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Neapolis",
+      "original": "a town in Thrace at which Paul first landed in Europe"
+    },
+    {
+      "titulo": "Do porto à cidade",
+      "texto": "Pelas coordenadas do OpenBible, Neápolis fica a 13,9 km de Filipos.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Neapolis",
+        "openbible:Philippi"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "O nome de Filipos",
+      "texto": "Filipe da Macedônia fortificou a velha cidade trácia de Crênides e lhe deu o próprio nome. No tempo de Augusto, Filipos tornou-se colônia romana.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippi 1",
+      "original": "Philip of Macedonia fortified the old Thracian town of Crenides, and called it after his own name Philippi"
+    },
+    {
+      "titulo": "A cidade dos tintureiros",
+      "texto": "Tiatira, a cidade de Lídia, era famosa pelas tinturarias; nas ruínas acharam-se inscrições da corporação dos tintureiros.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thyatira",
+      "original": "It was and still is famous for its dyeing. Among the ruins, inscriptions have been found relating to the guild of dyers"
+    }
+  ],
+  "revisado": false
+}

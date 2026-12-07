@@ -1,0 +1,99 @@
+{
+  "id": "ACT.4.32",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Believers share all things"
+  },
+  "lugares": [
+    {
+      "nome": "Chipre",
+      "versos": [
+        "4:36"
+      ],
+      "ident": "Cyprus",
+      "lat": 35,
+      "lon": 33,
+      "fonte": "openbible:Cyprus"
+    },
+    {
+      "nome": "Pórtico de Salomão",
+      "versos": [
+        "5:12"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Solomon’s Portico"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Barnabé",
+      "versos": [
+        "4:36"
+      ],
+      "resumo": "\"Filho de consolação\", sobrenome de José, levita. Era natural de Chipre, onde tinha um campo, que vendeu. Depois aparece em primeiro lugar entre os profetas e doutores da Igreja de Antioquia.",
+      "original": "He was a native of Cyprus, where he had a possession of land (Acts 4:36, 37), which he sold.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barnabas"
+    },
+    {
+      "nome": "Ananias",
+      "versos": [
+        "5:1",
+        "5:3",
+        "5:5"
+      ],
+      "resumo": "Membro da Igreja de Jerusalém que, de combinação com a mulher Safira, tentou enganar os irmãos e caiu morto logo depois de mentir.",
+      "original": "who conspired with his wife Sapphira to deceive the brethren",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ananias 1"
+    },
+    {
+      "nome": "Safira",
+      "versos": [
+        "5:1"
+      ],
+      "resumo": "O nome quer dizer \"bela\". Mulher de Ananias, parceira na culpa e no castigo.",
+      "original": "She was a partner in his guilt and also in his punishment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sapphira"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A ilha de Barnabé",
+      "texto": "Chipre é uma das maiores ilhas do Mediterrâneo, com cerca de 148 milhas de comprimento por 40 de largura, a umas 60 milhas da costa da Síria.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cyprus",
+      "original": "One of the largest islands of the Mediterranean, about 148 miles long and 40 broad. It is distant about 60 miles from the Syrian coast."
+    },
+    {
+      "titulo": "Ilha da hena",
+      "texto": "Os colonos gregos chamaram a ilha de Kypros, por causa da hena (cyprus) que crescia nela.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cyprus",
+      "original": "The Greek colonists gave it the name of Kypros, from the cyprus, i.e., the henna, which grew on this island."
+    },
+    {
+      "titulo": "As minas de cobre",
+      "texto": "Josefo conta que Augusto deu a Herodes, o Grande, metade da renda das minas de cobre de Chipre.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 16.4.5",
+      "original": "Cæsar made him a present of half the revenue of the copper mines in Cyprus"
+    },
+    {
+      "titulo": "Longe de casa",
+      "texto": "Pelas coordenadas do OpenBible, o centro de Chipre fica a 414,1 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Cyprus",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

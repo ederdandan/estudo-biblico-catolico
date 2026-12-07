@@ -1,0 +1,87 @@
+{
+  "id": "ACT.8.1",
+  "quando": {
+    "ano": 31,
+    "aprox": true,
+    "nota": "O evento está datado de c. 31; os versículos, de c. 34.",
+    "fonte": "theographic:event/Philip preaches in Samaria"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "8:1",
+        "8:14",
+        "8:25"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "8:5",
+        "8:9",
+        "8:14"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Filipe",
+      "versos": [
+        "8:5",
+        "8:6",
+        "8:12",
+        "8:13"
+      ],
+      "resumo": "Um dos Sete. Disperso pela perseguição depois da morte de Estêvão, foi primeiro à Samaria, onde trabalhou como evangelista com muito êxito.",
+      "original": "He went first to Samaria, where he laboured as an evangelist with much success",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 2"
+    },
+    {
+      "nome": "Simão",
+      "versos": [
+        "8:9",
+        "8:13",
+        "8:18",
+        "8:24"
+      ],
+      "resumo": "Mago de grande fama entre os samaritanos. Converteu-se com a pregação de Filipe, mas Pedro o repreendeu duramente; depois disso desaparece da história da Igreja.",
+      "original": "From this moment he disappears from the Church’s history.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 7"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um monte comprado",
+      "texto": "A cidade de Samaria foi construída por Amri, rei de Israel, num monte que ele comprou de Semer por dois talentos de prata.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Samaria",
+      "original": "Omri, the king of Israel, purchased this hill from Shemer its owner for two talents of silver"
+    },
+    {
+      "titulo": "O caminho das festas",
+      "texto": "Josefo conta que os galileus, quando subiam a Jerusalém para as festas, costumavam atravessar a terra dos samaritanos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.6.1",
+      "original": "It was the custom of the Galileans, when they came to the holy city at the festivals, to take their journeys through the country of the Samaritans"
+    },
+    {
+      "titulo": "Parentes quando convém",
+      "texto": "Josefo diz que os samaritanos negavam o parentesco com os judeus quando estes estavam em desgraça, e o afirmavam quando lhes ia bem.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 11.8.6",
+      "original": "when the Jews are in adversity, they deny that they are of kin to them"
+    }
+  ],
+  "revisado": false
+}

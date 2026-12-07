@@ -1,0 +1,94 @@
+{
+  "id": "ACT.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "1:4",
+        "1:8",
+        "1:12"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "1:12"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Teófilo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "O nome quer dizer \"amigo de Deus\". Cristão, provavelmente romano, a quem Lucas dedicou o Evangelho e os Atos. Nada mais se sabe dele.",
+      "original": "Lover of God, a Christian, probably a Roman, to whom Luke dedicated both his Gospel (Luke 1:3) and the Acts of the Apostles (1:1). Nothing beyond this is known of him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Theophilus"
+    },
+    {
+      "nome": "Maria",
+      "versos": [
+        "1:14"
+      ],
+      "resumo": "Esposa de José e mãe de Jesus.",
+      "original": "The wife of Joseph, the mother of Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 1"
+    },
+    {
+      "nome": "Tiago, filho de Alfeu",
+      "versos": [
+        "1:13"
+      ],
+      "resumo": "Filho de Alfeu, ou Cléofas, \"irmão\" (parente próximo) do Senhor; chamado Tiago \"o Menor\", provavelmente por ser de baixa estatura.",
+      "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord (Gal. 1:18, 19), called James “the Less,” or “the Little,” probably because he was of low stature",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A jornada de um sábado",
+      "texto": "Pelas coordenadas do OpenBible, o monte das Oliveiras fica a 1,1 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount of Olives",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Cinco estádios",
+      "texto": "Josefo, ao contar a história de um falso profeta vindo do Egito, situa o monte das Oliveiras diante da cidade, a cinco estádios de distância.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.8.6",
+      "original": "which lay over against the city, and at the distance of five furlongs"
+    },
+    {
+      "titulo": "O nome de hoje",
+      "texto": "O Easton registra que o monte das Oliveiras se chama hoje Jebel et-Tur.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Olives, Mount of",
+      "original": "It now bears the name of Jebel et-Tur"
+    },
+    {
+      "titulo": "\"Excelentíssimo\"",
+      "texto": "Lucas dá a Teófilo o título de \"excelentíssimo\", o mesmo que Paulo usa com Félix e Festo; por isso se supõe que fosse pessoa de posição, talvez um oficial romano.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Theophilus",
+      "original": "it has been concluded that Theophilus was a person of rank, perhaps a Roman officer"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,128 @@
+{
+  "id": "ACT.19.1",
+  "quando": {
+    "ano": 50,
+    "aprox": true,
+    "nota": "O evento está datado de c. 50; os versículos, de c. 58.",
+    "fonte": "theographic:event/Third Missionary Journey"
+  },
+  "lugares": [
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "19:1",
+        "19:17",
+        "19:26",
+        "19:35"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    },
+    {
+      "nome": "Corinto",
+      "versos": [
+        "19:1"
+      ],
+      "ident": "Corinth",
+      "lat": 37.905785,
+      "lon": 22.878741,
+      "fonte": "openbible:Corinth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tirano",
+      "versos": [
+        "19:9"
+      ],
+      "resumo": "O nome quer dizer \"príncipe\". Retórico grego em cuja \"escola\" de Éfeso Paulo discutiu todos os dias durante dois anos. Há quem pense que fosse judeu e que a escola fosse uma sinagoga particular.",
+      "original": "a Greek rhetorician, in whose “school” at Ephesus Paul disputed daily for the space of two years",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tyrannus"
+    },
+    {
+      "nome": "Scevas",
+      "versos": [
+        "19:14"
+      ],
+      "resumo": "Judeu, chefe dos sacerdotes em Éfeso. Os seus sete filhos tentaram expulsar demônios em nome de Jesus, imitando Paulo, e fracassaram.",
+      "original": "He had seven sons",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sceva"
+    },
+    {
+      "nome": "Demétrio",
+      "versos": [
+        "19:24",
+        "19:38"
+      ],
+      "resumo": "Ourives de Éfeso cujo ofício era fazer \"templozinhos de prata de Diana\", que davam \"não pequeno lucro\".",
+      "original": "A silversmith at Ephesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Demetrius 1"
+    },
+    {
+      "nome": "Gaio",
+      "versos": [
+        "19:29"
+      ],
+      "resumo": "Macedônio, companheiro de viagem de Paulo. No tumulto de Éfeso, a multidão o agarrou com Aristarco e os arrastou ao teatro.",
+      "original": "the mob seized Gaius and Aristarchus because they could not find Paul, and rushed with them into the theatre",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaius 1"
+    },
+    {
+      "nome": "Aristarco",
+      "versos": [
+        "19:29"
+      ],
+      "resumo": "Natural de Tessalônica, companheiro de Paulo e, mais tarde, seu \"companheiro de prisão\" em Roma.",
+      "original": "native of Thessalonica (Acts 20:4), a companion of Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aristarchus"
+    },
+    {
+      "nome": "Alexandre",
+      "versos": [
+        "19:33"
+      ],
+      "resumo": "Judeu de Éfeso que os judeus puseram à frente para falar à multidão durante o tumulto.",
+      "original": "The Jews put him forward to plead their cause before the mob.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Alexander 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma das sete maravilhas",
+      "texto": "O templo de Diana (Ártemis, para os gregos) ficava fora dos muros de Éfeso e era uma das sete maravilhas do mundo antigo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Diana",
+      "original": "It was built outside the city walls, and was one of the seven wonders of the ancient world."
+    },
+    {
+      "titulo": "220 anos de obra",
+      "texto": "Segundo a descrição citada pelo Easton, o templo levou 220 anos para ficar pronto, era de mármore brilhante e media 342 por 164 pés.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Diana",
+      "original": "First and last it was the work of 220 years; built of shining marble; 342 feet long by 164 feet broad"
+    },
+    {
+      "titulo": "O teatro",
+      "texto": "O teatro de Éfeso, onde a multidão se juntou, era o maior do mundo, com lugar para 50.000 espectadores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephesus",
+      "original": "for its theatre, which was the largest in the world, capable of containing 50,000 spectators"
+    },
+    {
+      "titulo": "Os templozinhos",
+      "texto": "Os \"templozinhos de prata\" de Demétrio eram miniaturas do templo de Diana ou da estátua da deusa, vendidas aos peregrinos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Demetrius 1",
+      "original": "models either of the temple of Diana or of the statue of the goddess"
+    }
+  ],
+  "revisado": false
+}

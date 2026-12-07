@@ -1,0 +1,28 @@
+{
+  "id": "ACT.2.42",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/The church grows"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A fracção do pão",
+      "texto": "Os fiéis perseveravam na doutrina dos Apóstolos, nas reuniões, \"na fracção do pão e nas orações\".",
+      "origem": "fonte",
+      "fonte": "ms:ACT 2:42",
+      "original": "na fracção do pão e nas orações"
+    },
+    {
+      "titulo": "No templo e nas casas",
+      "texto": "Os primeiros cristãos continuavam a ir ao templo todos os dias e partiam o pão nas casas.",
+      "origem": "ia+fonte",
+      "fonte": "ms:ACT 2:46",
+      "original": "Todos os dias frequentavam em perfeita harmonia o templo, e, partindo o pão pelas casas"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ACT.2.14",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:14"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joel",
+      "versos": [
+        "2:16"
+      ],
+      "resumo": "O segundo dos doze profetas menores, filho de Fatuel. A sua história pessoal só se conhece pelo seu livro.",
+      "original": "The second of the twelve minor prophets. He was the son of Pethuel. His personal history is only known from his book.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joel 7"
+    },
+    {
+      "nome": "David",
+      "versos": [
+        "2:25",
+        "2:29",
+        "2:34"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O sepulcro de David",
+      "texto": "Pedro lembra que o túmulo de David ainda estava em Jerusalém: \"o seu sepulcro está entre nós até ao dia de hoje\".",
+      "origem": "fonte",
+      "fonte": "ms:ACT 2:29",
+      "original": "o seu sepulcro está entre nós até ao dia de hoje"
+    },
+    {
+      "titulo": "Três mil num dia",
+      "texto": "\"Ficaram agregadas a eles, naquele dia, cerca de três mil pessoas.\"",
+      "origem": "fonte",
+      "fonte": "ms:ACT 2:41",
+      "original": "naquele dia, cerca de três mil pessoas"
+    }
+  ],
+  "revisado": false
+}

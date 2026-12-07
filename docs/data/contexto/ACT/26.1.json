@@ -1,0 +1,108 @@
+{
+  "id": "ACT.26.1",
+  "quando": {
+    "ano": 56,
+    "aprox": true,
+    "nota": "O evento está datado de c. 56; os versículos, de c. 62.",
+    "fonte": "theographic:event/Paul goes before Agrippa"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "26:4",
+        "26:10",
+        "26:20"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "26:12",
+        "26:20"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Agripa (II)",
+      "versos": [
+        "26:1",
+        "26:2",
+        "26:7",
+        "26:19",
+        "26:27",
+        "26:28",
+        "26:32"
+      ],
+      "resumo": "Filho de Agripa I, nascido em Roma em 27 d.C., irmão de Berenice e de Drusila; recebeu o título de rei e o governo da tetrarquia de Filipe e de Lisânias.",
+      "original": "He was afterwards raised to the rank of king, and made governor over the tetrarchy of Philip and Lysanias",
+      "origem": "ia+fonte",
+      "fonte": "easton:Agrippa II."
+    },
+    {
+      "nome": "Pórcio Festo",
+      "versos": [
+        "26:24",
+        "26:25",
+        "26:32"
+      ],
+      "resumo": "Sucessor de Félix como procurador da Judeia. Ouviu Paulo com Agripa e não achou nele nada que merecesse morte ou prisão.",
+      "original": "not finding in him anything worthy of death or of bonds",
+      "origem": "ia+fonte",
+      "fonte": "easton:Festus, Porcius"
+    },
+    {
+      "nome": "Berenice",
+      "versos": [
+        "26:30"
+      ],
+      "resumo": "Filha mais velha de Agripa I e irmã de Agripa II.",
+      "original": "the eldest daughter of Agrippa I.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bernice"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A seita mais rigorosa",
+      "texto": "Paulo diz que viveu \"fariseu, segundo a seita mais rigorosa\". Josefo descreve os fariseus como gente que vive com simplicidade e despreza as delícias da mesa.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:ACT 26:5",
+        "josefo:Ant 18.1.3"
+      ],
+      "original": "they live meanly, and despise delicacies in diet"
+    },
+    {
+      "titulo": "Fariseus e ressurreição",
+      "texto": "Segundo Josefo, os fariseus ensinavam que todas as almas são incorruptíveis.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.8.14",
+      "original": "They say that all souls are incorruptible"
+    },
+    {
+      "titulo": "\"Por pouco\"",
+      "texto": "\"Por pouco me não persuades a fazer-me cristão.\"",
+      "origem": "fonte",
+      "fonte": "ms:ACT 26:28",
+      "original": "Por pouco me não persuades a fazer-me cristão"
+    },
+    {
+      "titulo": "Do lado de Roma",
+      "texto": "Agripa II e Berenice ficaram do lado dos romanos quando estourou a guerra final entre Roma e os judeus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bernice",
+      "original": "They joined the Romans at the outbreak of the final war between them and the Jews"
+    }
+  ],
+  "revisado": false
+}

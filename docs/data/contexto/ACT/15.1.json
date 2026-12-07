@@ -1,0 +1,126 @@
+{
+  "id": "ACT.15.1",
+  "quando": {
+    "ano": 46,
+    "aprox": true,
+    "nota": "O evento está datado de c. 46; os versículos, de c. 51.",
+    "fonte": "theographic:event/Jerusalem Council"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "15:2",
+        "15:4"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Fenícia",
+      "versos": [
+        "15:3"
+      ],
+      "ident": "Phoenicia",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Phoenicia"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "15:3"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Antioquia",
+      "versos": [
+        "15:22",
+        "15:23",
+        "15:30",
+        "15:35"
+      ],
+      "ident": "Antioch on the Orontes",
+      "lat": 36.226691,
+      "lon": 36.171743,
+      "fonte": "openbible:Antioch 1"
+    },
+    {
+      "nome": "Cilícia",
+      "versos": [
+        "15:23"
+      ],
+      "ident": "Cilicia",
+      "lat": 36.913028,
+      "lon": 34.892056,
+      "fonte": "openbible:Cilicia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tiago, filho de Alfeu",
+      "versos": [
+        "15:13"
+      ],
+      "resumo": "Filho de Alfeu, ou Cléofas, \"irmão\" (parente próximo) do Senhor; chamado Tiago \"o Menor\", provavelmente por ser de baixa estatura.",
+      "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord (Gal. 1:18, 19), called James “the Less,” or “the Little,” probably because he was of low stature",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    },
+    {
+      "nome": "Judas Barsabas",
+      "versos": [
+        "15:22",
+        "15:27",
+        "15:32"
+      ],
+      "resumo": "Doutor cristão, enviado de Jerusalém a Antioquia com Paulo e Barnabé para levar a decisão do concílio. Era \"profeta\" e \"homem principal entre os irmãos\".",
+      "original": "He was a “prophet” and a “chief man among the brethren.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 4"
+    },
+    {
+      "nome": "Silas",
+      "versos": [
+        "15:22",
+        "15:27",
+        "15:32",
+        "15:34"
+      ],
+      "resumo": "Membro de destaque da Igreja de Jerusalém, chamado também Silvano. Levou o decreto do concílio a Antioquia e depois foi escolhido por Paulo como companheiro.",
+      "original": "Wood, a prominent member of the church at Jerusalem; also called Silvanus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Silas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os fariseus",
+      "texto": "Alguns fariseus que tinham abraçado a fé queriam impor a lei de Moisés. Josefo diz que os fariseus eram tidos como os mais hábeis na interpretação exata das leis.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.8.14",
+      "original": "the Pharisees are those who are esteemed most skillful in the exact explication of their laws"
+    },
+    {
+      "titulo": "A fórmula do concílio",
+      "texto": "A carta começa assim: \"pareceu bem ao Espírito Santo e a nós\".",
+      "origem": "fonte",
+      "fonte": "ms:ACT 15:28",
+      "original": "pareceu bem ao Espírito Santo e a nós"
+    },
+    {
+      "titulo": "Pela Fenícia",
+      "texto": "Paulo e Barnabé subiram atravessando a Fenícia, uma faixa da costa com cerca de 120 milhas de comprimento, do rio Eleutero ao Carmelo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phenicia",
+      "original": "from the river Eleutherus in the north to the promotory of Carmel in the south, about 120 miles in length"
+    }
+  ],
+  "revisado": false
+}

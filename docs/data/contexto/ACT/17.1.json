@@ -1,0 +1,147 @@
+{
+  "id": "ACT.17.1",
+  "quando": {
+    "ano": 46,
+    "aprox": true,
+    "nota": "O evento está datado de c. 46; os versículos, de c. 53.",
+    "fonte": "theographic:event/Second Missionary Journey"
+  },
+  "lugares": [
+    {
+      "nome": "Anfípolis",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "Amphipolis",
+      "lat": 40.820159,
+      "lon": 23.847209,
+      "fonte": "openbible:Amphipolis"
+    },
+    {
+      "nome": "Apolónia",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "Apollonia",
+      "lat": 40.623703,
+      "lon": 23.469685,
+      "fonte": "openbible:Apollonia"
+    },
+    {
+      "nome": "Tessalonica",
+      "versos": [
+        "17:1",
+        "17:11",
+        "17:13"
+      ],
+      "ident": "Thessaloniki",
+      "lat": 40.637771,
+      "lon": 22.945767,
+      "fonte": "openbible:Thessalonica"
+    },
+    {
+      "nome": "Bereia",
+      "versos": [
+        "17:10",
+        "17:13"
+      ],
+      "ident": "Veria",
+      "lat": 40.518333,
+      "lon": 22.2,
+      "fonte": "openbible:Berea"
+    },
+    {
+      "nome": "Atenas",
+      "versos": [
+        "17:15",
+        "17:16",
+        "17:22"
+      ],
+      "ident": "Athens",
+      "lat": 37.971851,
+      "lon": 23.726738,
+      "fonte": "openbible:Athens"
+    },
+    {
+      "nome": "Areópago",
+      "versos": [
+        "17:19",
+        "17:22",
+        "17:34"
+      ],
+      "ident": "Areopagus",
+      "lat": 37.972222,
+      "lon": 23.723611,
+      "fonte": "openbible:Areopagus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jasão",
+      "versos": [
+        "17:5",
+        "17:6",
+        "17:7",
+        "17:9"
+      ],
+      "resumo": "O nome quer dizer \"que há de curar\". Hospedou Paulo e Silas em Tessalônica; parece que era parente de Paulo, e acompanhou-o até Corinto.",
+      "original": "He was apparently one of the kinsmen of Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jason"
+    },
+    {
+      "nome": "Dionísio",
+      "versos": [
+        "17:34"
+      ],
+      "resumo": "O Areopagita, um dos convertidos de Paulo em Atenas.",
+      "original": "The Areopagite, one of Paul’s converts at Athens",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dionysius"
+    },
+    {
+      "nome": "Damaris",
+      "versos": [
+        "17:34"
+      ],
+      "resumo": "O nome quer dizer \"novilha\". Ateniense convertida pela pregação de Paulo; há quem pense que fosse mulher de Dionísio, o Areopagita.",
+      "original": "Some have supposed that she may have been the wife of Dionysius the Areopagite.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Damaris"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mais deuses que homens",
+      "texto": "Os atenienses eram conhecidos pelo zelo no culto dos deuses. Um satírico romano dizia que em Atenas era \"mais fácil achar um deus do que um homem\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Athens",
+      "original": "it was “easier to find a god at Athens than a man.”"
+    },
+    {
+      "titulo": "O Areópago",
+      "texto": "O Areópago é a colina rochosa a noroeste da Acrópole onde se reunia o supremo tribunal de Atenas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mars Hill",
+      "original": "where the Athenian supreme tribunal and court of morals was held"
+    },
+    {
+      "titulo": "O nome de Tessalônica",
+      "texto": "Tessalônica recebeu o nome da mulher de Cassandro, que construiu a cidade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonica",
+      "original": "It was named after Thessalonica, the wife of Cassander, who built the city."
+    },
+    {
+      "titulo": "De Tessalônica a Atenas",
+      "texto": "Pelas coordenadas do OpenBible, Atenas fica a 304,0 km de Tessalônica.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Thessalonica",
+        "openbible:Athens"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

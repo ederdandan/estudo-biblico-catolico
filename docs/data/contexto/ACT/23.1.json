@@ -1,0 +1,119 @@
+{
+  "id": "ACT.23.1",
+  "quando": {
+    "ano": 54,
+    "aprox": true,
+    "nota": "O evento está datado de c. 54; os versículos, de c. 60.",
+    "fonte": "theographic:event/Paul goes before the Council"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "23:11"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "23:11"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    },
+    {
+      "nome": "Antípatris",
+      "versos": [
+        "23:31"
+      ],
+      "ident": "Tell Ras el Ain",
+      "lat": 32.105,
+      "lon": 34.930417,
+      "fonte": "openbible:Aphek 2"
+    },
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "23:23",
+        "23:33"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ananias",
+      "versos": [
+        "23:2"
+      ],
+      "resumo": "Sumo sacerdote diante de quem Paulo compareceu, no tempo do procurador Félix. Mandou bater na boca de Paulo.",
+      "original": "The high priest before whom Paul was brought in the procuratorship of Felix",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ananias 3"
+    },
+    {
+      "nome": "Cláudio Lísias",
+      "versos": [
+        "23:26"
+      ],
+      "resumo": "Grego que comprou a cidadania romana e tomou o nome de Cláudio.",
+      "original": "a Greek who, having obtained by purchase the privilege of Roman citizenship, took the name of Claudius",
+      "origem": "ia+fonte",
+      "fonte": "easton:Claudius 2"
+    },
+    {
+      "nome": "Félix",
+      "versos": [
+        "23:24",
+        "23:26"
+      ],
+      "resumo": "O nome quer dizer \"feliz\". Procurador romano da Judeia; parece que esperava receber dinheiro de Paulo, e por isso conversou com ele várias vezes.",
+      "original": "He appears to have expected a bribe from Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Felix"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ressurreição em disputa",
+      "texto": "Paulo divide o Sinédrio ao falar da ressurreição. Josefo diz que os saduceus negavam que a alma durasse para sempre.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.8.14",
+      "original": "They also take away the belief of the immortal duration of the soul"
+    },
+    {
+      "titulo": "O sumo sacerdote rico",
+      "texto": "Josefo conta que o sumo sacerdote Ananias crescia em prestígio a cada dia e era grande acumulador de dinheiro.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.9.2",
+      "original": "for he was a great hoarder up of money"
+    },
+    {
+      "titulo": "Antípatris",
+      "texto": "Antípatris foi construída por Herodes, o Grande, que lhe deu o nome em honra do pai, Antípatro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Antipatris",
+      "original": "A city built by Herod the Great, and called by this name in honour of his father, Antipater."
+    },
+    {
+      "titulo": "A escolta noturna",
+      "texto": "Pelas coordenadas do OpenBible, Antípatris fica a 44,1 km de Cesareia.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Aphek 2",
+        "openbible:Caesarea"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,106 @@
+{
+  "id": "ACT.25.1",
+  "quando": {
+    "ano": 56,
+    "aprox": true,
+    "nota": "O evento está datado de c. 56; os versículos, de c. 62.",
+    "fonte": "theographic:event/Paul appeals to Caesar"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "25:1",
+        "25:3",
+        "25:7",
+        "25:9",
+        "25:15",
+        "25:20",
+        "25:24"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "25:1",
+        "25:4",
+        "25:6",
+        "25:13",
+        "25:21"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "25:25",
+        "25:27"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Agripa (II)",
+      "versos": [
+        "25:13",
+        "25:22",
+        "25:23",
+        "25:24",
+        "25:26"
+      ],
+      "resumo": "Filho de Agripa I, nascido em Roma em 27 d.C., irmão de Berenice e de Drusila. Cláudio o encarregou da superintendência do templo de Jerusalém; depois recebeu o título de rei.",
+      "original": "The Emperor Claudius (A.D. 48) invested him with the office of superintendent of the Temple of Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Agrippa II."
+    },
+    {
+      "nome": "Berenice",
+      "versos": [
+        "25:13",
+        "25:23"
+      ],
+      "resumo": "Filha mais velha de Agripa I. Viúva cedo, casou com o tio, Herodes, rei de Cálcis; depois da morte dele, viveu com o irmão, Agripa II.",
+      "original": "After the early death of her first husband she was married to her uncle Herod, king of Chalcis.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bernice"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mandado por Nero",
+      "texto": "Josefo registra que Pórcio Festo foi enviado por Nero como sucessor de Félix.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.8.9",
+      "original": "Now when Porcius Festus was sent as successor to Felix by Nero"
+    },
+    {
+      "titulo": "\"Augusto\" é título",
+      "texto": "Augusto não era nome próprio, mas título, \"majestade\" ou \"venerável\", dado pelo senado ao primeiro imperador em 27 a.C. e usado depois pelos sucessores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Augustus",
+      "original": "This name being simply a title meaning “majesty” or “venerable,” first given to him by the senate (B.C. 27)"
+    },
+    {
+      "titulo": "Apelo a Roma",
+      "texto": "Pelas coordenadas do OpenBible, Roma fica a 2233,1 km de Cesareia em linha reta.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Caesarea",
+        "openbible:Rome"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

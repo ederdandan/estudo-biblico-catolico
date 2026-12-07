@@ -1,0 +1,173 @@
+{
+  "id": "ACT.7.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O discurso está datado de c. 30 e o apedrejamento de c. 31; os versículos, de c. 33.",
+    "fonte": "theographic:event/Stephen addresses the council"
+  },
+  "lugares": [
+    {
+      "nome": "Caran",
+      "versos": [
+        "7:2",
+        "7:4"
+      ],
+      "ident": "Harran",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Haran"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "7:9",
+        "7:10",
+        "7:11",
+        "7:12",
+        "7:15",
+        "7:17",
+        "7:34",
+        "7:36"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Siquém",
+      "versos": [
+        "7:16"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Madian",
+      "versos": [
+        "7:29"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    },
+    {
+      "nome": "Monte Sinai",
+      "versos": [
+        "7:30",
+        "7:38"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    },
+    {
+      "nome": "Mar Vermelho",
+      "versos": [
+        "7:36"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "7:2"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "7:20"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Hemor",
+      "versos": [
+        "7:16"
+      ],
+      "resumo": "O nome quer dizer \"jumento\". Heveu de quem Jacob comprou o terreno onde depois foi sepultado José; o seu filho Siquém fundou a cidade desse nome.",
+      "original": "a Hivite from whom Jacob purchased the plot of ground in which Joseph was afterwards buried",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hamor"
+    },
+    {
+      "nome": "Filha de Faraó",
+      "versos": [
+        "7:21"
+      ],
+      "resumo": "A princesa que adotou Moisés ainda criança. Parece que ainda vivia, com alguma influência na corte, quando Moisés teve de fugir do Egito.",
+      "original": "The princess who adopted the infant Moses",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh’s daughters 1"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "7:45"
+      ],
+      "resumo": "Filho de Nun, da tribo de Efraim, sucessor de Moisés à frente de Israel. Em Atos 7,45 e Hebreus 4,8 o grego lhe dá o nome de \"Jesus\".",
+      "original": "and Jesus in Acts 7:45 and Heb. 4:8",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    },
+    {
+      "nome": "Saulo",
+      "versos": [
+        "7:57"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor. O seu nome de circuncisão era Saulo; era natural de Tarso, capital da Cilícia.",
+      "original": "His circumcision-name was Saul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De Ur a Caran",
+      "texto": "Abraão saiu de Ur com a família e foi umas 300 milhas para o norte, até Caran, onde ficou quinze anos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham",
+      "original": "went some 300 miles north to Haran"
+    },
+    {
+      "titulo": "O faraó de José",
+      "texto": "Para o Easton, o faraó do tempo de José era provavelmente Apopi, o último dos reis hicsos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh 2",
+      "original": "The Pharaoh of Joseph’s days (Gen. 41) was probably Apopi, or Apopis, the last of the Hyksos kings."
+    },
+    {
+      "titulo": "O faraó do Êxodo",
+      "texto": "O do Êxodo seria provavelmente Menefta I, filho de Ramsés II; o próprio Easton diz que a questão continua aberta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh 5",
+      "original": "The Pharaoh of the Exodus was probably Menephtah I., the fourteenth and eldest surviving son of Rameses II."
+    },
+    {
+      "titulo": "Do mar Vermelho ao Sinai",
+      "texto": "Do mar Vermelho até o acampamento do Sinai, com todas as voltas do caminho, foram umas 150 milhas. Ali os hebreus ficaram cerca de um ano.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sinai",
+      "original": "Their journey from the Red Sea to this encampment, including all the windings of the route, was about 150 miles."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,170 @@
+{
+  "id": "ACT.13.1",
+  "quando": {
+    "ano": 45,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/First Missionary Journey"
+  },
+  "lugares": [
+    {
+      "nome": "Antioquia",
+      "versos": [
+        "13:1"
+      ],
+      "ident": "Antioch on the Orontes",
+      "lat": 36.226691,
+      "lon": 36.171743,
+      "fonte": "openbible:Antioch 1"
+    },
+    {
+      "nome": "Selêucia",
+      "versos": [
+        "13:4"
+      ],
+      "ident": "Seleucia Pieria",
+      "lat": 36.124,
+      "lon": 35.922,
+      "fonte": "openbible:Seleucia"
+    },
+    {
+      "nome": "Salamina",
+      "versos": [
+        "13:5"
+      ],
+      "ident": "Salamis",
+      "lat": 35.184944,
+      "lon": 33.901944,
+      "fonte": "openbible:Salamis"
+    },
+    {
+      "nome": "Pafos",
+      "versos": [
+        "13:6",
+        "13:13"
+      ],
+      "ident": "New Paphos",
+      "lat": 34.755667,
+      "lon": 32.404167,
+      "fonte": "openbible:Paphos"
+    },
+    {
+      "nome": "Perge",
+      "versos": [
+        "13:13",
+        "13:14"
+      ],
+      "ident": "Perga",
+      "lat": 36.960353,
+      "lon": 30.853686,
+      "fonte": "openbible:Perga"
+    },
+    {
+      "nome": "Antioquia da Pisídia",
+      "versos": [
+        "13:14"
+      ],
+      "ident": "Antioch in Pisidia",
+      "lat": 38.306111,
+      "lon": 31.189167,
+      "fonte": "openbible:Antioch 2"
+    },
+    {
+      "nome": "Icónio",
+      "versos": [
+        "13:51"
+      ],
+      "ident": "Konya",
+      "lat": 37.872202,
+      "lon": 32.492331,
+      "fonte": "openbible:Iconium"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simeão, chamado Níger",
+      "versos": [
+        "13:1"
+      ],
+      "resumo": "Apelidado Níger, \"negro\", talvez pela cor da pele; doutor de certa distinção na Igreja de Antioquia. Há quem pense que fosse Simão de Cirene, o que levou a cruz de Cristo.",
+      "original": "Surnamed Niger, i.e., “black,” perhaps from his dark complexion",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simeon 4"
+    },
+    {
+      "nome": "Lúcio",
+      "versos": [
+        "13:1"
+      ],
+      "resumo": "De Cirene, doutor cristão em Antioquia e parente de Paulo.",
+      "original": "Of Cyrene, a Christian teacher at Antioch (Acts 13:1), and Paul’s kinsman",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lucius"
+    },
+    {
+      "nome": "Manahen",
+      "versos": [
+        "13:1"
+      ],
+      "resumo": "O nome quer dizer \"consolador\". Doutor cristão em Antioquia, criado junto com Herodes Antipas, o tetrarca.",
+      "original": "Consoler, a Christian teacher at Antioch.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Manaen"
+    },
+    {
+      "nome": "Elimas",
+      "versos": [
+        "13:6",
+        "13:8"
+      ],
+      "resumo": "\"Mago\": nome árabe do judeu Barjesus, que resistiu a Paulo e Barnabé em Chipre e ficou cego.",
+      "original": "Magician or sorcerer, the Arabic name of the Jew Bar-jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elymas"
+    },
+    {
+      "nome": "Sérgio Paulo",
+      "versos": [
+        "13:7"
+      ],
+      "resumo": "\"Homem prudente\", procônsul de Chipre; converteu-se com a pregação de Paulo.",
+      "original": "He became a convert to Christianity under Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sergius Paulus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma pedra com o nome",
+      "texto": "Em 1887 achou-se em Roma um marco de fronteira do tempo de Cláudio em que aparece o nome de Sérgio Paulo, nomeado (47 d.C.) para um cargo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sergius Paulus",
+      "original": "A remarkable memorial of this proconsul was recently (1887) discovered at Rome."
+    },
+    {
+      "titulo": "O porto de Antioquia",
+      "texto": "Selêucia, o porto de Antioquia, foi construída por Seleuco Nicátor, que, segundo se conta, fundou nove Selêucias, dezesseis Antioquias e seis Laodiceias.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Seleucia",
+      "original": "He is reputed to have built in all nine Seleucias, sixteen Antiochs, and six Laodicea"
+    },
+    {
+      "titulo": "Chipre de ponta a ponta",
+      "texto": "Pelas coordenadas do OpenBible, de Salamina a Pafos são 144,6 km.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Salamis",
+        "openbible:Paphos"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Marcos volta",
+      "texto": "Foi em Perge, capital da Panfília, que Marcos deixou o grupo e voltou para Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Perga",
+      "original": "here Mark forsook the party and returned to Jerusalem"
+    }
+  ],
+  "revisado": false
+}

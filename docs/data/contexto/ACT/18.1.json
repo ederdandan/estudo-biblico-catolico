@@ -1,0 +1,185 @@
+{
+  "id": "ACT.18.1",
+  "quando": {
+    "ano": 46,
+    "aprox": true,
+    "nota": "O evento está datado de c. 46; os versículos, de c. 54.",
+    "fonte": "theographic:event/Second Missionary Journey"
+  },
+  "lugares": [
+    {
+      "nome": "Atenas",
+      "versos": [
+        "18:1"
+      ],
+      "ident": "Athens",
+      "lat": 37.971851,
+      "lon": 23.726738,
+      "fonte": "openbible:Athens"
+    },
+    {
+      "nome": "Corinto",
+      "versos": [
+        "18:1"
+      ],
+      "ident": "Corinth",
+      "lat": 37.905785,
+      "lon": 22.878741,
+      "fonte": "openbible:Corinth"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "18:2"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    },
+    {
+      "nome": "Cêncreas",
+      "versos": [
+        "18:18"
+      ],
+      "ident": "Kechries",
+      "lat": 37.884335,
+      "lon": 22.996816,
+      "fonte": "openbible:Cenchreae"
+    },
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "18:19",
+        "18:21",
+        "18:24"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    },
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "18:22"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    },
+    {
+      "nome": "Antioquia",
+      "versos": [
+        "18:22"
+      ],
+      "ident": "Antioch on the Orontes",
+      "lat": 36.226691,
+      "lon": 36.171743,
+      "fonte": "openbible:Antioch 1"
+    },
+    {
+      "nome": "Alexandria",
+      "versos": [
+        "18:24"
+      ],
+      "ident": "Alexandria",
+      "lat": 31.1825,
+      "lon": 29.8965,
+      "fonte": "openbible:Alexandria"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Áquila",
+      "versos": [
+        "18:2",
+        "18:18",
+        "18:26"
+      ],
+      "resumo": "O nome quer dizer \"águia\". Natural do Ponto, fabricante de tendas. Com a mulher, Priscila, tinha deixado Roma por causa do decreto de Cláudio que mandava todos os judeus sair da cidade.",
+      "original": "he had fled from Rome in consequence of a decree (A.D. 50) by Claudius commanding all Jews to leave the city",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aquila"
+    },
+    {
+      "nome": "Priscila",
+      "versos": [
+        "18:2",
+        "18:18",
+        "18:26"
+      ],
+      "resumo": "Mulher de Áquila, nunca mencionada sem ele; às vezes o nome dela vem antes do dele. Com o marido, instruiu Apolo.",
+      "original": "Her name sometimes takes the precedence of his",
+      "origem": "ia+fonte",
+      "fonte": "easton:Priscilla"
+    },
+    {
+      "nome": "Crispo",
+      "versos": [
+        "18:8"
+      ],
+      "resumo": "Chefe da sinagoga de Corinto; converteu-se e foi batizado por Paulo com a família.",
+      "original": "the chief of the synagogue at Corinth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Crispus"
+    },
+    {
+      "nome": "Galião",
+      "versos": [
+        "18:12",
+        "18:14",
+        "18:17"
+      ],
+      "resumo": "Irmão mais velho do filósofo Sêneca; procônsul da Acaia no tempo de Cláudio.",
+      "original": "The elder brother of Seneca the philosopher",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gallio"
+    },
+    {
+      "nome": "Apolo",
+      "versos": [
+        "18:24"
+      ],
+      "resumo": "Judeu nascido em Alexandria, versado nas Escrituras e eloquente.",
+      "original": "a man well versed in the Scriptures and eloquent",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollos"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Fora de Roma",
+      "texto": "Por volta de 49 d.C., Cláudio expulsou de Roma todos os judeus. O Easton anota que o decreto atingiu também os cristãos, tidos por uma seita judaica.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Claudius 1",
+      "original": "about the middle of his reign (A.D. 49) he banished them all from Rome"
+    },
+    {
+      "titulo": "Uma Corinto nova",
+      "texto": "A antiga Corinto foi destruída pelos romanos em 146 a.C. A do Novo Testamento foi reconstruída cerca de um século depois e povoada por libertos vindos de Roma.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinth",
+      "original": "having been rebuilt about a century afterwards and peopled by a colony of freedmen from Rome"
+    },
+    {
+      "titulo": "A precisão de Lucas",
+      "texto": "Lucas chama Galião de procônsul, o título exato do governador da Acaia, província senatorial no tempo de Cláudio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gallio",
+      "original": "The word used here by Luke in describing the rank of Gallio shows his accuracy."
+    },
+    {
+      "titulo": "O porto de Cêncreas",
+      "texto": "Pelas coordenadas do OpenBible, Cêncreas, o porto oriental de Corinto, fica a 10,6 km da cidade.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Corinth",
+        "openbible:Cenchreae"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

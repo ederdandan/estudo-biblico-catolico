@@ -1,0 +1,149 @@
+{
+  "id": "ACT.9.1",
+  "quando": {
+    "ano": 32,
+    "aprox": true,
+    "nota": "O evento está datado de c. 32; os versículos, de c. 35.",
+    "fonte": "theographic:event/Saul is converted"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "9:2",
+        "9:13",
+        "9:21",
+        "9:26",
+        "9:28"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "9:2",
+        "9:3",
+        "9:8",
+        "9:10",
+        "9:19",
+        "9:22",
+        "9:27"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "rua Direita",
+      "versos": [
+        "9:11"
+      ],
+      "ident": "Straight Street",
+      "lat": 33.509167,
+      "lon": 36.311389,
+      "fonte": "openbible:Straight Street"
+    },
+    {
+      "nome": "Tarso",
+      "versos": [
+        "9:11",
+        "9:30"
+      ],
+      "ident": "Tarsus",
+      "lat": 36.913028,
+      "lon": 34.892056,
+      "fonte": "openbible:Tarsus"
+    },
+    {
+      "nome": "Cesareia",
+      "versos": [
+        "9:30"
+      ],
+      "ident": "Caesarea Maritima",
+      "lat": 32.5,
+      "lon": 34.891667,
+      "fonte": "openbible:Caesarea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saulo",
+      "versos": [
+        "9:1",
+        "9:4",
+        "9:8",
+        "9:11",
+        "9:17",
+        "9:19",
+        "9:22",
+        "9:24",
+        "9:26"
+      ],
+      "resumo": "Natural de Tarso, capital da Cilícia, província romana no sudeste da Ásia Menor. Saulo era o seu nome de circuncisão; o nome Paulo, para uso no mundo gentio, talvez lhe tenha sido dado também desde a infância.",
+      "original": "He was a native of Tarsus, the capital of Cilicia, a Roman province in the south-east of Asia Minor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Ananias",
+      "versos": [
+        "9:10",
+        "9:12",
+        "9:13",
+        "9:17"
+      ],
+      "resumo": "Cristão de Damasco que se tornou o instrutor de Paulo. Não se sabe quando nem como ele mesmo se fez cristão.",
+      "original": "He became Paul’s instructor; but when or by what means he himself became a Christian we have no information.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ananias 2"
+    },
+    {
+      "nome": "Judas",
+      "versos": [
+        "9:11"
+      ],
+      "resumo": "Judeu de Damasco, a cuja casa Ananias foi enviado.",
+      "original": "A Jew of Damascus (Acts 9:11), to whose house Ananias was sent.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Rumo a Damasco",
+      "texto": "Pelas coordenadas do OpenBible, Damasco fica a 217,4 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Damascus",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "A rua Direita",
+      "texto": "A rua chamada Direita é uma rua larga e comprida, de leste a oeste, com cerca de uma milha, a principal via da cidade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Street",
+      "original": "a long broad street, running from east to west, about a mile in length"
+    },
+    {
+      "titulo": "A casa de Judas",
+      "texto": "A rua Direita é identificada com a moderna \"rua dos bazares\", onde ainda se mostra a chamada \"casa de Judas\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 3",
+      "original": "is identified with the modern “street of bazaars,” where is still pointed out the so-called “house of Judas.”"
+    },
+    {
+      "titulo": "Tarso",
+      "texto": "Tarso, a principal cidade da Cilícia, era famosa pela riqueza e pelas escolas, que rivalizavam com as de Atenas e Alexandria e até as superavam.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tarsus",
+      "original": "in which it rivalled, nay, excelled even Athens and Alexandria"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ACT.5.17",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Apostles arrested, put on trial"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "5:28"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gamaliel",
+      "versos": [
+        "5:34"
+      ],
+      "resumo": "Filho do rabi Simeão e neto do célebre rabi Hillel. Fariseu, famoso pela sua ciência, presidiu o Sinédrio nos reinados de Tibério, Calígula e Cláudio.",
+      "original": "was president of the Sanhedrim during the regins of Tiberius, Caligula, and Claudius",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gamaliel 2"
+    },
+    {
+      "nome": "Teudas",
+      "versos": [
+        "5:36"
+      ],
+      "resumo": "O nome quer dizer \"ação de graças\". Chefiou uma revolta contra a autoridade romana; fora isso, nada se sabe dele.",
+      "original": "He headed an insurrection against the Roman authority. Beyond this nothing is known of him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Theudas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um Teudas em Josefo",
+      "texto": "Josefo fala de um mago chamado Teudas que, quando Fado era procurador da Judeia, levou muita gente ao Jordão prometendo dividir o rio. Foi preso e decapitado, e a sua cabeça levada a Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.5.1",
+      "original": "They also took Theudas alive, and cut off his head, and carried it to Jerusalem."
+    },
+    {
+      "titulo": "Judas, o Galileu",
+      "texto": "Josefo conta que, no recenseamento de Quirino, um certo Judas, gaulonita da cidade de Gamala, com o fariseu Sadoc, tentou levar o povo à revolta.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.1",
+      "original": "was there one Judas, a Gaulonite, 1 of a city whose name was Gamala"
+    },
+    {
+      "titulo": "O peso dos fariseus",
+      "texto": "Segundo Josefo, os saduceus, quando chegavam ao poder, acabavam seguindo as ideias dos fariseus, porque de outro modo o povo não os suportaria.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.4",
+      "original": "they addict themselves to the notions of the Pharisees, because the multitude would not otherwise bear them"
+    }
+  ],
+  "revisado": false
+}

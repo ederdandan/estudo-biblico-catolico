@@ -1,0 +1,87 @@
+{
+  "id": "ACT.4.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Peter and John's Trial"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "4:16"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Anás",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "Sumo sacerdote de 7 a 14 d.C. Em 25 d.C., Caifás, casado com a sua filha, foi elevado ao cargo; Anás provavelmente passou a presidir o Sinédrio, e por isso também era chamado sumo sacerdote.",
+      "original": "Was high priest A.D. 7-14. In A.D. 25 Caiaphas, who had married the daughter of Annas (John 18:13), was raised to that office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Annas"
+    },
+    {
+      "nome": "Caifás",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "Sumo sacerdote no tempo da paixão do Senhor; ocupou o cargo durante toda a administração de Pilatos. Era da seita dos saduceus.",
+      "original": "He held this office during the whole of Pilate’s administration.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caiaphas"
+    },
+    {
+      "nome": "João",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "Parente do sumo sacerdote, julgou Pedro e João com Anás e Caifás. Fora isso, nada se sabe dele.",
+      "original": "He was of the kindred of the high priest; otherwise unknown.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 1"
+    },
+    {
+      "nome": "Alexandre",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "Parente do sumo sacerdote Anás, presente quando Pedro e João foram interrogados pelo Sinédrio.",
+      "original": "A relative of Annas the high priest, present when Peter and John were examined before the Sanhedrim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Alexander 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Por que os saduceus",
+      "texto": "Os saduceus se incomodam com o anúncio da ressurreição. Segundo Josefo, ensinavam que a alma morre com o corpo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.4",
+      "original": "That souls die with the bodies"
+    },
+    {
+      "titulo": "Anás, filho de Sete",
+      "texto": "Josefo conta que foi Quirino (Cirino) quem nomeou sumo sacerdote \"Anano, filho de Sete\", o Anás do texto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.2.1",
+      "original": "he appointed Ananus, the son of Seth, to be high priest"
+    },
+    {
+      "titulo": "O fim de Caifás",
+      "texto": "Anos depois, o legado Vitélio tirou o sumo sacerdócio a Caifás e o deu a Jônatas, filho de Anás.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.4.3",
+      "original": "he also deprived Joseph, who was also called Caiaphas, of the high priesthood, and appointed Jonathan the son of Ananus"
+    }
+  ],
+  "revisado": false
+}

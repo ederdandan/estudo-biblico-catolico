@@ -1,0 +1,99 @@
+{
+  "id": "ACT.22.1",
+  "quando": {
+    "ano": 54,
+    "aprox": true,
+    "nota": "O evento está datado de c. 54; os versículos, de c. 60.",
+    "fonte": "theographic:event/Paul gives his testimony"
+  },
+  "lugares": [
+    {
+      "nome": "Tarso",
+      "versos": [
+        "22:3"
+      ],
+      "ident": "Tarsus",
+      "lat": 36.913028,
+      "lon": 34.892056,
+      "fonte": "openbible:Tarsus"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "22:5",
+        "22:17",
+        "22:18"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "22:5",
+        "22:6",
+        "22:10",
+        "22:11"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gamaliel",
+      "versos": [
+        "22:3"
+      ],
+      "resumo": "Filho do rabi Simeão e neto do célebre rabi Hillel. Fariseu e, por isso, adversário dos saduceus. Foi aos seus pés que Paulo se formou.",
+      "original": "The son of rabbi Simeon, and grandson of the famous rabbi Hillel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gamaliel 2"
+    },
+    {
+      "nome": "Ananias",
+      "versos": [
+        "22:12"
+      ],
+      "resumo": "Cristão de Damasco, \"homem piedoso segundo a lei\", estimado por todos os judeus da cidade.",
+      "original": "He was “a devout man according to the law, having a good report of all the Jews which dwelt” at Damascus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ananias 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A morte de Gamaliel",
+      "texto": "Diz-se que Gamaliel morreu uns dezoito anos antes da destruição de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gamaliel 2",
+      "original": "died, it is said, about eighteen years before the destruction of Jerusalem"
+    },
+    {
+      "titulo": "Um Simeão, filho de Gamaliel",
+      "texto": "Na guerra contra Roma, Josefo cita um Simeão, filho de Gamaliel, entre os que animavam o povo de Jerusalém contra os zelotes.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 4.3.9",
+      "original": "Symeon the son of Gamaliel"
+    },
+    {
+      "titulo": "Cidadania comprada",
+      "texto": "O tribuno que interroga Paulo, Cláudio Lísias, era grego e tinha comprado a cidadania romana; por isso tomou o nome de Cláudio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Claudius 2",
+      "original": "a Greek who, having obtained by purchase the privilege of Roman citizenship, took the name of Claudius"
+    },
+    {
+      "titulo": "A mais bela da Ásia",
+      "texto": "Diz-se que a situação de Damasco é a mais bela de toda a Ásia ocidental. O seu nome moderno é Esh-Sham, \"o Oriente\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Damascus",
+      "original": "The situation of this city is said to be the most beautiful of all Western Asia."
+    }
+  ],
+  "revisado": false
+}

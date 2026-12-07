@@ -1,0 +1,129 @@
+{
+  "id": "ACT.28.1",
+  "quando": {
+    "ano": 57,
+    "aprox": true,
+    "nota": "O evento está datado de c. 57; os versículos, de c. 62.",
+    "fonte": "theographic:event/Paul stays at Malta"
+  },
+  "lugares": [
+    {
+      "nome": "Malta",
+      "versos": [
+        "28:1"
+      ],
+      "ident": "Malta",
+      "lat": 35.933464,
+      "lon": 14.411732,
+      "fonte": "openbible:Malta"
+    },
+    {
+      "nome": "Siracusa",
+      "versos": [
+        "28:12"
+      ],
+      "ident": "Syracuse",
+      "lat": 37.063889,
+      "lon": 15.293056,
+      "fonte": "openbible:Syracuse"
+    },
+    {
+      "nome": "Régio",
+      "versos": [
+        "28:13"
+      ],
+      "ident": "Reggio Calabria",
+      "lat": 38.1088,
+      "lon": 15.64412,
+      "fonte": "openbible:Rhegium"
+    },
+    {
+      "nome": "Putéolos",
+      "versos": [
+        "28:13"
+      ],
+      "ident": "Pozzuoli",
+      "lat": 40.826111,
+      "lon": 14.120556,
+      "fonte": "openbible:Puteoli"
+    },
+    {
+      "nome": "Foro de Ápio",
+      "versos": [
+        "28:15"
+      ],
+      "ident": "Forum Appii",
+      "lat": 41.46639,
+      "lon": 12.9975,
+      "fonte": "openbible:Forum of Appius"
+    },
+    {
+      "nome": "Três Tabernas",
+      "versos": [
+        "28:15"
+      ],
+      "ident": "Three Taverns",
+      "lat": 41.561944,
+      "lon": 12.873889,
+      "fonte": "openbible:Three Taverns"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "28:14",
+        "28:16"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Públio",
+      "versos": [
+        "28:7",
+        "28:8"
+      ],
+      "resumo": "\"O principal da ilha\" de Malta, que hospedou Paulo e os náufragos durante três dias. A palavra traduzida por \"principal\" talvez fosse o título oficial do governador.",
+      "original": "who courteously entertained Paul and his shipwrecked companions for three days",
+      "origem": "ia+fonte",
+      "fonte": "easton:Publius"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A baía de São Paulo",
+      "texto": "A baía onde o navio naufragou chama-se hoje \"baía de São Paulo\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melita",
+      "original": "The bay in which it was wrecked now bears the name of “St. Paul’s Bay”"
+    },
+    {
+      "titulo": "Os navios do trigo",
+      "texto": "Putéolos era o grande porto dos navios de trigo vindos de Alexandria. Dali Paulo seguiu para Roma pela Via Ápia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Puteoli",
+      "original": "This was the great emporium for the Alexandrian corn ships."
+    },
+    {
+      "titulo": "Pela Via Ápia",
+      "texto": "Pelas coordenadas do OpenBible, Putéolos fica a 180,8 km de Roma.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Puteoli",
+        "openbible:Rome"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Encontro no caminho",
+      "texto": "O Foro de Ápio ficava a 43 milhas de Roma, na Via Ápia. Era natural esperar Paulo ali, porque desse ponto havia dois caminhos para Roma.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Appii Forum",
+      "original": "It was 43 miles from Rome."
+    }
+  ],
+  "revisado": false
+}
