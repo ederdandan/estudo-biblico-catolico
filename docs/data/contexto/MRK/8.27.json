@@ -1,0 +1,19 @@
+{
+  "id": "MRK.8.27",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Peter's Confession \"Upon this Rock\"" },
+  "lugares": [
+    { "nome": "Cesareia de Filipe", "versos": ["8:27"], "ident": "Banias", "lat": 33.246111, "lon": 35.693333, "fonte": "openbible:Caesarea Philippi" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["8:28"], "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" },
+    { "nome": "Elias", "versos": ["8:28"], "resumo": "\"O Tesbita\", o Elias do Novo Testamento.", "original": "“The Tishbite,” the “Elias” of the New Testament", "origem": "ia+fonte", "fonte": "easton:Elijah 1" },
+    { "nome": "Simão (Pedro)", "versos": ["8:29", "8:32"], "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.", "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture", "origem": "ia+fonte", "fonte": "easton:Peter" }
+  ],
+  "curiosidades": [
+    { "titulo": "O limite norte", "texto": "O Easton aponta Cesareia de Filipe como o limite norte do ministério público de Jesus, junto à nascente do Jordão e ao pé do monte Hermon.", "origem": "ia+fonte", "fonte": "easton:Caesara Philippi", "original": "It is mentioned in Matt. 16:13 and Mark 8:27 as the northern limit of our Lord’s public ministry" },
+    { "titulo": "Paneas", "texto": "A cidade se chamava Pânion ou Paneas, por causa de uma gruta associada ao deus Pã; hoje é Banias. Foi o tetrarca Filipe quem a chamou Cesareia.", "origem": "ia+fonte", "fonte": ["easton:Caesara Philippi", "josefo:Ant 18.2.1"], "original": "When Philip also had built Paneas, a city at the fountains of Jordan, he named it Cæsarea" },
+    { "titulo": "Longe de Jerusalém", "texto": "Pelas coordenadas do OpenBible, Cesareia de Filipe fica a 169,0 km de Jerusalém, para onde Jesus anuncia que vai sofrer.", "origem": "calculo", "fonte": ["openbible:Caesarea Philippi", "openbible:Jerusalem"], "original": null },
+    { "titulo": "Sobre esta pedra", "texto": "Só Mateus traz a resposta de Jesus a Pedro: \"tu és Pedro, e sobre esta pedra edificarei a minha Igreja\".", "origem": "fonte", "fonte": "ms:MAT 16:18", "original": "tu és Pedro, e sobre esta pedra edificarei a minha Igreja" }
+  ],
+  "revisado": false
+}

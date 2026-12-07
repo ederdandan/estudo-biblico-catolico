@@ -1,0 +1,13 @@
+{
+  "id": "MRK.9.37",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Teachings on Humility/Temptation/Reconciliation" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "João", "versos": ["9:37"], "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.", "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida", "origem": "ia+fonte", "fonte": "easton:John 3" }
+  ],
+  "curiosidades": [
+    { "titulo": "A mó do asno", "texto": "Marcos fala da mó \"que um asno faz girar\"; Mateus, da \"mó de um moinho\".", "origem": "fonte", "fonte": ["ms:MRK 9:41", "ms:MAT 18:6"], "original": "a mó de um moinho" },
+    { "titulo": "Citação de Isaías", "texto": "A imagem do verme que não morre e do fogo que não se apaga vem de Isaías 66,24.", "origem": "fonte", "fonte": "ms:MRK 9:43", "original": "onde o seu verme não morre, e o fogo não se apaga (Is 66, 24)" }
+  ],
+  "revisado": false
+}

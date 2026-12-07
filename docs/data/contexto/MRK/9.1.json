@@ -1,0 +1,18 @@
+{
+  "id": "MRK.9.1",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/The Transfiguration" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["9:1", "9:4"], "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"); era filho de Jona.", "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona", "origem": "ia+fonte", "fonte": "easton:Peter" },
+    { "nome": "Tiago", "versos": ["9:1"], "resumo": "Com João e Pedro, esteve presente na transfiguração, na ressurreição da filha de Jairo e no jardim com o Senhor.", "original": "With John and Peter he was present at the transfiguration (Matt. 17:1; Mark 9:2), at the raising of Jairus’s daughter (Mark 5:37-43), and in the garden with our Lord", "origem": "ia+fonte", "fonte": "easton:James 1" },
+    { "nome": "Elias", "versos": ["9:3", "9:10"], "resumo": "\"O Tesbita\", o Elias do Novo Testamento.", "original": "“The Tishbite,” the “Elias” of the New Testament", "origem": "ia+fonte", "fonte": "easton:Elijah 1" },
+    { "nome": "Moisés", "versos": ["9:3"], "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".", "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)", "origem": "ia+fonte", "fonte": "easton:Moses" }
+  ],
+  "curiosidades": [
+    { "titulo": "Seis ou oito dias", "texto": "Marcos e Mateus dizem \"seis dias depois\"; Lucas, \"cerca de oito dias depois\".", "origem": "fonte", "fonte": ["ms:MAT 17:1", "ms:LUK 9:28"], "original": "Cerca de oito dias depois destas palavras" },
+    { "titulo": "Do que falavam", "texto": "Só Lucas diz o assunto da conversa: a morte que Jesus devia sofrer em Jerusalém.", "origem": "fonte", "fonte": "ms:LUK 9:31", "original": "falavam da morte que ele devia sofrer em Jerusalém" },
+    { "titulo": "Nenhum lavandeiro", "texto": "Marcos compara a brancura das vestes: nenhum lavandeiro na terra as poderia deixar tão brancas.", "origem": "fonte", "fonte": "ms:MRK 9:2", "original": "como nenhum lavandeiro sobre a terra os poderia tornar tão brancos" },
+    { "titulo": "Com sono", "texto": "Lucas conta que Pedro e os companheiros estavam vencidos pelo sono e, ao despertar, viram a majestade de Jesus.", "origem": "fonte", "fonte": "ms:LUK 9:32", "original": "tinham-se deixado oprimir de sono" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "MRK.9.13",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Healing a Boy with a Demon" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Filho único", "texto": "Lucas acrescenta que o menino era o filho único do pai.", "origem": "fonte", "fonte": "ms:LUK 9:38", "original": "porque é o único que tenho" },
+    { "titulo": "No fogo e na água", "texto": "Mateus diz que o menino muitas vezes caía no fogo e na água.", "origem": "fonte", "fonte": "ms:MAT 17:14", "original": "muitas vezes cai no fogo, e muitas na água" },
+    { "titulo": "Fé como um grão de mostarda", "texto": "Em Mateus, Jesus explica o fracasso dos discípulos pela falta de fé: com fé do tamanho de um grão de mostarda, mudariam um monte de lugar.", "origem": "fonte", "fonte": "ms:MAT 17:19", "original": "se tiverdes fé como um grão de mostarda" }
+  ],
+  "revisado": false
+}

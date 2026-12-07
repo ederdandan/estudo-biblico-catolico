@@ -1,0 +1,14 @@
+{
+  "id": "MRK.8.22",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Healing a Blind Man at Bethsaida" },
+  "lugares": [
+    { "nome": "Betsaida", "versos": ["8:22"], "ident": "At Tell", "lat": 32.91038, "lon": 35.63096, "fonte": "openbible:Bethsaida 1" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Só em Marcos", "texto": "Esta cura só é narrada em Marcos; não tem paralelo nos outros Evangelhos.", "origem": "ia+fonte", "fonte": ["theographic:event/Healing a Blind Man at Bethsaida", "easton:Bethsaida 2"], "original": "where the blind man had his sight restored (Mark 8:22)" },
+    { "titulo": "Em duas etapas", "texto": "É a única cura narrada em duas etapas: primeiro o cego vê os homens como árvores que andam; depois de nova imposição das mãos, vê claramente.", "origem": "fonte", "fonte": ["ms:MRK 8:24", "ms:MRK 8:25"], "original": "Vejo os homens que me parecem árvores" },
+    { "titulo": "Betsaida Júlias", "texto": "O Easton situa esta Betsaida a leste do lago, duas milhas acima da foz do Jordão; ela foi ampliada pelo tetrarca Filipe, que a chamou Júlias.", "origem": "ia+fonte", "fonte": "easton:Bethsaida 2", "original": "on the east side of the lake, two miles up the Jordan. It stood within the region of Gaulonitis, and was enlarged by Philip the tetrarch, who called it “Julias,” after the emperor’s daughter" }
+  ],
+  "revisado": false
+}

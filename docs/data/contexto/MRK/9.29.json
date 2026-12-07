@@ -1,0 +1,15 @@
+{
+  "id": "MRK.9.29",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Second Foretelling of Death and Resurrection" },
+  "lugares": [
+    { "nome": "Galileia", "versos": ["9:29"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" },
+    { "nome": "Cafarnaum", "versos": ["9:32"], "ident": "Tell Hum", "lat": 32.881111, "lon": 35.575, "fonte": "openbible:Capernaum" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Não entendiam", "texto": "Lucas diz que a linguagem do anúncio era tão obscura para os discípulos que eles tinham medo de perguntar.", "origem": "fonte", "fonte": "ms:LUK 9:45", "original": "tinham medo de o interrogar acerca dela" },
+    { "titulo": "Entristecidos", "texto": "Mateus registra que, ao ouvir o anúncio, os discípulos ficaram profundamente tristes.", "origem": "fonte", "fonte": "ms:MAT 17:22", "original": "E eles entristeceram-se em extremo" },
+    { "titulo": "Uma fonte chamada Cafarnaum", "texto": "Josefo, ao descrever a fértil região de Genesaré, conta que o povo chamava Cafarnaum à fonte que a irrigava.", "origem": "ia+fonte", "fonte": "josefo:Guerra 3.10.8", "original": "it is also watered from a most fertile fountain. The people of the country call it Capharnaum" }
+  ],
+  "revisado": false
+}

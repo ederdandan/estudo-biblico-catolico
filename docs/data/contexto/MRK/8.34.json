@@ -1,0 +1,11 @@
+{
+  "id": "MRK.8.34",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Foretelling the Death and Resurrection" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Todos os dias", "texto": "Lucas acrescenta que a cruz deve ser tomada todos os dias.", "origem": "fonte", "fonte": "ms:LUK 9:23", "original": "tome a sua cruz todos os dias" },
+    { "titulo": "Segundo as obras", "texto": "Mateus completa o anúncio da vinda na glória do Pai: então o Filho do homem dará a cada um segundo as suas obras.", "origem": "fonte", "fonte": "ms:MAT 16:27", "original": "dará a cada um segundo as suas obras" }
+  ],
+  "revisado": false
+}
