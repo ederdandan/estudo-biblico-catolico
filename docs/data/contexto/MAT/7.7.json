@@ -1,0 +1,10 @@
+{
+  "id": "MAT.7.7",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A Lei e os Profetas", "texto": "Mateus acrescenta à regra de ouro: \"esta é a lei e os profetas\"; Lucas a traz sem esse acréscimo.", "origem": "fonte", "fonte": ["ms:MAT 7:12", "ms:LUK 6:31"], "original": "esta é a lei e os profetas" }
+  ],
+  "revisado": false
+}

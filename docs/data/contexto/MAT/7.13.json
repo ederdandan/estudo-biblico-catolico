@@ -1,0 +1,12 @@
+{
+  "id": "MAT.7.13",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Lobos em pele de ovelha", "texto": "Os falsos profetas vêm vestidos de ovelhas, mas por dentro são lobos rapaces.", "origem": "fonte", "fonte": "ms:MAT 7:15", "original": "com vestidos de ovelhas, mas por dentro são lobos rapaces" },
+    { "titulo": "Figos e espinheiros", "texto": "Lucas dá outro exemplo: não se colhem figos dos espinheiros nem uvas de um abrolho.", "origem": "fonte", "fonte": "ms:LUK 6:44", "original": "nem se colhem figos dos espinheiros" },
+    { "titulo": "Falsos profetas em Josefo", "texto": "Josefo conta que, no cerco de Jerusalém, havia muitos falsos profetas que enganavam o povo.", "origem": "ia+fonte", "fonte": "josefo:Guerra 6.5.2", "original": "Now there was then a great number of false prophets suborned by the tyrants to impose on the people" }
+  ],
+  "revisado": false
+}

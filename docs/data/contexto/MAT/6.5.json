@@ -1,0 +1,12 @@
+{
+  "id": "MAT.6.5",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Ensina-nos a orar", "texto": "Em Lucas, o Pai-nosso é ensinado noutra ocasião, a pedido de um discípulo: \"ensina-nos a orar, assim como também João ensinou\".", "origem": "fonte", "fonte": "ms:LUK 11:1", "original": "Senhor, ensina-nos a orar, assim como também João ensinou aos seus discípulos" },
+    { "titulo": "Uma forma mais breve", "texto": "A versão de Lucas começa simplesmente por \"Pai\", sem \"nosso, que estás nos céus\".", "origem": "fonte", "fonte": ["ms:LUK 11:2", "ms:MAT 6:9"], "original": "Quando orardes, dizei: Pai, santificado seja o teu nome" },
+    { "titulo": "Muitas palavras", "texto": "Jesus contrasta a oração com a dos gentios, que pensavam ser ouvidos à força de palavras.", "origem": "fonte", "fonte": "ms:MAT 6:7", "original": "julgam que serão ouvidos à força de palavras" }
+  ],
+  "revisado": false
+}

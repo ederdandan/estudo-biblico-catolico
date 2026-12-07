@@ -1,0 +1,13 @@
+{
+  "id": "MAT.5.21",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Racá", "texto": "Racá quer dizer vazio, sem valor; era uma palavra de desprezo, de uma raiz que significa \"cuspir\". Só aparece aqui na Bíblia.", "origem": "ia+fonte", "fonte": "easton:Raca", "original": "Vain, empty, worthless, only found in Matt. 5:22. The Jews used it as a word of contempt. It is derived from a root meaning “to spit.”" },
+    { "titulo": "O Sinédrio", "texto": "Sinédrio quer dizer \"sentar-se junto\", conselho: o supremo conselho judicial e administrativo dos judeus.", "origem": "ia+fonte", "fonte": "easton:Sanhedrim", "original": "meaning “a sitting together,” or a “council.” This word (rendered “council,” A.V.) is frequently used in the New Testament (Matt. 5:22; 26:59; Mark 15:1, etc.) to denote the supreme judicial and administrative council of the Jews" },
+    { "titulo": "A geena", "texto": "Geena vem de \"vale dos filhos de Hinom\", ao sul de Jerusalém, onde se sacrificavam crianças a Moloc; depois virou depósito do lixo da cidade, com fogo sempre aceso.", "origem": "ia+fonte", "fonte": "easton:Gehenna", "original": "Here the dead bodies of animals and of criminals, and all kinds of filth, were cast and consumed by fire kept always burning" },
+    { "titulo": "O último quadrante", "texto": "O quadrante era a quarta parte do asse romano, e valia duas das menores moedas de bronze.", "origem": "ia+fonte", "fonte": ["easton:Mite", "ms:MAT 5:26"], "original": "Two mites made one quadrans, i.e., the fourth part of a Roman as" }
+  ],
+  "revisado": false
+}

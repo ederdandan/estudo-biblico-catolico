@@ -1,0 +1,28 @@
+{
+  "id": "MAT.6.1",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Sermon on the Mount"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Hipócrita",
+      "texto": "Hipócrita é quem põe uma máscara e finge ser o que não é. O Easton lembra que Jesus usa a palavra justamente neste trecho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hypocrite",
+      "original": "One who puts on a mask and feigns himself to be what he is not; a dissembler in religion. Our Lord severely rebuked the scribes and Pharisees for their hypocrisy (Matt. 6:2, 5, 16)"
+    },
+    {
+      "titulo": "Esmola",
+      "texto": "A palavra \"esmola\" não aparece no Antigo Testamento, mas a Lei mosaica já tendia a promover o espírito de caridade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Alms",
+      "original": "Not found in the Old Testament, but repeatedly in the New. The Mosaic legislation (Lev. 25:35; Deut. 15:7) tended to promote a spirit of charity"
+    }
+  ],
+  "revisado": false
+}

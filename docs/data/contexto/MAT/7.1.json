@@ -1,0 +1,12 @@
+{
+  "id": "MAT.7.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Medida recalcada", "texto": "Lucas desenvolve a imagem da medida: \"boa, cheia, recalcada e acogulada\", lançada nas dobras do vestido.", "origem": "fonte", "fonte": "ms:LUK 6:38", "original": "Uma medida boa, cheia, recalcada e acogulada" },
+    { "titulo": "Os porcos", "texto": "O porco era tido como o mais impuro dos animais; o Easton nota que aqui ele é usado em sentido figurado.", "origem": "ia+fonte", "fonte": "easton:Swine", "original": "regarded as the most unclean and the most abhorred of all animals" },
+    { "titulo": "As pérolas", "texto": "A ostra perlífera vivia no golfo Pérsico e no mar Vermelho; cada concha continha oito a dez pérolas.", "origem": "ia+fonte", "fonte": "easton:Pearl", "original": "The pearl oyster is found in the Persian Gulf and the Red Sea" }
+  ],
+  "revisado": false
+}

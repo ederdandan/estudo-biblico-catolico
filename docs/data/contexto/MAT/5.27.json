@@ -1,0 +1,11 @@
+{
+  "id": "MAT.5.27",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "O libelo de repúdio", "texto": "Josefo resume a lei: quem quisesse divorciar-se da mulher, por qualquer causa, devia dar-lhe por escrito a garantia de que não a teria mais como esposa.", "origem": "ia+fonte", "fonte": "josefo:Ant 4.8.23", "original": "He that desires to be divorced from his wife for any cause" },
+    { "titulo": "A exceção de Mateus", "texto": "Só Mateus traz a ressalva \"a não ser por causa de fornicação\"; Marcos não a tem.", "origem": "fonte", "fonte": ["ms:MAT 5:32", "ms:MRK 10:11"], "original": "a não ser por causa de fornicação" }
+  ],
+  "revisado": false
+}

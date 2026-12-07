@@ -1,0 +1,11 @@
+{
+  "id": "MAT.7.21",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Alicerces fundos", "texto": "Na versão de Lucas, o homem prudente cavou profundamente para pôr os alicerces sobre a rocha.", "origem": "fonte", "fonte": "ms:LUK 6:48", "original": "cavou profundamente, e pôs os alicerces sobre a rocha" },
+    { "titulo": "Com autoridade", "texto": "Mateus fecha o sermão com a reação das multidões: Jesus ensinava como quem tem autoridade, e não como os escribas.", "origem": "fonte", "fonte": "ms:MAT 7:29", "original": "como quem tinha autoridade, e não como os seus escribas" }
+  ],
+  "revisado": false
+}

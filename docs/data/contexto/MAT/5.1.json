@@ -1,0 +1,12 @@
+{
+  "id": "MAT.5.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Monte ou planície", "texto": "Mateus situa o discurso num monte; Lucas, numa planície, depois de Jesus descer com os discípulos.", "origem": "fonte", "fonte": ["ms:MAT 5:1", "ms:LUK 6:17"], "original": "Descendo com eles, parou numa planície" },
+    { "titulo": "Pobres de espírito", "texto": "Mateus diz \"pobres de espírito\"; Lucas, simplesmente \"vós os pobres\".", "origem": "fonte", "fonte": ["ms:MAT 5:3", "ms:LUK 6:20"], "original": "Bem-aventurados vós os pobres" },
+    { "titulo": "E os ais", "texto": "Lucas faz seguir as bem-aventuranças de uma série de \"ais\", como \"ai de vós, ó ricos!\".", "origem": "fonte", "fonte": "ms:LUK 6:24", "original": "Mas, ai de vós, ó ricos!" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "MAT.5.17",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Um só jota", "texto": "Jota (iota) é a menor letra do alfabeto grego, usada como proverbial para a menor coisa; pode corresponder também ao yod, a menor letra hebraica.", "origem": "ia+fonte", "fonte": "easton:Jot", "original": "the smallest letter of the Greek alphabet, used metaphorically or proverbially for the smallest thing (Matt. 5:18); or it may be = yod, which is the smallest of the Hebrew letters" },
+    { "titulo": "Um ápice", "texto": "O \"ápice\" é o pequeno traço que distingue certas letras hebraicas de outras parecidas: o mínimo detalhe.", "origem": "ia+fonte", "fonte": "easton:Tittle", "original": "the minute point or stroke added to some letters of the Hebrew alphabet to distinguish them from others which they resemble; hence, the very least point" },
+    { "titulo": "Os mais exatos na Lei", "texto": "Josefo diz que os fariseus eram tidos como os mais hábeis na explicação exata das leis, o que dá peso a \"exceder a justiça dos fariseus\".", "origem": "ia+fonte", "fonte": ["josefo:Guerra 2.8.14", "ms:MAT 5:20"], "original": "the Pharisees are those who are esteemed most skillful in the exact explication of their laws" }
+  ],
+  "revisado": false
+}

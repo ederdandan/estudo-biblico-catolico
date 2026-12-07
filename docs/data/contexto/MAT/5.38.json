@@ -1,0 +1,12 @@
+{
+  "id": "MAT.5.38",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Mil passos", "texto": "A milha romana tinha mil passos de cinco pés cada um, 142 jardas a menos que a milha inglesa.", "origem": "ia+fonte", "fonte": ["easton:Mile", "ms:MAT 5:41"], "original": "a Roman measure of 1,000 paces of 5 feet each" },
+    { "titulo": "Os publicanos", "texto": "Os publicanos arrendavam a cobrança dos impostos devidos a Roma, e por isso os judeus os tinham em grande desprezo.", "origem": "ia+fonte", "fonte": ["easton:Publican", "ms:MAT 5:46"], "original": "In New Testament times these taxes were paid to the Romans, and hence were regarded by the Jews as a very heavy burden" },
+    { "titulo": "O manto e a túnica", "texto": "Lucas inverte a ordem: a quem tira o manto, não impedir que leve também a túnica.", "origem": "fonte", "fonte": "ms:LUK 6:29", "original": "Ao que te tirar o manto, não o impeças de levar também a túnica" }
+  ],
+  "revisado": false
+}

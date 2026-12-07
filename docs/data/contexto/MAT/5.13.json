@@ -1,0 +1,12 @@
+{
+  "id": "MAT.5.13",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "O sal", "texto": "O Easton lembra que o sal temperava os alimentos e que todas as ofertas de cereais eram temperadas com sal.", "origem": "ia+fonte", "fonte": "easton:Salt", "original": "All meat-offerings were seasoned with salt" },
+    { "titulo": "Comer o sal de alguém", "texto": "Comer o sal com alguém era participar da sua hospitalidade e ficar obrigado a cuidar dos interesses do anfitrião.", "origem": "ia+fonte", "fonte": "easton:Salt", "original": "To eat salt with one is to partake of his hospitality, to derive subsistence from him; and hence he who did so was bound to look after his host’s interests" },
+    { "titulo": "O sal em Marcos", "texto": "Marcos traz outra forma do dito: \"Tende sal em vós, e tende paz uns com os outros\".", "origem": "fonte", "fonte": "ms:MRK 9:49", "original": "Tende sal em vós, e tende paz uns com os outros" }
+  ],
+  "revisado": false
+}

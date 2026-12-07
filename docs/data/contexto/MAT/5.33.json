@@ -1,0 +1,11 @@
+{
+  "id": "MAT.5.33",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [{ "nome": "Jerusalém", "versos": ["5:35"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A cidade do grande Rei", "texto": "Jesus proíbe jurar por Jerusalém, \"porque é a cidade do grande rei\".", "origem": "fonte", "fonte": "ms:MAT 5:35", "original": "porque é a cidade do grande rei" },
+    { "titulo": "O nome Jerusalém", "texto": "O Easton explica que o nome está na forma dual e quer dizer \"posse da paz\" ou \"fundamento da paz\".", "origem": "ia+fonte", "fonte": "easton:Jerusalem", "original": "This name is in the original in the dual form, and means “possession of peace,” or “foundation of peace.”" }
+  ],
+  "revisado": false
+}

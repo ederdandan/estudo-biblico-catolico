@@ -1,0 +1,11 @@
+{
+  "id": "MAT.6.25",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Sermon on the Mount" },
+  "lugares": [],
+  "pessoas": [{ "nome": "Salomão", "versos": ["6:29"], "resumo": "Filho de David e Betsabé; sucedeu ao pai ainda jovem. Natã o chamou Jedidias, \"amado do Senhor\".", "original": "Nathan, to whom his education was intrusted, called him Jedidiah, i.e., “beloved of the Lord”", "origem": "ia+fonte", "fonte": "easton:Solomon" }],
+  "curiosidades": [
+    { "titulo": "Os lírios", "texto": "O nome hebraico do lírio, shushan, quer dizer \"brancura\" e designava várias flores comuns na Síria, como a tulipa, a íris e a anêmona.", "origem": "ia+fonte", "fonte": "easton:Lily", "original": "The Hebrew name shushan or shoshan, i.e., “whiteness”, was used as the general name of several plants common to Syria, such as the tulip, iris, anemone" },
+    { "titulo": "Um côvado", "texto": "O côvado era a medida do antebraço; o Easton diz que é difícil saber o seu comprimento exato.", "origem": "ia+fonte", "fonte": ["easton:Cubit", "ms:MAT 6:27"], "original": "It is difficult to determine the exact length of this measure" }
+  ],
+  "revisado": false
+}
