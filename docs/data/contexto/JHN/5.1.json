@@ -1,0 +1,63 @@
+{
+  "id": "JHN.5.1",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Bethesda pool healing"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "5:1"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Bezatha",
+      "versos": [
+        "5:2"
+      ],
+      "ident": "Pool of Bethesda",
+      "lat": 31.781389,
+      "lon": 35.235833,
+      "fonte": "openbible:Bethesda"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Casa de misericórdia",
+      "texto": "O nome quer dizer \"casa de misericórdia\": era um reservatório com cinco pórticos, junto à porta das Ovelhas ou do mercado.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethesda",
+      "original": "House of mercy, a reservoir (Gr. kolumbethra, “a swimming bath”) with five porches, close to the sheep-gate or market"
+    },
+    {
+      "titulo": "Onde ficava a piscina",
+      "texto": "O Easton cita várias identificações e a de Schick: um grande tanque a cerca de 100 pés a noroeste da igreja de Sant'Ana. Mas conclui que ainda não havia certeza.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethesda",
+      "original": "But quite recently Schick has discovered a large tank, as sketched here, situated about 100 feet north-west of St. Anne’s Church, which is, as he contends, very probably the Pool of Bethesda. No certainty as to its identification, however, has as yet been arrived at."
+    },
+    {
+      "titulo": "A porta das Ovelhas",
+      "texto": "Uma das portas de Jerusalém citadas por Neemias; ficava no muro oriental da cidade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sheep-gate",
+      "original": "One of the gates of Jerusalem mentioned by Nehemiah (3:1, 32; 12:39). It was in the eastern wall of the city."
+    },
+    {
+      "titulo": "Trinta e oito anos",
+      "texto": "O homem estava doente havia trinta e oito anos.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 5:5",
+      "original": "há trinta e oito anos, se encontrava enfermo"
+    }
+  ],
+  "revisado": false
+}

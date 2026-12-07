@@ -1,0 +1,56 @@
+{
+  "id": "JHN.5.19",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Bethesda pool healing"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "5:33"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "5:45"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma lâmpada ardente",
+      "texto": "Jesus chama João de lâmpada ardente e luminosa.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 5:35",
+      "original": "João era uma lâmpada ardente e luminosa"
+    },
+    {
+      "titulo": "João segundo Josefo",
+      "texto": "Josefo também chama João de homem bom.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "for Herod slew him, who was a good man"
+    },
+    {
+      "titulo": "Moisés escreveu de mim",
+      "texto": "Jesus diz que Moisés escreveu a seu respeito.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 5:46",
+      "original": "porque ele escreveu de mim"
+    }
+  ],
+  "revisado": false
+}

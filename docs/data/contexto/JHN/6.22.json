@@ -1,0 +1,77 @@
+{
+  "id": "JHN.6.22",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Bread of Life Sermon"
+  },
+  "lugares": [
+    {
+      "nome": "Tiberíades",
+      "versos": [
+        "6:23"
+      ],
+      "ident": "Tiberias",
+      "lat": 32.773611,
+      "lon": 35.544167,
+      "fonte": "openbible:Tiberias"
+    },
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "6:24"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "6:32"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tiberíades",
+      "texto": "Josefo conta que Herodes, o tetrarca, em grande favor junto a Tibério, construiu uma cidade com o nome do imperador, na melhor parte da Galileia, junto ao lago de Genesaré.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.2.3",
+      "original": "And now Herod the tetrarch, who was in great favor with Tiberius, built a city of the same name with him, and called it Tiberias. He built it in the best part of Galilee, at the lake of Gennesareth."
+    },
+    {
+      "titulo": "Cidade sobre sepulcros",
+      "texto": "Segundo Josefo, para abrir espaço à cidade foi preciso remover muitos sepulcros, e Herodes sabia que com isso transgredia as antigas leis judaicas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.2.3",
+      "original": "for he was sensible, that to make this place a habitation was to transgress the Jewish ancient laws, because many sepulchers were to be here taken away"
+    },
+    {
+      "titulo": "De Tiberíades a Cafarnaum",
+      "texto": "Pelas coordenadas do OpenBible, Tiberíades fica a 12,3 km de Cafarnaum.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Tiberias",
+        "openbible:Capernaum"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "O maná",
+      "texto": "\"Maná\" vem do hebraico man-hu, \"o que é isto?\", nome que os israelitas deram ao alimento recebido no deserto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Manna",
+      "original": "Heb. man-hu, “What is that?” the name given by the Israelites to the food miraculously supplied to them during their wanderings in the wilderness"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,56 @@
+{
+  "id": "JHN.6.16",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Jesus Walks on Water"
+  },
+  "lugares": [
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "6:17"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Vinte e cinco ou trinta estádios",
+      "texto": "O estádio era uma medida grega de 606 pés e 9 polegadas (cerca de 185 m). Os discípulos tinham remado, portanto, uns 4,6 a 5,5 km.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Furlong",
+      "original": "A stadium, a Greek measure of distance equal to 606 feet and 9 inches"
+    },
+    {
+      "titulo": "Cafarnaum ou Betsaida",
+      "texto": "João diz que atravessavam em direção a Cafarnaum (6,17); Marcos diz que Jesus os mandou à outra banda do lago, a Betsaida.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 6:45",
+      "original": "à outra banda do lago, a Betsaida"
+    },
+    {
+      "titulo": "Perto uma da outra",
+      "texto": "Pelas coordenadas do OpenBible, Betsaida (At Tell) fica a 6,2 km de Cafarnaum.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethsaida 2",
+        "openbible:Capernaum"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Pedro sobre as águas",
+      "texto": "Mateus acrescenta que Pedro desceu da barca e caminhou sobre a água em direção a Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 14:29",
+      "original": "Descendo Pedro da barca, caminhava sobre a água para ir a Jesus"
+    }
+  ],
+  "revisado": false
+}

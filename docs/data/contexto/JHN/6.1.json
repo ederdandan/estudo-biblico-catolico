@@ -1,0 +1,74 @@
+{
+  "id": "JHN.6.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Feeding of Five Thousand"
+  },
+  "lugares": [
+    {
+      "nome": "mar da Galileia",
+      "versos": [
+        "6:1"
+      ],
+      "ident": "Sea of Galilee",
+      "lat": 32.818906,
+      "lon": 35.590033,
+      "fonte": "openbible:Sea of Galilee"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Filipe",
+      "versos": [
+        "6:5"
+      ],
+      "resumo": "Natural de Betsaida, \"a cidade de André e de Pedro\".",
+      "original": "One of the twelve apostles; a native of Bethsaida, “the city of Andrew and Peter”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 1"
+    },
+    {
+      "nome": "André",
+      "versos": [
+        "6:8"
+      ],
+      "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.",
+      "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:Andrew"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mar de Tiberíades",
+      "texto": "João é quem chama o lago de \"mar de Tiberíades\"; os árabes modernos conservam o nome: Bahr Tabariyeh.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Galilee, Sea of 2",
+      "original": "John (6:1; 21:1) calls it the “sea of Tiberias” (q.v.). The modern Arabs retain this name, Bahr Tabariyeh."
+    },
+    {
+      "titulo": "Pães de cevada",
+      "texto": "O pão de cevada era comida dos mais pobres. A cevada da primeira colheita ficava pronta pela Páscoa, em meados de abril; João nota que a Páscoa estava próxima (6,4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barley",
+      "original": "Barley bread was used by the poorer people (Judg. 7:13; 2 Kings 4:42). Barley of the first crop was ready for the harvest by the time of the Passover, in the middle of April"
+    },
+    {
+      "titulo": "Duzentos dinheiros",
+      "texto": "Filipe fala em duzentos dinheiros (denários). O Easton lembra que o denário era o soldo de um dia de um soldado romano no tempo de Cristo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Penny",
+      "original": "It was the daily pay of a Roman soldier in the time of Christ"
+    },
+    {
+      "titulo": "Querem fazê-lo rei",
+      "texto": "Depois do milagre, a multidão queria levar Jesus à força para o fazer rei, e ele se retirou sozinho para o monte.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 6:15",
+      "original": "o viriam arrebatar para o fazerem rei"
+    }
+  ],
+  "revisado": false
+}
