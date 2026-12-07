@@ -1,0 +1,69 @@
+{
+  "id": "JHN.12.20",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betsaida",
+      "versos": [
+        "12:21"
+      ],
+      "ident": "At Tell",
+      "lat": 32.91038,
+      "lon": 35.63096,
+      "fonte": "openbible:Bethsaida 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Filipe",
+      "versos": [
+        "12:21"
+      ],
+      "resumo": "Natural de Betsaida, \"a cidade de André e de Pedro\".",
+      "original": "One of the twelve apostles; a native of Bethsaida, “the city of Andrew and Peter”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 1"
+    },
+    {
+      "nome": "André",
+      "versos": [
+        "12:22"
+      ],
+      "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.",
+      "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:Andrew"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os gregos",
+      "texto": "No Novo Testamento, \"grego\" pode designar um grego de raça ou um gentio, em oposição a judeu.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Greek",
+      "original": "The former is (1) a Greek by race (Acts 16:1-3; 18:17; Rom. 1:14), or (2) a Gentile as opposed to a Jew (Rom. 2:9, 10)."
+    },
+    {
+      "titulo": "Betsaida, cidade de Filipe",
+      "texto": "Josefo conta que o tetrarca Filipe elevou a aldeia de Betsaida, junto ao lago de Genesaré, à categoria de cidade e a chamou Júlias, com o nome da filha de César.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.2.1",
+      "original": "He also advanced the village Bethsaida, situate at the lake of Gennesareth, unto the dignity of a city, both by the number of inhabitants it contained, and its other grandeur, and called it by the name of Julias, the same name with Cæsar's daughter."
+    },
+    {
+      "titulo": "O grão de trigo",
+      "texto": "O trigo, em hebraico hittah, era muito cultivado na Palestina.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Wheat",
+      "original": "It bore the Hebrew name hittah, and was extensively cultivated in Palestine."
+    },
+    {
+      "titulo": "Trovão ou anjo",
+      "texto": "Ao ouvir a voz do céu, uns diziam que fora um trovão; outros, que um anjo lhe falara.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 12:29",
+      "original": "Um anjo lhe falou"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,48 @@
+{
+  "id": "JHN.12.37",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Isaías",
+      "versos": [
+        "12:38"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quem acreditou?",
+      "texto": "João cita Isaías 53: \"Senhor, quem acreditou o que ouviu de nós?\"",
+      "origem": "fonte",
+      "fonte": "ms:JHN 12:38",
+      "original": "Senhor, quem acreditou o que ouviu de nós?"
+    },
+    {
+      "titulo": "Quando viveu Isaías",
+      "texto": "O Easton calcula que Isaías começou a profetizar poucos anos antes da morte de Ozias, provavelmente em 762 a.C.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1",
+      "original": "Isaiah must have begun his career a few years before Uzziah’s death, probably B.C. 762."
+    },
+    {
+      "titulo": "Crer sem confessar",
+      "texto": "Muitos dos principais creram, mas não o confessavam por causa dos fariseus.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 12:42",
+      "original": "muitos creram nele; mas, por causa dos fariseus, não o confessavam"
+    },
+    {
+      "titulo": "O peso dos fariseus",
+      "texto": "Josefo diz que, por causa das suas doutrinas, os fariseus tinham grande poder de persuasão sobre o povo, e que o culto, as orações e os sacrifícios se faziam segundo a orientação deles.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.3",
+      "original": "on account of which doctrines they are able greatly to persuade the body of the people; and whatsoever they do about Divine worship, prayers, and sacrifices, they perform them according to their direction"
+    }
+  ],
+  "revisado": false
+}

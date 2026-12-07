@@ -1,0 +1,58 @@
+{
+  "id": "JHN.13.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "13:2"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    },
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "13:6"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Antes da Páscoa",
+      "texto": "João situa a ceia antes da festa da Páscoa.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 13:1",
+      "original": "Antes da festa da Páscoa"
+    },
+    {
+      "titulo": "Grupos de dez",
+      "texto": "Josefo conta que, na Páscoa, cada vítima pertencia a um grupo de não menos de dez pessoas, porque não era lícito celebrar sozinho; muitos grupos tinham vinte.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 6.9.3",
+      "original": "so that a company not less than ten 33 belong to every sacrifice, [for it is not lawful for them to feast singly by themselves,] and many of us are twenty in a company"
+    },
+    {
+      "titulo": "A bacia e a toalha",
+      "texto": "Jesus cinge-se com uma toalha, põe água numa bacia e lava os pés dos discípulos.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 13:5",
+      "original": "lançou água numa bacia, e começou a lavar os pés dos discípulos"
+    },
+    {
+      "titulo": "O que come o pão comigo",
+      "texto": "Jesus aplica a quem o vai entregar o Salmo 40, sobre aquele que come o pão com ele e levanta o calcanhar contra ele.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 13:18",
+      "original": "O que come o pão comigo levantará o seu calcanhar"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "JHN.14.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Tomé",
+      "versos": [
+        "14:5"
+      ],
+      "resumo": "O nome quer dizer \"gêmeo\"; era chamado também Dídimo, o equivalente grego do nome hebraico.",
+      "original": "Twin, one of the twelve (Matt. 10:3; Mark 3:18, etc.). He was also called Didymus (John 11:16; 20:24), which is the Greek equivalent of the Hebrew name",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thomas"
+    },
+    {
+      "nome": "Filipe",
+      "versos": [
+        "14:8"
+      ],
+      "resumo": "Natural de Betsaida, \"a cidade de André e de Pedro\".",
+      "original": "One of the twelve apostles; a native of Bethsaida, “the city of Andrew and Peter”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Muitas moradas",
+      "texto": "Jesus promete: \"Na casa de meu Pai há muitas moradas\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 14:2",
+      "original": "Na casa de meu Pai há muitas moradas"
+    },
+    {
+      "titulo": "Tomé",
+      "texto": "Tudo o que se sabe de Tomé está no quarto Evangelho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thomas",
+      "original": "All we know regarding him is recorded in the fourth Gospel"
+    },
+    {
+      "titulo": "Filipe depois",
+      "texto": "Nada se sabe com certeza da vida posterior de Filipe; diz-se que pregou na Frígia e morreu em Hierápolis.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 1",
+      "original": "Of his later life nothing is certainly known. He is said to have preached in Phrygia, and to have met his death at Hierapolis."
+    }
+  ],
+  "revisado": false
+}
