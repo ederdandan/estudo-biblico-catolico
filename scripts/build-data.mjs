@@ -57,6 +57,7 @@ async function load() {
 // Erros de digitação da fonte, corrigidos na geração: "LIVRO c:v" → [errado, certo].
 const ERRATA = {
   'PSA 79:16': ['a lua dextra', 'a tua dextra'],
+  'MRK 5:20': ['lhe linha feito', 'lhe tinha feito'],
 };
 
 const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
