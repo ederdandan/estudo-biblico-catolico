@@ -1,0 +1,16 @@
+{
+  "id": "MRK.1.29",
+  "quando": { "ano": 27, "aprox": true, "nota": null, "fonte": "theographic:event/Peter's Mother-in-law and Others Healed" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["1:29", "1:30"], "resumo": "Tinha um irmão mais novo, André, que foi quem primeiro o levou a Jesus.", "original": "He had a younger brother called Andrew, who first brought him to Jesus", "origem": "ia+fonte", "fonte": "easton:Peter" },
+    { "nome": "André", "versos": ["1:29"], "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.", "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter", "origem": "ia+fonte", "fonte": "easton:Andrew" },
+    { "nome": "Tiago", "versos": ["1:29"], "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.", "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter", "origem": "ia+fonte", "fonte": "easton:James 1" },
+    { "nome": "João", "versos": ["1:29"], "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.", "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida", "origem": "ia+fonte", "fonte": "easton:John 3" }
+  ],
+  "curiosidades": [
+    { "titulo": "De quem era a casa", "texto": "Marcos fala da casa de Simão e de André; Mateus, só da casa de Pedro.", "origem": "fonte", "fonte": ["ms:MRK 1:29", "ms:MAT 8:14"], "original": "Tendo chegado Jesus a casa de Pedro" },
+    { "titulo": "Febre muito alta", "texto": "Lucas diz que a febre era muito alta e que Jesus, inclinando-se, ordenou à febre.", "origem": "fonte", "fonte": ["ms:LUK 4:38", "ms:LUK 4:39"], "original": "estava com febre muito alta" }
+  ],
+  "revisado": false
+}

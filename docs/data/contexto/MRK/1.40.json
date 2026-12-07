@@ -1,0 +1,13 @@
+{
+  "id": "MRK.1.40",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 27.", "fonte": "theographic:event/Healing the Leper" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Moisés", "versos": ["1:44"], "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".", "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)", "origem": "ia+fonte", "fonte": "easton:Moses" }
+  ],
+  "curiosidades": [
+    { "titulo": "Onde foi", "texto": "Lucas situa o encontro numa cidade; Mateus, logo depois de Jesus descer do monte.", "origem": "fonte", "fonte": ["ms:LUK 5:12", "ms:MAT 8:1"], "original": "encontrando-se Jesus numa cidade" },
+    { "titulo": "Cheio de lepra", "texto": "Lucas descreve o homem como \"cheio de lepra\" e diz que ele se prostrou com o rosto por terra.", "origem": "fonte", "fonte": "ms:LUK 5:12", "original": "apareceu um homem cheio de lepra" }
+  ],
+  "revisado": false
+}

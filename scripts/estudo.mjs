@@ -228,7 +228,15 @@ async function cmdContextoHist(id, key) {
   }
   // Desempate: parágrafos da época do NT (Antiguidades 14–20 e Guerra) antes dos demais.
   const era = (pid) => (pid.startsWith('Guerra') || +pid.split(/[ .]/)[1] >= 14 ? 1 : 0);
-  const top = [...score].sort((a, b) => b[1].ks.length - a[1].ks.length || era(b[0]) - era(a[0]) || b[1].n - a[1].n).slice(0, JOS);
+  // Parágrafos de referência de cada tema (a descrição das seitas etc.) vêm antes de tudo.
+  const PREFER = {
+    Pharisees: ['Ant 18.1.3', 'Guerra 2.8.14'], Sadducees: ['Ant 18.1.4', 'Guerra 2.8.14'], Essens: ['Ant 18.1.5'],
+    Samaritans: ['Ant 11.8.6'], taxing: ['Ant 18.1.1'], Cyrenius: ['Ant 18.1.1'], Pilate: ['Ant 18.3.1', 'Ant 18.3.2', 'Guerra 2.9.2'],
+    Caiaphas: ['Ant 18.2.2', 'Ant 18.4.3'], Ananus: ['Ant 18.2.1', 'Ant 18.2.2'], Archelaus: ['Ant 17.13.2'],
+  };
+  const pref = new Set([...chaves].flatMap((k) => PREFER[k] || []));
+  for (const pid of pref) if (jos.paragrafos[pid] && !score.has(pid)) score.set(pid, { n: 0, ks: [...chaves].filter((k) => PREFER[k]?.includes(pid)) });
+  const top = [...score].sort((a, b) => pref.has(b[0]) - pref.has(a[0]) || b[1].ks.length - a[1].ks.length || era(b[0]) - era(a[0]) || b[1].n - a[1].n).slice(0, JOS);
   out(`\n## Josefo (Whiston; chaves: ${[...chaves].join(', ') || '—'}) · [colchetes] = acréscimo do tradutor`);
   // Parágrafo longo: recortes (substrings exatas) em volta de cada chave, separados por " … ".
   const trechos = (t, ks) => {

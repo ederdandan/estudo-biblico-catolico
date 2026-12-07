@@ -1,0 +1,15 @@
+{
+  "id": "MRK.2.13",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Jesus Calls Matthew" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Levi (Mateus)", "versos": ["2:14"], "resumo": "O nome Mateus quer dizer \"dom de Deus\". Filho de Alfeu, era publicano, cobrador de impostos em Cafarnaum.", "original": "Gift of God, a common Jewish name after the Exile. He was the son of Alphaeus, and was a publican or tax-gatherer at Capernaum", "origem": "ia+fonte", "fonte": "easton:Matthew" },
+    { "nome": "Alfeu", "versos": ["2:14"], "resumo": "Pai de Levi, ou Mateus.", "original": "The father of Levi, or Matthew", "origem": "ia+fonte", "fonte": "easton:Alphaeus 2" }
+  ],
+  "curiosidades": [
+    { "titulo": "Levi ou Mateus", "texto": "Marcos e Lucas chamam o publicano de Levi; no Evangelho de Mateus, ele se chama Mateus.", "origem": "fonte", "fonte": ["ms:MAT 9:9", "ms:LUK 5:27"], "original": "chamado Mateus" },
+    { "titulo": "Deixando tudo", "texto": "Lucas acrescenta que Levi se levantou deixando tudo.", "origem": "fonte", "fonte": "ms:LUK 5:28", "original": "Ele, deixando tudo, levantou-se" },
+    { "titulo": "Um publicano em Josefo", "texto": "Josefo cita um judeu de Cesareia chamado João, o publicano, entre os notáveis que tentaram negociar com o procurador Floro.", "origem": "ia+fonte", "fonte": "josefo:Guerra 2.14.4", "original": "the great men of the Jews, with John the publican, being in the utmost distress what to do, persuaded Florus" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "MRK.2.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Healing the Man with Palsy" },
+  "lugares": [
+    { "nome": "Cafarnaum", "versos": ["2:1"], "ident": "Tell Hum", "lat": 32.881111, "lon": 35.575, "fonte": "openbible:Capernaum" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A sua cidade", "texto": "Mateus diz que Jesus \"voltou para a sua cidade\"; o Easton lembra que Cafarnaum se tornou a \"própria cidade\" de Jesus.", "origem": "ia+fonte", "fonte": ["easton:Capernaum", "ms:MAT 9:1"], "original": "Capernaum became his “own city.”" }
+  ],
+  "revisado": false
+}
