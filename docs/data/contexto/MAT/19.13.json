@@ -1,0 +1,28 @@
+{
+  "id": "MAT.19.13",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Jesus Teaches in Perea"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Abraçou-os",
+      "texto": "Marcos acrescenta que Jesus abraçou as crianças e as abençoou impondo-lhes as mãos.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 10:16",
+      "original": "Depois, abraçou-os, e, impondo-lhes as mãos, os abençoava"
+    },
+    {
+      "titulo": "Os discípulos repreendiam",
+      "texto": "Lucas diz que os discípulos repreendiam os que traziam as crianças.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 18:15",
+      "original": "Vendo isto os discípulos repreendiam-nos"
+    }
+  ],
+  "revisado": false
+}

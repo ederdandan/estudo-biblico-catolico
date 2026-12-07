@@ -1,0 +1,38 @@
+{
+  "id": "MAT.20.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Jesus Teaches in Perea"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Só em Mateus",
+      "texto": "A parábola dos trabalhadores da vinha só aparece em Mateus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 20:1",
+      "original": "O reino dos céus é semelhante a um pai de família"
+    },
+    {
+      "titulo": "Um denário por dia",
+      "texto": "O dono ajusta com os operários um dinheiro, o denário, por dia. O Easton diz que era o pagamento diário de um soldado romano.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:MAT 20:2",
+        "easton:Penny"
+      ],
+      "original": "It was the daily pay of a Roman soldier in the time of Christ"
+    },
+    {
+      "titulo": "A undécima hora",
+      "texto": "Os últimos começam a trabalhar por volta da undécima hora, perto do fim do dia.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 20:6",
+      "original": "Cerca da undécima"
+    }
+  ],
+  "revisado": false
+}

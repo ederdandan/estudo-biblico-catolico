@@ -1,0 +1,44 @@
+{
+  "id": "MAT.22.34",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "22:42"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um doutor da lei",
+      "texto": "Em Mateus, o doutor da lei pergunta para tentar Jesus; em Marcos, Jesus lhe diz que não está longe do reino.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 22:35",
+        "ms:MRK 12:34"
+      ],
+      "original": "Um deles, doutor da lei, tentando-o"
+    },
+    {
+      "titulo": "Toda a Lei e os Profetas",
+      "texto": "Só Mateus acrescenta que destes dois mandamentos dependem a Lei e os Profetas.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:40",
+      "original": "Destes dois mandamentos depende toda a lei e os profetas"
+    },
+    {
+      "titulo": "Ninguém mais ousou",
+      "texto": "Depois disso, ninguém mais ousou interrogá-lo.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:46",
+      "original": "não houve mais quem ousasse interrogá-lo"
+    }
+  ],
+  "revisado": false
+}

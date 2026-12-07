@@ -1,0 +1,65 @@
+{
+  "id": "MAT.19.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Jesus Teaches in Perea"
+  },
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "19:1"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "19:7",
+        "19:8"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Por qualquer motivo",
+      "texto": "Os fariseus perguntam se é lícito repudiar a mulher por qualquer motivo.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 19:3",
+      "original": "repudiar sua mulher por qualquer motivo"
+    },
+    {
+      "titulo": "A lei segundo Josefo",
+      "texto": "Josefo resume a lei do divórcio: quem quisesse se separar da mulher por qualquer motivo devia dar-lhe uma carta.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.23",
+      "original": "He that desires to be divorced from his wife for any cause"
+    },
+    {
+      "titulo": "E a mulher?",
+      "texto": "Josefo diz que, entre os judeus, o marido podia repudiar a mulher, mas a mulher que deixasse o marido não podia casar-se de novo por conta própria.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 15.7.10",
+      "original": "for with us it is lawful for a husband to do so; but a wife; if she departs from her husband, cannot of herself be married to another"
+    },
+    {
+      "titulo": "Eunucos pelo reino",
+      "texto": "Só Mateus traz o dito sobre os que se fazem eunucos por amor do reino dos céus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 19:12",
+      "original": "por amor do reino dos céus"
+    }
+  ],
+  "revisado": false
+}

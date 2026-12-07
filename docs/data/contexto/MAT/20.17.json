@@ -1,0 +1,49 @@
+{
+  "id": "MAT.20.17",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Jesus Teaches in Perea"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Zebedeu",
+      "versos": [
+        "20:20"
+      ],
+      "resumo": "Pescador da Galileia, marido de Salomé e pai de Tiago e João.",
+      "original": "A Galilean fisherman, the husband of Salome (q.v.), and the father of James and John",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebedee"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quem fez o pedido",
+      "texto": "Em Mateus, quem pede é a mãe dos filhos de Zebedeu; em Marcos, os próprios Tiago e João.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 20:20",
+        "ms:MRK 10:35"
+      ],
+      "original": "aproximou-se dele a mãe dos filhos de Zebedeu com seus filhos"
+    },
+    {
+      "titulo": "Crucificado",
+      "texto": "Só Mateus diz, neste anúncio, que Jesus seria crucificado.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 20:19",
+      "original": "para ser escarnecido, açoutado e crucificado"
+    },
+    {
+      "titulo": "Jesus ia adiante",
+      "texto": "Marcos descreve Jesus à frente do grupo, e os discípulos perturbados.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 10:32",
+      "original": "Jesus ia adiante deles. E iam perturbados"
+    }
+  ],
+  "revisado": false
+}

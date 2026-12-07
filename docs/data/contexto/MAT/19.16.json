@@ -1,0 +1,56 @@
+{
+  "id": "MAT.19.16",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Jesus Teaches in Perea"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "19:27"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quem era ele",
+      "texto": "Mateus diz que era jovem; Lucas, que era um dos principais.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 19:20",
+        "ms:LUK 18:18"
+      ],
+      "original": "Então um dos principais fez-lhe esta pergunta"
+    },
+    {
+      "titulo": "Mostrou-lhe afeto",
+      "texto": "Só Marcos diz que Jesus olhou para ele e lhe mostrou afeto.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 10:21",
+      "original": "Jesus, pondo nele os olhos, mostrou-lhe afeto"
+    },
+    {
+      "titulo": "O camelo e a agulha",
+      "texto": "É mais fácil um camelo passar pelo fundo de uma agulha do que um rico entrar no reino.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 19:24",
+      "original": "passar um camelo pelo fundo de uma agulha"
+    },
+    {
+      "titulo": "Doze tronos",
+      "texto": "Só Mateus traz a promessa dos doze tronos para julgar as tribos de Israel.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 19:28",
+      "original": "estareis sentados sobre doze tronos"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,41 @@
+{
+  "id": "MAT.21.23",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "21:25"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um verdadeiro profeta",
+      "texto": "Os chefes temem o povo, que tinha João por profeta.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 21:26",
+      "original": "todos tinham João como um profeta"
+    },
+    {
+      "titulo": "Publicanos e meretrizes",
+      "texto": "Só Mateus traz a parábola dos dois filhos e o dito sobre publicanos e meretrizes.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 21:31",
+      "original": "os publicanos e meretrizes vos levarão a dianteira"
+    },
+    {
+      "titulo": "Um homem bom",
+      "texto": "Josefo chama João de homem bom, que exortava os judeus à virtude.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "for Herod slew him, who was a good man, and commanded the Jews to exercise virtue"
+    }
+  ],
+  "revisado": false
+}

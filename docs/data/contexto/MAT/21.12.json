@@ -1,0 +1,54 @@
+{
+  "id": "MAT.21.12",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betânia",
+      "versos": [
+        "21:17"
+      ],
+      "ident": "Al Eizariya",
+      "lat": 31.771661,
+      "lon": 35.255903,
+      "fonte": "openbible:Bethany 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "No mesmo dia",
+      "texto": "Em Mateus, a purificação do Templo vem no dia da entrada; em Marcos, no dia seguinte.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 21:12",
+        "ms:MRK 11:15"
+      ],
+      "original": "Chegaram a Jerusalém"
+    },
+    {
+      "titulo": "O louvor das crianças",
+      "texto": "Só Mateus traz as crianças aclamando no Templo e a citação do Salmo 8.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 21:16",
+      "original": "Da boca das crianças e meninos de peito fizestes sair um perfeito louvor"
+    },
+    {
+      "titulo": "Proibido aos estrangeiros",
+      "texto": "Josefo descreve as placas, em grego e em latim, que proibiam os estrangeiros de entrar no santuário.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 5.5.2",
+      "original": "declaring the law of purity, some in Greek, and some in Roman letters"
+    },
+    {
+      "titulo": "Betânia",
+      "texto": "Pelas coordenadas do OpenBible, Betânia fica a 2,1 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethany 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

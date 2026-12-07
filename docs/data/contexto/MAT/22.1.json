@@ -1,0 +1,30 @@
+{
+  "id": "MAT.22.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A cidade incendiada",
+      "texto": "Na versão de Mateus, o rei manda os exércitos e põe fogo à cidade dos homicidas.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:7",
+      "original": "pôs fogo à sua cidade"
+    },
+    {
+      "titulo": "A veste nupcial",
+      "texto": "Só Mateus traz o convidado sem veste nupcial.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:11",
+      "original": "não estava vestido com veste nupcial"
+    },
+    {
+      "titulo": "A versão de Lucas",
+      "texto": "Lucas conta uma parábola parecida, de uma grande ceia.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:16",
+      "original": "Um homem fez uma grande ceia"
+    }
+  ],
+  "revisado": false
+}

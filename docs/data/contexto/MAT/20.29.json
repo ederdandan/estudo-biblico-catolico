@@ -1,0 +1,66 @@
+{
+  "id": "MAT.20.29",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Healing Blind Bartimaeus"
+  },
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "20:29"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "20:30"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dois cegos em Mateus",
+      "texto": "Mateus fala de dois cegos; Marcos e Lucas, de um só, e Marcos o chama de Bartimeu.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 20:30",
+        "ms:MRK 10:46"
+      ],
+      "original": "Eis que dois cegos"
+    },
+    {
+      "titulo": "Ao sair ou ao chegar?",
+      "texto": "Mateus e Marcos situam a cura na saída de Jericó; Lucas, na chegada.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 20:29",
+        "ms:LUK 18:35"
+      ],
+      "original": "aproximando-se eles de Jericó"
+    },
+    {
+      "titulo": "A subida para Jerusalém",
+      "texto": "Pelas coordenadas do OpenBible, Jericó (Tell es Sultan) fica a 22,5 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jericho 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

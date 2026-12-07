@@ -1,0 +1,30 @@
+{
+  "id": "MAT.22.15",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Fariseus e herodianos",
+      "texto": "Os fariseus mandam os seus discípulos junto com os herodianos.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:16",
+      "original": "Enviaram-lhe seus discípulos juntamente com os herodianos"
+    },
+    {
+      "titulo": "Um imposto contestado",
+      "texto": "Josefo conta que Judas, o Gaulonita, dizia que o recenseamento romano era uma introdução à escravidão.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.1",
+      "original": "who both said that this taxation was no better than an introduction to slavery"
+    },
+    {
+      "titulo": "A moeda do tributo",
+      "texto": "Jesus pede para ver a moeda do tributo.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:19",
+      "original": "Mostrai-me a moeda do tributo"
+    }
+  ],
+  "revisado": false
+}

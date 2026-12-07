@@ -1,0 +1,58 @@
+{
+  "id": "MAT.22.23",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "22:24"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Abraão",
+      "versos": [
+        "22:32"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A lei do levirato",
+      "texto": "Os saduceus citam Deuteronômio 25: o irmão deve casar com a viúva e dar descendência ao morto.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:24",
+      "original": "(Dt 25, 5-6)"
+    },
+    {
+      "titulo": "A alma morre com o corpo",
+      "texto": "Josefo resume a doutrina dos saduceus: a alma morre com o corpo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.4",
+      "original": "But the doctrine of the Sadducees is this: That souls die with the bodies"
+    },
+    {
+      "titulo": "Poucos, mas importantes",
+      "texto": "Josefo diz que essa doutrina era aceita por poucos, mas da maior dignidade.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.4",
+      "original": "this doctrine is received but by a few, yet by those still of the greatest dignity"
+    },
+    {
+      "titulo": "Como os anjos",
+      "texto": "Na ressurreição, ninguém se casa: serão como os anjos de Deus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:30",
+      "original": "serão como os anjos de Deus no céu"
+    }
+  ],
+  "revisado": false
+}

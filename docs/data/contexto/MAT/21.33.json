@@ -1,0 +1,30 @@
+{
+  "id": "MAT.21.33",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A vinha de Isaías",
+      "texto": "A descrição da vinha retoma Isaías 5.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 12:1",
+      "original": "edificou uma torre (Is 5, 1-2)"
+    },
+    {
+      "titulo": "A pedra angular",
+      "texto": "Jesus cita o Salmo 117 (118 na numeração hebraica): a pedra rejeitada tornou-se pedra angular.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 21:42",
+      "original": "Nunca lestes nas Escrituras (Sl 117, 22-23)"
+    },
+    {
+      "titulo": "A um povo que dê frutos",
+      "texto": "Só Mateus traz a sentença: o reino será dado a um povo que produza os seus frutos.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 21:43",
+      "original": "será dado a um povo que produza os frutos dele"
+    }
+  ],
+  "revisado": false
+}
