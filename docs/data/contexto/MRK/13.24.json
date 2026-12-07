@@ -1,0 +1,11 @@
+{
+  "id": "MRK.13.24",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Nem o Filho", "texto": "Marcos diz que ninguém sabe o dia nem a hora, nem os anjos, nem o Filho, só o Pai.", "origem": "fonte", "fonte": "ms:MRK 13:32", "original": "nem os anjos do céu, nem o Filho, mas só o Pai" },
+    { "titulo": "Como nos dias de Noé", "texto": "Mateus compara a vinda do Filho do homem aos dias de Noé.", "origem": "fonte", "fonte": "ms:MAT 24:37", "original": "Assim como foi nos dias de Noé" }
+  ],
+  "revisado": false
+}

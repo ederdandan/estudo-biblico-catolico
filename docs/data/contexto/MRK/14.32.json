@@ -1,0 +1,18 @@
+{
+  "id": "MRK.14.32",
+  "quando": null,
+  "lugares": [
+    { "nome": "Getsemani", "versos": ["14:32"], "ident": "Gethsemane", "lat": 31.779419, "lon": 35.239425, "fonte": "openbible:Gethsemane" }
+  ],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["14:33", "14:37"], "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.", "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture", "origem": "ia+fonte", "fonte": "easton:Peter" },
+    { "nome": "Tiago", "versos": ["14:33"], "resumo": "Com João e Pedro, esteve presente na transfiguração, na ressurreição da filha de Jairo e no jardim com o Senhor.", "original": "With John and Peter he was present at the transfiguration (Matt. 17:1; Mark 9:2), at the raising of Jairus’s daughter (Mark 5:37-43), and in the garden with our Lord", "origem": "ia+fonte", "fonte": "easton:James 1" },
+    { "nome": "João", "versos": ["14:33"], "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.", "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida", "origem": "ia+fonte", "fonte": "easton:John 3" }
+  ],
+  "curiosidades": [
+    { "titulo": "Lagar de azeite", "texto": "Getsemani quer dizer \"lagar de azeite\": um olival ao pé do monte das Oliveiras, onde Jesus costumava retirar-se com os discípulos.", "origem": "ia+fonte", "fonte": "easton:Gethsemane", "original": "Oil-press, the name of an olive-yard at the foot of the Mount of Olives, to which Jesus was wont to retire" },
+    { "titulo": "Abba", "texto": "Marcos conserva a palavra aramaica que Jesus usou na oração: Abba, Pai.", "origem": "fonte", "fonte": "ms:MRK 14:36", "original": "Abba, Pai" },
+    { "titulo": "Suor como sangue", "texto": "Lucas conta que um anjo veio confortá-lo e que o seu suor se tornou como gotas de sangue.", "origem": "fonte", "fonte": ["ms:LUK 22:43", "ms:LUK 22:44"], "original": "O seu suor tornou-se como gotas de sangue" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "MRK.14.1",
+  "quando": null,
+  "lugares": [
+    { "nome": "Betânia", "versos": ["14:3"], "ident": "Al Eizariya", "lat": 31.771661, "lon": 35.255903, "fonte": "openbible:Bethany 1" }
+  ],
+  "pessoas": [
+    { "nome": "Simão, o leproso", "versos": ["14:3"], "resumo": "Leproso de Betânia, em cuja casa a cabeça do Senhor foi ungida com bálsamo.", "original": "A leper of Bethany, in whose house Mary anointed our Lord’s head with ointment", "origem": "ia+fonte", "fonte": "easton:Simon 5" },
+    { "nome": "Judas Iscariotes", "versos": ["14:10"], "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.", "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles", "origem": "ia+fonte", "fonte": "easton:Judas 2" }
+  ],
+  "curiosidades": [
+    { "titulo": "Quem era a mulher", "texto": "Marcos não diz o nome da mulher; João conta que foi Maria e que ela ungiu os pés de Jesus.", "origem": "fonte", "fonte": ["ms:MRK 14:3", "ms:JHN 12:3"], "original": "Então tomou Maria uma libra de bálsamo feito de nardo puro de grande preço" },
+    { "titulo": "Trinta moedas", "texto": "Mateus diz o preço combinado com Judas: trinta moedas de prata.", "origem": "fonte", "fonte": "ms:MAT 26:15", "original": "Justaram trinta moedas de prata" },
+    { "titulo": "No palácio de Caifás", "texto": "Mateus situa a conspiração no palácio do sumo sacerdote Caifás.", "origem": "fonte", "fonte": "ms:MAT 26:3", "original": "no palácio do sumo pontífice, que se chamava Caifás" },
+    { "titulo": "A festa dos Ázimos", "texto": "Josefo explica que a festa dos pães ázimos, chamada Páscoa, é memória da libertação do Egito.", "origem": "ia+fonte", "fonte": "josefo:Ant 17.9.3", "original": "is a memorial of their deliverance out of Egypt" }
+  ],
+  "revisado": false
+}

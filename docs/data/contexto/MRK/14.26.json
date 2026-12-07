@@ -1,0 +1,16 @@
+{
+  "id": "MRK.14.26",
+  "quando": null,
+  "lugares": [
+    { "nome": "monte das Oliveiras", "ident": "Mount of Olives", "lat": 31.777946, "lon": 35.245686, "fonte": "openbible:Mount of Olives", "versos": ["14:26"] },
+    { "nome": "Galileia", "versos": ["14:28"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" }
+  ],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["14:29"], "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.", "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture", "origem": "ia+fonte", "fonte": "easton:Peter" }
+  ],
+  "curiosidades": [
+    { "titulo": "Cantados os salmos", "texto": "Marcos registra que a ceia terminou com o canto dos salmos.", "origem": "fonte", "fonte": "ms:MRK 14:26", "original": "Cantados os salmos" },
+    { "titulo": "A segunda vez", "texto": "Só Marcos fala do galo cantando duas vezes; em João, basta que o galo cante.", "origem": "fonte", "fonte": ["ms:MRK 14:30", "ms:JHN 13:38"], "original": "antes que o galo cante a segunda vez" }
+  ],
+  "revisado": false
+}

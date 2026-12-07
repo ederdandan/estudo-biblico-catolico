@@ -1,0 +1,15 @@
+{
+  "id": "MRK.13.14",
+  "quando": null,
+  "lugares": [
+    { "nome": "Judeia", "versos": ["13:14"], "ident": "Judea 1", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Judea 1" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Predita por Daniel", "texto": "Mateus identifica a abominação da desolação como a que foi predita pelo profeta Daniel.", "origem": "fonte", "fonte": "ms:MAT 24:15", "original": "que foi predita pelo profeta Daniel (Dn 9, 27; Dn 11, 31; Dn 12, 11)" },
+    { "titulo": "Nem em dia de sábado", "texto": "Marcos pede que a fuga não aconteça no inverno; Mateus acrescenta: nem em dia de sábado.", "origem": "fonte", "fonte": ["ms:MRK 13:18", "ms:MAT 24:20"], "original": "ou em dia de sábado" },
+    { "titulo": "Jerusalém sitiada", "texto": "Lucas fala diretamente de Jerusalém sitiada por exércitos.", "origem": "fonte", "fonte": "ms:LUK 21:20", "original": "Jerusalém é sitiada por exércitos" },
+    { "titulo": "Falsos profetas", "texto": "Josefo conta que, no incêndio do Templo, um falso profeta levou muitos à morte anunciando que Deus mandava subir ao Templo para receber sinais da libertação; e havia então muitos falsos profetas.", "origem": "ia+fonte", "fonte": "josefo:Guerra 6.5.2", "original": "Now there was then a great number of false prophets suborned by the tyrants to impose on the people" }
+  ],
+  "revisado": false
+}

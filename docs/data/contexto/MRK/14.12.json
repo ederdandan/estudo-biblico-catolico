@@ -1,0 +1,14 @@
+{
+  "id": "MRK.14.12",
+  "quando": null,
+  "lugares": [
+    { "nome": "Jerusalém", "versos": ["14:13"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Pedro e João", "texto": "Marcos fala de dois discípulos; Lucas diz que foram Pedro e João.", "origem": "fonte", "fonte": ["ms:MRK 14:13", "ms:LUK 22:8"], "original": "Jesus enviou Pedro e João" },
+    { "titulo": "Uma bilha de água", "texto": "O sinal dado aos dois é um homem levando uma bilha de água.", "origem": "fonte", "fonte": "ms:MRK 14:13", "original": "um homem levando uma bilha de água" },
+    { "titulo": "Quantos cordeiros?", "texto": "Josefo conta que, numa Páscoa do seu tempo, foram contados 256.500 sacrifícios; como cada um era comido por pelo menos dez pessoas, ele calcula mais de 2,7 milhões de participantes.", "origem": "ia+fonte", "fonte": "josefo:Guerra 6.9.3", "original": "found the number of sacrifices was two hundred and fifty-six thousand five hundred; which, upon the allowance of no more than ten that feast together, amounts to two millions seven hundred thousand and two hundred persons" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "MRK.13.1",
+  "quando": null,
+  "lugares": [ { "nome": "monte das Oliveiras", "ident": "Mount of Olives", "lat": 31.777946, "lon": 35.245686, "fonte": "openbible:Mount of Olives", "versos": ["13:3"] } ],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["13:3"], "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.", "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture", "origem": "ia+fonte", "fonte": "easton:Peter" },
+    { "nome": "Tiago", "versos": ["13:3"], "resumo": "Com João e Pedro, esteve presente na transfiguração, na ressurreição da filha de Jairo e no jardim com o Senhor.", "original": "With John and Peter he was present at the transfiguration (Matt. 17:1; Mark 9:2), at the raising of Jairus’s daughter (Mark 5:37-43), and in the garden with our Lord", "origem": "ia+fonte", "fonte": "easton:James 1" },
+    { "nome": "João", "versos": ["13:3"], "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.", "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida", "origem": "ia+fonte", "fonte": "easton:John 3" },
+    { "nome": "André", "versos": ["13:3"], "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.", "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter", "origem": "ia+fonte", "fonte": "easton:Andrew" }
+  ],
+  "curiosidades": [
+    { "titulo": "Que pedras!", "texto": "Josefo diz que o Templo foi construído com pedras brancas e fortes, de 25 côvados de comprimento cada uma.", "origem": "ia+fonte", "fonte": "josefo:Ant 15.11.3", "original": "the temple was built of stones that were white and strong, and each of their length was twenty-five cubits" },
+    { "titulo": "Uma montanha de neve", "texto": "Para quem chegava de longe, diz Josefo, o Templo parecia uma montanha coberta de neve.", "origem": "ia+fonte", "fonte": "josefo:Guerra 5.5.6", "original": "this temple appeared to strangers, when they were coming to it at a distance, like a mountain covered with snow" },
+    { "titulo": "Belas pedras e ricas ofertas", "texto": "Lucas diz que alguns comentavam que o Templo estava ornado de belas pedras e de ricas ofertas.", "origem": "fonte", "fonte": "ms:LUK 21:5", "original": "estava ornado de belas pedras e de ricas ofertas" },
+    { "titulo": "Pedra sobre pedra", "texto": "Josefo conta que, depois da tomada de Jerusalém, Tito mandou demolir a cidade inteira e o Templo, poupando só algumas torres e um trecho da muralha.", "origem": "ia+fonte", "fonte": "josefo:Guerra 7.1.1", "original": "Caesar gave orders that they should now demolish the entire city and temple" }
+  ],
+  "revisado": false
+}

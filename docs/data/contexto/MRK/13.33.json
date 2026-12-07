@@ -1,0 +1,12 @@
+{
+  "id": "MRK.13.33",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "As quatro vigílias", "texto": "Marcos enumera quatro momentos da noite: à tarde, à meia-noite, ao cantar do galo e pela manhã.", "origem": "fonte", "fonte": "ms:MRK 13:35", "original": "se de tarde, se à meia-noite, se ao cantar do galo, se pela manhã" },
+    { "titulo": "Corações pesados", "texto": "Lucas adverte contra os excessos de comer e beber e os cuidados desta vida.", "origem": "fonte", "fonte": "ms:LUK 21:34", "original": "com os cuidados desta vida" },
+    { "titulo": "As dez virgens", "texto": "Mateus desenvolve o chamado à vigilância com a parábola das dez virgens.", "origem": "fonte", "fonte": "ms:MAT 25:1", "original": "semelhante o reino dos céus a dez virgens" }
+  ],
+  "revisado": false
+}
