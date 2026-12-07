@@ -1,0 +1,65 @@
+{
+  "id": "JHN.9.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Blind Man Healed"
+  },
+  "lugares": [
+    {
+      "nome": "Siloé",
+      "versos": [
+        "9:7",
+        "9:11"
+      ],
+      "ident": "Pool of Siloam",
+      "lat": 31.770556,
+      "lon": 35.235,
+      "fonte": "openbible:Siloam"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "9:29"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A piscina de Siloé",
+      "texto": "Foi identificada com a Birket Silwan, no baixo vale do Tiropeon. A água chega por um canal subterrâneo, cheio de curvas, de 1.750 pés, que vem da \"fonte da Virgem\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Siloam, Pool of",
+      "original": "It has been identified with the Birket Silwan in the lower Tyropoeon valley, to the south-east of the hill of Zion. The water which flows into this pool intermittingly by a subterranean channel springs from the “Fountain of the Virgin” (q.v.). The length of this channel, which has several windings, is 1,750 feet"
+    },
+    {
+      "titulo": "A inscrição do túnel",
+      "texto": "Em 1880, um jovem que andava pelo canal descobriu uma inscrição na rocha, o registro hebraico mais antigo do gênero; ela conta como o túnel foi construído.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Siloam, Pool of",
+      "original": "Many years ago (1880) a youth, while wading up the conduit by which the water enters the pool, accidentally discovered an inscription cut in the rock, on the eastern side, about 19 feet from the pool. This is the oldest extant Hebrew record of the kind. It has with great care been deciphered by scholars, and has been found to be an account of the manner in which the tunnel was constructed."
+    },
+    {
+      "titulo": "Água doce e abundante",
+      "texto": "Josefo chama Siloé de fonte de água doce, e em grande quantidade.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 5.4.1",
+      "original": "for that is the name of a fountain which hath sweet water in it, and this in great plenty also"
+    },
+    {
+      "titulo": "Expulsos da sinagoga",
+      "texto": "Os pais do cego tinham medo: quem confessasse Jesus como o Cristo seria expulso da sinagoga.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 9:22",
+      "original": "se alguém confessasse que Jesus era o Cristo, fosse expulso da sinagoga"
+    }
+  ],
+  "revisado": false
+}

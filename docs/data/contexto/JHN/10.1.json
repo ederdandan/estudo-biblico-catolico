@@ -1,0 +1,42 @@
+{
+  "id": "JHN.10.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/The Good Shepherd Teaching"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Vai adiante delas",
+      "texto": "O Easton, citando Deane, descreve o pastor da Palestina: de manhã tirava o rebanho do aprisco e ia à frente dele até o pasto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shepherd",
+      "original": "In early morning he led forth the flock from the fold, marching at its head to the spot where they were to be pastured."
+    },
+    {
+      "titulo": "Contadas à porta",
+      "texto": "À noite trazia o rebanho de volta e contava as ovelhas que passavam sob a vara, à porta do aprisco, para ver se faltava alguma.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shepherd",
+      "original": "At night he brought the flock home to the fold, counting them as they passed under the rod at the door to assure himself that none were missing."
+    },
+    {
+      "titulo": "O lobo e o ladrão",
+      "texto": "Muitas vezes tinha de guardar o aprisco de noite contra as feras e contra os ladrões.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shepherd",
+      "original": "Often he had to guard the fold through the dark hours from the attack of wild beasts, or the wily attempts of the prowling thief"
+    },
+    {
+      "titulo": "Pastor em sentido figurado",
+      "texto": "Na Escritura a palavra é usada em sentido figurado para a relação dos governantes com os súditos e de Deus com o seu povo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shepherd",
+      "original": "This word is used figuratively to represent the relation of rulers to their subjects and of God to his people"
+    }
+  ],
+  "revisado": false
+}

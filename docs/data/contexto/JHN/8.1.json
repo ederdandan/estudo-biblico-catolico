@@ -1,0 +1,67 @@
+{
+  "id": "JHN.8.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Woman Caught in Adultery"
+  },
+  "lugares": [
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "8:1"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "8:5"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O monte das Oliveiras",
+      "texto": "Tem esse nome pelas oliveiras que cobrem as encostas; é uma serra a leste de Jerusalém, separada da cidade pelo vale do Cedron.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Olives, Mount of",
+      "original": "So called from the olive trees with which its sides are clothed, is a mountain ridge on the east of Jerusalem (1 Kings 11:7; Ezek. 11:23; Zech. 14:4), from which it is separated by the valley of Kidron."
+    },
+    {
+      "titulo": "A cinco estádios",
+      "texto": "Josefo situa o monte das Oliveiras defronte da cidade, a cinco estádios de distância.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.8.6",
+      "original": "the Mount of Olives, as it was called, which lay over against the city, and at the distance of five furlongs"
+    },
+    {
+      "titulo": "Perto do Templo",
+      "texto": "Pelas coordenadas do OpenBible, o monte das Oliveiras fica a 1,1 km do ponto que o OpenBible usa para Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount of Olives",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "O apedrejamento",
+      "texto": "O apedrejamento era uma pena prescrita pela Lei para certas faltas; o Easton cita, entre outros, Dt 22,21.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Stoning",
+      "original": "A form of punishment (Lev. 20:2; 24:14; Deut. 13:10; 17:5; 22:21) prescribed for certain offences."
+    }
+  ],
+  "revisado": false
+}

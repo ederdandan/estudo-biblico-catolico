@@ -1,0 +1,53 @@
+{
+  "id": "JHN.8.31",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Light of the World/I am discourse"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "8:33"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nunca fomos escravos",
+      "texto": "Os ouvintes respondem que, como descendentes de Abraão, nunca foram escravos de ninguém.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 8:33",
+      "original": "nunca fomos escravos de ninguém"
+    },
+    {
+      "titulo": "Tu és um samaritano",
+      "texto": "Para insultar Jesus, chamam-no de samaritano.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 8:48",
+      "original": "tu és um samaritano e que tens demônio"
+    },
+    {
+      "titulo": "Judeus e samaritanos segundo Josefo",
+      "texto": "Josefo diz que os samaritanos negavam o parentesco com os judeus quando estes estavam em dificuldades, e se diziam parentes quando os viam prosperar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 11.8.6",
+      "original": "that when the Jews are in adversity, they deny that they are of kin to them, and then they confess the truth; but when they perceive that some good fortune hath befallen them, they immediately pretend to have communion with them"
+    },
+    {
+      "titulo": "Menos de cinquenta anos",
+      "texto": "Os judeus objetam: \"Tu ainda não tens cinquenta anos, e viste Abraão!\"",
+      "origem": "fonte",
+      "fonte": "ms:JHN 8:57",
+      "original": "Tu ainda não tens cinquenta anos, e viste Abraão!"
+    }
+  ],
+  "revisado": false
+}

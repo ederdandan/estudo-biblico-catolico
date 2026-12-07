@@ -1,0 +1,42 @@
+{
+  "id": "JHN.8.12",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Light of the World/I am discourse"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As lâmpadas da festa",
+      "texto": "Entre os ritos acrescentados mais tarde à festa dos Tabernáculos estava o de acender lâmpadas à noite, em memória da coluna de fogo no deserto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacles, Feast of",
+      "original": "(2) of lighting the lamps at night, a memorial of the pillar of fire by night during their wanderings"
+    },
+    {
+      "titulo": "No lugar do gazofilácio",
+      "texto": "Jesus disse estas palavras ensinando no Templo, junto ao gazofilácio.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 8:20",
+      "original": "no lugar do gazofilácio, ensinando no templo"
+    },
+    {
+      "titulo": "O gazofilácio",
+      "texto": "Não parece ter sido um edifício à parte: o nome era dado aos treze cofres de bronze, chamados \"trombetas\" pela forma da abertura, onde se punham as ofertas. Ficavam no átrio exterior, o \"átrio das mulheres\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Treasury",
+      "original": "It does not appear that there was a separate building so called. The name was given to the thirteen brazen chests, called “trumpets,” from the form of the opening into which the offerings of the temple worshippers were put. These stood in the outer “court of the women.”"
+    },
+    {
+      "titulo": "Duas testemunhas",
+      "texto": "Jesus lembra a regra da Lei: o testemunho de duas pessoas é digno de fé.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 8:17",
+      "original": "o testemunho de duas pessoas é digno de fé"
+    }
+  ],
+  "revisado": false
+}
