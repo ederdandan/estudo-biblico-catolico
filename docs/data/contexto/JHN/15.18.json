@@ -1,0 +1,30 @@
+{
+  "id": "JHN.15.18",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Fora das sinagogas",
+      "texto": "Jesus avisa que os discípulos serão expulsos das sinagogas.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 16:2",
+      "original": "Lançar-vos-ão fora das sinagogas"
+    },
+    {
+      "titulo": "O Sinédrio",
+      "texto": "O Sinédrio era o conselho supremo da nação, com tribunais menores nas cidades da Palestina. No tempo de Cristo as suas funções eram limitadas; o Easton cita Jo 16,2.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Council",
+      "original": "The Jewish councils were the Sanhedrim, or supreme council of the nation, which had subordinate to it smaller tribunals (the “judgment,” perhaps, in Matt. 5:21, 22) in the cities of Palestine (Matt. 10:17; Mark 13:9). In the time of Christ the functions of the Sanhedrim were limited (John 16:2; 2 Cor. 11:24)."
+    },
+    {
+      "titulo": "Odiaram-me sem motivo",
+      "texto": "Jesus cita os Salmos: \"Odiaram-me sem motivo\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 15:25",
+      "original": "Odiaram-me sem motivo"
+    }
+  ],
+  "revisado": false
+}

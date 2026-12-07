@@ -1,0 +1,30 @@
+{
+  "id": "JHN.16.5",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O Defensor",
+      "texto": "Aqui o Matos Soares traduz o Paráclito por \"Defensor\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 16:7",
+      "original": "o Defensor não virá a vós"
+    },
+    {
+      "titulo": "Chamado para defender",
+      "texto": "O Easton explica que paracletos é aquele que é chamado para junto de outro para ajudá-lo num tribunal, defendendo-o.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Comforter",
+      "original": "“one who is summoned to the side of another” to help him in a court of justice by defending him"
+    },
+    {
+      "titulo": "Uma pessoa que age",
+      "texto": "O Easton cita esta passagem para mostrar que o Espírito Santo é pessoa: ele repreende, ajuda, glorifica e intercede.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Holy Ghost",
+      "original": "He reproves, helps, glorifies, intercedes (John 16:7-13; Rom. 8:26)."
+    }
+  ],
+  "revisado": false
+}

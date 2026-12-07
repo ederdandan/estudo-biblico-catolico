@@ -1,0 +1,23 @@
+{
+  "id": "JHN.16.16",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As dores do parto",
+      "texto": "Na Escritura, os tempos de desgraça são comparados às dores de parto, e os de prosperidade à alegria que vem depois do nascimento; o Easton cita Jo 16,21-22.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Birth",
+      "original": "Seasons of misfortune are likened to the pains of a woman in travail, and seasons of prosperity to the joy that succeeds child-birth (Isa. 13:8; Jer. 4:31; John 16:21, 22)."
+    },
+    {
+      "titulo": "Sereis espalhados",
+      "texto": "Jesus anuncia que os discípulos serão dispersos e o deixarão só.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 16:32",
+      "original": "sereis espalhados, cada um para seu lado"
+    }
+  ],
+  "revisado": false
+}

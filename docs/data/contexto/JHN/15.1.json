@@ -1,0 +1,30 @@
+{
+  "id": "JHN.15.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A videira na Palestina",
+      "texto": "A videira era um dos produtos mais importantes da Palestina. A primeira menção está na história de Noé, e as ruínas de vinhedos em terraços mostram que os judeus a cultivavam muito.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Vine",
+      "original": "One of the most important products of Palestine. The first mention of it is in the history of Noah (Gen. 9:20). It is afterwards frequently noticed both in the Old and New Testaments, and in the ruins of terraced vineyards there are evidences that it was extensively cultivated by the Jews."
+    },
+    {
+      "titulo": "A vinha de Deus",
+      "texto": "Já nos Salmos o povo de Deus é comparado a uma videira; aqui Cristo diz de si mesmo: \"Eu sou a videira\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Vine",
+      "original": "The Church is compared to a vine (Ps. 80:8), and Christ says of himself, “I am the vine” (John 15:1)."
+    },
+    {
+      "titulo": "O vinhateiro",
+      "texto": "Cultivar a terra era dos ofícios mais antigos e honrados; todos os hebreus, menos os dedicados ao culto, eram lavradores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Husbandman",
+      "original": "It was one of the first occupations, and was esteemed most honourable (Gen. 9:20; 26:12, 14; 37:7, etc.). All the Hebrews, except those engaged in religious services, were husbandmen."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": "JHN.17.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Olhos ao céu",
+      "texto": "Jesus reza levantando os olhos ao céu.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 17:1",
+      "original": "levantando os olhos ao céu"
+    },
+    {
+      "titulo": "A intercessão de Cristo",
+      "texto": "O Easton cita esta oração como exemplo da intercessão de Cristo pelos seus enquanto estava na terra.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Intercession of Christ",
+      "original": "When on earth he made intercession for his people (Luke 23:34; John 17:20; Heb. 5:7)"
+    },
+    {
+      "titulo": "O filho da perdição",
+      "texto": "Dos que o Pai lhe deu, nenhum se perdeu, exceto o filho da perdição.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 17:12",
+      "original": "excepto o filho da perdição"
+    }
+  ],
+  "revisado": false
+}
