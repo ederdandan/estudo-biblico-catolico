@@ -1,0 +1,76 @@
+{
+  "id": "MAT.13.53",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 31.",
+    "fonte": "theographic:event/2nd Rejection at Nazareth"
+  },
+  "lugares": [
+    {
+      "nome": "Nazaré",
+      "versos": [
+        "13:54"
+      ],
+      "ident": "Nazareth",
+      "lat": 32.70214,
+      "lon": 35.29769,
+      "fonte": "openbible:Nazareth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "13:55"
+      ],
+      "resumo": "Esposa de José e mãe de Jesus.",
+      "original": "The wife of Joseph, the mother of Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 1"
+    },
+    {
+      "nome": "Simão",
+      "versos": [
+        "13:55"
+      ],
+      "resumo": "Um dos irmãos de nosso Senhor.",
+      "original": "One of the brothers of our Lord",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O carpinteiro",
+      "texto": "Mateus chama Jesus de \"filho do carpinteiro\"; Marcos, de \"o carpinteiro\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 13:55",
+        "ms:MRK 6:3"
+      ],
+      "original": "não é este o filho do carpinteiro"
+    },
+    {
+      "titulo": "Poucos milagres",
+      "texto": "Mateus diz que Jesus fez ali poucos milagres; Marcos, que não podia fazer milagre algum, exceto curar alguns enfermos.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 13:58",
+        "ms:MRK 6:5"
+      ],
+      "original": "apenas curou alguns poucos enfermos"
+    },
+    {
+      "titulo": "Nazaré e Cafarnaum",
+      "texto": "Pelas coordenadas do OpenBible, Nazaré fica a 32,7 km de Cafarnaum.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Nazareth",
+        "openbible:Capernaum"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,31 @@
+{
+  "id": "MAT.13.44",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Seaside Parables and Miracle"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Parábolas próprias",
+      "texto": "O tesouro escondido, a pérola e a rede só aparecem em Mateus.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 13:44",
+        "ms:MAT 13:47"
+      ],
+      "original": "um tesouro escondido num campo"
+    },
+    {
+      "titulo": "Coisas novas e velhas",
+      "texto": "O discurso fecha com o escriba instruído no reino, que tira do seu tesouro coisas novas e velhas.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 13:52",
+      "original": "tira do seu tesouro coisas novas e velhas"
+    }
+  ],
+  "revisado": false
+}

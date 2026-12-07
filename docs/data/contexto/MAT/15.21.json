@@ -1,0 +1,80 @@
+{
+  "id": "MAT.15.21",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Healing Canaanite Daughter"
+  },
+  "lugares": [
+    {
+      "nome": "Tiro",
+      "versos": [
+        "15:21"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "15:21"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "15:22"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Siro-fenícia ou cananeia",
+      "texto": "Marcos chama a mulher de siro-fenícia; Mateus, de cananeia.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MRK 7:26",
+        "ms:MAT 15:22"
+      ],
+      "original": "uma Cananeia, que tinha saído daqueles arredores"
+    },
+    {
+      "titulo": "As ovelhas desgarradas",
+      "texto": "Só Mateus traz a resposta de Jesus: foi enviado apenas às ovelhas desgarradas da casa de Israel.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 15:24",
+      "original": "às ovelhas desgarradas da casa de Israel"
+    },
+    {
+      "titulo": "Cidades livres",
+      "texto": "Josefo conta que Antônio não deu Tiro e Sidónia a Cleópatra, por serem cidades livres desde os antepassados.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 15.4.1",
+      "original": "excepting Tyre and Sidon, which he knew to have been free cities from their ancestors"
+    },
+    {
+      "titulo": "Fora da Galileia",
+      "texto": "Pelas coordenadas do OpenBible, Tiro fica a 55,9 km de Cafarnaum.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Tyre",
+        "openbible:Capernaum"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

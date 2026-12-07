@@ -1,0 +1,35 @@
+{
+  "id": "MAT.13.1",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Seaside Parables and Miracle"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Uma barca como púlpito",
+      "texto": "A multidão era tanta que Jesus entrou numa barca e ensinou dali, com o povo em pé na praia.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 13:2",
+      "original": "foi preciso entrar numa barca e sentar-se nela"
+    },
+    {
+      "titulo": "Trinta, sessenta, cem",
+      "texto": "Mateus enumera os três rendimentos da boa terra: cem, sessenta e trinta por um.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 13:8",
+      "original": "uns grãos deram cem por um, outros sessenta, outros trinta"
+    },
+    {
+      "titulo": "Isaías 6",
+      "texto": "Só Mateus cita por extenso a profecia de Isaías 6,9-10 sobre os que ouvem e não entendem.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 13:14",
+      "original": "cumpre-se neles a profecia de Isaías (Is 6, 9-10)"
+    }
+  ],
+  "revisado": false
+}

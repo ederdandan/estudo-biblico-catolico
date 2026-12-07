@@ -1,0 +1,35 @@
+{
+  "id": "MAT.13.24",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Seaside Parables and Miracle"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Só em Mateus",
+      "texto": "A parábola do joio, semeado pelo inimigo enquanto os homens dormiam, só aparece em Mateus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 13:25",
+      "original": "veio o seu inimigo, e semeou cizânia no meio do trigo"
+    },
+    {
+      "titulo": "Três medidas de farinha",
+      "texto": "A mulher da parábola mistura o fermento em três medidas de farinha.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 13:33",
+      "original": "mistura em três medidas de farinha"
+    },
+    {
+      "titulo": "Salmo 77",
+      "texto": "Mateus vê no ensino por parábolas o cumprimento do Salmo 77,2 (78 na numeração hebraica).",
+      "origem": "fonte",
+      "fonte": "ms:MAT 13:35",
+      "original": "Abrirei em parábolas a minha boca"
+    }
+  ],
+  "revisado": false
+}

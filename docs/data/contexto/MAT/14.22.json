@@ -1,0 +1,67 @@
+{
+  "id": "MAT.14.22",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Jesus Walks on Water"
+  },
+  "lugares": [
+    {
+      "nome": "Genesaré",
+      "versos": [
+        "14:34"
+      ],
+      "ident": "El Ghuweir",
+      "lat": 32.860556,
+      "lon": 35.507222,
+      "fonte": "openbible:Gennesaret"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "14:28"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Pedro sobre as águas",
+      "texto": "Só Mateus conta que Pedro também andou sobre as águas e começou a afundar.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 14:28",
+        "ms:MAT 14:30"
+      ],
+      "original": "começando a submergir-se, gritou, dizendo: \"Senhor salva-me!\""
+    },
+    {
+      "titulo": "A quarta vigília",
+      "texto": "Jesus vai ao encontro dos discípulos na quarta vigília da noite.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 14:25",
+      "original": "na quarta vigília da noite"
+    },
+    {
+      "titulo": "O paraíso da Galileia",
+      "texto": "A planície de Genesaré, pela fertilidade e beleza, foi chamada \"o paraíso da Galileia\"; hoje se chama el-Ghuweir.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gennesaret 1",
+      "original": "The plain of Gennesaret has been called, from its fertility and beauty, “the Paradise of Galilee.” It is now called el-Ghuweir."
+    },
+    {
+      "titulo": "Tiberíades",
+      "texto": "Josefo conta que Herodes, o tetrarca, fundou junto ao lago de Genesaré uma cidade com o nome de Tibério: Tiberíades.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.2.3",
+      "original": "built a city of the same name with him, and called it Tiberias. He built it in the best part of Galilee, at the lake of Gennesareth"
+    }
+  ],
+  "revisado": false
+}

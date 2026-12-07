@@ -1,0 +1,56 @@
+{
+  "id": "MAT.15.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Commandments and Tradition Discourse"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Isaías",
+      "versos": [
+        "15:7"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    },
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "15:15"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Vindos de Jerusalém",
+      "texto": "Os críticos vêm de Jerusalém: escribas e fariseus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 15:1",
+      "original": "uns escribas e fariseus de Jerusalém"
+    },
+    {
+      "titulo": "A tradição dos pais",
+      "texto": "Josefo explica que os fariseus transmitiam ao povo muitas observâncias recebidas dos pais e não escritas na lei de Moisés.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 13.10.6",
+      "original": "the Pharisees have delivered to the people a great many observances by succession from their fathers, which are not written in the laws of Moses"
+    },
+    {
+      "titulo": "Guias de cegos",
+      "texto": "Só Mateus traz o dito sobre os fariseus como cegos que guiam cegos.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 15:14",
+      "original": "são cegos, e guias de cegos"
+    }
+  ],
+  "revisado": false
+}

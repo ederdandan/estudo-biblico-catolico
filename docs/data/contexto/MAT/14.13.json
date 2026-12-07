@@ -1,0 +1,35 @@
+{
+  "id": "MAT.14.13",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Feeding of Five Thousand"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Sem contar mulheres e crianças",
+      "texto": "Só Mateus precisa que os cinco mil eram homens, sem contar mulheres e crianças.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 14:21",
+      "original": "cinco mil homens, sem contar mulheres e crianças"
+    },
+    {
+      "titulo": "Pães de cevada",
+      "texto": "João conta que os cinco pães eram de cevada e estavam com um jovem.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 6:9",
+      "original": "cinco pães de cevada e dois peixes"
+    },
+    {
+      "titulo": "Perto de Betsaida",
+      "texto": "Lucas situa a cena no território de Betsaida.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:10",
+      "original": "retirou-se aparte a um lugar do território de Betsaida"
+    }
+  ],
+  "revisado": false
+}

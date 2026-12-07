@@ -1,0 +1,213 @@
+{
+ "_nota": "Pessoas recorrentes do contexto (nome, resumo, original, fonte), já conferidas. Usadas pelo ctx-gen.mjs.",
+ "pedro": {
+  "nome": "Simão (Pedro)",
+  "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+  "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+  "fonte": "easton:Peter"
+ },
+ "pedro2": {
+  "nome": "Simão (Pedro)",
+  "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.",
+  "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona",
+  "fonte": "easton:Peter"
+ },
+ "pedro3": {
+  "nome": "Simão (Pedro)",
+  "resumo": "Tinha um irmão mais novo, André, que foi quem primeiro o levou a Jesus.",
+  "original": "He had a younger brother called Andrew, who first brought him to Jesus",
+  "fonte": "easton:Peter"
+ },
+ "jb": {
+  "nome": "João Batista",
+  "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+  "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+  "fonte": "easton:John the Baptist"
+ },
+ "jb2": {
+  "nome": "João Batista",
+  "resumo": "O \"precursor de nosso Senhor\". Era de família sacerdotal: o pai, Zacarias, era sacerdote da classe de Abias, e a mãe, Isabel, descendia de Arão.",
+  "original": "He was of priestly descent. His father, Zacharias, was a priest of the course of Abia (1 Chr. 24:10), and his mother, Elisabeth, was of the daughters of Aaron",
+  "fonte": "easton:John the Baptist"
+ },
+ "joao": {
+  "nome": "João",
+  "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+  "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+  "fonte": "easton:John 3"
+ },
+ "moises": {
+  "nome": "Moisés",
+  "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+  "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+  "fonte": "easton:Moses"
+ },
+ "david": {
+  "nome": "David",
+  "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+  "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+  "fonte": "easton:David"
+ },
+ "satanas": {
+  "nome": "Satanás",
+  "resumo": "O nome quer dizer adversário, acusador.",
+  "original": "Adversary; accuser",
+  "fonte": "easton:Satan"
+ },
+ "andre": {
+  "nome": "André",
+  "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.",
+  "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter",
+  "fonte": "easton:Andrew"
+ },
+ "tiago": {
+  "nome": "Tiago",
+  "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.",
+  "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter",
+  "fonte": "easton:James 1"
+ },
+ "tiago2": {
+  "nome": "Tiago",
+  "resumo": "Com João e Pedro, esteve presente na transfiguração, na ressurreição da filha de Jairo e no jardim com o Senhor.",
+  "original": "With John and Peter he was present at the transfiguration (Matt. 17:1; Mark 9:2), at the raising of Jairus’s daughter (Mark 5:37-43), and in the garden with our Lord",
+  "fonte": "easton:James 1"
+ },
+ "madalena": {
+  "nome": "Maria Madalena",
+  "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+  "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+  "fonte": "easton:Magdalene"
+ },
+ "mateus": {
+  "nome": "Mateus",
+  "resumo": "O nome Mateus quer dizer \"dom de Deus\". Filho de Alfeu, era publicano, cobrador de impostos em Cafarnaum.",
+  "original": "Gift of God, a common Jewish name after the Exile. He was the son of Alphaeus, and was a publican or tax-gatherer at Capernaum",
+  "fonte": "easton:Matthew"
+ },
+ "abraao": {
+  "nome": "Abraão",
+  "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+  "original": "Father of a multitude, son of Terah",
+  "fonte": "easton:Abraham"
+ },
+ "judas": {
+  "nome": "Judas Iscariotes",
+  "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+  "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+  "fonte": "easton:Judas 2"
+ },
+ "maria": {
+  "nome": "Maria",
+  "resumo": "Esposa de José e mãe de Jesus.",
+  "original": "The wife of Joseph, the mother of Jesus",
+  "fonte": "easton:Mary 1"
+ },
+ "elias": {
+  "nome": "Elias",
+  "resumo": "\"O Tesbita\", o Elias do Novo Testamento.",
+  "original": "“The Tishbite,” the “Elias” of the New Testament",
+  "fonte": "easton:Elijah 1"
+ },
+ "zebedeu": {
+  "nome": "Zebedeu",
+  "resumo": "Pescador da Galileia, marido de Salomé e pai de Tiago e João.",
+  "original": "A Galilean fisherman, the husband of Salome (q.v.), and the father of James and John",
+  "fonte": "easton:Zebedee"
+ },
+ "pilatos": {
+  "nome": "Pilatos",
+  "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+  "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+  "fonte": "easton:Pilate, Pontius"
+ },
+ "bartolomeu": {
+  "nome": "Bartolomeu",
+  "resumo": "\"Filho de Tolmai\"; geralmente identificado com Natanael.",
+  "original": "Son of Tolmai, one of the twelve apostles (Matt. 10:3; Acts 1:13); generally supposed to have been the same as Nathanael",
+  "fonte": "easton:Bartholomew"
+ },
+ "tome": {
+  "nome": "Tomé",
+  "resumo": "O nome quer dizer \"gêmeo\"; era chamado também Dídimo, o equivalente grego do nome hebraico.",
+  "original": "Twin, one of the twelve (Matt. 10:3; Mark 3:18, etc.). He was also called Didymus (John 11:16; 20:24), which is the Greek equivalent of the Hebrew name",
+  "fonte": "easton:Thomas"
+ },
+ "tadeu": {
+  "nome": "Tadeu",
+  "resumo": "O nome quer dizer \"peito\". Mateus o chama de Lebeu; Lucas, de Judas, irmão de Tiago.",
+  "original": "Breast, the name of one of the apostles (Mark 3:18), called “Lebbaeus” in Matt. 10:3, and in Luke 6:16, “Judas the brother of James;”",
+  "fonte": "easton:Thaddaeus"
+ },
+ "cananeu": {
+  "nome": "Simão, o Cananeu",
+  "resumo": "\"Cananeu\" não indica alguém de Canaã: vem do siríaco Kanean, nome de uma seita judaica.",
+  "original": "This word “Canaanite” does not mean a native of Canaan, but is derived from the Syriac word Kanean or Kaneniah, which was the name of a Jewish sect",
+  "fonte": "easton:Simon 1"
+ },
+ "antipas": {
+  "nome": "Herodes (Antipas)",
+  "resumo": "Filho de Herodes e de Maltace.",
+  "original": "Herod’s son by Malthace",
+  "fonte": "easton:Herod Antipas"
+ },
+ "isaias": {
+  "nome": "Isaías",
+  "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+  "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+  "fonte": "easton:Isaiah 1"
+ },
+ "herodes": {
+  "nome": "Herodes",
+  "resumo": "Herodes, o Grande: filho de Antípatro, idumeu, e de Cipros, árabe de família nobre. Feito rei da Judeia pelo Senado romano.",
+  "original": "the son of Antipater, an Idumaean, and Cypros, an Arabian of noble descent",
+  "fonte": "easton:Herod the Great"
+ },
+ "salomao": {
+  "nome": "Salomão",
+  "resumo": "Filho de David e Betsabé; sucedeu ao pai ainda jovem. Natã o chamou Jedidias, \"amado do Senhor\".",
+  "original": "Nathan, to whom his education was intrusted, called him Jedidiah, i.e., “beloved of the Lord”",
+  "fonte": "easton:Solomon"
+ },
+ "filipe": {
+  "nome": "Filipe",
+  "resumo": "Natural de Betsaida, \"a cidade de André e de Pedro\".",
+  "original": "One of the twelve apostles; a native of Bethsaida, “the city of Andrew and Peter”",
+  "fonte": "easton:Philip 1"
+ },
+ "jose": {
+  "nome": "José",
+  "resumo": "Pai adotivo do Senhor; vivia em Nazaré, na Galileia, e era carpinteiro. É chamado \"homem justo\".",
+  "original": "The foster-father of our Lord (Matt. 1:16; Luke 3:23). He lived at Nazareth in Galilee (Luke 2:4). He is called a “just man.” He was by trade a carpenter",
+  "fonte": "easton:Joseph 4"
+ },
+ "jairo": {
+  "nome": "Jairo",
+  "resumo": "Chefe da sinagoga de Cafarnaum, cuja filha única Jesus restituiu à vida.",
+  "original": "A ruler of the synagogue at Capernaum, whose only daughter Jesus restored to life",
+  "fonte": "easton:Jairus"
+ },
+ "tiago-menor": {
+  "nome": "Tiago, filho de Alfeu",
+  "resumo": "Filho de Alfeu, ou Cléofas, \"irmão\" (parente próximo) do Senhor; chamado Tiago \"o Menor\", provavelmente por ser de baixa estatura.",
+  "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord (Gal. 1:18, 19), called James “the Less,” or “the Little,” probably because he was of low stature",
+  "fonte": "easton:James 2"
+ },
+ "salome": {
+  "nome": "Salomé",
+  "resumo": "Esposa de Zebedeu e mãe de Tiago e João; provavelmente irmã de Maria, a mãe do Senhor.",
+  "original": "The wife of Zebedee and mother of James and John (Mat. 27:56), and probably the sister of Mary, the mother of our Lord",
+  "fonte": "easton:Salome 1"
+ },
+ "jonas": {
+  "nome": "Jonas",
+  "resumo": "O nome quer dizer \"pomba\"; filho de Amati, de Gat-Hefer, profeta de Israel.",
+  "original": "A dove, the son of Amittai of Gath-hepher. He was a prophet of Israel",
+  "fonte": "easton:Jonah"
+ },
+ "jose-arim": {
+  "nome": "José de Arimateia",
+  "resumo": "Natural de Arimateia, homem rico e membro do Sinédrio.",
+  "original": "A native of Arimathea, probably the Ramah of the Old Testament (1 Sam. 1:19), a man of wealth, and a member of the Sanhedrim",
+  "fonte": "easton:Joseph 5"
+ }
+}

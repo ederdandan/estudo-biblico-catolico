@@ -1,0 +1,69 @@
+{
+  "id": "MAT.15.29",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Feeding of Four Thousand"
+  },
+  "lugares": [
+    {
+      "nome": "mar da Galileia",
+      "versos": [
+        "15:29"
+      ],
+      "ident": "Sea of Galilee",
+      "lat": 32.818906,
+      "lon": 35.590033,
+      "fonte": "openbible:Sea of Galilee"
+    },
+    {
+      "nome": "Magadan",
+      "versos": [
+        "15:39"
+      ],
+      "ident": "another name for Magdala",
+      "lat": 32.827069,
+      "lon": 35.513552,
+      "fonte": "openbible:Magadan"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Magadan ou Dalmanuta",
+      "texto": "Mateus diz que Jesus foi para Magadan; Marcos, para Dalmanuta. O Easton nota que Magdala, a terra de Maria Madalena, só aparece aqui.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Magdala",
+        "ms:MRK 8:10"
+      ],
+      "original": "A tower, a town in Galilee, mentioned only in Matt. 15:39. In the parallel passage in Mark 8:10 this place is called Dalmanutha. It was the birthplace of Mary called the Magdalen"
+    },
+    {
+      "titulo": "Sem contar mulheres e crianças",
+      "texto": "Mateus repete a precisão: quatro mil homens, sem contar mulheres e crianças.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 15:38",
+      "original": "quatro mil homens, sem contar mulheres e crianças"
+    },
+    {
+      "titulo": "Muitas curas",
+      "texto": "Antes da multiplicação, Mateus resume as curas: coxos, cegos, mudos, estropiados e muitos outros.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 15:30",
+      "original": "coxos, cegos, mudos, estropiados e muitos outros"
+    },
+    {
+      "titulo": "Magadan e Cafarnaum",
+      "texto": "Pelas coordenadas do OpenBible, Magadan fica a 8,3 km de Cafarnaum.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Magadan",
+        "openbible:Capernaum"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

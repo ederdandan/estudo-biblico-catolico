@@ -1,0 +1,76 @@
+{
+  "id": "MAT.14.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "A prisão de João está datada de c. 27, e a sua morte, de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/John Beheaded"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Herodes (Antipas)",
+      "versos": [
+        "14:1"
+      ],
+      "resumo": "Filho de Herodes e de Maltace.",
+      "original": "Herod’s son by Malthace",
+      "origem": "ia+fonte",
+      "fonte": "easton:Herod Antipas"
+    },
+    {
+      "nome": "João Batista",
+      "versos": [
+        "14:2"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    },
+    {
+      "nome": "Filipe",
+      "versos": [
+        "14:3"
+      ],
+      "resumo": "Filho de Herodes, o Grande; primeiro marido de Herodíades e pai de Salomé.",
+      "original": "He was the son of Herod the Great, and the first husband of Herodias, and the father of Salome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Maqueronte",
+      "texto": "Os Evangelhos não dizem onde João foi morto; Josefo o situa na fortaleza de Maqueronte.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "he was sent a prisoner, out of Herod's suspicious temper, to Macherus, the castle I before mentioned, and was there put to death"
+    },
+    {
+      "titulo": "O nome da moça",
+      "texto": "Os Evangelhos não dão o nome da filha de Herodíades; Josefo a chama de Salomé.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 18.5.4",
+        "ms:MAT 14:6"
+      ],
+      "original": "who had a daughter, Salome"
+    },
+    {
+      "titulo": "Não te é lícito",
+      "texto": "João censurava Herodes por ter tomado Herodíades como mulher.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 14:4",
+      "original": "Não te é lícito tê-la por mulher"
+    },
+    {
+      "titulo": "Um castigo de Deus",
+      "texto": "Josefo registra que alguns judeus viram na derrota do exército de Herodes um castigo pela morte de João.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "some of the Jews thought that the destruction of Herod's army came from God, and that very justly, as a punishment of what he did against John"
+    }
+  ],
+  "revisado": false
+}

@@ -159,11 +159,16 @@ async function cmdContextoHist(id, key) {
     return books[B][cc - 1]?.[vv - 1] ?? '';
   };
   const out = (s = '') => console.log(s);
+  // CURTO=1: sem texto bíblico, paralelos só como referência, pessoas da tabela padrão sem verbete, Josefo sem ruído.
+  const CURTO = !!process.env.CURTO;
+  const padrao = CURTO ? new Set(Object.values(await json(join(ROOT, 'scripts', 'contexto-pessoas.json'))).map((t) => t.fonte).filter(Boolean)) : new Set();
 
   out(`# ${per.id} · ${per.referencia} · ${per.titulo}`);
-  out('Regra: toda frase aponta para um trecho impresso aqui. `original` = cópia exata (substring) do texto entre «».\n');
-  out('## Texto (Matos Soares)');
-  for (const k of per.versos) out(`${k} ${await ms(id, k)}`);
+  if (!CURTO) {
+    out('Regra: toda frase aponta para um trecho impresso aqui. `original` = cópia exata (substring) do texto entre «».\n');
+    out('## Texto (Matos Soares)');
+    for (const k of per.versos) out(`${k} ${await ms(id, k)}`);
+  }
 
   out('\n## Quando (Theographic: estimativas, sempre "c.")');
   for (const e of per.eventos) {
@@ -177,7 +182,9 @@ async function cmdContextoHist(id, key) {
   if (Object.keys(paralelos).length) {
     out('\n## Paralelos no Matos Soares (pelos eventos do Theographic; citar como "ms:MAT 8:28")');
     // PAR (opcional): no máximo PAR versículos por livro paralelo; os demais só como referência.
-    const PAR = +(process.env.PAR || 0);
+    const PAR = CURTO ? 0 : +(process.env.PAR || 0);
+    if (CURTO) { for (const [B, set] of Object.entries(paralelos)) out(`${B}: ${[...set].join(' ')}`); }
+    else
     for (const [B, set] of Object.entries(paralelos)) {
       const ks = [...set];
       for (const k of PAR ? ks.slice(0, PAR) : ks) out(`[ms:${B} ${k}] ${await ms(B, k)}`);
@@ -203,7 +210,7 @@ async function cmdContextoHist(id, key) {
   out('\n## Quem');
   for (const p of per.pessoas) {
     out(`- ${p.nome ?? '?'} (${p.en}) · versos ${p.versos.join(' ')} [${p.fonte}]`);
-    if (!SEM_EASTON.has(p.en)) for (const e of p.easton) out(`    [${e.fonte}] «${cut(e.texto, MAX)}»`);
+    if (!SEM_EASTON.has(p.en)) for (const e of p.easton) out(padrao.has(e.fonte) ? `    [${e.fonte}] (na tabela padrão)` : `    [${e.fonte}] «${cut(e.texto, MAX)}»`);
   }
   if (!per.pessoas.length) out('- (ninguém marcado)');
 
@@ -236,6 +243,9 @@ async function cmdContextoHist(id, key) {
   };
   const pref = new Set([...chaves].flatMap((k) => PREFER[k] || []));
   for (const pid of pref) if (jos.paragrafos[pid] && !score.has(pid)) score.set(pid, { n: 0, ks: [...chaves].filter((k) => PREFER[k]?.includes(pid)) });
+  // Parágrafos que só batem por palavra genérica e nunca serviram (CURTO=1 os descarta).
+  const RUIDO = new Set(['Guerra 4.4.7', 'Ant 12.5.5', 'Ant 14.1.2', 'Ant 14.1.3', 'Ant 14.4.4', 'Ant 14.4.5', 'Ant 14.5.4', 'Ant 14.7.3', 'Ant 14.10.3', 'Ant 15.3.9', 'Ant 15.6.5', 'Ant 16.1.2', 'Ant 16.2.4', 'Guerra 1.3.5', 'Guerra 3.9.7', 'Ant 12.8.1']);
+  if (CURTO) for (const pid of RUIDO) score.delete(pid);
   const top = [...score].sort((a, b) => pref.has(b[0]) - pref.has(a[0]) || b[1].ks.length - a[1].ks.length || era(b[0]) - era(a[0]) || b[1].n - a[1].n).slice(0, JOS);
   out(`\n## Josefo (Whiston; chaves: ${[...chaves].join(', ') || '—'}) · [colchetes] = acréscimo do tradutor`);
   // Parágrafo longo: recortes (substrings exatas) em volta de cada chave, separados por " … ".
