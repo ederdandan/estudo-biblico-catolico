@@ -1,0 +1,54 @@
+{
+  "id": "JHN.2.13",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 3 a.C.",
+    "fonte": "theographic:event/First Passover and Temple Cleansing"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:13",
+        "2:23"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Quarenta e seis anos",
+      "texto": "Os judeus respondem que aquele templo levou quarenta e seis anos para ser edificado.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 2:20",
+      "original": "Este templo foi edificado em quarenta e seis anos"
+    },
+    {
+      "titulo": "A obra de Herodes",
+      "texto": "Josefo conta que Herodes, no décimo oitavo ano do seu reinado, empreendeu reconstruir por conta própria o templo de Deus, maior e mais alto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 15.11.1",
+      "original": "And now Herod, in the eighteenth year of his reign, and after the acts already mentioned, undertook a very great work, that is, to build of himself the temple of God"
+    },
+    {
+      "titulo": "A Páscoa segundo Josefo",
+      "texto": "Josefo descreve a Páscoa como memória da libertação do Egito: nela se imolavam mais vítimas do que em qualquer outra festa, e vinha do campo uma multidão inumerável.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 17.9.3",
+      "original": "is a memorial of their deliverance out of Egypt, when they offer sacrifices with great alacrity; and when they are required to slay more sacrifices in number than at any other festival; and when an innumerable multitude came thither out of the country"
+    },
+    {
+      "titulo": "O zelo da tua casa",
+      "texto": "Os discípulos lembram-se do Salmo: \"O zelo da tua casa devorou-me\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 2:17",
+      "original": "O zelo da tua casa devorou-me"
+    }
+  ],
+  "revisado": false
+}

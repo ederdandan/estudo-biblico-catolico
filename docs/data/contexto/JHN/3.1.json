@@ -1,0 +1,63 @@
+{
+  "id": "JHN.3.1",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 30.",
+    "fonte": "theographic:event/Jesus and Nicodemus"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Nicodemos",
+      "versos": [
+        "3:1"
+      ],
+      "resumo": "Nome que quer dizer \"o povo é vencedor\"; fariseu e membro do Sinédrio.",
+      "original": "The people is victor, a Pharisee and a member of the Sanhedrin",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicodemus"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "3:14"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De noite",
+      "texto": "Nicodemos vai ter com Jesus de noite.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 3:2",
+      "original": "foi ter com Jesus, de noite"
+    },
+    {
+      "titulo": "Nicodemos reaparece",
+      "texto": "O Easton nota que Nicodemos volta a aparecer duas vezes: no Sinédrio, protestando contra o que tramavam contra Cristo (7,50-52), e na preparação do corpo de Cristo para a sepultura (19,39).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicodemus",
+      "original": "He is next met with in the Sanhedrin (7:50-52), where he protested against the course they were taking in plotting against Christ. Once more he is mentioned as taking part in the preparation for the anointing and burial of the body of Christ (John 19:39)"
+    },
+    {
+      "titulo": "Os fariseus",
+      "texto": "Josefo diz que os fariseus eram tidos como os mais hábeis na explicação exata das leis.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.8.14",
+      "original": "the Pharisees are those who are esteemed most skillful in the exact explication of their laws"
+    },
+    {
+      "titulo": "A serpente no deserto",
+      "texto": "Jesus compara a sua elevação à serpente que Moisés levantou no deserto.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 3:14",
+      "original": "como Moisés levantou no deserto a serpente"
+    }
+  ],
+  "revisado": false
+}

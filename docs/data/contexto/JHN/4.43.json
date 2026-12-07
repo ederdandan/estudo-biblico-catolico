@@ -1,0 +1,66 @@
+{
+  "id": "JHN.4.43",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 30.",
+    "fonte": "theographic:event/Jesus visits Galilee"
+  },
+  "lugares": [
+    {
+      "nome": "Caná",
+      "versos": [
+        "4:46"
+      ],
+      "ident": "Horbat Qana",
+      "lat": 32.8222,
+      "lon": 35.30269,
+      "fonte": "openbible:Cana"
+    },
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "4:46"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "De Cafarnaum a Caná",
+      "texto": "O funcionário real morava em Cafarnaum e foi encontrar Jesus em Caná. Pelas identificações do OpenBible (Tell Hum e Horbat Qana), são 26,3 km entre as duas.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Capernaum",
+        "openbible:Cana"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "A hora sétima",
+      "texto": "Os criados dizem a hora exata em que a febre deixou o menino: a hora sétima do dia anterior.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 4:52",
+      "original": "Ontem, à hora sétima, o deixou a febre"
+    },
+    {
+      "titulo": "O segundo milagre",
+      "texto": "João conta este como o segundo milagre de Jesus depois de voltar da Judeia para a Galileia.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 4:54",
+      "original": "Foi este o segundo milagre que Jesus fez"
+    },
+    {
+      "titulo": "Profeta na sua pátria",
+      "texto": "O evangelista lembra o dito de Jesus: um profeta não tem respeito na sua pátria.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 4:44",
+      "original": "um profeta não tem respeito na sua pátria"
+    }
+  ],
+  "revisado": false
+}

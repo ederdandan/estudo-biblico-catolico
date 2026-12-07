@@ -1,0 +1,87 @@
+{
+  "id": "JHN.3.22",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 30.",
+    "fonte": "theographic:event/John the Baptist Witnesses"
+  },
+  "lugares": [
+    {
+      "nome": "Enon",
+      "versos": [
+        "3:23"
+      ],
+      "ident": "Umm el Umdan",
+      "lat": 32.38152,
+      "lon": 35.52821,
+      "fonte": "openbible:Aenon"
+    },
+    {
+      "nome": "Salím",
+      "versos": [
+        "3:23"
+      ],
+      "ident": "Tel Shalem",
+      "lat": 32.399167,
+      "lon": 35.526389,
+      "fonte": "openbible:Salim"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "3:26"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "3:23"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\". Era de família sacerdotal: o pai, Zacarias, era sacerdote da classe de Abias, e a mãe, Isabel, descendia de Arão.",
+      "original": "He was of priestly descent. His father, Zacharias, was a priest of the course of Abia (1 Chr. 24:10), and his mother, Elisabeth, was of the daughters of Aaron",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Lugar de fontes",
+      "texto": "Enon quer dizer \"fontes\". O Easton o situa provavelmente perto da nascente do Wady Far'ah, um vale aberto entre o monte Ebal e o Jordão, cheio de fontes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:AEnon",
+      "original": "Springs, a place near Salim where John baptized (John 3:23). It was probably near the upper source of the Wady Far’ah, an open valley extending from Mount Ebal to the Jordan. It is full of springs."
+    },
+    {
+      "titulo": "Enon e Salím",
+      "texto": "Pelas identificações do OpenBible (Umm el Umdan e Tel Shalem), Enon e Salím ficam a 2,0 km uma da outra.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Aenon",
+        "openbible:Salim"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Antes da prisão",
+      "texto": "O evangelista anota que João ainda não tinha sido preso.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 3:24",
+      "original": "João ainda não tinha sido posto na prisão"
+    },
+    {
+      "titulo": "O batismo segundo Josefo",
+      "texto": "Josefo diz que João mandava os judeus praticar a virtude, a justiça uns com os outros e a piedade para com Deus, e assim virem ao batismo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "commanded the Jews to exercise virtue, both as to righteousness towards one another, and piety towards God, and so to come to baptism"
+    }
+  ],
+  "revisado": false
+}

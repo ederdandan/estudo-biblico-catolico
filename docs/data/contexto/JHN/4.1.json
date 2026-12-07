@@ -1,0 +1,100 @@
+{
+  "id": "JHN.4.1",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 30.",
+    "fonte": "theographic:event/The Samaritan Woman"
+  },
+  "lugares": [
+    {
+      "nome": "Sicar",
+      "versos": [
+        "4:5"
+      ],
+      "ident": "Askar",
+      "lat": 32.21776,
+      "lon": 35.28897,
+      "fonte": "openbible:Sychar"
+    },
+    {
+      "nome": "monte Garizim",
+      "versos": [
+        "4:20"
+      ],
+      "ident": "Mount Gerizim",
+      "lat": 32.199444,
+      "lon": 35.272778,
+      "fonte": "openbible:Mount Gerizim"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "4:20",
+        "4:21"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jacó",
+      "versos": [
+        "4:5",
+        "4:6",
+        "4:12"
+      ],
+      "resumo": "O nome quer dizer \"o que segue nos calcanhares de outro\", \"suplantador\"; segundo dos filhos gêmeos de Isaac e Rebeca.",
+      "original": "One who follows on another’s heels; supplanter, (Gen. 25:26; 27:36; Hos. 12:2-4), the second born of the twin sons of Isaac by Rebekah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    },
+    {
+      "nome": "José",
+      "versos": [
+        "4:5"
+      ],
+      "resumo": "O mais velho dos dois filhos de Jacó com Raquel.",
+      "original": "The elder of the two sons of Jacob by Rachel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sicar",
+      "texto": "Desde os cruzados, Sicar costumava ser identificada com Siquém; explorações mais recentes a identificaram com Askar, pequena cidade samaritana no sopé sul do Ebal, cerca de uma milha ao norte do poço de Jacó.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sychar",
+      "original": "has been from the time of the Crusaders usually identified with Sychem or Shechem (John 4:5). It has now, however, as the result of recent explorations, been identified with ‘Askar, a small Samaritan town on the southern base of Ebal, about a mile to the north of Jacob’s well."
+    },
+    {
+      "titulo": "Esta montanha",
+      "texto": "Pelas coordenadas do OpenBible, Sicar (Askar) fica a 2,5 km do monte Garizim.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Sychar",
+        "openbible:Mount Gerizim"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Jerusalém ou Garizim",
+      "texto": "Josefo conta uma disputa antiga: os de Jerusalém diziam que o seu templo era santo e mandavam para lá os sacrifícios; os samaritanos queriam que fossem enviados ao monte Garizim.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 12.1.1",
+      "original": "those of Jerusalem said that their temple was holy, and resolved to send their sacrifices thither; but the Samaritans were resolved that they should be sent to Mount Gerizzim."
+    },
+    {
+      "titulo": "Judeus e samaritanos",
+      "texto": "O evangelista explica o espanto da mulher: os judeus não se davam com os samaritanos.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 4:9",
+      "original": "Com efeito os Judeus não comunicam com os Samaritanos"
+    }
+  ],
+  "revisado": false
+}
