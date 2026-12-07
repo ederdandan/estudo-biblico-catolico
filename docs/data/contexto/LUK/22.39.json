@@ -1,0 +1,65 @@
+{
+  "id": "LUK.22.39",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "22:39"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "22:47"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Segundo o seu costume",
+      "texto": "Lucas diz que Jesus ia ao monte das Oliveiras segundo o seu costume.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:39",
+      "original": "segundo o seu costume, para o monte das Oliveiras"
+    },
+    {
+      "titulo": "Suor como sangue",
+      "texto": "Só Lucas fala do anjo que o confortava e do suor como gotas de sangue.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 22:43",
+        "ms:LUK 22:44"
+      ],
+      "original": "O seu suor tornou-se como gotas de sangue"
+    },
+    {
+      "titulo": "A orelha curada",
+      "texto": "Só Lucas diz que era a orelha direita e que Jesus a curou.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 22:50",
+        "ms:LUK 22:51"
+      ],
+      "original": "tendo-lhe tocado a orelha, o sarou"
+    },
+    {
+      "titulo": "Monte das Oliveiras",
+      "texto": "O monte tem esse nome pelas oliveiras que cobrem as suas encostas; fica a leste de Jerusalém, separado pelo vale do Cedron.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Olives, Mount of",
+      "original": "So called from the olive trees with which its sides are clothed, is a mountain ridge on the east of Jerusalem"
+    }
+  ],
+  "revisado": false
+}

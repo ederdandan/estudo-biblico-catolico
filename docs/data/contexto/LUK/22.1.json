@@ -1,0 +1,68 @@
+{
+  "id": "LUK.22.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "22:3"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    },
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "22:8"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "João",
+      "versos": [
+        "22:8"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Satanás entrou em Judas",
+      "texto": "Lucas diz que Satanás entrou em Judas antes de ele ir combinar a traição.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:3",
+      "original": "Ora Satanás entrou em Judas"
+    },
+    {
+      "titulo": "Pedro e João",
+      "texto": "Só Lucas diz quem preparou a Páscoa: Pedro e João.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:8",
+      "original": "Jesus enviou Pedro e João"
+    },
+    {
+      "titulo": "Um homem com uma bilha",
+      "texto": "O sinal para achar a casa é um homem levando uma bilha de água.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:10",
+      "original": "um homem levando uma bilha de água"
+    },
+    {
+      "titulo": "Memorial do Egito",
+      "texto": "Josefo explica que a festa dos ázimos, chamada Páscoa, é memorial da libertação do Egito.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 17.9.3",
+      "original": "is a memorial of their deliverance out of Egypt"
+    }
+  ],
+  "revisado": false
+}

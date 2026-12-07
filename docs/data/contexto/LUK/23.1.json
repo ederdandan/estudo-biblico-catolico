@@ -1,0 +1,68 @@
+{
+  "id": "LUK.23.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "23:1"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    },
+    {
+      "nome": "Herodes (Antipas)",
+      "versos": [
+        "23:7"
+      ],
+      "resumo": "Filho de Herodes e de Maltace.",
+      "original": "Herod’s son by Malthace",
+      "origem": "ia+fonte",
+      "fonte": "easton:Herod Antipas"
+    },
+    {
+      "nome": "Barrabás",
+      "versos": [
+        "23:18"
+      ],
+      "resumo": "O nome quer dizer \"filho de Abba\" ou \"de um pai\"; ladrão notório que foi solto em lugar de Jesus.",
+      "original": "I.e., son of Abba or of a father, a notorious robber",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barabbas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Proibindo o tributo",
+      "texto": "Entre as acusações a Pilatos está a de proibir dar tributo a César.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:2",
+      "original": "proibindo dar tributo a César"
+    },
+    {
+      "titulo": "Jesus diante de Herodes",
+      "texto": "Só Lucas conta que Pilatos mandou Jesus a Herodes, que estava em Jerusalém naqueles dias.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:7",
+      "original": "remeteu-o a Herodes"
+    },
+    {
+      "titulo": "Inimigos que viraram amigos",
+      "texto": "Herodes e Pilatos, antes inimigos, ficaram amigos naquele dia.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:12",
+      "original": "Naquele dia, ficaram amigos Herodes e Pilatos"
+    },
+    {
+      "titulo": "As insígnias de César",
+      "texto": "Josefo conta que Pilatos fez entrar de noite em Jerusalém as imagens de César nas insígnias, o que causou grande tumulto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.9.2",
+      "original": "sent by night those images of Caesar that are called ensigns into Jerusalem"
+    }
+  ],
+  "revisado": false
+}

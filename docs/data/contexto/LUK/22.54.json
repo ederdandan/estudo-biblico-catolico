@@ -1,0 +1,48 @@
+{
+  "id": "LUK.22.54",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "22:54"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Pois é galileu",
+      "texto": "A terceira acusação contra Pedro: ele é galileu.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:59",
+      "original": "pois é galileu"
+    },
+    {
+      "titulo": "O olhar de Jesus",
+      "texto": "Só Lucas conta que o Senhor se voltou e olhou para Pedro quando o galo cantou.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:61",
+      "original": "o Senhor olhou para Pedro"
+    },
+    {
+      "titulo": "Adivinha!",
+      "texto": "Os guardas vendam Jesus e lhe perguntam quem bateu nele.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:64",
+      "original": "Adivinha, quem é que te deu?"
+    },
+    {
+      "titulo": "Quando foi dia",
+      "texto": "Em Lucas, a sessão do Sinédrio acontece quando amanhece.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:66",
+      "original": "Quando foi dia, juntaram-se os anciães do povo"
+    }
+  ],
+  "revisado": false
+}

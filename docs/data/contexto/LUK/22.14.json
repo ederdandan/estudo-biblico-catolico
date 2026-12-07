@@ -1,0 +1,54 @@
+{
+  "id": "LUK.22.14",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "22:31"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dois cálices",
+      "texto": "Lucas menciona um cálice antes do pão e outro depois da ceia.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 22:17",
+        "ms:LUK 22:20"
+      ],
+      "original": "Tomou da mesma sorte o cálice, depois de cear"
+    },
+    {
+      "titulo": "Quem é o maior?",
+      "texto": "Só Lucas põe na própria ceia a discussão sobre quem era o maior.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:24",
+      "original": "qual deles se devia considerar o maior"
+    },
+    {
+      "titulo": "Joeirar como trigo",
+      "texto": "Jesus avisa Pedro que Satanás quer joeirá-los como trigo, mas que rezou por ele.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 22:31",
+        "ms:LUK 22:32"
+      ],
+      "original": "para vos joeirar como trigo"
+    },
+    {
+      "titulo": "Duas espadas",
+      "texto": "Os discípulos mostram duas espadas; Jesus responde: \"Basta.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:38",
+      "original": "eis aqui duas espadas"
+    }
+  ],
+  "revisado": false
+}
