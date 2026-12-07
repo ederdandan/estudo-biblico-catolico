@@ -1,0 +1,137 @@
+{
+  "id": "LUK.6.12",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Apostles Chosen"
+  },
+  "lugares": [
+    {
+      "nome": "Tiro",
+      "versos": [
+        "6:17"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "6:17"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "6:14"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "André",
+      "versos": [
+        "6:14"
+      ],
+      "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.",
+      "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:Andrew"
+    },
+    {
+      "nome": "Bartolomeu",
+      "versos": [
+        "6:14"
+      ],
+      "resumo": "\"Filho de Tolmai\"; geralmente identificado com Natanael.",
+      "original": "Son of Tolmai, one of the twelve apostles (Matt. 10:3; Acts 1:13); generally supposed to have been the same as Nathanael",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bartholomew"
+    },
+    {
+      "nome": "Tomé",
+      "versos": [
+        "6:15"
+      ],
+      "resumo": "O nome quer dizer \"gêmeo\"; era chamado também Dídimo, o equivalente grego do nome hebraico.",
+      "original": "Twin, one of the twelve (Matt. 10:3; Mark 3:18, etc.). He was also called Didymus (John 11:16; 20:24), which is the Greek equivalent of the Hebrew name",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thomas"
+    },
+    {
+      "nome": "Simão, o Zelador",
+      "versos": [
+        "6:15"
+      ],
+      "resumo": "Lucas o chama de Zelador; Mateus e Marcos, de Cananeu, palavra que vem do siríaco e indicava uma seita judaica.",
+      "original": "He is also called “Zelotes” (Luke 6:15; Acts 1:13; R.V., “the Zealot”)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 1"
+    },
+    {
+      "nome": "Judas, irmão de Tiago",
+      "versos": [
+        "6:16"
+      ],
+      "resumo": "O mesmo apóstolo que Mateus chama de Lebeu e Marcos de Tadeu.",
+      "original": "called “Lebbaeus” in Matt. 10:3, and in Luke 6:16, “Judas the brother of James;”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thaddaeus"
+    },
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "6:16"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma noite em oração",
+      "texto": "Só Lucas diz que Jesus passou a noite inteira em oração antes de escolher os Doze.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:12",
+      "original": "passou toda a noite em oração a Deus"
+    },
+    {
+      "titulo": "Apóstolos",
+      "texto": "Lucas diz que Jesus deu aos Doze o nome de Apóstolos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:13",
+      "original": "aos quais deu o nome de Apóstolos"
+    },
+    {
+      "titulo": "Numa planície",
+      "texto": "Em Lucas, o discurso é feito numa planície, ao descer do monte; em Mateus, no monte.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 6:17",
+        "ms:MAT 5:1"
+      ],
+      "original": "Descendo com eles, parou numa planície"
+    },
+    {
+      "titulo": "Uma virtude que curava",
+      "texto": "Todos procuravam tocá-lo, porque saía dele uma virtude que curava.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:19",
+      "original": "saía dele uma virtude que os curava a todos"
+    }
+  ],
+  "revisado": false
+}

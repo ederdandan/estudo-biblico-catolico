@@ -1,0 +1,51 @@
+{
+  "id": "LUK.6.20",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Sermon on the Mount"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Pobres ou pobres de espírito",
+      "texto": "Lucas diz \"Bem-aventurados vós os pobres\"; Mateus, \"os pobres de espírito\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 6:20",
+        "ms:MAT 5:3"
+      ],
+      "original": "Bem-aventurados os pobres de espírito"
+    },
+    {
+      "titulo": "Fome de quê",
+      "texto": "Lucas fala dos que agora têm fome; Mateus, dos que têm fome e sede de justiça.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 6:21",
+        "ms:MAT 5:6"
+      ],
+      "original": "os que têm fome e sede da justiça"
+    },
+    {
+      "titulo": "Os ais",
+      "texto": "Só Lucas traz, depois das bem-aventuranças, quatro \"ais\": aos ricos, aos saciados, aos que riem e aos louvados por todos.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 6:24",
+        "ms:LUK 6:26"
+      ],
+      "original": "Mas, ai de vós, ó ricos!"
+    },
+    {
+      "titulo": "Vós",
+      "texto": "Em Lucas, as bem-aventuranças estão na segunda pessoa, dirigidas aos discípulos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:20",
+      "original": "Levantando os olhos para os seus discípulos"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,38 @@
+{
+  "id": "LUK.6.39",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Sermon on the Mount"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Cavou profundamente",
+      "texto": "Lucas acrescenta que o homem prudente cavou fundo antes de pôr os alicerces na rocha.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 6:48",
+        "ms:MAT 7:24"
+      ],
+      "original": "cavou profundamente, e pôs os alicerces sobre a rocha"
+    },
+    {
+      "titulo": "Figos e uvas",
+      "texto": "Ninguém colhe figos de espinheiros nem uvas de abrolhos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:44",
+      "original": "nem se colhem figos dos espinheiros"
+    },
+    {
+      "titulo": "Da abundância do coração",
+      "texto": "A boca fala da abundância do coração.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:45",
+      "original": "a boca fala da abundância do coração"
+    }
+  ],
+  "revisado": false
+}

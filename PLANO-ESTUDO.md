@@ -194,7 +194,7 @@ Pedir **uma etapa por vez**: "Faça a etapa 6.N do PLANO-ESTUDO.md". Ao concluir
 | 6.6 | **Aba Contexto no app.** Quarta aba em `studyView` e em `dayReadingView` (Texto · 4 Sentidos · Padres & CIC · Contexto): Quando (data ou linha do tempo) · Onde (mini-mapa SVG feito com as coordenadas, sem imagem externa) · Quem · Curiosidades (etiqueta de origem + "Ver original") · Fontes. Cache `contexto-1` no `sw.js`, `VERSION` +1, modo escuro, créditos no README. Testar no navegador com os 3 exemplos do esboço. | ✅ `ST.contexto()` em `study.js`; `contextoHtml` e `ctxMapHtml` em `app.js` (aba só aparece se o arquivo existir); cache `contexto-1`; `VERSION` 1.19.0, app 1.9.0; créditos no README. Testado no Chrome: estudo e Hoje (30º dom. B), claro e noturno, perícope sem arquivo volta para Texto |
 | 6.7 | **Marcos (piloto, 75).** Fluxo: `contexto-hist` → escrever `docs/data/contexto/MRK/{c}.{v}.json` → `check-contexto MRK`. Começar pelos 3 do esboço. Medir o consumo do Pro por perícope. Commit + push ao fechar. | ✅ 75/75 — 11 lotes de 4–9 perícopes. Da entrada em Jerusalém (11,1) em diante `quando` é null: o Theographic não dá ano aos eventos da Semana Santa. |
 | 6.8 | **Mateus (107).** Atenção às divergências de versificação (5,4↔5,5; cap. 17). | ✅ 107/107 — 12 lotes; a partir de Mt 13 com `ctx-gen.mjs` (especificação curta) e `CURTO=1`. Da entrada em Jerusalém (21,1) em diante `quando` é null. |
-| 6.9 | **Lucas (78).** | 🔄 17/78 |
+| 6.9 | **Lucas (78).** | 🔄 22/78 |
 | 6.10 | **João (48).** Jo 6: MS = moderno + 1 a partir de 6,52. | ⏳ 0/48 |
 | 6.11 | **Revisão** pelo usuário (`revisado: true`) e decisão sobre ampliar para Atos/NT e incluir Haydock e Catholic Encyclopedia. | ⏳ |
 

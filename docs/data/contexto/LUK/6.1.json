@@ -1,0 +1,53 @@
+{
+  "id": "LUK.6.1",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Corn on the Sabbath"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "6:3"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Machucando nas mãos",
+      "texto": "Só Lucas diz que os discípulos esfregavam as espigas nas mãos antes de comer.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:1",
+      "original": "machucando-as nas mãos, as comiam"
+    },
+    {
+      "titulo": "Sendo sumo sacerdote Abiatar",
+      "texto": "Marcos situa o episódio de David no tempo do sumo sacerdote Abiatar; Lucas e Mateus não nomeiam o sacerdote.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 2:26",
+      "original": "sendo sumo sacerdote Abiatar"
+    },
+    {
+      "titulo": "A mão direita",
+      "texto": "Só Lucas diz que era a mão direita que estava seca.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:6",
+      "original": "tinha a mão direita seca"
+    },
+    {
+      "titulo": "Correndo o olhar",
+      "texto": "Antes de curar, Jesus percorre a todos com o olhar.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:10",
+      "original": "correndo a todos com o olhar"
+    }
+  ],
+  "revisado": false
+}

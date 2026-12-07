@@ -1,0 +1,38 @@
+{
+  "id": "LUK.6.27",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Sermon on the Mount"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Misericordiosos ou perfeitos",
+      "texto": "Lucas diz \"Sede misericordiosos, como também vosso Pai é misericordioso\"; Mateus, \"Sede perfeitos\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 6:36",
+        "ms:MAT 5:48"
+      ],
+      "original": "Sede pois perfeitos, como vosso Pai celestial é perfeito"
+    },
+    {
+      "titulo": "Sem esperar nada",
+      "texto": "Jesus manda emprestar sem esperar nada em troca.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:35",
+      "original": "emprestai, sem daí esperardes nada"
+    },
+    {
+      "titulo": "Uma boa medida",
+      "texto": "A imagem da medida \"boa, cheia, recalcada e acogulada\", despejada nas dobras do vestido, só aparece em Lucas.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 6:38",
+      "original": "Uma medida boa, cheia, recalcada e acogulada"
+    }
+  ],
+  "revisado": false
+}
