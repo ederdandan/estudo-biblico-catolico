@@ -74,7 +74,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ pendente
 | 2.2 | Gerar por perícope: quatro sentidos, Lectio, tema central, sínteses dos Padres e notas | ✅ **75/75** — Marcos completo, todas validadas (`check`). Sínteses dos Padres conferidas com o texto integral da Catena |
 | 2.3 | Rodar o validador | ✅ a cada lote |
 | 2.4 | Revisão teológica pelo usuário (`revisado: true`) | ⏳ |
-| 2.5 | Medir o consumo do limite do Pro por perícope e decidir o ritmo | ⏳ |
+| 2.5 | Medir o consumo do limite do Pro por perícope e decidir o ritmo | ✅ superada: o ritmo foi decidido na prática e a Fase 4 gerou a Bíblia inteira (1828 perícopes) |
 
 Estimativa: 2–4 dias de calendário na geração; 5–8 h de revisão.
 
