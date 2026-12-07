@@ -1,0 +1,42 @@
+{
+  "id": "LUK.13.10",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Healing Woman With 18-year Infirmity"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Dezoito anos",
+      "texto": "A mulher estava encurvada havia dezoito anos, sem conseguir levantar a cabeça.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 13:11",
+      "original": "andava encurvada, e não podia absolutamente levantar a cabeça"
+    },
+    {
+      "titulo": "Filha de Abraão",
+      "texto": "Jesus chama a mulher de \"filha de Abraão\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 13:16",
+      "original": "esta filha de Abraão"
+    },
+    {
+      "titulo": "Seis dias para trabalhar",
+      "texto": "O chefe da sinagoga diz ao povo para vir ser curado nos seis dias de trabalho, não no sábado.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 13:14",
+      "original": "Há seis dias para trabalhar"
+    },
+    {
+      "titulo": "Mostarda na horta",
+      "texto": "Em Lucas, o grão de mostarda é semeado na horta e se torna uma grande planta.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 13:19",
+      "original": "semeou na sua horta"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,70 @@
+{
+  "id": "LUK.13.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Woes and Parables with Pharisees"
+  },
+  "lugares": [
+    {
+      "nome": "Siloé",
+      "versos": [
+        "13:4"
+      ],
+      "ident": "Pool of Siloam",
+      "lat": 31.770556,
+      "lon": 35.235,
+      "fonte": "openbible:Siloam"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "13:1"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os galileus de Pilatos",
+      "texto": "Só Lucas menciona os galileus cujo sangue Pilatos misturou com o dos sacrifícios.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 13:1",
+      "original": "cujo sangue Pilatos misturara com o dos sacrifícios deles"
+    },
+    {
+      "titulo": "A violência de Pilatos",
+      "texto": "Josefo conta outro episódio: num protesto contra Pilatos, ele infiltrou na multidão soldados disfarçados, com punhais sob as vestes, que espancaram tanto os agitadores como os que não eram.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.3.2",
+      "original": "So he habited a great number of his soldiers in their habit, who carried daggers under their garments"
+    },
+    {
+      "titulo": "A torre de Siloé",
+      "texto": "Dezoito homens morreram quando caiu a torre de Siloé. O tanque de Siloé, segundo o Easton, é a Birket Silwan, no vale do Tiropeon.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 13:4",
+        "easton:Siloam, Pool of"
+      ],
+      "original": "It has been identified with the Birket Silwan in the lower Tyropoeon valley"
+    },
+    {
+      "titulo": "Três anos sem fruto",
+      "texto": "O dono procurava fruto na figueira havia três anos; o vinhateiro pede mais um ano.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 13:7",
+        "ms:LUK 13:8"
+      ],
+      "original": "deixa-a ainda este ano"
+    }
+  ],
+  "revisado": false
+}

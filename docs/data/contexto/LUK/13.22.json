@@ -1,0 +1,56 @@
+{
+  "id": "LUK.13.22",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Herodes (Antipas)",
+      "versos": [
+        "13:31"
+      ],
+      "resumo": "Filho de Herodes e de Maltace.",
+      "original": "Herod’s son by Malthace",
+      "origem": "ia+fonte",
+      "fonte": "easton:Herod Antipas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Essa raposa",
+      "texto": "Jesus chama Herodes de \"essa raposa\", quando os fariseus o avisam de que Herodes quer matá-lo.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 13:31",
+        "ms:LUK 13:32"
+      ],
+      "original": "Ide dizer a essa raposa"
+    },
+    {
+      "titulo": "Fora de Jerusalém, não",
+      "texto": "\"Não convém que um profeta morra fora de Jerusalém.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 13:33",
+      "original": "não convém que um profeta morra fora de Jerusalém"
+    },
+    {
+      "titulo": "A galinha",
+      "texto": "O Easton nota que a galinha só aparece na Bíblia neste lamento de Jesus sobre Jerusalém (Mt 23,37; Lc 13,34).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hen",
+      "original": "It is noticeable that this familiar bird is only mentioned in these passages in connection with our Lord’s lamentation over the impenitence of Jerusalem"
+    },
+    {
+      "titulo": "Dos quatro pontos",
+      "texto": "Virão muitos do oriente, do ocidente, do norte e do sul.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 13:29",
+      "original": "do oriente, do ocidente, do norte, do sul"
+    }
+  ],
+  "revisado": false
+}

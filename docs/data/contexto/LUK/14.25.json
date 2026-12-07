@@ -1,0 +1,42 @@
+{
+  "id": "LUK.14.25",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Calcular a despesa",
+      "texto": "Quem vai construir uma torre senta-se antes para calcular a despesa.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:28",
+      "original": "não se assenta primeiro para calcular a despesa"
+    },
+    {
+      "titulo": "Dez mil contra vinte mil",
+      "texto": "O rei com dez mil homens pondera antes de enfrentar outro com vinte mil.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:31",
+      "original": "se com dez mil homens pode ir encontrar-se com o que traz contra ele vinte mil"
+    },
+    {
+      "titulo": "Renunciar a tudo",
+      "texto": "Quem não renuncia a tudo o que possui não pode ser discípulo.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:33",
+      "original": "não renuncia tudo o que possui"
+    },
+    {
+      "titulo": "Nem para estrume",
+      "texto": "O sal que perde a força não serve nem para a terra nem para estrume.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:35",
+      "original": "Não é bom nem para a terra, nem para estrume"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,46 @@
+{
+  "id": "LUK.14.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Um hidrópico",
+      "texto": "Na casa de um dos principais fariseus, num sábado, Jesus cura um homem hidrópico.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:2",
+      "original": "um homem hidrópico"
+    },
+    {
+      "titulo": "O último lugar",
+      "texto": "Jesus aconselha a tomar o último lugar à mesa.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:10",
+      "original": "vai tomar o último lugar"
+    },
+    {
+      "titulo": "Convida os pobres",
+      "texto": "Ao dar um banquete, convidar pobres, aleijados, coxos e cegos, que não podem retribuir.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 14:13",
+      "original": "convida pobres, aleijados, coxos, cegos"
+    },
+    {
+      "titulo": "As desculpas",
+      "texto": "Os convidados se desculpam: um campo comprado, cinco juntas de bois, um casamento.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 14:18",
+        "ms:LUK 14:19",
+        "ms:LUK 14:20"
+      ],
+      "original": "Comprei cinco juntas de bois"
+    }
+  ],
+  "revisado": false
+}
