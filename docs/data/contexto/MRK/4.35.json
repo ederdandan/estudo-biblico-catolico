@@ -1,0 +1,11 @@
+{
+  "id": "MRK.4.35",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Seaside Parables and Miracle" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Na popa, sobre um travesseiro", "texto": "Só Marcos dá o detalhe de que Jesus dormia na popa, sobre um travesseiro; Mateus e Lucas dizem apenas que ele dormia.", "origem": "fonte", "fonte": ["ms:MRK 4:38", "ms:MAT 8:24", "ms:LUK 8:23"], "original": "Jesus estava dormindo na popa, sobre um travesseiro" },
+    { "titulo": "Mestre, Mestre!", "texto": "Em Lucas, os discípulos gritam: \"Mestre, Mestre! nós perecemos.\"", "origem": "fonte", "fonte": "ms:LUK 8:24", "original": "Mestre, Mestre! nós perecemos" }
+  ],
+  "revisado": false
+}

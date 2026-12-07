@@ -1,0 +1,10 @@
+{
+  "id": "MRK.4.21",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Seaside Parables and Miracle" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Para os que entram", "texto": "Em Lucas, a lâmpada é posta no candeeiro para que vejam a luz os que entram.", "origem": "fonte", "fonte": "ms:LUK 8:16", "original": "para que vejam a luz os que entram" }
+  ],
+  "revisado": false
+}

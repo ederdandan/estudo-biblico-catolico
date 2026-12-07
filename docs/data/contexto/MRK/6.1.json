@@ -1,0 +1,17 @@
+{
+  "id": "MRK.6.1",
+  "quando": { "ano": 29, "aprox": true, "nota": null, "fonte": "theographic:event/2nd Rejection at Nazareth" },
+  "lugares": [
+    { "nome": "Nazaré", "versos": ["6:1"], "ident": "Nazareth", "lat": 32.70214, "lon": 35.29769, "fonte": "openbible:Nazareth" }
+  ],
+  "pessoas": [
+    { "nome": "Maria", "versos": ["6:3"], "resumo": "Esposa de José e mãe de Jesus.", "original": "The wife of Joseph, the mother of Jesus", "origem": "ia+fonte", "fonte": "easton:Mary 1" },
+    { "nome": "Tiago", "versos": ["6:3"], "resumo": "Segundo o Easton, o filho de Alfeu, ou Cléofas, \"irmão\" do Senhor no sentido de parente próximo ou primo.", "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord", "origem": "ia+fonte", "fonte": "easton:James 2" },
+    { "nome": "Simão", "versos": ["6:3"], "resumo": "Um dos \"irmãos\" de nosso Senhor.", "original": "One of the brothers of our Lord", "origem": "ia+fonte", "fonte": "easton:Simon 3" }
+  ],
+  "curiosidades": [
+    { "titulo": "O carpinteiro", "texto": "Marcos chama Jesus de \"o carpinteiro\"; Mateus, de \"o filho do carpinteiro\".", "origem": "fonte", "fonte": ["ms:MRK 6:3", "ms:MAT 13:55"], "original": "não é este o filho do carpinteiro" },
+    { "titulo": "\"Virgem Maria\"", "texto": "O Easton observa que a Escritura nunca usa o título \"Virgem Maria\", embora seja assim que ela é chamada.", "origem": "ia+fonte", "fonte": "easton:Mary 1", "original": "called the “Virgin Mary,” though never so designated in Scripture" }
+  ],
+  "revisado": false
+}

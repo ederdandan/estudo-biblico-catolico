@@ -1,0 +1,11 @@
+{
+  "id": "MRK.6.7",
+  "quando": { "ano": 29, "aprox": true, "nota": null, "fonte": "theographic:event/3rd Tour of Galilee" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Bastão e sandálias", "texto": "Em Marcos, os Doze podem levar um bastão e ir calçados de sandálias; em Mateus, Jesus manda não levar nem sandálias nem bastão, e em Lucas, nem bastão.", "origem": "fonte", "fonte": ["ms:MAT 10:10", "ms:LUK 9:3"], "original": "nem duas túnicas, nem sandálias, nem bastão" },
+    { "titulo": "Ovelhas sem pastor", "texto": "Em Mateus, o envio dos Doze vem depois que Jesus se compadece das multidões, \"como ovelhas sem pastor\".", "origem": "fonte", "fonte": "ms:MAT 9:36", "original": "como ovelhas sem pastor" }
+  ],
+  "revisado": false
+}

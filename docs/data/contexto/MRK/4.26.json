@@ -1,0 +1,11 @@
+{
+  "id": "MRK.4.26",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Seaside Parables and Miracle" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Uma árvore", "texto": "Mateus diz que o grão de mostarda, depois de crescido, chega a ser uma árvore, e as aves do céu vêm aninhar nos seus ramos.", "origem": "fonte", "fonte": "ms:MAT 13:32", "original": "as aves do céu vêm aninhar sobre os seus ramos" },
+    { "titulo": "E o fermento", "texto": "Logo depois do grão de mostarda, Mateus traz a parábola do fermento que uma mulher mistura em três medidas de farinha.", "origem": "fonte", "fonte": "ms:MAT 13:33", "original": "fermento que uma mulher toma e mistura em três medidas de farinha" }
+  ],
+  "revisado": false
+}

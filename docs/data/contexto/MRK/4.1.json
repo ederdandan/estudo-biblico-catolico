@@ -1,0 +1,13 @@
+{
+  "id": "MRK.4.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Seaside Parables and Miracle" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Satanás", "versos": ["4:15"], "resumo": "O nome quer dizer adversário, acusador.", "original": "Adversary; accuser", "origem": "ia+fonte", "fonte": "easton:Satan" }
+  ],
+  "curiosidades": [
+    { "titulo": "Saindo de casa", "texto": "Mateus acrescenta que, naquele dia, Jesus saiu de casa e se sentou à beira do mar.", "origem": "fonte", "fonte": "ms:MAT 13:1", "original": "saindo Jesus de casa, sentou-se à beira do mar" },
+    { "titulo": "Trinta, sessenta, cem", "texto": "Marcos conta o fruto em ordem crescente, trinta, sessenta e cem; Mateus, em ordem inversa; Lucas fala só de cem por um.", "origem": "fonte", "fonte": ["ms:MAT 13:8", "ms:LUK 8:8"], "original": "uns grãos deram cem por um, outros sessenta, outros trinta" }
+  ],
+  "revisado": false
+}
