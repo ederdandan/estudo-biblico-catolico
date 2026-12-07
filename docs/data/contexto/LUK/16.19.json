@@ -1,0 +1,53 @@
+{
+  "id": "LUK.16.19",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Lázaro",
+      "versos": [
+        "16:20"
+      ],
+      "resumo": "Abreviação de Eleazar, \"a quem Deus ajuda\". É o único personagem de parábola com nome.",
+      "original": "An abbreviation of Eleazar, whom God helps",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lazarus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O seio de Abraão",
+      "texto": "\"Seio de Abraão\" vem do costume de comer reclinado: a cabeça de um ficava quase no peito do outro. Estar no seio de Abraão era gozar de felicidade e descanso.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham’s bosom",
+      "original": "refers to the custom of reclining on couches at table"
+    },
+    {
+      "titulo": "Púrpura e linho",
+      "texto": "O rico vestia-se de púrpura e linho fino e banqueteava-se todos os dias.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 16:19",
+      "original": "se vestia de púrpura e de linho fino"
+    },
+    {
+      "titulo": "O grande abismo",
+      "texto": "Entre os dois lugares há um grande abismo que ninguém pode atravessar.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 16:26",
+      "original": "há entre nós e vós um grande abismo"
+    },
+    {
+      "titulo": "Moisés e os profetas",
+      "texto": "Se não ouvem Moisés e os profetas, não acreditarão nem que um morto ressuscite.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 16:31",
+      "original": "ainda que ressuscitasse algum dos mortos"
+    }
+  ],
+  "revisado": false
+}

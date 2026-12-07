@@ -1,0 +1,45 @@
+{
+  "id": "LUK.17.20",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Discourse on the Kingdom and Other Parables"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "No meio de vós",
+      "texto": "O reino de Deus não vem com aparato: está no meio de vós.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 17:21",
+      "original": "o reino de Deus está no meio de vós"
+    },
+    {
+      "titulo": "Noé e Ló",
+      "texto": "Lucas compara o dia do Filho do homem aos dias de Noé e ao tempo de Ló, quando choveu fogo sobre Sodoma.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 17:26",
+        "ms:LUK 17:29"
+      ],
+      "original": "choveu fogo e enxofre do céu"
+    },
+    {
+      "titulo": "A mulher de Ló",
+      "texto": "\"Lembrai-vos da mulher de Lot.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 17:32",
+      "original": "Lembrai-vos da mulher de Lot"
+    },
+    {
+      "titulo": "Sodoma",
+      "texto": "Sodoma, cidade do vale de Sidim, foi destruída pelo fogo do céu por causa da maldade dos habitantes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sodom",
+      "original": "The wickedness of its inhabitants brought down upon it fire from heaven, by which it was destroyed"
+    }
+  ],
+  "revisado": false
+}

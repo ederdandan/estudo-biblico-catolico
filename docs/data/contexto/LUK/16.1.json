@@ -1,0 +1,45 @@
+{
+  "id": "LUK.16.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Cem cados de azeite",
+      "texto": "O administrador reduz as dívidas: de cem cados de azeite para cinquenta; de cem medidas de trigo para oitenta.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 16:6",
+        "ms:LUK 16:7"
+      ],
+      "original": "Cem cados de azeite"
+    },
+    {
+      "titulo": "Cavar não posso",
+      "texto": "\"Cavar não posso, de mendigar tenho vergonha.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 16:3",
+      "original": "Cavar não posso, de mendigar tenho vergonha"
+    },
+    {
+      "titulo": "Amigos do dinheiro",
+      "texto": "Lucas diz que os fariseus eram amigos do dinheiro e zombavam de Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 16:14",
+      "original": "os fariseus, que eram amigos do dinheiro"
+    },
+    {
+      "titulo": "Um til da lei",
+      "texto": "Céu e terra passarão antes que se perca um só til da lei.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 16:17",
+      "original": "do que perder-se um til da lei"
+    }
+  ],
+  "revisado": false
+}

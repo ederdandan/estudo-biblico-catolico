@@ -1,0 +1,45 @@
+{
+  "id": "LUK.15.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Come com eles",
+      "texto": "A murmuração dos fariseus e escribas é o ponto de partida: Jesus recebe os pecadores e come com eles.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 15:2",
+      "original": "Este recebe os pecadores, e come com eles"
+    },
+    {
+      "titulo": "Sobre os ombros",
+      "texto": "Só Lucas diz que o pastor põe a ovelha sobre os ombros, todo contente.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 15:5",
+      "original": "a põe sobre os ombros todo contente"
+    },
+    {
+      "titulo": "A dracma",
+      "texto": "A parábola da mulher que perde uma de dez dracmas, acende a candeia e varre a casa, só aparece em Lucas.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 15:8",
+      "original": "tendo dez dracmas, e perdendo uma"
+    },
+    {
+      "titulo": "No deserto",
+      "texto": "Em Lucas, o pastor deixa as noventa e nove no deserto; em Mateus, no monte.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 15:4",
+        "ms:MAT 18:12"
+      ],
+      "original": "noventa e nove no monte"
+    }
+  ],
+  "revisado": false
+}

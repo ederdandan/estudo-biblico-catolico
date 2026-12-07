@@ -1,0 +1,48 @@
+{
+  "id": "LUK.15.11",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Guardar porcos",
+      "texto": "O filho vai guardar porcos, o animal tido como o mais impuro de todos.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 15:15",
+        "easton:Swine"
+      ],
+      "original": "regarded as the most unclean and the most abhorred of all animals"
+    },
+    {
+      "titulo": "As landes dos porcos",
+      "texto": "O Easton identifica o alimento dos porcos com as vagens da alfarrobeira.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 15:16",
+        "easton:Husk"
+      ],
+      "original": "In Luke 15:16, in the parable of the Prodigal Son, it designates the beans of the carob tree"
+    },
+    {
+      "titulo": "Veste, anel e sapatos",
+      "texto": "O pai manda trazer a melhor veste, um anel e sapatos, e matar o vitelo gordo.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 15:22",
+      "original": "metei-lhe um anel no dedo e os sapatos nos pés"
+    },
+    {
+      "titulo": "Nem um cabrito",
+      "texto": "O irmão mais velho reclama que nunca ganhou nem um cabrito para festejar com os amigos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 15:29",
+      "original": "nunca me deste um cabrito"
+    }
+  ],
+  "revisado": false
+}

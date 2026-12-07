@@ -1,0 +1,62 @@
+{
+  "id": "LUK.17.11",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Lepers Healed"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Galileia",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Galilee",
+      "lat": 32.76,
+      "lon": 35.527,
+      "fonte": "openbible:Galilee 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Pararam ao longe",
+      "texto": "Os dez leprosos param ao longe e gritam a Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 17:12",
+      "original": "que pararam ao longe"
+    },
+    {
+      "titulo": "Era um samaritano",
+      "texto": "Só um volta para agradecer, e era samaritano: Jesus o chama de \"estrangeiro\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 17:16",
+        "ms:LUK 17:18"
+      ],
+      "original": "senão este estrangeiro"
+    },
+    {
+      "titulo": "Entre Samaria e Galileia",
+      "texto": "Os galileus que iam a Jerusalém nas festas costumavam atravessar a Samaria, conta Josefo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 17:11",
+        "josefo:Ant 20.6.1"
+      ],
+      "original": "It was the custom of the Galileans, when they came to the holy city at the festivals, to take their journeys through the country of the Samaritans"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,41 @@
+{
+  "id": "LUK.17.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Teaching and Healing in Perea to Jerusalem"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Sete vezes no dia",
+      "texto": "Em Lucas, perdoar sete vezes no dia; em Mateus, setenta vezes sete.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 17:4",
+        "ms:MAT 18:22"
+      ],
+      "original": "mas até setenta vezes sete"
+    },
+    {
+      "titulo": "A amoreira",
+      "texto": "A árvore do dito da fé (sicômoro, na tradução inglesa) só aparece aqui; Lutero a traduz por \"amoreira\", provavelmente a tradução certa.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Sycamine tree",
+        "ms:LUK 17:6"
+      ],
+      "original": "Mentioned only in Luke 17:6. It is rendered by Luther “mulberry tree” (q.v.), which is most probably the correct rendering"
+    },
+    {
+      "titulo": "Servos inúteis",
+      "texto": "\"Somos servos inúteis; fizemos o que devíamos fazer.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 17:10",
+      "original": "Somos servos inúteis"
+    }
+  ],
+  "revisado": false
+}
