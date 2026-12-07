@@ -1,0 +1,48 @@
+{
+  "id": "LUK.3.21",
+  "quando": {
+    "ano": 26,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/John Baptizes Jesus"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Em oração",
+      "texto": "Só Lucas diz que o céu se abriu enquanto Jesus estava em oração.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 3:21",
+      "original": "estando em oração, abriu-se o céu"
+    },
+    {
+      "titulo": "Cerca de trinta anos",
+      "texto": "Lucas é o único a dar a idade de Jesus no início do ministério: cerca de trinta anos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 3:23",
+      "original": "tinha cerca de trinta anos"
+    },
+    {
+      "titulo": "Até Adão",
+      "texto": "A genealogia de Lucas sobe de José até Adão, \"filho de Deus\"; a de Mateus desce de Abraão.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 3:38",
+        "ms:MAT 1:2"
+      ],
+      "original": "filho de Adão, filho de Deus"
+    },
+    {
+      "titulo": "Natan ou Salomão",
+      "texto": "Depois de David, Lucas segue a linha de Natan; Mateus, a de Salomão.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 3:31",
+        "ms:MAT 1:6"
+      ],
+      "original": "filho de Natan, filho de David"
+    }
+  ],
+  "revisado": false
+}

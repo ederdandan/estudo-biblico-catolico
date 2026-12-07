@@ -1,0 +1,130 @@
+{
+  "id": "LUK.3.1",
+  "quando": {
+    "ano": 26,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/John the Baptist Begins Ministry"
+  },
+  "lugares": [
+    {
+      "nome": "Itureia",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Ituraea",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Ituraea"
+    },
+    {
+      "nome": "Traconítida",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Lajat",
+      "lat": 32.9695,
+      "lon": 36.455383,
+      "fonte": "openbible:Trachonitis"
+    },
+    {
+      "nome": "Abilina",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Abilene",
+      "lat": 33.626667,
+      "lon": 36.105833,
+      "fonte": "openbible:Abilene"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "3:3"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tibério César",
+      "versos": [
+        "3:1"
+      ],
+      "resumo": "Tibério Cláudio Nero, enteado e sucessor de Augusto (14 d.C.); só aparece nominalmente em Lc 3,1.",
+      "original": "Tiberius Claudius Nero, only mentioned in Luke 3:1. He was the stepson of Augustus, whom he succeeded on the throne, A.D. 14",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tiberius Caesar"
+    },
+    {
+      "nome": "Lisânias",
+      "versos": [
+        "3:1"
+      ],
+      "resumo": "Tetrarca da Abilina, na encosta oriental do Antilíbano, perto de Damasco.",
+      "original": "Tetrarch of Abilene (Luke 3:1), on the eastern slope of Anti-Lebanon, near the city of Damascus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lysanias"
+    },
+    {
+      "nome": "Anás",
+      "versos": [
+        "3:2"
+      ],
+      "resumo": "Sumo sacerdote de 7 a 14 d.C.; Caifás, casado com a sua filha, assumiu o cargo depois.",
+      "original": "Was high priest A.D. 7-14. In A.D. 25 Caiaphas, who had married the daughter of Annas (John 18:13), was raised to that office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Annas"
+    },
+    {
+      "nome": "Herodíades",
+      "versos": [
+        "3:19"
+      ],
+      "resumo": "Filha de Aristóbulo e Berenice; deixou o marido, Herodes Filipe I, para se casar com Herodes Antipas.",
+      "original": "the daughter of Aristobulus and Bernice. While residing at Rome with her husband Herod Philip I. and her daughter, Herod Antipas fell in with her",
+      "origem": "ia+fonte",
+      "fonte": "easton:Herodias"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma data precisa",
+      "texto": "Lucas data a pregação de João pelo décimo quinto ano de Tibério, e por governadores, tetrarcas e sumos sacerdotes.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 3:1",
+      "original": "No ano décimo quinto do império de Tibério César"
+    },
+    {
+      "titulo": "Dois pontífices",
+      "texto": "Lucas nomeia Anás e Caifás juntos; o Easton supõe que Anás, já fora do cargo, continuava a ser chamado sumo sacerdote.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 3:2",
+        "easton:Annas"
+      ],
+      "original": "and thus was also called high priest along with Caiaphas (Luke 3:2)"
+    },
+    {
+      "titulo": "Publicanos e soldados",
+      "texto": "Só Lucas traz as respostas de João a publicanos e soldados: não cobrar além do fixado, não fazer violência, contentar-se com o soldo.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 3:13",
+        "ms:LUK 3:14"
+      ],
+      "original": "contentai-vos com o vosso soldo"
+    },
+    {
+      "titulo": "As insígnias de César",
+      "texto": "Josefo conta que Pilatos, enviado por Tibério, mandou levar de noite para Jerusalém as insígnias com as imagens de César, o que provocou grande tumulto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.9.2",
+      "original": "Now Pilate, who was sent as procurator into Judea by Tiberius, sent by night those images of Caesar that are called ensigns into Jerusalem"
+    }
+  ],
+  "revisado": false
+}

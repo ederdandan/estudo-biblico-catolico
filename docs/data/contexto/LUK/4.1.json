@@ -1,0 +1,60 @@
+{
+  "id": "LUK.4.1",
+  "quando": {
+    "ano": 26,
+    "aprox": true,
+    "nota": "O evento está datado de c. 26; os versículos, de c. 27.",
+    "fonte": "theographic:event/Temptations of Jesus"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Satanás",
+      "versos": [
+        "4:8"
+      ],
+      "resumo": "O nome quer dizer adversário, acusador.",
+      "original": "Adversary; accuser",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Outra ordem",
+      "texto": "Lucas termina as tentações no pináculo do Templo, em Jerusalém; Mateus termina no monte muito alto.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 4:9",
+        "ms:MAT 4:8"
+      ],
+      "original": "De novo o demônio o transportou a um monte muito alto"
+    },
+    {
+      "titulo": "Até outra ocasião",
+      "texto": "Lucas diz que o demônio se retirou \"até outra ocasião\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 4:13",
+      "original": "retirou-se dele o demônio até outra ocasião"
+    },
+    {
+      "titulo": "Entre as feras",
+      "texto": "Marcos acrescenta que Jesus vivia entre os animais selvagens e os anjos o serviam.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 1:13",
+      "original": "Vivia entre os animais selvagens, e os anjos o serviam"
+    },
+    {
+      "titulo": "Respostas do Deuteronômio",
+      "texto": "As três respostas de Jesus vêm do Deuteronômio (8,3; 6,13; 6,16).",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 4:4",
+        "ms:LUK 4:8",
+        "ms:LUK 4:12"
+      ],
+      "original": "Não tentarás o Senhor teu Deus (Dt 6, 16)"
+    }
+  ],
+  "revisado": false
+}

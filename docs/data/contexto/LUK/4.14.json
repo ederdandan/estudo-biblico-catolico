@@ -1,0 +1,100 @@
+{
+  "id": "LUK.4.14",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/Jesus Rejected at Nazareth"
+  },
+  "lugares": [
+    {
+      "nome": "Nazaré",
+      "versos": [
+        "4:16"
+      ],
+      "ident": "Nazareth",
+      "lat": 32.70214,
+      "lon": 35.29769,
+      "fonte": "openbible:Nazareth"
+    },
+    {
+      "nome": "Sarepta",
+      "versos": [
+        "4:26"
+      ],
+      "ident": "Sarepta",
+      "lat": 33.464227,
+      "lon": 35.295136,
+      "fonte": "openbible:Zarephath"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Elias",
+      "versos": [
+        "4:25"
+      ],
+      "resumo": "\"O Tesbita\", o Elias do Novo Testamento.",
+      "original": "“The Tishbite,” the “Elias” of the New Testament",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "4:27"
+      ],
+      "resumo": "O nome quer dizer \"Deus é a sua salvação\"; filho de Safat, de Abel-Meula, discípulo e sucessor de Elias.",
+      "original": "God his salvation, the son of Shaphat of Abel-meholah, who became the attendant and disciple of Elijah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    },
+    {
+      "nome": "Naaman",
+      "versos": [
+        "4:27"
+      ],
+      "resumo": "Sírio, comandante dos exércitos de Ben-Hadad II, curado da lepra.",
+      "original": "Pleasantness, a Syrian, the commander of the armies of Benhadad II. in the time of Joram, king of Israel. He was afflicted with leprosy",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naaman"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O rolo de Isaías",
+      "texto": "Jesus desenrola o livro de Isaías e lê Is 61, depois o enrola, devolve ao ministro e senta-se.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 4:17",
+        "ms:LUK 4:20"
+      ],
+      "original": "Tendo enrolado o livro, deu-o ao ministro, e sentou-se"
+    },
+    {
+      "titulo": "Sarepta",
+      "texto": "Sarepta quer dizer \"oficina de fundição\"; era uma pequena cidade fenícia entre Tiro e Sidónia, onde Elias ficou com a viúva durante a fome.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zarephath",
+      "original": "Smelting-shop, “a workshop for the refining and smelting of metals”, a small Phoenician town, now Surafend, about a mile from the coast, almost midway on the road between Tyre and Sidon"
+    },
+    {
+      "titulo": "Para fora de Israel",
+      "texto": "Pelas coordenadas do OpenBible, Sarepta fica a 84,7 km de Nazaré.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Zarephath",
+        "openbible:Nazareth"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Ao cume do monte",
+      "texto": "Os nazarenos levam Jesus ao cume do monte onde a cidade estava edificada, para o precipitar.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 4:29",
+      "original": "conduziram-no até ao cume do monte"
+    }
+  ],
+  "revisado": false
+}

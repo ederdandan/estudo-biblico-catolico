@@ -1,0 +1,67 @@
+{
+  "id": "LUK.4.31",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/Jesus in Capernaum"
+  },
+  "lugares": [
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "4:31"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "4:38"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Inclinando-se",
+      "texto": "Só Lucas diz que Jesus se inclinou sobre a sogra de Simão e ordenou à febre.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 4:39",
+      "original": "inclinando-se para ela, ordenou à febre"
+    },
+    {
+      "titulo": "Febre muito alta",
+      "texto": "Lucas precisa que a febre era muito alta.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 4:38",
+      "original": "estava com febre muito alta"
+    },
+    {
+      "titulo": "Judeia ou Galileia",
+      "texto": "Lucas termina dizendo que Jesus pregava nas sinagogas da Judeia; Marcos, por toda a Galileia.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 4:44",
+        "ms:MRK 1:39"
+      ],
+      "original": "pregando nas sinagogas, por toda a Galileia"
+    },
+    {
+      "titulo": "Uma fonte chamada Cafarnaum",
+      "texto": "Josefo conta que, perto do lago, havia uma fonte muito fértil que o povo chamava Cafarnaum.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 3.10.8",
+      "original": "it is also watered from a most fertile fountain. The people of the country call it Capharnaum"
+    }
+  ],
+  "revisado": false
+}
