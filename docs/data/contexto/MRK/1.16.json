@@ -1,0 +1,20 @@
+{
+  "id": "MRK.1.16",
+  "quando": { "ano": 27, "aprox": true, "nota": null, "fonte": "theographic:event/Fishers of Men" },
+  "lugares": [
+    { "nome": "mar da Galileia", "versos": ["1:16"], "ident": "Sea of Galilee", "lat": 32.818906, "lon": 35.590033, "fonte": "openbible:Sea of Galilee" }
+  ],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["1:16"], "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.", "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona", "origem": "ia+fonte", "fonte": "easton:Peter" },
+    { "nome": "André", "versos": ["1:16"], "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.", "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter", "origem": "ia+fonte", "fonte": "easton:Andrew" },
+    { "nome": "Tiago", "versos": ["1:19"], "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.", "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter", "origem": "ia+fonte", "fonte": "easton:James 1" },
+    { "nome": "João", "versos": ["1:19"], "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.", "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida", "origem": "ia+fonte", "fonte": "easton:John 3" },
+    { "nome": "Zebedeu", "versos": ["1:19", "1:20"], "resumo": "Pescador da Galileia, marido de Salomé e pai de Tiago e João.", "original": "A Galilean fisherman, the husband of Salome (q.v.), and the father of James and John", "origem": "ia+fonte", "fonte": "easton:Zebedee" }
+  ],
+  "curiosidades": [
+    { "titulo": "Os jornaleiros de Zebedeu", "texto": "O Easton vê em Zebedeu um homem de certa posição em Cafarnaum: tinha dois barcos e empregados próprios, os \"jornaleiros\" de Mc 1,20.", "origem": "ia+fonte", "fonte": "easton:Zebedee", "original": "He seems to have been a man of some position in Capernaum, for he had two boats (Luke 5:4) and “hired servants” (Mark 1:20) of his own" },
+    { "titulo": "O tamanho do lago", "texto": "Segundo o Easton, o lago tem 12,5 milhas de comprimento e de 4 a 7,5 de largura, e a sua superfície fica 682 pés abaixo do nível do Mediterrâneo.", "origem": "ia+fonte", "fonte": "easton:Galilee, Sea of 2", "original": "This lake is 12 1/2 miles long, and from 4 to 7 1/2 broad. Its surface is 682 feet below the level of the Mediterranean" },
+    { "titulo": "Lago de Genesaré", "texto": "No relato paralelo, Lucas chama o mesmo lugar de lago de Genesaré.", "origem": "fonte", "fonte": "ms:LUK 5:1", "original": "junto do lago de Genesaré" }
+  ],
+  "revisado": false
+}

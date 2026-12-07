@@ -1,0 +1,15 @@
+{
+  "id": "MRK.1.14",
+  "quando": { "ano": 27, "aprox": true, "nota": null, "fonte": "theographic:event/Jesus visits Galilee" },
+  "lugares": [
+    { "nome": "Galileia", "versos": ["1:14"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["1:14"], "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" }
+  ],
+  "curiosidades": [
+    { "titulo": "Por que a Galileia", "texto": "Segundo João, Jesus deixou a Judeia quando soube que os fariseus tinham ouvido que ele fazia mais discípulos do que João.", "origem": "fonte", "fonte": ["ms:JHN 4:1", "ms:JHN 4:3"], "original": "Quando Jesus soube que os fariseus tinham ouvido que ele fazia mais discípulos e baptizava mais que João" },
+    { "titulo": "Quem batizava", "texto": "O mesmo trecho de João observa que não era o próprio Jesus quem batizava, mas os seus discípulos.", "origem": "fonte", "fonte": "ms:JHN 4:2", "original": "todavia não era o próprio Jesus que baptizava, mas os seus discípulos" }
+  ],
+  "revisado": false
+}

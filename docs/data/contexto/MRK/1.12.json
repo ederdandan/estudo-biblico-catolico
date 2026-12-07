@@ -1,0 +1,13 @@
+{
+  "id": "MRK.1.12",
+  "quando": { "ano": 26, "aprox": true, "nota": null, "fonte": "theographic:event/Temptations of Jesus" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Satanás", "versos": ["1:13"], "resumo": "O nome quer dizer adversário, acusador.", "original": "Adversary; accuser", "origem": "ia+fonte", "fonte": "easton:Satan" }
+  ],
+  "curiosidades": [
+    { "titulo": "Satanás e o diabo", "texto": "No Novo Testamento, Satanás é usado como equivalente de Diabolos, \"o diabo\", mais de trinta vezes.", "origem": "ia+fonte", "fonte": "easton:Satan", "original": "In the New Testament it is used as interchangeable with Diabolos, or the devil, and is so used more than thirty times" },
+    { "titulo": "Quarenta dias de jejum", "texto": "Marcos não fala do jejum. Mateus e Lucas contam que Jesus não comeu durante os quarenta dias e depois teve fome.", "origem": "fonte", "fonte": ["ms:MAT 4:2", "ms:LUK 4:2"], "original": "Jejuou quarenta dias e quarenta noites, depois teve fome" }
+  ],
+  "revisado": false
+}

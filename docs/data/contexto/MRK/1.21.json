@@ -1,0 +1,14 @@
+{
+  "id": "MRK.1.21",
+  "quando": { "ano": 27, "aprox": true, "nota": null, "fonte": "theographic:event/The Demoniac" },
+  "lugares": [
+    { "nome": "Cafarnaum", "versos": ["1:21"], "ident": "Tell Hum", "lat": 32.881111, "lon": 35.575, "fonte": "openbible:Capernaum" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A cidade de Jesus", "texto": "Cafarnaum não aparece no Antigo Testamento. Depois de ser expulso de Nazaré, Jesus fez dela a sua \"própria cidade\".", "origem": "ia+fonte", "fonte": "easton:Capernaum", "original": "It is not mentioned in the Old Testament. After our Lord’s expulsion from Nazareth (Matt. 4:13-16; Luke 4:16-31), Capernaum became his “own city.”" },
+    { "titulo": "O nome", "texto": "O Easton traduz Cafarnaum por \"cidade de Naum\".", "origem": "ia+fonte", "fonte": "easton:Capernaum", "original": "Nahum’s town, a Galilean city" },
+    { "titulo": "A fonte de Cafarnaum", "texto": "Josefo, ao descrever a terra de Genesaré junto ao lago, diz que ela era regada por uma fonte muito fértil, que o povo chamava de Cafarnaum.", "origem": "ia+fonte", "fonte": "josefo:Guerra 3.10.8", "original": "it is also watered from a most fertile fountain. The people of the country call it Capharnaum" }
+  ],
+  "revisado": false
+}

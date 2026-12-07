@@ -176,7 +176,13 @@ async function cmdContextoHist(id, key) {
   for (const e of per.eventos) for (const [B, vs] of Object.entries(e.paralelos || {})) for (const k of vs) (paralelos[B] ||= new Set()).add(k);
   if (Object.keys(paralelos).length) {
     out('\n## Paralelos no Matos Soares (pelos eventos do Theographic; citar como "ms:MAT 8:28")');
-    for (const [B, set] of Object.entries(paralelos)) for (const k of set) out(`[ms:${B} ${k}] ${await ms(B, k)}`);
+    // PAR (opcional): no máximo PAR versículos por livro paralelo; os demais só como referência.
+    const PAR = +(process.env.PAR || 0);
+    for (const [B, set] of Object.entries(paralelos)) {
+      const ks = [...set];
+      for (const k of PAR ? ks.slice(0, PAR) : ks) out(`[ms:${B} ${k}] ${await ms(B, k)}`);
+      if (PAR && ks.length > PAR) out(`  (+${ks.length - PAR} versículos de ${B}: ${ks.slice(PAR).join(' ')})`);
+    }
   }
 
   out('\n## Onde');

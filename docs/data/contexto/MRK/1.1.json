@@ -1,0 +1,17 @@
+{
+  "id": "MRK.1.1",
+  "quando": { "ano": 26, "aprox": true, "nota": null, "fonte": "theographic:event/John the Baptist Begins Ministry" },
+  "lugares": [
+    { "nome": "Jerusalém", "versos": ["1:5"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" },
+    { "nome": "Jordão", "versos": ["1:5"], "ident": "Jordan River", "lat": 31.761389, "lon": 35.558333, "fonte": "openbible:Jordan" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["1:4", "1:6"], "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" }
+  ],
+  "curiosidades": [
+    { "titulo": "A data de Lucas", "texto": "Lucas situa o começo da pregação de João no ano décimo quinto do império de Tibério César.", "origem": "fonte", "fonte": "ms:LUK 3:1", "original": "No ano décimo quinto do império de Tibério César" },
+    { "titulo": "João, segundo Josefo", "texto": "Josefo chama João de homem bom, que exortava os judeus à virtude, à justiça entre si e à piedade para com Deus, e a virem ao batismo.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.5.2", "original": "for Herod slew him, who was a good man, and commanded the Jews to exercise virtue, both as to righteousness towards one another, and piety towards God, and so to come to baptism" },
+    { "titulo": "O que era a Judeia", "texto": "Sob os romanos, no tempo de Cristo, Judeia designava a mais meridional das três divisões da Palestina.", "origem": "ia+fonte", "fonte": "easton:Judea", "original": "But under the Romans, in the time of Christ, it denoted the southernmost of the three divisions of Palestine" }
+  ],
+  "revisado": false
+}

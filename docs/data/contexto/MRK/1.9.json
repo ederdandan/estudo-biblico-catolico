@@ -1,0 +1,17 @@
+{
+  "id": "MRK.1.9",
+  "quando": { "ano": 26, "aprox": true, "nota": null, "fonte": "theographic:event/John Baptizes Jesus" },
+  "lugares": [
+    { "nome": "Nazaré", "versos": ["1:9"], "ident": "Nazareth", "lat": 32.70214, "lon": 35.29769, "fonte": "openbible:Nazareth" },
+    { "nome": "Jordão", "versos": ["1:9"], "ident": "Jordan River", "lat": 31.761389, "lon": 35.558333, "fonte": "openbible:Jordan" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["1:9"], "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" }
+  ],
+  "curiosidades": [
+    { "titulo": "O nome Nazaré", "texto": "Segundo o Easton, o nome costuma ser tido como a forma grega do hebraico netser, \"rebento\" ou \"broto\".", "origem": "ia+fonte", "fonte": "easton:Nazareth", "original": "generally supposed to be the Greek form of the Hebrew netser, a “shoot” or “sprout.”" },
+    { "titulo": "João resiste", "texto": "Só Mateus conta que João, a princípio, não queria batizar Jesus.", "origem": "fonte", "fonte": ["ms:MAT 3:14", "ms:LUK 3:21"], "original": "Mas João opunha-se-lhe" },
+    { "titulo": "Em oração", "texto": "Lucas acrescenta que Jesus estava em oração quando o céu se abriu.", "origem": "fonte", "fonte": "ms:LUK 3:21", "original": "e estando em oração, abriu-se o céu" }
+  ],
+  "revisado": false
+}
