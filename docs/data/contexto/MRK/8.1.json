@@ -1,0 +1,11 @@
+{
+  "id": "MRK.8.1",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Feeding of Four Thousand" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Sem contar mulheres e crianças", "texto": "Como na primeira multiplicação, Mateus precisa que os quatro mil eram só os homens.", "origem": "fonte", "fonte": "ms:MAT 15:38", "original": "quatro mil homens, sem contar mulheres e crianças" },
+    { "titulo": "Doze e sete", "texto": "Na primeira multiplicação sobraram doze cestos; nesta, sete. Jesus recorda os dois números aos discípulos logo depois.", "origem": "fonte", "fonte": ["ms:MRK 6:43", "ms:MRK 8:19", "ms:MRK 8:20"], "original": "quantos cestos levantastes de pedaços?\" Responderam: \"Sete.\"" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "MRK.8.10",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Discourse with Pharisees and Sadducees" },
+  "lugares": [
+    { "nome": "Dalmanuta", "versos": ["8:10"], "ident": "another name for Magadan", "lat": 32.827069, "lon": 35.513552, "fonte": "openbible:Dalmanutha" }
+  ],
+  "pessoas": [
+    { "nome": "Herodes", "versos": ["8:15"], "resumo": "Herodes Antipas, filho de Herodes com Maltace.", "original": "Herod’s son by Malthace", "origem": "ia+fonte", "fonte": "easton:Herod Antipas" }
+  ],
+  "curiosidades": [
+    { "titulo": "Dalmanuta ou Magadan", "texto": "Dalmanuta só aparece em Marcos; no paralelo, Mateus diz que Jesus foi para o território de Magadan. Por isso o Easton conclui que Dalmanuta ficava perto de Magdala, na margem oeste do lago.", "origem": "ia+fonte", "fonte": ["easton:Dalmanutha", "ms:MAT 15:39"], "original": "It is plain, then, that Dalmanutha was near Magdala" },
+    { "titulo": "O sinal de Jonas", "texto": "Em Marcos, nenhum sinal será dado; em Mateus, nenhum senão o do profeta Jonas.", "origem": "fonte", "fonte": "ms:MAT 16:4", "original": "senão o prodígio do profeta Jonas" },
+    { "titulo": "Que fermento", "texto": "Marcos fala do fermento dos fariseus e de Herodes; Mateus, dos fariseus e saduceus, e explica que se tratava da doutrina deles.", "origem": "fonte", "fonte": "ms:MAT 16:12", "original": "da doutrina dos fariseus e dos saduceus" }
+  ],
+  "revisado": false
+}

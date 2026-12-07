@@ -1,0 +1,12 @@
+{
+  "id": "MRK.6.30",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 28.", "fonte": "theographic:event/Feeding of Five Thousand" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Perto de Betsaida", "texto": "Lucas situa o lugar solitário no território de Betsaida.", "origem": "fonte", "fonte": "ms:LUK 9:10", "original": "retirou-se aparte a um lugar do território de Betsaida" },
+    { "titulo": "Do outro lado do lago", "texto": "João diz que Jesus passou à outra margem do mar da Galileia, também chamado de Tiberíades.", "origem": "fonte", "fonte": "ms:JHN 6:1", "original": "passou Jesus à outra banda do mar da Galileia, isto é, de Tiberíades" },
+    { "titulo": "Ensinar e curar", "texto": "Marcos diz que Jesus começou a ensinar; Mateus, que curou os seus enfermos; Lucas junta as duas coisas.", "origem": "fonte", "fonte": ["ms:MAT 14:14", "ms:LUK 9:11"], "original": "falou-lhes do reino de Deus e sarou os que necessitavam de cura" }
+  ],
+  "revisado": false
+}

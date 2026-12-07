@@ -1,0 +1,17 @@
+{
+  "id": "MRK.7.1",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Commandments and Tradition Discourse" },
+  "lugares": [
+    { "nome": "Jerusalém", "versos": ["7:1"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [
+    { "nome": "Isaías", "versos": ["7:6"], "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.", "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah", "origem": "ia+fonte", "fonte": "easton:Isaiah 1" },
+    { "nome": "Moisés", "versos": ["7:10"], "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".", "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)", "origem": "ia+fonte", "fonte": "easton:Moses" }
+  ],
+  "curiosidades": [
+    { "titulo": "A tradição dos pais", "texto": "Josefo explica que os fariseus transmitiam ao povo muitas observâncias recebidas dos antepassados que não estavam escritas na Lei de Moisés, e que os saduceus as rejeitavam.", "origem": "ia+fonte", "fonte": "josefo:Ant 13.10.6", "original": "the Pharisees have delivered to the people a great many observances by succession from their fathers, which are not written in the laws of Moses; and for that reason it is that the Sadducees reject them" },
+    { "titulo": "Grandes disputas", "texto": "Segundo Josefo, essa questão da tradição gerou grandes disputas entre os dois grupos.", "origem": "ia+fonte", "fonte": "josefo:Ant 13.10.6", "original": "And concerning these things it is that great disputes and differences have ar" },
+    { "titulo": "Vindos de Jerusalém", "texto": "Mateus também diz que os escribas e fariseus que interrogaram Jesus vinham de Jerusalém.", "origem": "fonte", "fonte": "ms:MAT 15:1", "original": "uns escribas e fariseus de Jerusalém" }
+  ],
+  "revisado": false
+}

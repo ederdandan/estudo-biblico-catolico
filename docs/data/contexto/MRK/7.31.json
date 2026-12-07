@@ -1,0 +1,18 @@
+{
+  "id": "MRK.7.31",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Healing a Crowd near Sea of Galilee" },
+  "lugares": [
+    { "nome": "Tiro", "versos": ["7:31"], "ident": "Tyre", "lat": 33.270833, "lon": 35.196111, "fonte": "openbible:Tyre" },
+    { "nome": "Sidónia", "versos": ["7:31"], "ident": "Sandikli archaeological site in Sidon", "lat": 33.560985, "lon": 35.371944, "fonte": "openbible:Sidon" },
+    { "nome": "mar da Galileia", "versos": ["7:31"], "ident": "Sea of Galilee", "lat": 32.818906, "lon": 35.590033, "fonte": "openbible:Sea of Galilee" },
+    { "nome": "Decápole", "versos": ["7:31"], "ident": "Decapolis", "lat": 32.716667, "lon": 35.8, "fonte": "openbible:Decapolis" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Um caminho em volta", "texto": "Pelas coordenadas do OpenBible, Sidónia fica a 85,0 km do mar da Galileia: partindo de Tiro, Jesus subiu para o norte antes de descer ao lago.", "origem": "calculo", "fonte": ["openbible:Sidon", "openbible:Sea of Galilee"], "original": null },
+    { "titulo": "Dez cidades", "texto": "Decápole quer dizer \"dez cidades\": um distrito a leste e sudeste do mar da Galileia, habitado sobretudo por gregos.", "origem": "ia+fonte", "fonte": "easton:Decapolis", "original": "Ten cities=deka, ten, and polis, a city, a district on the east and south-east of the Sea of Galilee containing “ten cities,” which were chiefly inhabited by Greeks" },
+    { "titulo": "O lago", "texto": "O Easton dá ao lago 12 milhas e meia de comprimento e diz que a sua superfície está 682 pés abaixo do nível do Mediterrâneo.", "origem": "ia+fonte", "fonte": "easton:Galilee, Sea of 2", "original": "This lake is 12 1/2 miles long, and from 4 to 7 1/2 broad. Its surface is 682 feet below the level of the Mediterranean" },
+    { "titulo": "Muitas curas", "texto": "Mateus não narra a cura do surdo-mudo, mas resume muitas curas junto ao mar da Galileia: coxos, cegos, mudos e estropiados.", "origem": "fonte", "fonte": "ms:MAT 15:30", "original": "coxos, cegos, mudos, estropiados e muitos outros" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "MRK.6.45",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 28.", "fonte": "theographic:event/Jesus Walks on Water" },
+  "lugares": [
+    { "nome": "Betsaida", "versos": ["6:45"], "ident": "At Tell", "lat": 32.91038, "lon": 35.63096, "fonte": "openbible:Bethsaida 1" },
+    { "nome": "Genesaré", "versos": ["6:53"], "ident": "El Ghuweir", "lat": 32.860556, "lon": 35.507222, "fonte": "openbible:Gennesaret" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Pedro sobre as águas", "texto": "Mateus acrescenta que Pedro pediu para ir até Jesus sobre as águas, caminhou e, com medo do vento, começou a afundar.", "origem": "fonte", "fonte": ["ms:MAT 14:28", "ms:MAT 14:30"], "original": "começando a submergir-se, gritou, dizendo: \"Senhor salva-me!\"" },
+    { "titulo": "Betsaida chamada Júlias", "texto": "Josefo conta que o tetrarca Filipe elevou a aldeia de Betsaida, junto ao lago de Genesaré, à categoria de cidade e lhe deu o nome de Júlias.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.2.1", "original": "He also advanced the village Bethsaida, situate at the lake of Gennesareth, unto the dignity of a city" },
+    { "titulo": "O paraíso da Galileia", "texto": "Pela fertilidade e beleza, a planície de Genesaré foi chamada \"o Paraíso da Galileia\"; hoje é el-Ghuweir.", "origem": "ia+fonte", "fonte": "easton:Gennesaret 1", "original": "The plain of Gennesaret has been called, from its fertility and beauty, “the Paradise of Galilee.” It is now called el-Ghuweir." },
+    { "titulo": "Entre as duas margens", "texto": "Pelas coordenadas do OpenBible, Betsaida e Genesaré ficam a 12,8 km uma da outra.", "origem": "calculo", "fonte": ["openbible:Bethsaida 1", "openbible:Gennesaret"], "original": null }
+  ],
+  "revisado": false
+}

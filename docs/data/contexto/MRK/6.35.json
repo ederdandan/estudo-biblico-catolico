@@ -1,0 +1,13 @@
+{
+  "id": "MRK.6.35",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 28.", "fonte": "theographic:event/Feeding of Five Thousand" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Sem contar mulheres e crianças", "texto": "Mateus precisa que os cinco mil eram só os homens, sem contar mulheres e crianças.", "origem": "fonte", "fonte": "ms:MAT 14:21", "original": "sem contar mulheres e crianças" },
+    { "titulo": "Pães de cevada", "texto": "João conta que os cinco pães eram de cevada e pertenciam a um jovem; foi André quem o apontou.", "origem": "fonte", "fonte": ["ms:JHN 6:8", "ms:JHN 6:9"], "original": "Está aqui um jovem, que tem cinco pães de cevada e dois peixes" },
+    { "titulo": "Duzentos dinheiros", "texto": "Em João, é Filipe quem calcula que duzentos dinheiros de pão não bastariam.", "origem": "fonte", "fonte": "ms:JHN 6:7", "original": "Duzentos dinheiros de pão não bastam" },
+    { "titulo": "Muita erva", "texto": "Marcos fala da relva verde; João também nota que havia muita erva naquele lugar.", "origem": "fonte", "fonte": "ms:JHN 6:10", "original": "Havia naquele lugar muita erva" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "MRK.7.24",
+  "quando": { "ano": 29, "aprox": true, "nota": "O evento está datado de c. 29; os versículos, de c. 32.", "fonte": "theographic:event/Healing Canaanite Daughter" },
+  "lugares": [
+    { "nome": "Tiro", "versos": ["7:24"], "ident": "Tyre", "lat": 33.270833, "lon": 35.196111, "fonte": "openbible:Tyre" },
+    { "nome": "Sidónia", "versos": ["7:24"], "ident": "Sandikli archaeological site in Sidon", "lat": 33.560985, "lon": 35.371944, "fonte": "openbible:Sidon" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Siro-fenícia ou cananeia", "texto": "Marcos chama a mulher de gentia, siro-fenícia de nação; Mateus, de cananeia.", "origem": "fonte", "fonte": ["ms:MRK 7:26", "ms:MAT 15:22"], "original": "uma Cananeia, que tinha saído daqueles arredores" },
+    { "titulo": "Grande é a tua fé", "texto": "Em Mateus, Jesus elogia a mulher: \"Ó mulher, grande é a tua fé!\"", "origem": "fonte", "fonte": "ms:MAT 15:28", "original": "Ó mulher, grande é a tua fé!" },
+    { "titulo": "Sidónia, a cidade-mãe", "texto": "O Easton chama Sidónia de cidade-mãe de Tiro e diz que ela ficava no território de Aser, mas nunca foi conquistada.", "origem": "ia+fonte", "fonte": "easton:Zidon", "original": "It was the mother city of Tyre. It lay within the lot of the tribe of Asher, but was never subdued" },
+    { "titulo": "Cidades livres", "texto": "Josefo conta que Marco António não quis dar Tiro e Sidónia a Cleópatra, porque eram cidades livres desde os seus antepassados.", "origem": "ia+fonte", "fonte": "josefo:Ant 15.4.1", "original": "excepting Tyre and Sidon, which he knew to have been free cities from their ancestors, although she pressed him very often to bestow those on her also" }
+  ],
+  "revisado": false
+}
