@@ -1,0 +1,79 @@
+{
+  "id": "JHN.12.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betânia",
+      "versos": [
+        "12:1"
+      ],
+      "ident": "Al Eizariya",
+      "lat": 31.771661,
+      "lon": 35.255903,
+      "fonte": "openbible:Bethany 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Lázaro",
+      "versos": [
+        "12:1"
+      ],
+      "resumo": "Este milagre irritou tanto os judeus que procuraram matar Jesus e também Lázaro.",
+      "original": "This miracle so excited the wrath of the Jews that they sought to put both Jesus and Lazarus to death.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lazarus 1"
+    },
+    {
+      "nome": "Marta",
+      "versos": [
+        "12:2"
+      ],
+      "resumo": "Como a casa é chamada \"casa dela\", alguns supõem que era viúva e que os irmãos moravam com ela.",
+      "original": "From the residence being called “her house,” some have supposed that she was a widow, and that her brother and sister lodged with her.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Martha"
+    },
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "12:4"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nardo puro",
+      "texto": "O nardo é a raiz de uma planta da Índia que cresce no Himalaia, com muitas espigas peludas saindo de uma só raiz; os árabes o chamam \"espiga indiana\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Spikenard",
+      "original": "It is the root of an Indian plant, the Nardostachys jatamansi, of the family of Valeriance, growing on the Himalaya mountains. It is distinguished by its having many hairy spikes shooting out from one root. It is called by the Arabs sunbul Hindi, “the Indian spike.”"
+    },
+    {
+      "titulo": "Trezentos dinheiros",
+      "texto": "Judas avalia o bálsamo em trezentos dinheiros (denários). O Easton lembra que o denário era o soldo de um dia de um soldado romano no tempo de Cristo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Penny",
+      "original": "It was the daily pay of a Roman soldier in the time of Christ"
+    },
+    {
+      "titulo": "Seis dias antes",
+      "texto": "João situa a ceia de Betânia seis dias antes da Páscoa.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 12:1",
+      "original": "Seis dias antes da Páscoa, Jesus foi a Betânia"
+    },
+    {
+      "titulo": "A bolsa",
+      "texto": "João diz que Judas guardava a bolsa e roubava o que nela se punha.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 12:6",
+      "original": "era ladrão, e, tendo a bolsa, roubava o que se lançava nela"
+    }
+  ],
+  "revisado": false
+}

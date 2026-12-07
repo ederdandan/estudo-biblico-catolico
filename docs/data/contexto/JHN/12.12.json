@@ -1,0 +1,51 @@
+{
+  "id": "JHN.12.12",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "12:12"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Ramos de palmas",
+      "texto": "Ramos de palmeira eram levados na festa dos Tabernáculos; na entrada triunfal em Jerusalém, a multidão tomou ramos de palmas para ir ao encontro de Jesus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Palm tree",
+      "original": "Branches of the palm tree were carried at the feast of Tabernacles (Lev. 23:40). At our Lord’s triumphal entrance into Jerusalem the crowds took palm branches"
+    },
+    {
+      "titulo": "Hosana",
+      "texto": "\"Hosana\" quer dizer \"salva agora!\" ou \"salva, nós te pedimos\"; era uma aclamação costumeira na festa dos Tabernáculos (cf. Sl 117,25 na Vulgata).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hosanna",
+      "original": "Save now! or Save, we beseech, (Matt. 21:9). This was a customary form of acclamation at the feast of Tabernacles. (Comp. Ps. 118:25.)"
+    },
+    {
+      "titulo": "Partindo de Betfagé",
+      "texto": "Mateus conta que a preparação começou em Betfagé, junto do monte das Oliveiras.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 21:1",
+      "original": "chegando a Betfagé, junto do monte das Oliveiras"
+    },
+    {
+      "titulo": "Perto da cidade",
+      "texto": "Pelas coordenadas do OpenBible (Et Tur), Betfagé fica a 1,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethphage",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

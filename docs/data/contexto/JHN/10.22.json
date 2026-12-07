@@ -1,0 +1,69 @@
+{
+  "id": "JHN.10.22",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "10:22"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "10:40"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salomão",
+      "versos": [
+        "10:23"
+      ],
+      "resumo": "Filho de David e Betsabé; sucedeu ao pai ainda jovem. Natã o chamou Jedidias, \"amado do Senhor\".",
+      "original": "Nathan, to whom his education was intrusted, called him Jedidiah, i.e., “beloved of the Lord”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A festa da Dedicação",
+      "texto": "Era a festa da \"renovação\", instituída em 164 a.C. para lembrar a purificação do Templo profanado por Antíoco Epífanes e a reconstrução do altar depois que Judas Macabeu expulsou os invasores sírios.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dedication, Feast of the",
+      "original": "It was instituted B.C. 164 to commemorate the purging of the temple after its pollution by Antiochus Epiphanes (B.C. 167), and the rebuilding of the altar after the Syrian invaders had been driven out by Judas Maccabaeus."
+    },
+    {
+      "titulo": "Era inverno",
+      "texto": "A festa durava oito dias, a partir de 25 de Casleu (dezembro), época muitas vezes de chuvas fortes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dedication, Feast of the",
+      "original": "It lasted for eight days, beginning on the 25th of the month Chisleu (December), which was often a period of heavy rains"
+    },
+    {
+      "titulo": "A festa das Luzes",
+      "texto": "Josefo conta que, desde Judas Macabeu, os judeus celebravam essa festa por oito dias e a chamavam \"Luzes\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 12.7.7",
+      "original": "And from that time to this we celebrate this festival, and call it Lights."
+    },
+    {
+      "titulo": "João não fez milagres",
+      "texto": "Além do Jordão, o povo lembra que João não fez nenhum milagre, mas tudo o que disse de Jesus era verdade.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 10:41",
+      "original": "João não fez nenhum milagre"
+    }
+  ],
+  "revisado": false
+}

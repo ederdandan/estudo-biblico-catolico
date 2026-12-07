@@ -1,0 +1,98 @@
+{
+  "id": "JHN.11.1",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Lazarus Raised from the Dead"
+  },
+  "lugares": [
+    {
+      "nome": "Betânia",
+      "versos": [
+        "11:1",
+        "11:18"
+      ],
+      "ident": "Al Eizariya",
+      "lat": 31.771661,
+      "lon": 35.255903,
+      "fonte": "openbible:Bethany 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Lázaro",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "Irmão de Maria e de Marta, de Betânia.",
+      "original": "The brother of Mary and Martha of Bethany",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lazarus 1"
+    },
+    {
+      "nome": "Marta",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "O nome quer dizer \"amargura\"; irmã de Lázaro e de Maria, provavelmente a mais velha da família.",
+      "original": "Bitterness, the sister of Lazarus and Mary, and probably the eldest of the family",
+      "origem": "ia+fonte",
+      "fonte": "easton:Martha"
+    },
+    {
+      "nome": "Maria",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "Irmã de Lázaro; aparece nas visitas do Senhor a Betânia.",
+      "original": "Mary the sister of Lazarus is brought to our notice in connection with the visits of our Lord to Bethany",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 3"
+    },
+    {
+      "nome": "Tomé",
+      "versos": [
+        "11:16"
+      ],
+      "resumo": "O nome quer dizer \"gêmeo\"; era chamado também Dídimo, o equivalente grego do nome hebraico.",
+      "original": "Twin, one of the twelve (Matt. 10:3; Mark 3:18, etc.). He was also called Didymus (John 11:16; 20:24), which is the Greek equivalent of the Hebrew name",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thomas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quinze estádios",
+      "texto": "João anota que Betânia ficava a cerca de quinze estádios de Jerusalém.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 11:18",
+      "original": "Betânia distava de Jerusalém cerca de quinze estádios"
+    },
+    {
+      "titulo": "A distância hoje",
+      "texto": "Pelas coordenadas do OpenBible (Al Eizariya), Betânia fica a 2,1 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethany 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Lugar de Lázaro",
+      "texto": "A aldeia hoje se chama el-Azariyeh, \"lugar de Lázaro\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethany 2",
+      "original": "It is now known by the name of el-Azariyeh, i.e., “place of Lazarus,” or simply Lazariyeh."
+    },
+    {
+      "titulo": "Quatro dias",
+      "texto": "Marta adverte que o irmão já estava no sepulcro havia quatro dias.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 11:39",
+      "original": "porque já aí está há quatro dias"
+    }
+  ],
+  "revisado": false
+}

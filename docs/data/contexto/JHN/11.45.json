@@ -1,0 +1,77 @@
+{
+  "id": "JHN.11.45",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 33.",
+    "fonte": "theographic:event/Chief Priests Conspire Against Jesus"
+  },
+  "lugares": [
+    {
+      "nome": "Efraim",
+      "versos": [
+        "11:54"
+      ],
+      "ident": "another name for Ephraim 1",
+      "lat": 31.954444,
+      "lon": 35.300278,
+      "fonte": "openbible:Ephraim 2"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "11:55"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Caifás",
+      "versos": [
+        "11:49"
+      ],
+      "resumo": "Sumo sacerdote dos judeus (27-36 d.C.), no início do ministério de Jesus e na sua condenação; ocupou o cargo durante todo o governo de Pilatos. Era casado com a filha de Anás.",
+      "original": "The Jewish high priest (A.D. 27-36) at the beginning of our Lord’s public ministry, in the reign of Tiberius (Luke 3:2), and also at the time of his condemnation and crucifixion (Matt. 26:3, 57; John 11:49; 18:13, 14). He held this office during the whole of Pilate’s administration. His wife was the daughter of Annas",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caiaphas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Como Caifás chegou ao cargo",
+      "texto": "Josefo conta que o procurador Valério Grato trocou várias vezes de sumo sacerdote: tirou o cargo de Simão, filho de Camito, depois de um ano, e José Caifás foi o seu sucessor.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.2.2",
+      "original": "Gratus deprived him of it, and gave the high priesthood to Simon, the son of Camithus; and when he had possessed that dignity no longer than a year, Joseph Caiaphas was made his successor."
+    },
+    {
+      "titulo": "O fim de Caifás",
+      "texto": "Mais tarde, segundo Josefo, o legado Vitélio depôs \"José, chamado também Caifás\" e pôs no lugar Jônatas, filho de Anás.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.4.3",
+      "original": "he also deprived Joseph, who was also called Caiaphas, of the high priesthood, and appointed Jonathan the son of Ananus, the former high priest, to succeed him."
+    },
+    {
+      "titulo": "Medo dos romanos",
+      "texto": "O conselho teme que os romanos venham destruir a cidade e a nação.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 11:48",
+      "original": "virão os Romanos e destruirão a nossa cidade e a nossa nação"
+    },
+    {
+      "titulo": "Retiro em Efraim",
+      "texto": "Pelas coordenadas do OpenBible, Efraim fica a 20,7 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ephraim 2",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}
