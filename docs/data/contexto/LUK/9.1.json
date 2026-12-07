@@ -1,0 +1,72 @@
+{
+  "id": "LUK.9.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/3rd Tour of Galilee"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Herodes (Antipas)",
+      "versos": [
+        "9:7"
+      ],
+      "resumo": "Filho de Herodes e de Maltace.",
+      "original": "Herod’s son by Malthace",
+      "origem": "ia+fonte",
+      "fonte": "easton:Herod Antipas"
+    },
+    {
+      "nome": "João Batista",
+      "versos": [
+        "9:9"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nem bastão",
+      "texto": "Em Lucas, os Doze não devem levar nem bastão; em Marcos, podem levar só o bastão.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 9:3",
+        "ms:MRK 6:8"
+      ],
+      "original": "senão sòmente um bastão"
+    },
+    {
+      "titulo": "Sacudir o pó",
+      "texto": "Onde não fossem recebidos, deviam sacudir até o pó dos pés, em testemunho contra a cidade.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:5",
+      "original": "sacudi até o pó dos vossos pés"
+    },
+    {
+      "titulo": "Buscava vê-lo",
+      "texto": "Só Lucas diz que Herodes procurava ocasião de ver Jesus, desejo que se cumpre na Paixão.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 9:9",
+        "ms:LUK 23:8"
+      ],
+      "original": "E buscava ocasião de o ver"
+    },
+    {
+      "titulo": "Eu mandei degolar João",
+      "texto": "Herodes admite: \"Eu mandei degolar João\". Josefo também atribui a Herodes a morte de João.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 9:9",
+        "josefo:Ant 18.5.2"
+      ],
+      "original": "for Herod slew him, who was a good man"
+    }
+  ],
+  "revisado": false
+}

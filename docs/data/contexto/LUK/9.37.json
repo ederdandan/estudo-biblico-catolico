@@ -1,0 +1,53 @@
+{
+  "id": "LUK.9.37",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Healing a Boy with a Demon"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João",
+      "versos": [
+        "9:49"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O único",
+      "texto": "Só Lucas diz que era o único filho.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:38",
+      "original": "porque é o único que tenho"
+    },
+    {
+      "titulo": "Lunático",
+      "texto": "Mateus chama o menino de lunático e diz que caía no fogo e na água.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 17:14",
+      "original": "porque é lunático e sofre muito"
+    },
+    {
+      "titulo": "Não entendiam",
+      "texto": "Lucas insiste que os discípulos não entendiam o anúncio e tinham medo de perguntar.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:45",
+      "original": "tinham medo de o interrogar acerca dela"
+    },
+    {
+      "titulo": "Quem não é contra vós",
+      "texto": "\"Quem não é contra vós, é por vós.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:50",
+      "original": "quem não é contra vós, é por vós"
+    }
+  ],
+  "revisado": false
+}

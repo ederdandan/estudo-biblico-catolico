@@ -1,0 +1,53 @@
+{
+  "id": "LUK.9.10",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Feeding of Five Thousand"
+  },
+  "lugares": [
+    {
+      "nome": "Betsaida",
+      "versos": [
+        "9:10"
+      ],
+      "ident": "At Tell",
+      "lat": 32.91038,
+      "lon": 35.63096,
+      "fonte": "openbible:Bethsaida 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Perto de Betsaida",
+      "texto": "Só Lucas situa a multiplicação no território de Betsaida.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:10",
+      "original": "retirou-se aparte a um lugar do território de Betsaida"
+    },
+    {
+      "titulo": "Betsaida Júlias",
+      "texto": "O Easton situa essa Betsaida na margem oriental do lago, ampliada pelo tetrarca Filipe, que a chamou Júlias.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethsaida 2",
+      "original": "on the east side of the lake, two miles up the Jordan. It stood within the region of Gaulonitis, and was enlarged by Philip the tetrarch, who called it “Julias"
+    },
+    {
+      "titulo": "Ranchos de cinquenta",
+      "texto": "Jesus manda sentar a multidão em grupos de cinquenta.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:14",
+      "original": "divididos em ranchos de cinquenta"
+    },
+    {
+      "titulo": "Doze cestos",
+      "texto": "Sobraram doze cestos de pedaços.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:17",
+      "original": "doze cestos de fragmentos"
+    }
+  ],
+  "revisado": false
+}

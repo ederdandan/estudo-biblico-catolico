@@ -1,0 +1,75 @@
+{
+  "id": "LUK.9.51",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Samaritans Reject Jesus"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "9:51",
+        "9:53"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tiago",
+      "versos": [
+        "9:54"
+      ],
+      "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.",
+      "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 1"
+    },
+    {
+      "nome": "João",
+      "versos": [
+        "9:54"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Rumo a Jerusalém",
+      "texto": "Aproximando-se o tempo da sua partida, Jesus se dirige resolutamente para Jerusalém.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:51",
+      "original": "dirigiu-se resolutamente para Jerusalém"
+    },
+    {
+      "titulo": "Pela Samaria",
+      "texto": "Josefo confirma que os galileus, quando iam às festas em Jerusalém, costumavam atravessar a Samaria.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 20.6.1",
+      "original": "It was the custom of the Galileans, when they came to the holy city at the festivals, to take their journeys through the country of the Samaritans"
+    },
+    {
+      "titulo": "Fogo do céu",
+      "texto": "Tiago e João querem pedir fogo do céu contra a aldeia samaritana; Jesus os repreende.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:54",
+      "original": "queres tu que digamos que desça fogo do céu"
+    },
+    {
+      "titulo": "A mão no arado",
+      "texto": "Só Lucas traz o terceiro candidato e o dito do arado: quem olha para trás não é apto para o reino.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:62",
+      "original": "depois de ter metido a sua mão ao arado, olha para trás"
+    }
+  ],
+  "revisado": false
+}

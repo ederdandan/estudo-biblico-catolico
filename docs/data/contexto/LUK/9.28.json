@@ -1,0 +1,99 @@
+{
+  "id": "LUK.9.28",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/The Transfiguration"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "9:28"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Tiago",
+      "versos": [
+        "9:28"
+      ],
+      "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.",
+      "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 1"
+    },
+    {
+      "nome": "João",
+      "versos": [
+        "9:28"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "9:30"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Elias",
+      "versos": [
+        "9:30"
+      ],
+      "resumo": "\"O Tesbita\", o Elias do Novo Testamento.",
+      "original": "“The Tishbite,” the “Elias” of the New Testament",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Subiu para orar",
+      "texto": "Só Lucas diz que Jesus subiu ao monte para orar e se transfigurou enquanto orava.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 9:28",
+        "ms:LUK 9:29"
+      ],
+      "original": "Enquanto orava, tornou-se todo outro o seu rosto"
+    },
+    {
+      "titulo": "Do que falavam",
+      "texto": "Só Lucas conta o assunto: a morte que Jesus devia sofrer em Jerusalém.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:31",
+      "original": "falavam da morte que ele devia sofrer em Jerusalém"
+    },
+    {
+      "titulo": "Oito dias",
+      "texto": "Lucas fala de cerca de oito dias; Mateus e Marcos, de seis.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 9:28",
+        "ms:MAT 17:1"
+      ],
+      "original": "Seis dias depois"
+    },
+    {
+      "titulo": "Com sono",
+      "texto": "Só Lucas diz que Pedro e os outros estavam tomados pelo sono.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 9:32",
+      "original": "tinham-se deixado oprimir de sono"
+    }
+  ],
+  "revisado": false
+}
