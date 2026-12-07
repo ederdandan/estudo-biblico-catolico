@@ -1,0 +1,15 @@
+{
+  "id": "MRK.2.23",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Corn on the Sabbath" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "David", "versos": ["2:25"], "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.", "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem", "origem": "ia+fonte", "fonte": "easton:David" },
+    { "nome": "Abiatar", "versos": ["2:26"], "resumo": "Filho do sumo sacerdote Aquimelec; foi o décimo sumo sacerdote, o quarto na descendência de Heli.", "original": "the son of Ahimelech the high priest. He was the tenth high priest, and the fourth in descent from Eli", "origem": "ia+fonte", "fonte": "easton:Abiathar" }
+  ],
+  "curiosidades": [
+    { "titulo": "Porque tinham fome", "texto": "Mateus explica que os discípulos colhiam as espigas porque tinham fome.", "origem": "fonte", "fonte": "ms:MAT 12:1", "original": "tendo fome, começaram a colher espigas" },
+    { "titulo": "Esfregando nas mãos", "texto": "Lucas acrescenta que eles machucavam as espigas nas mãos para as comer.", "origem": "fonte", "fonte": "ms:LUK 6:1", "original": "machucando-as nas mãos, as comiam" },
+    { "titulo": "Abiatar e David", "texto": "Quando o pai de Abiatar foi morto com os sacerdotes de Nob, Abiatar escapou levando o efod e juntou-se a David.", "origem": "ia+fonte", "fonte": "easton:Abiathar", "original": "When his father was slain with the priests of Nob, he escaped, and bearing with him the ephod, he joined David" }
+  ],
+  "revisado": false
+}

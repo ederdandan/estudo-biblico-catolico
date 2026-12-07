@@ -1,0 +1,19 @@
+{
+  "id": "MRK.3.7",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Healing Multitudes" },
+  "lugares": [
+    { "nome": "Galileia", "versos": ["3:7"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" },
+    { "nome": "Jerusalém", "versos": ["3:8"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" },
+    { "nome": "Idumeia", "versos": ["3:8"], "ident": "Idumea", "lat": 31.525087, "lon": 35.10222, "fonte": "openbible:Idumea" },
+    { "nome": "Tiro", "versos": ["3:8"], "ident": "Tyre", "lat": 33.270833, "lon": 35.196111, "fonte": "openbible:Tyre" },
+    { "nome": "Sidónia", "versos": ["3:8"], "ident": "Sandikli archaeological site in Sidon", "lat": 33.560985, "lon": 35.371944, "fonte": "openbible:Sidon" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Idumeia é Edom", "texto": "Idumeia é a forma grega do nome Edom.", "origem": "ia+fonte", "fonte": "easton:Idumaea", "original": "The Greek form of Edom" },
+    { "titulo": "Tiro, a rocha", "texto": "Tiro, cujo nome quer dizer \"rocha\", é uma antiga cidade fenícia, hoje es-Sur.", "origem": "ia+fonte", "fonte": "easton:Tyre", "original": "A rock, now es-Sur; an ancient Phoenician city" },
+    { "titulo": "A mais antiga", "texto": "O Easton considera Sidónia a cidade fenícia mais antiga, mas diz que Tiro teve uma história mais longa e ilustre.", "origem": "ia+fonte", "fonte": "easton:Tyre", "original": "Sidon was the oldest Phoenician city, but Tyre had a longer and more illustrious history" },
+    { "titulo": "Entre as duas cidades", "texto": "Pelas coordenadas do OpenBible, Tiro e Sidónia ficam a 36,2 km uma da outra.", "origem": "calculo", "fonte": ["openbible:Tyre", "openbible:Sidon"], "original": null }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "MRK.3.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Healing a Withered Hand" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A mão direita", "texto": "Lucas precisa que era a mão direita do homem que estava seca.", "origem": "fonte", "fonte": "ms:LUK 6:6", "original": "tinha a mão direita seca" },
+    { "titulo": "Quem observava", "texto": "Lucas nomeia os que observavam Jesus para o acusar: os escribas e os fariseus.", "origem": "fonte", "fonte": "ms:LUK 6:7", "original": "Os escribas e os fariseus o estavam observando" }
+  ],
+  "revisado": false
+}

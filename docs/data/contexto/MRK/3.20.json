@@ -1,0 +1,16 @@
+{
+  "id": "MRK.3.20",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Blind and Dumb Demoniac and Following Discourse" },
+  "lugares": [
+    { "nome": "Jerusalém", "versos": ["3:22"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [
+    { "nome": "Satanás", "versos": ["3:23", "3:26"], "resumo": "O nome quer dizer adversário, acusador.", "original": "Adversary; accuser", "origem": "ia+fonte", "fonte": "easton:Satan" }
+  ],
+  "curiosidades": [
+    { "titulo": "O que provocou a acusação", "texto": "Mateus situa a discussão logo depois da cura de um endemoninhado cego e mudo.", "origem": "fonte", "fonte": "ms:MAT 12:22", "original": "trouxeram-lhe um endemoninhado, cego e mudo" },
+    { "titulo": "A pergunta do povo", "texto": "Segundo Mateus, as multidões, espantadas, perguntavam se Jesus não seria o Filho de David.", "origem": "fonte", "fonte": "ms:MAT 12:23", "original": "Não será este o Filho de David?" },
+    { "titulo": "O nome Jerusalém", "texto": "O Easton explica que, no original, o nome de Jerusalém está na forma dual e quer dizer \"posse da paz\" ou \"fundamento da paz\".", "origem": "ia+fonte", "fonte": "easton:Jerusalem", "original": "This name is in the original in the dual form, and means “possession of peace,” or “foundation of peace.”" }
+  ],
+  "revisado": false
+}

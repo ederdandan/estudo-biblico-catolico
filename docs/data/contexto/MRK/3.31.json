@@ -1,0 +1,12 @@
+{
+  "id": "MRK.3.31",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Maria", "versos": ["3:31"], "resumo": "Esposa de José e mãe de Jesus.", "original": "The wife of Joseph, the mother of Jesus", "origem": "ia+fonte", "fonte": "easton:Mary 1" }
+  ],
+  "curiosidades": [
+    { "titulo": "Pouco se sabe", "texto": "O Easton observa que pouco se sabe da vida de Maria. Segundo ele, a sua genealogia está em Lucas 3, e ela era da tribo de Judá e da linhagem de David.", "origem": "ia+fonte", "fonte": "easton:Mary 1", "original": "Little is known of her personal history. Her genealogy is given in Luke 3. She was of the tribe of Judah and the lineage of David" }
+  ],
+  "revisado": false
+}
