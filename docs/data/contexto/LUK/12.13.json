@@ -1,0 +1,45 @@
+{
+  "id": "LUK.12.13",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Woes and Parables with Pharisees"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Uma partilha de herança",
+      "texto": "Tudo começa com um pedido para Jesus arbitrar uma herança entre irmãos; ele recusa o papel de juiz.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:14",
+      "original": "quem me constituiu juiz ou árbitro entre vós?"
+    },
+    {
+      "titulo": "Só em Lucas",
+      "texto": "A parábola do rico que quer demolir os celeiros para construir maiores só aparece em Lucas.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:18",
+      "original": "Demolirei os meus celeiros, fá-los-ei maiores"
+    },
+    {
+      "titulo": "Os corvos",
+      "texto": "Lucas fala dos corvos; Mateus, das aves do céu.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 12:24",
+        "ms:MAT 6:26"
+      ],
+      "original": "Considerai os corvos"
+    },
+    {
+      "titulo": "Pequenino rebanho",
+      "texto": "Só Lucas traz: \"Não temas, ó pequenino rebanho\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:32",
+      "original": "Não temas, ó pequenino rebanho"
+    }
+  ],
+  "revisado": false
+}

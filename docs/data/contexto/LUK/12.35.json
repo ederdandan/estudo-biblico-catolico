@@ -1,0 +1,53 @@
+{
+  "id": "LUK.12.35",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Woes and Parables with Pharisees"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "12:41"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O senhor que serve",
+      "texto": "Só Lucas diz que o senhor, ao voltar, se cingirá e servirá à mesa os servos vigilantes.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:37",
+      "original": "se cingirá, os fará pôr à mesa, e, passando por entre eles, os servirá"
+    },
+    {
+      "titulo": "Segunda ou terceira vigília",
+      "texto": "O senhor pode chegar na segunda ou na terceira vigília da noite.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:38",
+      "original": "Se vier na segunda vigília, ou na terceira"
+    },
+    {
+      "titulo": "Para nós ou para todos?",
+      "texto": "Pedro pergunta se a parábola é só para os discípulos ou para todos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:41",
+      "original": "dizes esta parábola só para nós ou para todos?"
+    },
+    {
+      "titulo": "Muitos ou poucos açoites",
+      "texto": "A quem muito foi dado, muito será exigido.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:48",
+      "original": "a todo aquele a quem muito foi dado, muito lhe será exigido"
+    }
+  ],
+  "revisado": false
+}

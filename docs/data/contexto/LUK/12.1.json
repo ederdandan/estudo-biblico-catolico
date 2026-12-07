@@ -1,0 +1,45 @@
+{
+  "id": "LUK.12.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Woes and Parables with Pharisees"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Milhares e milhares",
+      "texto": "Lucas diz que se juntaram milhares de pessoas, a ponto de se atropelarem.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:1",
+      "original": "de sorte que se atropelavam uns aos outros"
+    },
+    {
+      "titulo": "O fermento é a hipocrisia",
+      "texto": "Em Lucas, Jesus explica que o fermento dos fariseus é a hipocrisia.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:1",
+      "original": "Guardai-vos do fermento dos fariseus, que é a hipocrisia"
+    },
+    {
+      "titulo": "O preço dos passarinhos",
+      "texto": "Lucas fala de cinco passarinhos por dois asses; Mateus, de dois por um asse.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 12:6",
+        "ms:MAT 10:29"
+      ],
+      "original": "Não se vendem cinco passarinhos por dois asses"
+    },
+    {
+      "titulo": "Sobre os telhados",
+      "texto": "O que foi dito ao ouvido será apregoado sobre os telhados.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:3",
+      "original": "será apregoado sobre os telhados"
+    }
+  ],
+  "revisado": false
+}

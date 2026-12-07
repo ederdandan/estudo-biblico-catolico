@@ -1,0 +1,49 @@
+{
+  "id": "LUK.12.49",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Woes and Parables with Pharisees"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Fogo e batismo",
+      "texto": "Jesus diz que veio trazer fogo à terra e que tem de receber um batismo.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 12:49",
+        "ms:LUK 12:50"
+      ],
+      "original": "Eu tenho de receber um baptismo"
+    },
+    {
+      "titulo": "Três contra duas",
+      "texto": "Numa casa de cinco pessoas, haverá divisão de três contra duas.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:52",
+      "original": "divididas três contra duas, e duas contra três"
+    },
+    {
+      "titulo": "Chuva e calor",
+      "texto": "Lucas usa outros sinais do tempo: nuvem do poente traz chuva; vento do sul, calor. Mateus fala do céu vermelho.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 12:54",
+        "ms:LUK 12:55",
+        "ms:MAT 16:2"
+      ],
+      "original": "quando sentis soprar o vento do sul, dizeis: Haverá calor"
+    },
+    {
+      "titulo": "O último ceitil",
+      "texto": "Quem vai preso não sai enquanto não pagar até o último ceitil.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 12:59",
+      "original": "até ao último ceitil"
+    }
+  ],
+  "revisado": false
+}
