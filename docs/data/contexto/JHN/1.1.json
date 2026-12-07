@@ -1,0 +1,58 @@
+{
+  "id": "JHN.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "1:6"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "1:17"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O Verbo",
+      "texto": "João abre o Evangelho falando do Verbo, que estava junto de Deus desde o princípio.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:1",
+      "original": "No princípio existia o Verbo"
+    },
+    {
+      "titulo": "Habitou entre nós",
+      "texto": "\"E o Verbo se fez carne, e habitou entre nós.\"",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:14",
+      "original": "E o Verbo se fez carne, e habitou entre nós"
+    },
+    {
+      "titulo": "Lei e graça",
+      "texto": "A lei veio por Moisés; a graça e a verdade, por Jesus Cristo.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:17",
+      "original": "a lei foi dada por Moisés"
+    },
+    {
+      "titulo": "Um homem bom",
+      "texto": "Josefo também fala de João Batista: um homem bom, que exortava os judeus à virtude e os chamava ao batismo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "for Herod slew him, who was a good man, and commanded the Jews to exercise virtue"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,68 @@
+{
+  "id": "JHN.2.1",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 3 a.C.",
+    "fonte": "theographic:event/Water to Wine"
+  },
+  "lugares": [
+    {
+      "nome": "Caná",
+      "versos": [
+        "2:1",
+        "2:11"
+      ],
+      "ident": "Horbat Qana",
+      "lat": 32.8222,
+      "lon": 35.30269,
+      "fonte": "openbible:Cana"
+    },
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "2:12"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Seis talhas de pedra",
+      "texto": "As talhas eram de pedra e serviam à purificação dos judeus.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 2:6",
+      "original": "seis talhas de pedra, preparadas para a purificação judaica"
+    },
+    {
+      "titulo": "A metreta",
+      "texto": "A medida usada aqui (metreta, ou ânfora ática) só aparece neste versículo e equivale ao bath hebraico, cerca de 8 7/8 galões.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Firkin",
+      "original": "Used only in John 2:6; the Attic amphora, equivalent to the Hebrew bath"
+    },
+    {
+      "titulo": "O primeiro milagre",
+      "texto": "João diz que este foi o primeiro milagre de Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 2:11",
+      "original": "Tal foi o primeiro milagre de Jesus"
+    },
+    {
+      "titulo": "Perto de Cafarnaum",
+      "texto": "O Easton descreve Caná como uma cidade da Galileia, perto de Cafarnaum, terra natal de Natanael. Pela identificação do OpenBible (Horbat Qana), fica a 13,4 km de Nazaré.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Cana",
+        "openbible:Cana",
+        "openbible:Nazareth"
+      ],
+      "original": "Reedy, a town of Galilee, near Capernaum"
+    }
+  ],
+  "revisado": false
+}

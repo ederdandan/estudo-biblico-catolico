@@ -1,0 +1,97 @@
+{
+  "id": "JHN.1.19",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 5.",
+    "fonte": "theographic:event/John's Witness"
+  },
+  "lugares": [
+    {
+      "nome": "Betânia",
+      "versos": [
+        "1:28"
+      ],
+      "ident": "Al Maghtas",
+      "lat": 31.837109,
+      "lon": 35.550301,
+      "fonte": "openbible:Bethany 2"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "1:28"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "1:19"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    },
+    {
+      "nome": "Elias",
+      "versos": [
+        "1:21"
+      ],
+      "resumo": "\"O Tesbita\", o Elias do Novo Testamento.",
+      "original": "“The Tishbite,” the “Elias” of the New Testament",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    },
+    {
+      "nome": "Isaías",
+      "versos": [
+        "1:23"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Betânia além do Jordão",
+      "texto": "Não é a Betânia de Lázaro: a Revised Version lê \"Betânia\" em vez de \"Betabara\", com base nos manuscritos mais antigos; parece ter sido um lugar a leste do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethany 1",
+      "original": "It appears to have been the name of a place on the east of Jordan"
+    },
+    {
+      "titulo": "Longe de Jerusalém",
+      "texto": "Pelas coordenadas do OpenBible (identificação Al Maghtas), essa Betânia fica a 30,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethany 2",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Nem Elias, nem o profeta",
+      "texto": "Os enviados perguntam a João se é o Cristo, Elias ou \"o profeta\"; ele nega as três coisas.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:25",
+      "original": "se não és o Cristo, nem Elias, nem o profeta"
+    },
+    {
+      "titulo": "O Cordeiro de Deus",
+      "texto": "João aponta Jesus como \"o Cordeiro de Deus\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:29",
+      "original": "Eis o Cordeiro de Deus"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,105 @@
+{
+  "id": "JHN.1.35",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 5.",
+    "fonte": "theographic:event/First Disciples Gathered"
+  },
+  "lugares": [
+    {
+      "nome": "Betsaida",
+      "versos": [
+        "1:44"
+      ],
+      "ident": "At Tell",
+      "lat": 32.91038,
+      "lon": 35.63096,
+      "fonte": "openbible:Bethsaida 1"
+    },
+    {
+      "nome": "Nazaré",
+      "versos": [
+        "1:45",
+        "1:46"
+      ],
+      "ident": "Nazareth",
+      "lat": 32.70214,
+      "lon": 35.29769,
+      "fonte": "openbible:Nazareth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "André",
+      "versos": [
+        "1:40"
+      ],
+      "resumo": "Nome grego que quer dizer \"varonilidade\"; era de Betsaida, na Galileia, e irmão de Simão Pedro.",
+      "original": "Manliness, a Greek name; one of the apostles of our Lord. He was of Bethsaida in Galilee (John 1:44), and was the brother of Simon Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:Andrew"
+    },
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "1:42"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Filipe",
+      "versos": [
+        "1:43"
+      ],
+      "resumo": "Natural de Betsaida, \"a cidade de André e de Pedro\".",
+      "original": "One of the twelve apostles; a native of Bethsaida, “the city of Andrew and Peter”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philip 1"
+    },
+    {
+      "nome": "Natanael",
+      "versos": [
+        "1:45"
+      ],
+      "resumo": "O nome quer dizer \"dado\" ou \"dom de Deus\"; era de Caná da Galileia. Só João o menciona, e por isso foi identificado com Bartolomeu.",
+      "original": "His name occurs only in the Gospel of John, who in his list of the disciples never mentions Bartholomew, with whom he has consequently been identified",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nathanael"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A hora décima",
+      "texto": "João lembra até a hora: era quase a hora décima.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:39",
+      "original": "Era então quase a hora décima"
+    },
+    {
+      "titulo": "Cefas",
+      "texto": "Jesus dá a Simão o nome Cefas, \"que quer dizer Pedro ou Pedra\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:42",
+      "original": "tu serás chamado Cefas"
+    },
+    {
+      "titulo": "Filho de João",
+      "texto": "O Easton nota que o pai de Pedro, \"Jonas\" em algumas traduções, deve ser lido \"João\", como na Revised Version.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonas 2",
+      "original": "the reading should be (also in 1:42), as in the Revised Version, “John,” instead of Jonas"
+    },
+    {
+      "titulo": "Pode vir algo bom de Nazaré?",
+      "texto": "Natanael desconfia: \"De Nazaré pode porventura sair coisa que seja boa?\"",
+      "origem": "fonte",
+      "fonte": "ms:JHN 1:46",
+      "original": "De Nazaré pode porventura sair coisa que seja boa?"
+    }
+  ],
+  "revisado": false
+}
