@@ -1,11 +1,12 @@
 // Service worker: app offline.
 // Ao publicar mudanças no app, aumente VERSION. Ao regenerar os dados (docs/data/books), aumente DATA_VERSION.
-const VERSION = '1.18.0';
+const VERSION = '1.19.0';
 const DATA_VERSION = '3';
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${DATA_VERSION}`;
 const FONTS = 'fonts-1';
 const STUDY = 'estudo-1';
+const CONTEXTO = 'contexto-1';
 const FONT_HOSTS = new Set(['fonts.googleapis.com', 'fonts.gstatic.com']);
 
 const SHELL_FILES = [
@@ -41,7 +42,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
-      const keep = new Set([SHELL, DATA, FONTS, STUDY]);
+      const keep = new Set([SHELL, DATA, FONTS, STUDY, CONTEXTO]);
       for (const k of await caches.keys()) if (!keep.has(k)) await caches.delete(k);
       await self.clients.claim();
     })(),
@@ -91,6 +92,11 @@ self.addEventListener('fetch', (event) => {
   // Estudo por perícopes: cresce com o tempo, então mostra o que tem e atualiza em segundo plano.
   if (url.pathname.includes('/data/estudo/')) {
     event.respondWith(staleWhileRevalidate(req, STUDY));
+    return;
+  }
+  // Contexto histórico: idem, em cache próprio.
+  if (url.pathname.includes('/data/contexto/')) {
+    event.respondWith(staleWhileRevalidate(req, CONTEXTO));
     return;
   }
   if (req.mode === 'navigate') {

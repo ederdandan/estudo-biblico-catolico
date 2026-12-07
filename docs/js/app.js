@@ -7,7 +7,7 @@ import * as ST from './study.js';
 import * as D from './daily.js';
 import { trackView, trackEvent } from './analytics.js';
 
-const APP_VERSION = '1.8.0';
+const APP_VERSION = '1.9.0';
 
 // ---------- Utilidades ----------
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -701,6 +701,7 @@ const DAY_TABS = [
   ['sentidos', '4 Sentidos'],
   ['padres', 'Padres & notas'],
 ];
+const CTX_TAB = ['contexto', 'Contexto'];
 const COLLAPSE_MIN = 4; // trechos fora da leitura com 4+ versículos ficam recolhidos
 
 async function loadDay(dateStr) {
@@ -726,7 +727,10 @@ async function dayReadingView(dateStr, n, q, signal) {
   const main = D.mainPericope(l);
   const pk = Math.min(Math.max(q.has('p') ? +q.get('p') : pers.indexOf(main), 0), Math.max(pers.length - 1, 0));
   const per = pers[pk] || null;
-  const tab = DAY_TABS.some(([k]) => k === q.get('aba')) ? q.get('aba') : 'texto';
+  const ctx = per ? await ST.contexto(id, per.ini.c, per.ini.v) : null;
+  if (signal.aborted) return;
+  const tabs = ctx ? [...DAY_TABS, CTX_TAB] : DAY_TABS;
+  const tab = tabs.some(([k]) => k === q.get('aba')) ? q.get('aba') : 'texto';
   const here = (over = {}) => {
     const o = { p: pk, aba: tab, ...over };
     const qs = new URLSearchParams();
@@ -789,6 +793,7 @@ async function dayReadingView(dateStr, n, q, signal) {
       <div class="study-verses day-verses">${out.join('')}</div>`;
     if (!per) content += '<p class="small muted">Esta leitura ainda não tem estudo por perícope.</p>';
   } else if (tab === 'sentidos') content = sensesHtml(d);
+  else if (tab === 'contexto') content = contextoHtml(id, ctx);
   else content = fathersHtml(id, d);
 
   const prev = dia.leituras[n - 1], next = dia.leituras[n + 1];
@@ -804,11 +809,11 @@ async function dayReadingView(dateStr, n, q, signal) {
         : ''
     }
     ${per ? `<p class="study-ref"><a href="${studyHash(id, per.ini)}">${esc(per.referencia)} · estudo completo</a></p>` : ''}
-    ${d ? `<nav class="tabs study-tabs" aria-label="Partes do estudo">${DAY_TABS.map(
+    ${d ? `<nav class="tabs study-tabs" aria-label="Partes do estudo">${tabs.map(
       ([k, lab]) => `<a href="${here({ aba: k })}" data-replace${k === tab ? ' aria-current="page"' : ''}>${lab}</a>`,
     ).join('')}</nav>` : ''}
     <div class="study-body">${content}</div>
-    ${d && !d.revisado ? '<p class="small muted study-flag">Conteúdo preparado com auxílio de IA a partir da Tradição; ainda sem revisão.</p>' : ''}
+    ${d && !d.revisado && tab !== 'contexto' ? '<p class="small muted study-flag">Conteúdo preparado com auxílio de IA a partir da Tradição; ainda sem revisão.</p>' : ''}
     <nav class="chap-nav study-nav" aria-label="Leituras do dia">
       ${prev ? `<a class="btn" href="${todayHash(key, 'leitura', n - 1)}" rel="prev">${icon('left')}${esc(prev.rotulo)}</a>` : `<a class="btn" href="${todayHash(key)}">${icon('left')}Leituras do dia</a>`}
       ${next ? `<a class="btn" href="${todayHash(key, 'leitura', n + 1)}" rel="next">${esc(next.rotulo)}${icon('right')}</a>` : `<a class="btn" href="${todayHash(key)}">Leituras do dia${icon('right')}</a>`}
@@ -1261,6 +1266,119 @@ function fathersHtml(id, d) {
   return html;
 }
 
+// ---------- Contexto histórico (Fase 6) ----------
+// Só fontes públicas; cada item traz a origem e, quando traduzido ou resumido, o trecho original.
+const CTX_ORIGEM = { fonte: ['fonte', 'Copiado da fonte'], calculo: ['cálculo', 'Calculado a partir das coordenadas'], 'ia+fonte': ['ia+fonte', 'Tradução ou resumo da fonte, feito com IA'] };
+
+// "10:46","10:47","10:52" → "10,46-47.52"
+function fmtVersos(vs = []) {
+  const xs = vs.map((k) => k.split(':').map(Number));
+  const out = [];
+  for (let i = 0; i < xs.length; ) {
+    let j = i;
+    while (j + 1 < xs.length && xs[j + 1][0] === xs[j][0] && xs[j + 1][1] === xs[j][1] + 1) j++;
+    const [c, a] = xs[i], b = xs[j][1];
+    const prevC = i > 0 ? xs[i - 1][0] : null;
+    out.push(`${prevC === c ? '' : `${c},`}${a}${b !== a ? `-${b}` : ''}`);
+    i = j + 1;
+  }
+  return out.join('.').replace(/\.(\d+,)/g, '; $1');
+}
+
+function fonteHtml(src) {
+  const m = /^([a-z]+):(.+)$/.exec(src) || [];
+  const [, tipo, ref] = m;
+  if (tipo === 'ms') {
+    const r = /^(\w{3}) (\d+):(\d+)$/.exec(ref);
+    const bk = r && B.book(r[1]);
+    return bk ? `<a href="${readHash(r[1], +r[2], +r[3])}">${esc(`${bk.abbrev} ${r[2]},${r[3]}`)}</a>` : esc(ref);
+  }
+  if (tipo === 'josefo') return `Josefo, ${esc(ref.replace(/^Ant /, 'Antiguidades ').replace(/^Guerra /, 'Guerra Judaica '))}`;
+  if (tipo === 'easton') return `Easton: ${esc(ref.replace(/ (\d+)$/, ' ($1)'))}`;
+  if (tipo === 'openbible') return `OpenBible: ${esc(ref)}`;
+  if (tipo === 'theographic') return `Theographic: ${esc(ref.replace(/^[a-z]+\//, ''))}`;
+  return esc(src);
+}
+const fontesHtml = (f) => [f].flat().filter(Boolean).map(fonteHtml).join(' · ');
+const originalHtml = (o) =>
+  o ? `<details class="ctx-orig"><summary>Ver original</summary><i>${esc(o)}</i></details>` : '';
+
+// Mini-mapa em SVG: projeção equirretangular dos pontos, com escala. Sem imagem externa.
+function ctxMapHtml(pts) {
+  const W = 340, H = 200, PAD = 34;
+  const lat0 = pts.reduce((s, p) => s + p.lat, 0) / pts.length;
+  const kx = 111.32 * Math.cos((lat0 * Math.PI) / 180), ky = 110.57; // km por grau
+  const xs = pts.map((p) => p.lon * kx), ys = pts.map((p) => -p.lat * ky);
+  const minSpan = 12; // km: um ponto só ganha uma moldura de ~12 km
+  let [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const span = Math.max(x1 - x0, (y1 - y0) * ((W - 2 * PAD) / (H - 2 * PAD)), minSpan);
+  const s = (W - 2 * PAD) / span; // px por km
+  const X = (x) => W / 2 + (x - cx) * s, Y = (y) => H / 2 + (y - cy) * s;
+  const nice = [0.5, 1, 2, 5, 10, 20, 50, 100, 200].find((n) => n * s >= 40) || 200;
+  const fmtKm = (n) => String(n).replace('.', ',');
+  const label = pts.map((p) => `${p.nome}${p.ident ? `, ${p.ident}` : ''}`).join('; ');
+  const dots = pts
+    .map((p, i) => {
+      const x = X(xs[i]), y = Y(ys[i]);
+      const right = x < W - 120;
+      const tx = right ? x + 11 : x - 11, anchor = right ? 'start' : 'end';
+      return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" class="ctx-dot"/>
+        <text x="${tx.toFixed(1)}" y="${(y - 2).toFixed(1)}" text-anchor="${anchor}" class="ctx-lbl">${esc(p.nome)}</text>
+        ${p.ident ? `<text x="${tx.toFixed(1)}" y="${(y + 12).toFixed(1)}" text-anchor="${anchor}" class="ctx-sub">${esc(p.ident)}</text>` : ''}`;
+    })
+    .join('');
+  return `<svg class="ctx-map" viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa: ${esc(label)}">
+    ${dots}
+    <line x1="16" y1="${H - 14}" x2="${(16 + nice * s).toFixed(1)}" y2="${H - 14}" class="ctx-scale"/>
+    <text x="${(22 + nice * s).toFixed(1)}" y="${H - 10}" class="ctx-sub">${fmtKm(nice)} km</text>
+  </svg>`;
+}
+
+function contextoHtml(id, ctx) {
+  const parts = [];
+  const q = ctx.quando;
+  if (q) {
+    const ano = q.ano > 0 ? `${q.ano} d.C.` : `${-q.ano} a.C.`;
+    parts.push(`<section class="card ctx-card"><h3 class="ctx-h">Quando</h3>
+      <p class="ctx-year">${q.aprox ? 'c. ' : ''}${ano}</p>
+      ${q.nota ? `<p class="ctx-note">${esc(q.nota)}</p>` : ''}
+      <p class="ctx-src">${fontesHtml(q.fonte)} · data estimada</p></section>`);
+  }
+  const lugares = ctx.lugares || [];
+  if (lugares.length) {
+    const pts = lugares.filter((l) => Number.isFinite(l.lat) && Number.isFinite(l.lon));
+    parts.push(`<section class="card ctx-card"><h3 class="ctx-h">Onde</h3>
+      ${pts.length ? ctxMapHtml(pts) : ''}
+      <ul class="ctx-list">${lugares
+        .map((l) => `<li><b>${esc(l.nome)}</b> <span class="muted">· ${esc(fmtVersos(l.versos))}</span>${l.ident ? `<br>Identificação moderna: ${esc(l.ident)}` : ''}</li>`)
+        .join('')}</ul>
+      <p class="ctx-src">${lugares.map((l) => fontesHtml(l.fonte)).join(' · ')}</p></section>`);
+  }
+  const pessoas = ctx.pessoas || [];
+  if (pessoas.length) {
+    parts.push(`<section class="card ctx-card"><h3 class="ctx-h">Quem</h3>
+      <ul class="ctx-list">${pessoas
+        .map((p) => `<li><b>${esc(p.nome)}</b> <span class="muted">· ${esc(fmtVersos(p.versos))}</span><br>${esc(p.resumo)}
+          ${originalHtml(p.original)}<span class="ctx-src">${fontesHtml(p.fonte)}</span></li>`)
+        .join('')}</ul></section>`);
+  }
+  const cur = ctx.curiosidades || [];
+  if (cur.length) {
+    parts.push(`<h3 class="ctx-h ctx-h-out">Curiosidades</h3>${cur
+      .map((c) => {
+        const [tag, tip] = CTX_ORIGEM[c.origem] || [c.origem, ''];
+        return `<section class="card ctx-card"><div class="ctx-cur-head"><b>${esc(c.titulo)}</b><span class="ctx-tag" data-o="${esc(c.origem)}" title="${esc(tip)}">${esc(tag)}</span></div>
+          <p class="ctx-text">${esc(c.texto)}</p>${originalHtml(c.original)}
+          <p class="ctx-src">${fontesHtml(c.fonte)}</p></section>`;
+      })
+      .join('')}`);
+  }
+  parts.push(`<p class="small muted ctx-credits">Fontes: Theographic Bible Metadata (CC BY-SA 4.0) · OpenBible.info Geocoding (CC BY 4.0) · Easton's Bible Dictionary (1897) · Flávio Josefo, trad. W. Whiston (domínio público). Datas são estimativas.</p>`);
+  if (!ctx.revisado) parts.push('<p class="small muted">Traduções e resumos feitos com auxílio de IA, sempre a partir do trecho original; ainda sem revisão.</p>');
+  return parts.join('');
+}
+
 // Clique num versículo com comentário abre/fecha a caixa logo abaixo.
 function bindAnchorToggles(signal) {
   view.addEventListener(
@@ -1292,7 +1410,7 @@ async function studyView(id, c, v, q, signal) {
 
   const chs = [];
   for (let k = per.ini.c; k <= per.fim.c; k++) chs.push(k);
-  const [d, ...texts] = await Promise.all([ST.pericope(id, c, v), ...chs.map((k) => B.chapter(id, k))]);
+  const [d, ctx, ...texts] = await Promise.all([ST.pericope(id, c, v), ST.contexto(id, c, v), ...chs.map((k) => B.chapter(id, k))]);
   if (signal.aborted) return;
   const verses = [];
   chs.forEach((k, j) => {
@@ -1301,7 +1419,8 @@ async function studyView(id, c, v, q, signal) {
     for (let n = a; n <= z; n++) verses.push({ c: k, v: n, t: texts[j][n - 1] });
   });
   const multi = chs.length > 1;
-  const tab = STUDY_TABS.some(([k]) => k === q.get('aba')) ? q.get('aba') : 'texto';
+  const tabs = ctx ? [...STUDY_TABS, CTX_TAB] : STUDY_TABS;
+  const tab = tabs.some(([k]) => k === q.get('aba')) ? q.get('aba') : 'texto';
   const gi = groupIndex(bk.group);
   body.style.setProperty('--band', `var(--g${gi})`);
 
@@ -1323,6 +1442,8 @@ async function studyView(id, c, v, q, signal) {
         .join('')}</div>`;
   } else if (tab === 'sentidos') {
     content = sensesHtml(d);
+  } else if (tab === 'contexto') {
+    content = contextoHtml(id, ctx);
   } else if (tab === 'lectio') {
     const Lc = d.lectio_divina || {};
     content = `<ol class="lectio">
@@ -1344,11 +1465,11 @@ async function studyView(id, c, v, q, signal) {
     <p class="study-ref"><a href="${readHash(id, c, v)}">${esc(per.referencia)}</a></p>
     ${d?.liturgia?.tema_central ? `<p class="study-tema">${esc(d.liturgia.tema_central)}</p>` : ''}
     ${usos.length ? `<div class="chips">${usos.map((u) => `<span class="chip"><span class="dot" style="background:${LIT_HEX[u.cor] || 'var(--muted)'}"></span>${esc(u.celebracao)}</span>`).join('')}</div>` : ''}
-    <nav class="tabs study-tabs" aria-label="Partes do estudo">${STUDY_TABS.map(
+    <nav class="tabs study-tabs" aria-label="Partes do estudo">${tabs.map(
       ([k, l]) => `<a href="${studyHash(id, per.ini, k)}" data-replace${k === tab ? ' aria-current="page"' : ''}>${l}</a>`,
     ).join('')}</nav>
     <div class="study-body">${content}</div>
-    ${d && !d.revisado ? '<p class="small muted study-flag">Conteúdo preparado com auxílio de IA a partir da Tradição; ainda sem revisão.</p>' : ''}
+    ${d && !d.revisado && tab !== 'contexto' ? '<p class="small muted study-flag">Conteúdo preparado com auxílio de IA a partir da Tradição; ainda sem revisão.</p>' : ''}
     <nav class="chap-nav study-nav" aria-label="Perícopes">
       ${loc.prev ? `<a class="btn" href="${studyHash(id, loc.prev.ini, tab)}" rel="prev">${icon('left')}${esc(loc.prev.referencia)}</a>` : '<span class="spacer"></span>'}
       ${loc.next ? `<a class="btn" href="${studyHash(id, loc.next.ini, tab)}" rel="next">${esc(loc.next.referencia)}${icon('right')}</a>` : '<span class="spacer"></span>'}

@@ -805,3 +805,28 @@ body[data-view='lectio'] { padding-top: 0 !important; padding-bottom: 0 !importa
 .lx-other summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; font-size: 0.9rem; color: var(--accent-ink); }
 .lx-other .lx-text { font-size: 1.02rem; padding-bottom: 10px; }
 .lx-purpose p { font-size: 1.05rem; }
+
+/* ===== Contexto histórico (Fase 6) ===== */
+.ctx-card { display: flex; flex-direction: column; gap: 6px; }
+.ctx-h { margin: 0; font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
+.ctx-h-out { margin: 18px 4px 8px; }
+.ctx-year { margin: 0; font-family: var(--font-head); font-weight: 800; font-size: 1.7em; line-height: 1.1; }
+.ctx-note { margin: 0; color: var(--muted); line-height: 1.45; }
+.ctx-src { display: block; margin: 2px 0 0; font-family: var(--font-ui); font-size: 0.78rem; color: var(--muted); }
+.ctx-src a { color: var(--accent-ink); }
+.ctx-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; line-height: 1.45; }
+.ctx-text { margin: 0; font-family: var(--font-reader); line-height: var(--reader-lh); }
+.ctx-cur-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ctx-cur-head b { font-family: var(--font-head); font-size: 1.05em; }
+.ctx-tag { flex: none; font-family: var(--font-ui); font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--text); }
+.ctx-tag[data-o='fonte'] { background: var(--hl-green); }
+.ctx-tag[data-o='calculo'] { background: var(--hl-blue); }
+.ctx-orig { font-family: var(--font-ui); font-size: 0.82rem; color: var(--muted); }
+.ctx-orig summary { cursor: pointer; padding: 6px 0; min-height: 32px; color: var(--accent-ink); }
+.ctx-orig i { display: block; line-height: 1.45; }
+.ctx-map { width: 100%; max-width: 440px; height: auto; border-radius: 12px; background: var(--surface-2); }
+.ctx-dot { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
+.ctx-lbl { font: 700 12px var(--font-ui); fill: var(--text); }
+.ctx-sub { font: 11px var(--font-ui); fill: var(--muted); }
+.ctx-scale { stroke: var(--text); stroke-width: 2; }
+.ctx-credits { margin-top: 18px; line-height: 1.5; }

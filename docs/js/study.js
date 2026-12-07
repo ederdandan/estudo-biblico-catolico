@@ -58,3 +58,17 @@ export function headingsFor(index, c) {
   });
   return out;
 }
+
+// Contexto histórico (Fase 6): data/contexto/<LIVRO>/<c>.<v>.json, só nos Evangelhos.
+// Perícope sem arquivo devolve null e a aba Contexto não aparece.
+const CTX_BOOKS = new Set(['MAT', 'MRK', 'LUK', 'JHN']);
+const ctxCache = new Map();
+export function contexto(id, c, v) {
+  if (!CTX_BOOKS.has(id)) return Promise.resolve(null);
+  const key = `${id}.${c}.${v}`;
+  if (!ctxCache.has(key)) {
+    const p = getJson(`data/contexto/${id}/${c}.${v}.json`);
+    ctxCache.set(key, p);
+  }
+  return ctxCache.get(key);
+}

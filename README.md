@@ -84,3 +84,13 @@ Depois aumente `DATA_VERSION` em `docs/sw.js`.
 ## Direitos autorais
 
 A pasta `source/` (EPUBs da Paulinas e da Editora Santuário) está no `.gitignore`. Essas edições têm direitos autorais e **não podem** ser publicadas.
+
+## Contexto histórico (aba Contexto dos Evangelhos)
+
+Os arquivos de `docs/data/contexto/` são derivados de fontes públicas e seguem as licenças delas:
+
+- **Theographic Bible Metadata** (Robert Rouse), CC BY-SA 4.0: pessoas, lugares, eventos e datas estimadas, e o texto do *Easton's Bible Dictionary* (1897, domínio público). Por isso os JSON derivados também ficam sob **CC BY-SA 4.0**.
+- **OpenBible.info Bible Geocoding Data**, CC BY 4.0: identificações modernas e coordenadas.
+- **Flávio Josefo**, *Antiguidades Judaicas* e *Guerra Judaica*, trad. William Whiston (domínio público, Project Gutenberg n.º 2848 e 2850).
+
+Fontes brutas: `node scripts/build-contexto.mjs fetch` (versões fixadas no script; ficam fora do git). Validação: `node scripts/estudo.mjs check-contexto`.
