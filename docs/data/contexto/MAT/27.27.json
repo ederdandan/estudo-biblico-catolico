@@ -1,0 +1,54 @@
+{
+  "id": "MAT.27.27",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cirene",
+      "versos": [
+        "27:32"
+      ],
+      "ident": "Cyrene",
+      "lat": 32.820946,
+      "lon": 21.851229,
+      "fonte": "openbible:Cyrene"
+    },
+    {
+      "nome": "lugar",
+      "versos": [
+        "27:33"
+      ],
+      "ident": "Church of the Holy Sepulchre",
+      "lat": 31.778444,
+      "lon": 35.22975,
+      "fonte": "openbible:Golgotha"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Lugar da caveira",
+      "texto": "Gólgota é a transcrição grega do aramaico Gulgaltha, \"caveira\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Golgotha",
+      "original": "This name represents in Greek letters the Aramaic word Gulgaltha"
+    },
+    {
+      "titulo": "Vindo de longe",
+      "texto": "Pelas coordenadas do OpenBible, Cirene, terra de Simão, fica a 1261,9 km do Gólgota.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Cyrene",
+        "openbible:Golgotha"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Em três línguas",
+      "texto": "João diz que o letreiro da cruz estava em hebraico, latim e grego.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 19:20",
+      "original": "Estava redigido em hebraico, em latim e em grego"
+    }
+  ],
+  "revisado": false
+}

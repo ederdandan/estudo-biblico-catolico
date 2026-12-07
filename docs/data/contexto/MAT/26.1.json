@@ -1,0 +1,72 @@
+{
+  "id": "MAT.26.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betânia",
+      "versos": [
+        "26:6"
+      ],
+      "ident": "Al Eizariya",
+      "lat": 31.771661,
+      "lon": 35.255903,
+      "fonte": "openbible:Bethany 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "26:14"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    },
+    {
+      "nome": "Caifás",
+      "versos": [
+        "26:3"
+      ],
+      "resumo": "Sumo sacerdote dos judeus (27–36 d.C.), durante todo o governo de Pilatos.",
+      "original": "The Jewish high priest (A.D. 27-36) at the beginning of our Lord’s public ministry, in the reign of Tiberius (Luke 3:2), and also at the time of his condemnation and crucifixion (Matt. 26:3, 57; John 11:49; 18:13, 14). He held this office during the whole of Pilate’s administration",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caiaphas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "No palácio de Caifás",
+      "texto": "Mateus situa a conspiração no palácio do sumo sacerdote Caifás.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:3",
+      "original": "no palácio do sumo pontífice, que se chamava Caifás"
+    },
+    {
+      "titulo": "Trinta moedas",
+      "texto": "Só Mateus dá o preço da traição: trinta moedas de prata.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:15",
+      "original": "Justaram trinta moedas de prata"
+    },
+    {
+      "titulo": "Quem era a mulher",
+      "texto": "Mateus não diz o nome da mulher; João diz que era Maria.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 26:7",
+        "ms:JHN 12:3"
+      ],
+      "original": "Então tomou Maria uma libra de bálsamo feito de nardo puro de grande preço"
+    },
+    {
+      "titulo": "A festa dos Ázimos",
+      "texto": "Josefo explica que a festa dos Ázimos recordava a libertação do Egito.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 17.9.3",
+      "original": "is a memorial of their deliverance out of Egypt"
+    }
+  ],
+  "revisado": false
+}

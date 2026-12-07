@@ -1,0 +1,41 @@
+{
+  "id": "MAT.26.69",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "26:69"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O sotaque",
+      "texto": "Só Mateus diz que foi o modo de falar que denunciou Pedro.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:73",
+      "original": "até o teu modo de falar te dá a conhecer"
+    },
+    {
+      "titulo": "O olhar do Senhor",
+      "texto": "Lucas acrescenta que o Senhor se voltou e olhou para Pedro.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:61",
+      "original": "tendo-se voltado, o Senhor olhou para Pedro"
+    },
+    {
+      "titulo": "Chorou amargamente",
+      "texto": "Pedro saiu e chorou amargamente.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:75",
+      "original": "chorou amargamente"
+    }
+  ],
+  "revisado": false
+}

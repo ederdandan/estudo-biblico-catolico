@@ -1,0 +1,41 @@
+{
+  "id": "MAT.28.16",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Galileia",
+      "versos": [
+        "28:16"
+      ],
+      "ident": "Galilee",
+      "lat": 32.76,
+      "lon": 35.527,
+      "fonte": "openbible:Galilee 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Alguns duvidaram",
+      "texto": "Mesmo diante do Ressuscitado, Mateus registra que alguns tinham duvidado.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 28:17",
+      "original": "eles que a princípio tinham duvidado"
+    },
+    {
+      "titulo": "Pai, Filho e Espírito Santo",
+      "texto": "Só Mateus traz a ordem de batizar em nome do Pai, do Filho e do Espírito Santo.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 28:19",
+      "original": "em nome do Pai, e do Filho, e do Espírito Santo"
+    },
+    {
+      "titulo": "Todos os dias",
+      "texto": "O Evangelho termina com a promessa: \"Eu estarei convosco todos os dias\".",
+      "origem": "fonte",
+      "fonte": "ms:MAT 28:20",
+      "original": "Eu estarei convosco todos os dias"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,54 @@
+{
+  "id": "MAT.27.45",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Elias",
+      "versos": [
+        "27:47"
+      ],
+      "resumo": "\"O Tesbita\", o Elias do Novo Testamento.",
+      "original": "“The Tishbite,” the “Elias” of the New Testament",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    },
+    {
+      "nome": "Maria Madalena",
+      "versos": [
+        "27:56"
+      ],
+      "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+      "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os mortos ressuscitam",
+      "texto": "Só Mateus conta o terremoto, as rochas fendidas e os santos que ressuscitaram.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 27:51",
+        "ms:MAT 27:52"
+      ],
+      "original": "abriram-se as sepulturas"
+    },
+    {
+      "titulo": "O véu do Templo",
+      "texto": "Josefo descreve o véu do Templo como uma cortina babilônica bordada de azul, linho fino, escarlate e púrpura.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 5.5.4",
+      "original": "It was a Babylonian curtain, embroidered with blue, and fine linen, and scarlet, and purple"
+    },
+    {
+      "titulo": "A última palavra em Lucas",
+      "texto": "Em Lucas, a última palavra de Jesus é \"Pai, nas tuas mãos encomendo o meu espírito\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:46",
+      "original": "Pai, nas tuas mãos encomendo o meu espírito (Sl 30, 6)"
+    }
+  ],
+  "revisado": false
+}

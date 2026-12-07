@@ -1,0 +1,58 @@
+{
+  "id": "MAT.27.11",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "27:13"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    },
+    {
+      "nome": "Barrabás",
+      "versos": [
+        "27:16"
+      ],
+      "resumo": "O nome quer dizer \"filho do pai\"; era um ladrão famoso.",
+      "original": "I.e., son of Abba or of a father, a notorious robber",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barabbas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O sonho da mulher",
+      "texto": "Só Mateus conta o recado da mulher de Pilatos: \"Nada haja entre ti e esse justo\".",
+      "origem": "fonte",
+      "fonte": "ms:MAT 27:19",
+      "original": "Nada haja entre ti e esse justo"
+    },
+    {
+      "titulo": "Lavou as mãos",
+      "texto": "Só Mateus conta que Pilatos lavou as mãos diante do povo.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 27:24",
+      "original": "lavou as mãos diante do povo"
+    },
+    {
+      "titulo": "As insígnias de César",
+      "texto": "Josefo conta que Pilatos foi o primeiro a levar para Jerusalém as imagens de César nas insígnias.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.3.1",
+      "original": "Pilate was the first who brought those images"
+    },
+    {
+      "titulo": "Dez anos na Judeia",
+      "texto": "Pilatos ficou dez anos na Judeia, segundo Josefo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.4.2",
+      "original": "So Pilate, when he had tarried ten years in Judea"
+    }
+  ],
+  "revisado": false
+}

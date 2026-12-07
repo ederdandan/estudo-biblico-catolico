@@ -1,0 +1,72 @@
+{
+  "id": "MAT.27.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Haceldama",
+      "versos": [
+        "27:8"
+      ],
+      "ident": "Akeldama",
+      "lat": 31.76841,
+      "lon": 35.23288,
+      "fonte": "openbible:Akeldama"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "27:2"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    },
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "27:3"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O fim de Judas",
+      "texto": "Só Mateus conta que Judas devolveu as moedas e se enforcou; os Atos dão outro relato da sua morte.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 27:5",
+        "ms:ACT 1:18"
+      ],
+      "original": "foi pendurar-se de um laço"
+    },
+    {
+      "titulo": "Campo de sangue",
+      "texto": "Haceldama, em aramaico, quer dizer \"campo de sangue\"; antes se chamava \"campo do oleiro\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aceldama",
+      "original": "The word means “field of blood.” It was previously called “the potter’s field”"
+    },
+    {
+      "titulo": "Sepultura dos estrangeiros",
+      "texto": "Com o dinheiro devolvido compraram o campo para sepultura dos estrangeiros.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 27:7",
+      "original": "para sepultura dos estrangeiros"
+    },
+    {
+      "titulo": "Atribuído a Jeremias",
+      "texto": "Mateus atribui a profecia das trinta moedas a Jeremias.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 27:9",
+      "original": "Então se cumpriu o que foi predito por Jeremias, profeta"
+    }
+  ],
+  "revisado": false
+}

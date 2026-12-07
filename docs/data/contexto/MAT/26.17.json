@@ -1,0 +1,41 @@
+{
+  "id": "MAT.26.17",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "26:25"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tu o disseste",
+      "texto": "Só Mateus traz a pergunta de Judas, \"Sou eu, porventura, Mestre?\", e a resposta de Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:25",
+      "original": "Sou eu, porventura, Mestre?"
+    },
+    {
+      "titulo": "Para remissão dos pecados",
+      "texto": "Só Mateus acrescenta às palavras sobre o cálice: \"para remissão dos pecados\".",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:28",
+      "original": "para remissão dos pecados"
+    },
+    {
+      "titulo": "Quantos cordeiros?",
+      "texto": "Josefo conta que, numa Páscoa, foram contados 256.500 sacrifícios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 6.9.3",
+      "original": "found the number of sacrifices was two hundred and fifty-six thousand five hundred"
+    }
+  ],
+  "revisado": false
+}

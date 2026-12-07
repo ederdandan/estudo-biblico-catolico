@@ -1,0 +1,44 @@
+{
+  "id": "MAT.26.47",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "26:47"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quem tomar a espada",
+      "texto": "Só Mateus traz o dito: todos os que tomarem a espada morrerão à espada.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:52",
+      "original": "todos os que tomarem espada"
+    },
+    {
+      "titulo": "Doze legiões",
+      "texto": "Jesus fala de mais de doze legiões de anjos. A legião, no tempo de Cristo, tinha seis mil homens, sem contar a cavalaria.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Legion",
+        "ms:MAT 26:53"
+      ],
+      "original": "in the time of Christ consisted of six thousand, exclusive of horsemen"
+    },
+    {
+      "titulo": "Pedro e Malco",
+      "texto": "Mateus não diz quem feriu o servo; João diz que foi Pedro, e que o servo se chamava Malco.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 18:10",
+      "original": "Este servo chamava-se Malco"
+    }
+  ],
+  "revisado": false
+}

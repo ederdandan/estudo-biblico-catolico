@@ -1,0 +1,75 @@
+{
+  "id": "MAT.27.57",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Arimateia",
+      "versos": [
+        "27:57"
+      ],
+      "ident": "Rantis",
+      "lat": 32.028056,
+      "lon": 35.019444,
+      "fonte": "openbible:Arimathea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José de Arimateia",
+      "versos": [
+        "27:57"
+      ],
+      "resumo": "Natural de Arimateia, homem rico e membro do Sinédrio.",
+      "original": "A native of Arimathea, probably the Ramah of the Old Testament (1 Sam. 1:19), a man of wealth, and a member of the Sanhedrim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 5"
+    },
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "27:58"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    },
+    {
+      "nome": "Maria Madalena",
+      "versos": [
+        "27:61"
+      ],
+      "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+      "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um sepulcro novo",
+      "texto": "José põe o corpo no seu próprio sepulcro novo, aberto na rocha.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 27:60",
+      "original": "depositou-o no seu sepulcro novo, o qual tinha mandado abrir numa rocha"
+    },
+    {
+      "titulo": "A guarda do sepulcro",
+      "texto": "Só Mateus conta que selaram a pedra e puseram guarda.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 27:66",
+      "original": "selando a pedra e pondo lá uma guarda"
+    },
+    {
+      "titulo": "Arimateia",
+      "texto": "Pelas coordenadas do OpenBible, Arimateia fica a 34,5 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Arimathea",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,62 @@
+{
+  "id": "MAT.26.36",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Getsemani",
+      "versos": [
+        "26:36"
+      ],
+      "ident": "Gethsemane",
+      "lat": 31.779419,
+      "lon": 35.239425,
+      "fonte": "openbible:Gethsemane"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "26:37"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Zebedeu",
+      "versos": [
+        "26:37"
+      ],
+      "resumo": "Pescador da Galileia, marido de Salomé e pai de Tiago e João.",
+      "original": "A Galilean fisherman, the husband of Salome (q.v.), and the father of James and John",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebedee"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Lagar de azeite",
+      "texto": "Getsêmani quer dizer \"lagar de azeite\": era um olival ao pé do monte das Oliveiras, onde Jesus costumava se retirar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gethsemane",
+      "original": "Oil-press, the name of an olive-yard at the foot of the Mount of Olives, to which Jesus was wont to retire"
+    },
+    {
+      "titulo": "Três vezes",
+      "texto": "Mateus conta que Jesus rezou três vezes, com as mesmas palavras.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 26:44",
+      "original": "orou terceira vez"
+    },
+    {
+      "titulo": "Suor como sangue",
+      "texto": "Lucas diz que o suor de Jesus se tornou como gotas de sangue.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:44",
+      "original": "O seu suor tornou-se como gotas de sangue"
+    }
+  ],
+  "revisado": false
+}

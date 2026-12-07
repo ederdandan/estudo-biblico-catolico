@@ -1,0 +1,45 @@
+{
+  "id": "MAT.28.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Maria Madalena",
+      "versos": [
+        "28:1"
+      ],
+      "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+      "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O terremoto",
+      "texto": "Só Mateus fala de um grande terremoto e de um anjo que remove a pedra.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 28:2",
+      "original": "Eis que se deu um grande terremoto"
+    },
+    {
+      "titulo": "Um jovem, dois homens, um anjo",
+      "texto": "Mateus fala de um anjo; Marcos, de um jovem; Lucas, de dois homens com vestes resplandecentes.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 28:2",
+        "ms:MRK 16:5",
+        "ms:LUK 24:4"
+      ],
+      "original": "apareceram junto delas dois homens com vestidos resplandecentes"
+    },
+    {
+      "titulo": "Até ao dia de hoje",
+      "texto": "Mateus diz que a versão do roubo do corpo corria entre os judeus \"até ao dia de hoje\".",
+      "origem": "fonte",
+      "fonte": "ms:MAT 28:15",
+      "original": "esta voz divulgou-se entre os Judeus e dura até ao dia de hoje"
+    }
+  ],
+  "revisado": false
+}
