@@ -1,0 +1,17 @@
+{
+  "id": "MAT.12.38",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Blind and Dumb Demoniac and Following Discourse" },
+  "lugares": [
+    { "nome": "Nínive", "versos": ["12:41"], "ident": "Nineveh", "lat": 36.3594, "lon": 43.1528, "fonte": "openbible:Nineveh" }
+  ],
+  "pessoas": [
+    { "nome": "Jonas", "versos": ["12:39", "12:41"], "resumo": "O nome quer dizer \"pomba\"; filho de Amati, de Gat-Hefer, profeta de Israel.", "original": "A dove, the son of Amittai of Gath-hepher. He was a prophet of Israel", "origem": "ia+fonte", "fonte": "easton:Jonah" },
+    { "nome": "Salomão", "versos": ["12:42"], "resumo": "Filho de David e Betsabé; o primeiro rei de Israel \"nascido na púrpura\".", "original": "He was the first king of Israel “born in the purple.”", "origem": "ia+fonte", "fonte": "easton:Solomon" }
+  ],
+  "curiosidades": [
+    { "titulo": "Três dias e três noites", "texto": "Só Mateus explica o sinal: como Jonas no ventre do peixe, o Filho do homem ficará três dias e três noites no seio da terra.", "origem": "fonte", "fonte": "ms:MAT 12:40", "original": "assim estará o Filho do homem três dias e três noites no seio da terra" },
+    { "titulo": "A rainha do Meio-dia", "texto": "A rainha do Meio-dia veio dos confins da terra para ouvir a sabedoria de Salomão.", "origem": "fonte", "fonte": "ms:MAT 12:42", "original": "veio dos confins da terra a ouvir a sabedoria de Salomão" },
+    { "titulo": "Nínive", "texto": "Pelas coordenadas do OpenBible, Nínive fica a 889,2 km de Jerusalém.", "origem": "calculo", "fonte": ["openbible:Nineveh", "openbible:Jerusalem"], "original": null }
+  ],
+  "revisado": false
+}

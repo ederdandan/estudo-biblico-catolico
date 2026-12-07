@@ -1,0 +1,98 @@
+{
+  "id": "MAT.11.16",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/Woe to Chorazin and Bethsaida"
+  },
+  "lugares": [
+    {
+      "nome": "Corozain",
+      "versos": [
+        "11:21"
+      ],
+      "ident": "Khirbet Karraza",
+      "lat": 32.911389,
+      "lon": 35.563889,
+      "fonte": "openbible:Chorazin"
+    },
+    {
+      "nome": "Betsaida",
+      "versos": [
+        "11:21"
+      ],
+      "ident": "At Tell",
+      "lat": 32.91038,
+      "lon": 35.63096,
+      "fonte": "openbible:Bethsaida 1"
+    },
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "11:23"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    },
+    {
+      "nome": "Tiro",
+      "versos": [
+        "11:21",
+        "11:22"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "11:21",
+        "11:22"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Corozain",
+      "texto": "Corozain aparece com Betsaida e Cafarnaum entre as cidades onde Jesus fez as suas obras. É identificada com as ruínas de Kerazeh.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chorazin",
+      "original": "It has been identified by general consent with the modern Kerazeh"
+    },
+    {
+      "titulo": "Vizinhas",
+      "texto": "Pelas coordenadas do OpenBible, Corozain fica a 3,5 km de Cafarnaum.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Chorazin",
+        "openbible:Capernaum"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Glutão e bebedor",
+      "texto": "Jesus cita o que diziam dele: que era um glutão e bebedor de vinho, amigo de publicanos e pecadores.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 11:19",
+      "original": "Eis um glutão e um bebedor de vinho"
+    },
+    {
+      "titulo": "Cilício e cinza",
+      "texto": "Jesus diz que Tiro e Sidónia, diante desses milagres, teriam feito penitência em cilício e cinza.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 11:21",
+      "original": "teriam feito penitência em cilísio e em cinza"
+    }
+  ],
+  "revisado": false
+}

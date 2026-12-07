@@ -1,0 +1,11 @@
+{
+  "id": "MAT.12.46",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Blind and Dumb Demoniac and Following Discourse" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Estendendo a mão", "texto": "Mateus precisa o gesto: Jesus estende a mão para os discípulos ao dizer \"Eis minha mãe e meus irmãos\".", "origem": "fonte", "fonte": "ms:MAT 12:49", "original": "estendendo a mão para os seus discípulos" },
+    { "titulo": "Bem-aventurado o ventre", "texto": "Lucas traz um episódio parecido: a uma mulher que louva a mãe de Jesus, ele responde que bem-aventurados são os que ouvem a palavra de Deus e a põem em prática.", "origem": "fonte", "fonte": ["ms:LUK 11:27", "ms:LUK 11:28"], "original": "Antes bem-aventurados aqueles que ouvem a palavra de Deus, e a põem em prática" }
+  ],
+  "revisado": false
+}

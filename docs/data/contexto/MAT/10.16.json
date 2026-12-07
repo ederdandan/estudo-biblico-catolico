@@ -1,0 +1,11 @@
+{
+  "id": "MAT.10.16",
+  "quando": { "ano": 29, "aprox": true, "nota": null, "fonte": "theographic:event/3rd Tour of Galilee" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Serpentes e pombas", "texto": "Jesus manda os Doze como ovelhas no meio de lobos, prudentes como serpentes e simples como pombas.", "origem": "fonte", "fonte": "ms:MAT 10:16", "original": "Sede pois prudentes como serpentes, e simples como pombas" },
+    { "titulo": "Belzebu", "texto": "O dito \"se chamaram Belzebu ao pai de família\" retoma a acusação dos fariseus, que atribuíam os exorcismos ao príncipe dos demônios.", "origem": "fonte", "fonte": ["ms:MAT 10:25", "ms:MAT 9:34"], "original": "Ele expulsa os demônios por meio do príncipe dos demônios" }
+  ],
+  "revisado": false
+}

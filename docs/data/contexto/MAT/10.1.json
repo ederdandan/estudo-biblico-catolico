@@ -1,0 +1,21 @@
+{
+  "id": "MAT.10.1",
+  "quando": { "ano": 29, "aprox": true, "nota": null, "fonte": "theographic:event/3rd Tour of Galilee" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["10:2"], "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"); era filho de Jona.", "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona", "origem": "ia+fonte", "fonte": "easton:Peter" },
+    { "nome": "Bartolomeu", "versos": ["10:3"], "resumo": "\"Filho de Tolmai\"; geralmente identificado com Natanael.", "original": "Son of Tolmai, one of the twelve apostles (Matt. 10:3; Acts 1:13); generally supposed to have been the same as Nathanael", "origem": "ia+fonte", "fonte": "easton:Bartholomew" },
+    { "nome": "Tomé", "versos": ["10:3"], "resumo": "O nome quer dizer \"gêmeo\"; era chamado também Dídimo, o equivalente grego.", "original": "Twin, one of the twelve (Matt. 10:3; Mark 3:18, etc.). He was also called Didymus (John 11:16; 20:24), which is the Greek equivalent of the Hebrew name", "origem": "ia+fonte", "fonte": "easton:Thomas" },
+    { "nome": "Mateus", "versos": ["10:3"], "resumo": "O nome quer dizer \"dom de Deus\". Era publicano em Cafarnaum.", "original": "Gift of God, a common Jewish name after the Exile. He was the son of Alphaeus, and was a publican or tax-gatherer at Capernaum", "origem": "ia+fonte", "fonte": "easton:Matthew" },
+    { "nome": "Tadeu", "versos": ["10:3"], "resumo": "Mateus o chama de Lebeu; Lucas, de Judas, irmão de Tiago.", "original": "Breast, the name of one of the apostles (Mark 3:18), called “Lebbaeus” in Matt. 10:3, and in Luke 6:16, “Judas the brother of James;”", "origem": "ia+fonte", "fonte": "easton:Thaddaeus" },
+    { "nome": "Simão, o Cananeu", "versos": ["10:4"], "resumo": "\"Cananeu\" não indica alguém de Canaã: vem do siríaco Kanean, nome de uma seita judaica.", "original": "This word “Canaanite” does not mean a native of Canaan, but is derived from the Syriac word Kanean or Kaneniah, which was the name of a Jewish sect", "origem": "ia+fonte", "fonte": "easton:Simon 1" },
+    { "nome": "Judas Iscariotes", "versos": ["10:4"], "resumo": "Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.", "original": "surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles", "origem": "ia+fonte", "fonte": "easton:Judas 2" }
+  ],
+  "curiosidades": [
+    { "titulo": "Mateus, o publicano", "texto": "Só na lista de Mateus o apóstolo é chamado \"Mateus, o publicano\".", "origem": "fonte", "fonte": "ms:MAT 10:3", "original": "Tomé e Mateus, o publicano" },
+    { "titulo": "Nem aos samaritanos", "texto": "Só Mateus traz a ordem de não ir aos gentios nem às cidades dos samaritanos, mas às ovelhas perdidas de Israel.", "origem": "fonte", "fonte": ["ms:MAT 10:5", "ms:MAT 10:6"], "original": "nem entreis nas cidades dos samaritanos" },
+    { "titulo": "Os samaritanos em Josefo", "texto": "Josefo, pouco amigo deles, diz que os samaritanos negavam o parentesco com os judeus na adversidade e o afirmavam na prosperidade, dizendo-se descendentes de José, Efraim e Manassés.", "origem": "ia+fonte", "fonte": "josefo:Ant 11.8.6", "original": "when the Jews are in adversity, they deny that they are of kin to them, and then they confess the truth; but when they perceive that some good fortune hath befallen them, they immediately pretend to have communion with them" },
+    { "titulo": "Sodoma e Gomorra", "texto": "Gomorra quer dizer \"submersão\"; era uma das cinco cidades da planície de Sidim destruídas pelo fogo, provavelmente perto da extremidade norte do mar Morto.", "origem": "ia+fonte", "fonte": "easton:Gomorrah", "original": "Submersion, one of the five cities of the plain of Siddim (q.v.) which were destroyed by fire" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "MAT.10.34",
+  "quando": { "ano": 29, "aprox": true, "nota": null, "fonte": "theographic:event/3rd Tour of Galilee" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Citação de Miqueias", "texto": "\"Os inimigos do homem serão os seus próprios domésticos\" vem de Miqueias 7,6.", "origem": "fonte", "fonte": "ms:MAT 10:36", "original": "E os inimigos do homem serão os seus próprios domésticos (Mq 7, 6)" },
+    { "titulo": "Um copo de água fresca", "texto": "O discurso termina com a menor das recompensas: quem der um copo de água fresca a um discípulo não a perderá.", "origem": "fonte", "fonte": "ms:MAT 10:42", "original": "um simples copo de água fresca" }
+  ],
+  "revisado": false
+}

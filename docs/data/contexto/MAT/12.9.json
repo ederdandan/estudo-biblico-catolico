@@ -1,0 +1,12 @@
+{
+  "id": "MAT.12.9",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Healing a Withered Hand" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A ovelha na cova", "texto": "Só Mateus traz o exemplo da ovelha que cai numa cova em dia de sábado.", "origem": "fonte", "fonte": "ms:MAT 12:11", "original": "tendo uma ovelha, se esta cair no dia de sábado a uma cova" },
+    { "titulo": "O Servo de Isaías", "texto": "Mateus vê no modo discreto de Jesus o cumprimento do canto do Servo de Isaías.", "origem": "fonte", "fonte": "ms:MAT 12:18", "original": "Eis o meu servo, que eu escolhi, o meu amado" },
+    { "titulo": "A mão direita", "texto": "Lucas precisa que era a mão direita do homem que estava seca.", "origem": "fonte", "fonte": "ms:LUK 6:6", "original": "tinha a mão direita seca" }
+  ],
+  "revisado": false
+}

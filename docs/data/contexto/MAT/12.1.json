@@ -1,0 +1,14 @@
+{
+  "id": "MAT.12.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Corn on the Sabbath" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "David", "versos": ["12:3"], "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.", "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem", "origem": "ia+fonte", "fonte": "easton:David" }
+  ],
+  "curiosidades": [
+    { "titulo": "Porque tinham fome", "texto": "Só Mateus explica que os discípulos colhiam as espigas porque tinham fome.", "origem": "fonte", "fonte": "ms:MAT 12:1", "original": "tendo fome, começaram a colher espigas" },
+    { "titulo": "Os sacerdotes no templo", "texto": "Mateus acrescenta outro argumento: no sábado, os sacerdotes trabalham no templo e ficam sem culpa.", "origem": "fonte", "fonte": "ms:MAT 12:5", "original": "aos sábados os sacerdotes no templo violam o sábado e ficam sem culpa" },
+    { "titulo": "Oseias de novo", "texto": "Pela segunda vez, Mateus cita Oseias 6,6: \"Quero a misericórdia e não sacrifício\".", "origem": "fonte", "fonte": ["ms:MAT 12:7", "ms:MAT 9:13"], "original": "Quero a misericórdia e não sacrifício (Os 6, 6)" }
+  ],
+  "revisado": false
+}

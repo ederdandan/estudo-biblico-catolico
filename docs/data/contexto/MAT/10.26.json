@@ -1,0 +1,11 @@
+{
+  "id": "MAT.10.26",
+  "quando": { "ano": 29, "aprox": true, "nota": null, "fonte": "theographic:event/3rd Tour of Galilee" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "O preço dos passarinhos", "texto": "Mateus fala de dois passarinhos por um asse; Lucas, de cinco por dois asses.", "origem": "fonte", "fonte": ["ms:MAT 10:29", "ms:LUK 12:6"], "original": "Não se vendem cinco passarinhos por dois asses" },
+    { "titulo": "A geena", "texto": "Geena vem de \"vale dos filhos de Hinom\", ao sul de Jerusalém; o vale virou depósito do lixo da cidade, com fogo sempre aceso.", "origem": "ia+fonte", "fonte": "easton:Gehenna", "original": "consumed by fire kept always burning" }
+  ],
+  "revisado": false
+}

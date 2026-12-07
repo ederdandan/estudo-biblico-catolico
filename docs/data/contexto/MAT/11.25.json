@@ -1,0 +1,11 @@
+{
+  "id": "MAT.11.25",
+  "quando": { "ano": 28, "aprox": true, "nota": null, "fonte": "theographic:event/Woe to Chorazin and Bethsaida" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Exultou no Espírito", "texto": "Lucas abre a mesma oração dizendo que Jesus exultou no Espírito Santo.", "origem": "fonte", "fonte": "ms:LUK 10:21", "original": "Naquela mesma hora Jesus exultou no Espírito Santo" },
+    { "titulo": "Vinde a mim", "texto": "O convite \"Vinde a mim todos os que estais fatigados\" só aparece em Mateus.", "origem": "fonte", "fonte": "ms:MAT 11:28", "original": "Vinde a mim todos os que estais fatigados e carregados" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "MAT.11.1",
+  "quando": { "ano": 28, "aprox": true, "nota": null, "fonte": "theographic:event/Jesus' Message on John the Baptist" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["11:2", "11:11"], "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" },
+    { "nome": "Elias", "versos": ["11:14"], "resumo": "\"O Tesbita\", o Elias do Novo Testamento.", "original": "“The Tishbite,” the “Elias” of the New Testament", "origem": "ia+fonte", "fonte": "easton:Elijah 1" }
+  ],
+  "curiosidades": [
+    { "titulo": "Da prisão", "texto": "João manda a pergunta de dentro da prisão. Josefo situa a sua morte na fortaleza de Maqueronte.", "origem": "ia+fonte", "fonte": ["ms:MAT 11:2", "josefo:Ant 18.5.2"], "original": "was sent a prisoner, out of Herod's suspicious temper, to Macherus" },
+    { "titulo": "O Elias que há de vir", "texto": "Jesus identifica João com o Elias que havia de vir.", "origem": "fonte", "fonte": "ms:MAT 11:14", "original": "ele mesmo é o Elias que há-de vir" },
+    { "titulo": "O maior e o menor", "texto": "Ninguém nascido de mulher é maior que João; mas o menor no reino dos céus é maior do que ele.", "origem": "fonte", "fonte": "ms:MAT 11:11", "original": "o menor no reino dos céus é maior do que ele" }
+  ],
+  "revisado": false
+}
