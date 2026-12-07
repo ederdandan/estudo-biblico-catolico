@@ -1,0 +1,62 @@
+{
+  "id": "LUK.21.5",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "21:20",
+        "21:24"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "21:37"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Cercada por exércitos",
+      "texto": "Em Lucas, o sinal da desolação é ver Jerusalém cercada por exércitos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 21:20",
+      "original": "quando virdes que Jerusalém é sitiada por exércitos"
+    },
+    {
+      "titulo": "Levados cativos",
+      "texto": "Josefo calcula em 97 mil os cativos de toda a guerra e em 1,1 milhão os mortos durante o cerco.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 6.9.3",
+      "original": "of those that were carried captive during this whole war was collected to be ninety-seven thousand"
+    },
+    {
+      "titulo": "O falso profeta egípcio",
+      "texto": "Josefo conta que um falso profeta egípcio reuniu 30 mil iludidos e os levou do deserto ao monte das Oliveiras.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 21:8",
+        "josefo:Guerra 2.13.5"
+      ],
+      "original": "got together thirty thousand men that were deluded by him"
+    },
+    {
+      "titulo": "Noites no monte",
+      "texto": "Lucas diz que Jesus ensinava de dia no Templo e passava as noites no monte das Oliveiras.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 21:37",
+      "original": "ao anoitecer saía para passar a noite no monte"
+    }
+  ],
+  "revisado": false
+}

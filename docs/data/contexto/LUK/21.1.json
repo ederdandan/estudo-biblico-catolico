@@ -1,0 +1,33 @@
+{
+  "id": "LUK.21.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O gazofilácio",
+      "texto": "Os ricos lançavam as suas ofertas no gazofilácio do Templo.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 21:1",
+      "original": "lançavam as suas oferendas no gazofilácio"
+    },
+    {
+      "titulo": "Duas pequenas moedas",
+      "texto": "A viúva deu duas pequenas moedas, tudo o que tinha para viver.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 21:2",
+        "ms:LUK 21:4"
+      ],
+      "original": "tudo o que tinha para viver"
+    },
+    {
+      "titulo": "O tesouro queimado",
+      "texto": "Quando o Templo foi incendiado, os romanos queimaram também as câmaras do tesouro, onde estavam acumuladas as riquezas dos judeus, conta Josefo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 6.5.2",
+      "original": "They also burnt down the treasury chambers, in which was an immense quantity of money"
+    }
+  ],
+  "revisado": false
+}

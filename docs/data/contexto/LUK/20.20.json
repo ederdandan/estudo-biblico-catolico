@@ -1,0 +1,37 @@
+{
+  "id": "LUK.20.20",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Espiões disfarçados",
+      "texto": "Lucas diz que mandaram espiões fingindo-se justos, para entregar Jesus ao governador.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 20:20",
+      "original": "mandaram espias que se disfarçassem em homens de bem"
+    },
+    {
+      "titulo": "A imagem e a inscrição",
+      "texto": "A moeda tem a imagem e a inscrição de César.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 20:24",
+      "original": "De quem é a imagem e a inscrição que tem?"
+    },
+    {
+      "titulo": "A alma morre com o corpo",
+      "texto": "Josefo resume a doutrina dos saduceus: a alma morre com o corpo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.4",
+      "original": "But the doctrine of the Sadducees is this: That souls die with the bodies"
+    },
+    {
+      "titulo": "Filhos da ressurreição",
+      "texto": "Só Lucas diz que os ressuscitados são \"filhos de Deus, visto serem filhos da ressurreição\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 20:36",
+      "original": "visto serem filhos da ressurreição"
+    }
+  ],
+  "revisado": false
+}

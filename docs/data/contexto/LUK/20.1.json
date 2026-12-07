@@ -1,0 +1,51 @@
+{
+  "id": "LUK.20.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "20:4"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Medo de ser apedrejados",
+      "texto": "Os chefes temem dizer que o batismo de João era dos homens: o povo os apedrejaria.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 20:6",
+      "original": "todo o povo nos apedrejará"
+    },
+    {
+      "titulo": "Um homem bom",
+      "texto": "Josefo também fala de João Batista: Herodes o matou, embora fosse um homem bom, que exortava os judeus à virtude.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "for Herod slew him, who was a good man, and commanded the Jews to exercise virtue"
+    },
+    {
+      "titulo": "Três servos e o filho",
+      "texto": "O dono da vinha manda três servos, todos maltratados, e por fim o filho amado.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 20:12",
+        "ms:LUK 20:13"
+      ],
+      "original": "Mandarei meu filho amado"
+    },
+    {
+      "titulo": "Deus tal não permita!",
+      "texto": "Só em Lucas os ouvintes reagem: \"Deus tal não permita!\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 20:16",
+      "original": "Deus tal não permita!"
+    }
+  ],
+  "revisado": false
+}

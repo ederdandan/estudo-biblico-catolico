@@ -1,0 +1,72 @@
+{
+  "id": "LUK.19.28",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betfagé",
+      "versos": [
+        "19:29"
+      ],
+      "ident": "Et Tur",
+      "lat": 31.777619,
+      "lon": 35.250839,
+      "fonte": "openbible:Bethphage"
+    },
+    {
+      "nome": "Betânia",
+      "versos": [
+        "19:29"
+      ],
+      "ident": "Al Eizariya",
+      "lat": 31.771661,
+      "lon": 35.255903,
+      "fonte": "openbible:Bethany 1"
+    },
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "19:29",
+        "19:37"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Casa do figo verde",
+      "texto": "Betfagé quer dizer \"casa do figo verde\": uma aldeia no monte das Oliveiras, muito perto de Betânia, que marcava o limite da jornada de sábado.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beth-phage",
+      "original": "It was the limit of a Sabbath-day’s jou"
+    },
+    {
+      "titulo": "As pedras clamarão",
+      "texto": "Só Lucas traz a resposta aos fariseus: se os discípulos se calarem, as pedras clamarão.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 19:40",
+      "original": "clamarão as mesmas pedras"
+    },
+    {
+      "titulo": "Jesus chora sobre a cidade",
+      "texto": "Só Lucas conta que Jesus chorou ao ver Jerusalém e anunciou que os inimigos a cercariam de trincheiras.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 19:41",
+        "ms:LUK 19:43"
+      ],
+      "original": "os teus inimigos te cercarão de trincheiras"
+    },
+    {
+      "titulo": "O muro de Tito",
+      "texto": "Josefo conta que, no cerco de Jerusalém, os romanos decidiram construir um muro em volta de toda a cidade, para que ninguém pudesse sair.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 5.12.1",
+      "original": "they must build a wall round about the whole city; which was, he thought, the only way to prevent the Jews from coming out any way"
+    }
+  ],
+  "revisado": false
+}
