@@ -1,0 +1,17 @@
+{
+  "id": "MAT.4.1",
+  "quando": { "ano": 26, "aprox": true, "nota": null, "fonte": "theographic:event/Temptations of Jesus" },
+  "lugares": [
+    { "nome": "Jerusalém", "versos": ["4:5"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [
+    { "nome": "Satanás", "versos": ["4:10"], "resumo": "O nome quer dizer adversário, acusador.", "original": "Adversary; accuser", "origem": "ia+fonte", "fonte": "easton:Satan" }
+  ],
+  "curiosidades": [
+    { "titulo": "A ordem das tentações", "texto": "Mateus põe a tentação do pináculo do templo em segundo lugar e a do monte por último; Lucas termina em Jerusalém, no pináculo.", "origem": "fonte", "fonte": ["ms:MAT 4:5", "ms:MAT 4:8", "ms:LUK 4:9"], "original": "Levou-o também a Jerusalém, pô-lo sobre o pináculo do templo" },
+    { "titulo": "Até outra ocasião", "texto": "Lucas observa que o demônio se retirou \"até outra ocasião\".", "origem": "fonte", "fonte": "ms:LUK 4:13", "original": "retirou-se dele o demônio até outra ocasião" },
+    { "titulo": "Satanás e o diabo", "texto": "No Novo Testamento, Satanás é usado como equivalente de Diabolos, \"o diabo\", mais de trinta vezes.", "origem": "ia+fonte", "fonte": "easton:Satan", "original": "In the New Testament it is used as interchangeable with Diabolos, or the devil, and is so used more than thirty times" },
+    { "titulo": "Entre animais selvagens", "texto": "Marcos resume as tentações num versículo, mas acrescenta que Jesus vivia entre os animais selvagens.", "origem": "fonte", "fonte": "ms:MRK 1:13", "original": "Vivia entre os animais selvagens" }
+  ],
+  "revisado": false
+}

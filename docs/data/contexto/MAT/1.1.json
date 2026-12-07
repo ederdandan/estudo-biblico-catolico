@@ -1,0 +1,19 @@
+{
+  "id": "MAT.1.1",
+  "quando": null,
+  "lugares": [
+    { "nome": "Babilônia", "versos": ["1:11", "1:12", "1:17"], "ident": "Babylon", "lat": 32.543333, "lon": 44.422222, "fonte": "openbible:Babylon 1" }
+  ],
+  "pessoas": [
+    { "nome": "Abraão", "versos": ["1:1", "1:2"], "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.", "original": "Father of a multitude, son of Terah", "origem": "ia+fonte", "fonte": "easton:Abraham" },
+    { "nome": "David", "versos": ["1:1", "1:6"], "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.", "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem", "origem": "ia+fonte", "fonte": "easton:David" },
+    { "nome": "Rut", "versos": ["1:5"], "resumo": "Moabita, mulher de Booz e mãe de Obed, avô de David. Assim, uma gentia está entre as antepassadas do Senhor.", "original": "She became the mother of Obed, the grandfather of David. Thus Ruth, a Gentile, is among the maternal progenitors of our Lord", "origem": "ia+fonte", "fonte": "easton:Ruth" }
+  ],
+  "curiosidades": [
+    { "titulo": "Três vezes catorze", "texto": "Mateus organiza a genealogia em três blocos de catorze gerações: de Abraão a David, de David ao exílio e do exílio a Cristo.", "origem": "fonte", "fonte": "ms:MAT 1:17", "original": "desde a deportação para Babilônia até Cristo, catorze gerações" },
+    { "titulo": "Quatro mulheres", "texto": "Além de Maria, a lista cita Tamar, Raab, Rut e \"a que foi mulher de Urias\".", "origem": "fonte", "fonte": ["ms:MAT 1:3", "ms:MAT 1:5", "ms:MAT 1:6"], "original": "David gerou Salomão daquela que foi (mulher) de Urias" },
+    { "titulo": "Outra genealogia", "texto": "Lucas traz outra genealogia, em ordem inversa: começa em Jesus, \"filho, como se julgava, de José\", e sobe até Adão.", "origem": "fonte", "fonte": "ms:LUK 3:23", "original": "filho, como se julgava, de José, filho de Heli" },
+    { "titulo": "Até Babilônia", "texto": "Pelas coordenadas do OpenBible, Babilônia fica a 868,8 km de Jerusalém.", "origem": "calculo", "fonte": ["openbible:Babylon 1", "openbible:Jerusalem"], "original": null }
+  ],
+  "revisado": false
+}

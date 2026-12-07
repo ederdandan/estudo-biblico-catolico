@@ -1,0 +1,21 @@
+{
+  "id": "MAT.2.13",
+  "quando": { "ano": -3, "aprox": true, "nota": null, "fonte": "theographic:event/Joseph and Mary Flee to Egypt" },
+  "lugares": [
+    { "nome": "Egipto", "versos": ["2:13", "2:14", "2:15", "2:19"], "ident": "Egypt", "lat": 30.129444, "lon": 31.3075, "fonte": "openbible:Egypt" },
+    { "nome": "Belém", "versos": ["2:16"], "ident": "Bethlehem", "lat": 31.704306, "lon": 35.207639, "fonte": "openbible:Bethlehem 1" },
+    { "nome": "Ramá", "versos": ["2:18"], "ident": "Al Ram", "lat": 31.85434, "lon": 35.23161, "fonte": "openbible:Ramah 1" },
+    { "nome": "Nazaré", "versos": ["2:23"], "ident": "Nazareth", "lat": 32.70214, "lon": 35.29769, "fonte": "openbible:Nazareth" }
+  ],
+  "pessoas": [
+    { "nome": "Raquel", "versos": ["2:18"], "resumo": "Esposa de Jacob; morreu ao dar à luz Benjamim e foi sepultada no caminho de Efrata, que é Belém.", "original": "Rachel died in giving birth to Benjamin (35:18, 19), and was buried “in the way to Ephrath, which is Bethlehem.", "origem": "ia+fonte", "fonte": "easton:Rachel" },
+    { "nome": "Arquelau", "versos": ["2:22"], "resumo": "Filho de Herodes, o Grande, e de Maltace, samaritana. Herdou a Idumeia, a Judeia e a Samaria, por isso é chamado \"rei\".", "original": "son of Herod the Great, by Malthace, a Samaritan woman. He was educated along with his brother Antipas at Rome. He inherited from his father a third part of his kingdom viz., Idumea, Judea, and Samaria", "origem": "ia+fonte", "fonte": "easton:Archelaus" }
+  ],
+  "curiosidades": [
+    { "titulo": "Até o Egipto", "texto": "Pelas coordenadas do OpenBible, o Egipto (no ponto marcado, junto ao Nilo) fica a 411,2 km de Belém.", "origem": "calculo", "fonte": ["openbible:Egypt", "openbible:Bethlehem 1"], "original": null },
+    { "titulo": "A morte de Herodes", "texto": "Josefo conta que Herodes morreu depois de reinar 34 anos desde a morte de Antígono, ou 37 desde que os romanos o declararam rei, e foi sepultado no Herodium.", "origem": "ia+fonte", "fonte": ["josefo:Ant 17.8.1", "josefo:Ant 17.8.3"], "original": "having reigned, since he had procured Antigonus to be slain, thirty-four years; but since he had been declared king by the Romans, thirty-seven" },
+    { "titulo": "Arquelau deposto", "texto": "Josefo conta que, no décimo ano do governo de Arquelau, os seus irmãos e os principais da Judeia e da Samaria o acusaram diante de César pela sua tirania.", "origem": "ia+fonte", "fonte": "josefo:Ant 17.13.2", "original": "in the tenth year of Archelaus's government, both his brethren, and the principal men of Judea and Samaria, not being able to bear his barbarous and tyrannical usage of them, accused him before Cæsar" },
+    { "titulo": "Do Egipto chamei o meu filho", "texto": "Mateus vê na volta do Egipto o cumprimento de Oseias 11,1.", "origem": "fonte", "fonte": "ms:MAT 2:15", "original": "Do Egipto chamei o meu filho (Os 11, 1)" }
+  ],
+  "revisado": false
+}

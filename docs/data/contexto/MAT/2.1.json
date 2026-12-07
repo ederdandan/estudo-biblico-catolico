@@ -1,0 +1,19 @@
+{
+  "id": "MAT.2.1",
+  "quando": { "ano": -3, "aprox": true, "nota": null, "fonte": "theographic:event/Wise Men Visit Herod" },
+  "lugares": [
+    { "nome": "Belém", "versos": ["2:1", "2:5", "2:6", "2:8"], "ident": "Bethlehem", "lat": 31.704306, "lon": 35.207639, "fonte": "openbible:Bethlehem 1" },
+    { "nome": "Jerusalém", "versos": ["2:1", "2:3"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [
+    { "nome": "Herodes", "versos": ["2:1", "2:3", "2:7"], "resumo": "Herodes, o Grande: filho de Antípatro, idumeu, e de Cipros, árabe de família nobre. Feito rei da Judeia pelo Senado romano.", "original": "the son of Antipater, an Idumaean, and Cypros, an Arabian of noble descent", "origem": "ia+fonte", "fonte": "easton:Herod the Great" },
+    { "nome": "Maria", "versos": ["2:11"], "resumo": "Esposa de José e mãe de Jesus.", "original": "The wife of Joseph, the mother of Jesus", "origem": "ia+fonte", "fonte": "easton:Mary 1" }
+  ],
+  "curiosidades": [
+    { "titulo": "A profecia de Miqueias", "texto": "Os sacerdotes e escribas respondem a Herodes com Miqueias 5,2: o chefe de Israel sairia de Belém.", "origem": "fonte", "fonte": "ms:MAT 2:6", "original": "porque de ti sairá um chefe, que apascentará Israel, meu povo (Mq 5, 2)" },
+    { "titulo": "Ouro, incenso e mirra", "texto": "Mateus enumera três presentes, mas não diz quantos eram os magos.", "origem": "fonte", "fonte": "ms:MAT 2:11", "original": "presentes de ouro, incenso e mirra" },
+    { "titulo": "Perto de Jerusalém", "texto": "Pelas coordenadas do OpenBible, Belém fica a 8,4 km de Jerusalém.", "origem": "calculo", "fonte": ["openbible:Bethlehem 1", "openbible:Jerusalem"], "original": null },
+    { "titulo": "Herodes segundo Josefo", "texto": "Josefo descreve Herodes como homem de grande barbaridade para com todos e escravo das suas paixões.", "origem": "ia+fonte", "fonte": "josefo:Ant 17.8.1", "original": "A man he was of great barbarity towards all men equally, and a slave to his passion" }
+  ],
+  "revisado": false
+}

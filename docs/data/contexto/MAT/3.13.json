@@ -1,0 +1,17 @@
+{
+  "id": "MAT.3.13",
+  "quando": { "ano": 26, "aprox": true, "nota": null, "fonte": "theographic:event/John Baptizes Jesus" },
+  "lugares": [
+    { "nome": "Galileia", "versos": ["3:13"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" },
+    { "nome": "Jordão", "versos": ["3:13"], "ident": "Jordan River", "lat": 31.761389, "lon": 35.558333, "fonte": "openbible:Jordan" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["3:13", "3:14"], "resumo": "O \"precursor de nosso Senhor\". Era de família sacerdotal: o pai, Zacarias, era sacerdote da classe de Abias, e a mãe, Isabel, descendia de Arão.", "original": "He was of priestly descent. His father, Zacharias, was a priest of the course of Abia (1 Chr. 24:10), and his mother, Elisabeth, was of the daughters of Aaron", "origem": "ia+fonte", "fonte": "easton:John the Baptist" }
+  ],
+  "curiosidades": [
+    { "titulo": "João resiste", "texto": "Só Mateus conta que João, a princípio, não queria batizar Jesus, e a resposta deste: \"convém que cumpramos assim toda a justiça\".", "origem": "fonte", "fonte": ["ms:MAT 3:14", "ms:MAT 3:15"], "original": "convém que cumpramos assim toda a justiça" },
+    { "titulo": "Este é ou Tu és", "texto": "Em Mateus, a voz do céu fala de Jesus aos presentes: \"Este é o meu Filho amado\"; em Lucas, dirige-se a ele: \"Tu és\".", "origem": "fonte", "fonte": ["ms:MAT 3:17", "ms:LUK 3:22"], "original": "Este é o meu Filho amado" },
+    { "titulo": "Em oração", "texto": "Lucas acrescenta que Jesus estava em oração quando o céu se abriu.", "origem": "fonte", "fonte": "ms:LUK 3:21", "original": "e estando em oração, abriu-se o céu" }
+  ],
+  "revisado": false
+}

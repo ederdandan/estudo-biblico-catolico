@@ -1,0 +1,17 @@
+{
+  "id": "MAT.4.23",
+  "quando": { "ano": 28, "aprox": true, "nota": null, "fonte": "theographic:event/Jesus' 1st Tour of Galilee" },
+  "lugares": [
+    { "nome": "Galileia", "versos": ["4:23", "4:25"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" },
+    { "nome": "Síria", "versos": ["4:24"], "ident": "Aram", "lat": 33.511112, "lon": 36.30639, "fonte": "openbible:Aram" },
+    { "nome": "Decápole", "versos": ["4:25"], "ident": "Decapolis", "lat": 32.716667, "lon": 35.8, "fonte": "openbible:Decapolis" },
+    { "nome": "Jerusalém", "versos": ["4:25"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Síria é Aram", "texto": "No Antigo Testamento, Síria corresponde ao hebraico Aram, nome de toda a região a nordeste da Fenícia.", "origem": "ia+fonte", "fonte": "easton:Syria", "original": "(Heb. Aram), the name in the Old Testament given to the whole country which lay to the north-east of Phoenicia" },
+    { "titulo": "Dez cidades", "texto": "Decápole quer dizer \"dez cidades\": um distrito a leste e sudeste do mar da Galileia, habitado sobretudo por gregos.", "origem": "ia+fonte", "fonte": "easton:Decapolis", "original": "Ten cities=deka, ten, and polis, a city, a district on the east and south-east of the Sea of Galilee containing “ten cities,” which were chiefly inhabited by Greeks" },
+    { "titulo": "Para isso fui enviado", "texto": "Em Lucas, Jesus explica que precisa anunciar a boa nova do reino também às outras cidades.", "origem": "fonte", "fonte": "ms:LUK 4:43", "original": "É necessário que eu anuncie também às outras cidades a boa nova do reino de Deus" }
+  ],
+  "revisado": false
+}

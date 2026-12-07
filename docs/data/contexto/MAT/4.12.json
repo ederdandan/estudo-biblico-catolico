@@ -1,0 +1,21 @@
+{
+  "id": "MAT.4.12",
+  "quando": { "ano": 27, "aprox": true, "nota": null, "fonte": "theographic:event/Jesus in Capernaum" },
+  "lugares": [
+    { "nome": "Nazaré", "versos": ["4:13"], "ident": "Nazareth", "lat": 32.70214, "lon": 35.29769, "fonte": "openbible:Nazareth" },
+    { "nome": "Cafarnaum", "versos": ["4:13"], "ident": "Tell Hum", "lat": 32.881111, "lon": 35.575, "fonte": "openbible:Capernaum" },
+    { "nome": "Galileia", "versos": ["4:12", "4:15"], "ident": "Galilee", "lat": 32.76, "lon": 35.527, "fonte": "openbible:Galilee 1" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["4:12"], "resumo": "O \"precursor de nosso Senhor\". Era de família sacerdotal: o pai, Zacarias, era sacerdote da classe de Abias, e a mãe, Isabel, descendia de Arão.", "original": "He was of priestly descent. His father, Zacharias, was a priest of the course of Abia (1 Chr. 24:10), and his mother, Elisabeth, was of the daughters of Aaron", "origem": "ia+fonte", "fonte": "easton:John the Baptist" },
+    { "nome": "Zabulon", "versos": ["4:13", "4:15"], "resumo": "O sexto e mais novo filho de Jacob e Lia; deu nome a uma das tribos.", "original": "Dwelling, the sixth and youngest son of Jacob and Leah", "origem": "ia+fonte", "fonte": "easton:Zebulun" },
+    { "nome": "Neftali", "versos": ["4:13", "4:15"], "resumo": "O quinto filho de Jacob, com Bala, serva de Raquel.", "original": "My wrestling, the fifth son of Jacob. His mother was Bilhah, Rachel’s handmaid", "origem": "ia+fonte", "fonte": "easton:Naphtali" }
+  ],
+  "curiosidades": [
+    { "titulo": "Galileia dos gentios", "texto": "Mateus cita Isaías: \"Galileia dos gentios\". O Easton explica o nome: a região continuou por muito tempo ocupada pelos habitantes originais.", "origem": "ia+fonte", "fonte": ["ms:MAT 4:15", "easton:Galilee"], "original": "It continued long to be occupied by the original inhabitants, and hence came to be called “Galilee of the Gentiles”" },
+    { "titulo": "A sua cidade", "texto": "Depois de deixar Nazaré, Cafarnaum tornou-se a \"própria cidade\" de Jesus.", "origem": "ia+fonte", "fonte": "easton:Capernaum", "original": "After our Lord’s expulsion from Nazareth (Matt. 4:13-16; Luke 4:16-31), Capernaum became his “own city.”" },
+    { "titulo": "De Nazaré a Cafarnaum", "texto": "Pelas coordenadas do OpenBible, Nazaré e Cafarnaum ficam a 32,7 km uma da outra.", "origem": "calculo", "fonte": ["openbible:Nazareth", "openbible:Capernaum"], "original": null },
+    { "titulo": "Por que a Galileia", "texto": "Segundo João, Jesus deixou a Judeia quando soube que os fariseus tinham ouvido que ele fazia mais discípulos do que João.", "origem": "fonte", "fonte": "ms:JHN 4:1", "original": "Quando Jesus soube que os fariseus tinham ouvido que ele fazia mais discípulos e baptizava mais que João" }
+  ],
+  "revisado": false
+}

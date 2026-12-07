@@ -1,0 +1,19 @@
+{
+  "id": "MAT.3.1",
+  "quando": { "ano": 26, "aprox": true, "nota": null, "fonte": "theographic:event/John the Baptist Begins Ministry" },
+  "lugares": [
+    { "nome": "Judeia", "versos": ["3:1", "3:5"], "ident": "Judea 1", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Judea 1" },
+    { "nome": "Jordão", "versos": ["3:5", "3:6"], "ident": "Jordan River", "lat": 31.761389, "lon": 35.558333, "fonte": "openbible:Jordan" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["3:1", "3:4"], "resumo": "O \"precursor de nosso Senhor\". Era de família sacerdotal: o pai, Zacarias, era sacerdote da classe de Abias, e a mãe, Isabel, descendia de Arão.", "original": "He was of priestly descent. His father, Zacharias, was a priest of the course of Abia (1 Chr. 24:10), and his mother, Elisabeth, was of the daughters of Aaron", "origem": "ia+fonte", "fonte": "easton:John the Baptist" },
+    { "nome": "Isaías", "versos": ["3:3"], "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.", "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah", "origem": "ia+fonte", "fonte": "easton:Isaiah 1" }
+  ],
+  "curiosidades": [
+    { "titulo": "A data de Lucas", "texto": "Lucas situa o começo da pregação de João no ano décimo quinto do império de Tibério César, sendo pontífices Anás e Caifás.", "origem": "fonte", "fonte": ["ms:LUK 3:1", "ms:LUK 3:2"], "original": "No ano décimo quinto do império de Tibério César" },
+    { "titulo": "Fariseus e saduceus", "texto": "Em Mateus, o \"raça de víboras\" é dirigido aos fariseus e saduceus; em Lucas, às multidões.", "origem": "fonte", "fonte": ["ms:MAT 3:7", "ms:LUK 3:7"], "original": "Dizia pois (João) às multidões" },
+    { "titulo": "A alma morre com o corpo", "texto": "Josefo resume a doutrina dos saduceus: as almas morrem com os corpos.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.1.4", "original": "But the doctrine of the Sadducees is this: That souls die with the bodies" },
+    { "titulo": "João, segundo Josefo", "texto": "Josefo chama João de homem bom, que exortava os judeus à virtude e a virem ao batismo.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.5.2", "original": "for Herod slew him, who was a good man, and commanded the Jews to exercise virtue" }
+  ],
+  "revisado": false
+}
