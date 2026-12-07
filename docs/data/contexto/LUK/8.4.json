@@ -1,0 +1,45 @@
+{
+  "id": "LUK.8.4",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Seaside Parables and Miracle"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Só cem por um",
+      "texto": "Em Lucas, a boa terra dá cento por um; em Marcos e Mateus, trinta, sessenta e cem.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 8:8",
+        "ms:MRK 4:8"
+      ],
+      "original": "um grão deu trinta, outro sessenta, e outro cem"
+    },
+    {
+      "titulo": "A semente é a palavra",
+      "texto": "Lucas explica sem rodeios: a semente é a palavra de Deus.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:11",
+      "original": "A semente é a palavra de Deus"
+    },
+    {
+      "titulo": "Por sua perseverança",
+      "texto": "Lucas acrescenta que os da boa terra dão fruto pela perseverança.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:15",
+      "original": "dão fruto por sua perseverança"
+    },
+    {
+      "titulo": "A verdadeira família",
+      "texto": "Lucas põe aqui a visita da mãe e dos irmãos: a família de Jesus são os que ouvem e praticam a palavra.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:21",
+      "original": "Minha mãe e meus irmãos são aqueles que ouvem a palavra de Deus, e a praticam"
+    }
+  ],
+  "revisado": false
+}

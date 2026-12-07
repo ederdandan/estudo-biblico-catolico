@@ -1,0 +1,73 @@
+{
+  "id": "LUK.8.1",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Jesus' 2nd Tour of Galilee"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Maria Madalena",
+      "versos": [
+        "8:2"
+      ],
+      "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+      "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene"
+    },
+    {
+      "nome": "Joana",
+      "versos": [
+        "8:3"
+      ],
+      "resumo": "Mulher de Cusa, administrador de Herodes Antipas; esteve entre as que serviam Jesus e a quem ele apareceu depois da ressurreição.",
+      "original": "The wife of Chuza, the steward of Herod Antipas, tetrarch of Galilee (Luke 8:3). She was one of the women who ministered to our Lord, and to whom he appeared after his resurrection",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joanna 2"
+    },
+    {
+      "nome": "Susana",
+      "versos": [
+        "8:3"
+      ],
+      "resumo": "O nome quer dizer \"lírio\"; uma das mulheres que serviam Jesus.",
+      "original": "Lily, with other pious women, ministered to Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Susanna"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Só em Lucas",
+      "texto": "Só Lucas traz esta lista das mulheres que acompanhavam Jesus e os Doze.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:2",
+      "original": "algumas mulheres que tinham sido livradas de espíritos malignos e de enfermidades"
+    },
+    {
+      "titulo": "Com os seus bens",
+      "texto": "As mulheres sustentavam Jesus e os discípulos com os próprios bens.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:3",
+      "original": "que lhe assistiam de suas posses"
+    },
+    {
+      "titulo": "Madalena não é a pecadora",
+      "texto": "O Easton chama de engano a ideia de que Maria Madalena fosse a pecadora do capítulo anterior (Lc 7,36-50).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene",
+      "original": "A mistaken notion has prevailed that this Mary was a woman of bad character, that she was the woman who is emphatically called “a sinner” (Luke 7:36-50)."
+    },
+    {
+      "titulo": "Na corte de Herodes",
+      "texto": "Entre as que seguiam Jesus estava Joana, mulher de Cusa, procurador de Herodes.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:3",
+      "original": "Joana, mulher de Cusa, procurador de Herodes"
+    }
+  ],
+  "revisado": false
+}

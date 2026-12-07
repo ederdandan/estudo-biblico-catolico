@@ -1,0 +1,68 @@
+{
+  "id": "LUK.8.22",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Gadarene Demoniacs"
+  },
+  "lugares": [
+    {
+      "nome": "Gerasa",
+      "versos": [
+        "8:26",
+        "8:37"
+      ],
+      "ident": "Jerash",
+      "lat": 32.272281,
+      "lon": 35.891397,
+      "fonte": "openbible:Gerasa"
+    },
+    {
+      "nome": "Gadara",
+      "versos": [
+        "8:26",
+        "8:37"
+      ],
+      "ident": "Umm Qais",
+      "lat": 32.655998,
+      "lon": 35.679352,
+      "fonte": "openbible:Gadara"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Fronteiro à Galileia",
+      "texto": "Lucas situa o país dos gerasenos em frente à Galileia, do outro lado do lago.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:26",
+      "original": "que está fronteiro à Galileia"
+    },
+    {
+      "titulo": "Gerasenos ou gadarenos",
+      "texto": "Os habitantes de Gadara são chamados \"gerasenos\" em Marcos e Lucas; em Mt 8,28, \"gergesenos\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gadarenes",
+      "original": "The inhabitants of Gadara, in Revised Version “Gerasenes” (Mark 5:1; Luke 8:26, 37). In Matt. 8:28 they are called Gergesenes"
+    },
+    {
+      "titulo": "Duas cidades possíveis",
+      "texto": "O OpenBible identifica Gerasa com Jerash e dá Gadara (Umm Qais) como leitura alternativa; pelas coordenadas, estão a 47,1 km uma da outra.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gerasa",
+        "openbible:Gadara"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Para o abismo",
+      "texto": "Só Lucas diz que os demônios pediam para não ser mandados ao abismo.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:31",
+      "original": "suplicavam-lhe que os não mandasse ir para o abismo"
+    }
+  ],
+  "revisado": false
+}

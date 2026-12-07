@@ -1,0 +1,69 @@
+{
+  "id": "LUK.8.40",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Capernaum Miracles"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "8:45"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Jairo",
+      "versos": [
+        "8:41"
+      ],
+      "resumo": "Chefe da sinagoga de Cafarnaum, cuja filha única Jesus trouxe de volta à vida.",
+      "original": "A ruler of the synagogue at Capernaum, whose only daughter Jesus restored to life",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jairus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Filha única",
+      "texto": "Só Lucas diz que era a filha única de Jairo.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:42",
+      "original": "tinha uma filha única com cerca de doze anos"
+    },
+    {
+      "titulo": "Doze e doze",
+      "texto": "A menina tinha cerca de doze anos; a mulher sofria havia doze anos.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 8:42",
+        "ms:LUK 8:43"
+      ],
+      "original": "padecia fluxo de sangue há doze anos"
+    },
+    {
+      "titulo": "Os médicos",
+      "texto": "Lucas diz que a mulher gastou tudo com médicos; Marcos acrescenta que sofreu muito com eles e só piorava.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 8:43",
+        "ms:MRK 5:26"
+      ],
+      "original": "antes cada vez se achava pior"
+    },
+    {
+      "titulo": "Dai-lhe de comer",
+      "texto": "Depois de ressuscitar a menina, Jesus manda que lhe deem de comer.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 8:55",
+      "original": "Ele mandou que lhe dessem de comer"
+    }
+  ],
+  "revisado": false
+}
