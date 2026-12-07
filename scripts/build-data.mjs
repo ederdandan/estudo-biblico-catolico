@@ -58,6 +58,7 @@ async function load() {
 const ERRATA = {
   'PSA 79:16': ['a lua dextra', 'a tua dextra'],
   'MRK 5:20': ['lhe linha feito', 'lhe tinha feito'],
+  'JHN 12:29': ['dizia que linha sido', 'dizia que tinha sido'],
 };
 
 const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
