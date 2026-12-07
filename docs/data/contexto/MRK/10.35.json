@@ -1,0 +1,14 @@
+{
+  "id": "MRK.10.35",
+  "quando": { "ano": 30, "aprox": true, "nota": "O evento está datado de c. 30; os versículos, de c. 29.", "fonte": "theographic:event/Jesus Teaches in Perea" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Tiago", "versos": ["10:35", "10:41"], "resumo": "Provavelmente pela ousadia e energia, ele e João foram chamados Boanerges, \"filhos do trovão\".", "original": "Because, probably, of their boldness and energy, he and John were called Boanerges", "origem": "ia+fonte", "fonte": "easton:James 1" },
+    { "nome": "João", "versos": ["10:35", "10:41"], "resumo": "Filho de Zebedeu, cujo pai parece ter sido homem de alguma posse.", "original": "His father was apparently a man of some wealth", "origem": "ia+fonte", "fonte": "easton:John 3" },
+    { "nome": "Zebedeu", "versos": ["10:35"], "resumo": "Pescador galileu, marido de Salomé; tinha dois barcos e empregados próprios. Não é mais citado depois que Jesus chamou os seus filhos.", "original": "No mention is made of him after the call of his two sons by Jesus", "origem": "ia+fonte", "fonte": "easton:Zebedee" }
+  ],
+  "curiosidades": [
+    { "titulo": "Quem fez o pedido", "texto": "Em Marcos, são Tiago e João que pedem; em Mateus, é a mãe dos filhos de Zebedeu que se aproxima com eles e faz o pedido.", "origem": "fonte", "fonte": ["ms:MAT 20:20", "ms:MAT 20:21"], "original": "aproximou-se dele a mãe dos filhos de Zebedeu com seus filhos" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "MRK.10.1",
+  "quando": { "ano": 30, "aprox": true, "nota": "O evento está datado de c. 30; os versículos, de c. 29.", "fonte": "theographic:event/Jesus Teaches in Perea" },
+  "lugares": [
+    { "nome": "Judeia", "versos": ["10:1"], "ident": "Judea 1", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Judea 1" },
+    { "nome": "Jordão", "versos": ["10:1"], "ident": "Jordan River", "lat": 31.761389, "lon": 35.558333, "fonte": "openbible:Jordan" }
+  ],
+  "pessoas": [
+    { "nome": "Moisés", "versos": ["10:3", "10:4"], "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".", "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)", "origem": "ia+fonte", "fonte": "easton:Moses" }
+  ],
+  "curiosidades": [
+    { "titulo": "Por qualquer motivo", "texto": "Em Mateus, a pergunta dos fariseus é se é lícito repudiar a mulher \"por qualquer motivo\".", "origem": "fonte", "fonte": "ms:MAT 19:3", "original": "repudiar sua mulher por qualquer motivo" },
+    { "titulo": "A lei segundo Josefo", "texto": "Josefo resume a lei: quem quisesse divorciar-se da mulher, por qualquer causa, devia dar-lhe por escrito a garantia de que não a teria mais como esposa.", "origem": "ia+fonte", "fonte": "josefo:Ant 4.8.23", "original": "He that desires to be divorced from his wife for any cause" },
+    { "titulo": "E a mulher?", "texto": "Josefo diz que, entre os judeus, só o marido podia dar o libelo de divórcio; a mulher que deixasse o marido não podia casar-se com outro. Por isso estranha que Salomé, irmã de Herodes, tenha repudiado o marido.", "origem": "ia+fonte", "fonte": "josefo:Ant 15.7.10", "original": "for with us it is lawful for a husband to do so; but a wife; if she departs from her husband, cannot of herself be married to another" }
+  ],
+  "revisado": false
+}

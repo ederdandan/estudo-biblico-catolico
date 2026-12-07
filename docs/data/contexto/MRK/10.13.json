@@ -1,0 +1,26 @@
+{
+  "id": "MRK.10.13",
+  "quando": {
+    "ano": 30,
+    "aprox": true,
+    "nota": "O evento está datado de c. 30; os versículos, de c. 29.",
+    "fonte": "theographic:event/Jesus Teaches in Perea"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Muito desgostoso",
+      "texto": "Só Marcos diz que Jesus ficou muito desgostoso com os discípulos e que abraçou as crianças.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MRK 10:14",
+        "ms:MRK 10:16",
+        "ms:MAT 19:14",
+        "ms:LUK 18:16"
+      ],
+      "original": "Depois, abraçou-os, e, impondo-lhes as mãos, os abençoava"
+    }
+  ],
+  "revisado": false
+}

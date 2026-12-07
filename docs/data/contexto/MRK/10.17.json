@@ -1,0 +1,14 @@
+{
+  "id": "MRK.10.17",
+  "quando": { "ano": 30, "aprox": true, "nota": "O evento está datado de c. 30; os versículos, de c. 29.", "fonte": "theographic:event/Jesus Teaches in Perea" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["10:28"], "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.", "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture", "origem": "ia+fonte", "fonte": "easton:Peter" }
+  ],
+  "curiosidades": [
+    { "titulo": "Quem era ele", "texto": "Mateus diz que era um jovem; Lucas, \"um dos principais\". Os dois concordam que era muito rico.", "origem": "fonte", "fonte": ["ms:MAT 19:20", "ms:LUK 18:18", "ms:LUK 18:23"], "original": "Então um dos principais fez-lhe esta pergunta" },
+    { "titulo": "Mostrou-lhe afeto", "texto": "Só Marcos registra que Jesus olhou para o homem e mostrou-lhe afeto.", "origem": "fonte", "fonte": "ms:MRK 10:21", "original": "Jesus, pondo nele os olhos, mostrou-lhe afeto" },
+    { "titulo": "Doze tronos", "texto": "Mateus acrescenta a promessa aos Doze: sentados em doze tronos, julgarão as doze tribos de Israel.", "origem": "fonte", "fonte": "ms:MAT 19:28", "original": "estareis sentados sobre doze tronos" }
+  ],
+  "revisado": false
+}

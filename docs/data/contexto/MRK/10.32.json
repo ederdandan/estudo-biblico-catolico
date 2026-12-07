@@ -1,0 +1,14 @@
+{
+  "id": "MRK.10.32",
+  "quando": { "ano": 30, "aprox": true, "nota": "O evento está datado de c. 30; os versículos, de c. 29.", "fonte": "theographic:event/Jesus Teaches in Perea" },
+  "lugares": [
+    { "nome": "Jerusalém", "versos": ["10:32", "10:33"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Jesus ia adiante", "texto": "Só Marcos descreve a cena: Jesus caminhava à frente, e os discípulos o seguiam perturbados e com medo.", "origem": "fonte", "fonte": "ms:MRK 10:32", "original": "Jesus ia adiante deles. E iam perturbados" },
+    { "titulo": "Crucificado", "texto": "Neste terceiro anúncio, Mateus é o único que diz expressamente que o Filho do homem será crucificado.", "origem": "fonte", "fonte": "ms:MAT 20:19", "original": "para ser escarnecido, açoutado e crucificado" },
+    { "titulo": "Nada compreenderam", "texto": "Lucas insiste que os Doze nada compreenderam deste discurso.", "origem": "fonte", "fonte": "ms:LUK 18:34", "original": "Eles, porém, nada disto compreenderam" }
+  ],
+  "revisado": false
+}

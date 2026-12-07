@@ -1,0 +1,97 @@
+{
+  "id": "MRK.11.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "11:1",
+        "11:11"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Betfagé",
+      "versos": [
+        "11:1"
+      ],
+      "ident": "Et Tur",
+      "lat": 31.777619,
+      "lon": 35.250839,
+      "fonte": "openbible:Bethphage"
+    },
+    {
+      "nome": "Betânia",
+      "versos": [
+        "11:1",
+        "11:11"
+      ],
+      "ident": "Al Eizariya",
+      "lat": 31.771661,
+      "lon": 35.255903,
+      "fonte": "openbible:Bethany 1"
+    },
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "11:1"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "11:10"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Casa do figo verde",
+      "texto": "Betfagé quer dizer \"casa do figo verde\": uma aldeia no monte das Oliveiras, muito perto de Betânia, no limite de um caminho de sábado a partir de Jerusalém, isto é, 2.000 côvados.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beth-phage",
+      "original": "House of the unripe fig, a village on the Mount of Olives, on the road from Jerusalem to Jericho (Matt. 21:1; Mark 11:1; Luke 19:29), and very close to Bethany. It was the limit of a Sabbath-day’s journey from Jerusalem, i.e., 2,000 cubits"
+    },
+    {
+      "titulo": "Betânia",
+      "texto": "Pelas coordenadas do OpenBible, Betânia fica a 2,1 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethany 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Uma jumenta e o jumentinho",
+      "texto": "Mateus fala de uma jumenta e do seu jumentinho, e vê na cena o cumprimento de Zacarias 9,9.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 21:2",
+        "ms:MAT 21:4"
+      ],
+      "original": "para que se cumprisse o que tinha sido anunciado pelo profeta (Zc 9, 9)"
+    },
+    {
+      "titulo": "Ramos de palmas",
+      "texto": "João precisa que a multidão tomou ramos de palmas para receber Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 12:13",
+      "original": "tomou ramos de palmas"
+    }
+  ],
+  "revisado": false
+}
