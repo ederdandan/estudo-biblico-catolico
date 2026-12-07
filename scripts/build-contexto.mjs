@@ -259,12 +259,95 @@ async function base(ID) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Etapa 6.3: Josefo em parágrafos ("Ant 18.5.2", "Guerra 2.9.2")
+// ---------------------------------------------------------------------------
+
+const ROMAN = { I: 1, V: 5, X: 10, L: 50 };
+const roman = (s) =>
+  [...s].reduce((t, ch, i, a) => t + (ROMAN[ch] < (ROMAN[a[i + 1]] || 0) ? -ROMAN[ch] : ROMAN[ch]), 0);
+
+// Palavras-chave para a busca (inglês de Whiston). A IA só recebe parágrafos que contêm uma delas.
+export const JOSEFO_CHAVES = [
+  'Herod', 'Herodias', 'Salome', 'Philip', 'Archelaus', 'Antipas', 'Aretas', 'Macherus', 'Pilate', 'Caiaphas',
+  'Ananus', 'Cyrenius', 'Lysanias', 'Abila', 'Tiberius', 'Augustus', 'Caesar', 'Baptist', 'Pharisees',
+  'Sadducees', 'Essens', 'Samaritans', 'Gerizzim', 'Temple', 'Capharnaum', 'Bethsaida', 'Julias', 'Tiberias',
+  'Gennesareth', 'Gadara', 'Gerasa', 'Decapolis', 'Jericho', 'Galilee', 'Judea', 'Samaria', 'Idumea',
+  'Trachonitis', 'Iturea', 'Siloam', 'Olives', 'Cedron', 'Antonia', 'Passover', 'feast of tabernacles',
+  'Lights', 'publican', 'tribute', 'taxing', 'high priest', 'Sanhedrim', 'Jesus', 'James', 'Christ', 'Tyre',
+  'Sidon', 'Cesarea', 'Cana', 'Emmaus', 'Jordan', 'Bethlehem',
+];
+
+function parseJosefo(txt, sigla) {
+  const lines = txt.split(/\r?\n/);
+  const ini = lines.findIndex((l) => /^\*\*\* START/.test(l));
+  const fim = lines.findIndex((l) => /^\*\*\* END/.test(l));
+  const out = new Map();
+  let book = 0, chap = 0, par = 0, buf = null, skip = true;
+  const flush = () => {
+    if (buf) {
+      const id = `${sigla} ${book}.${chap}.${par}`;
+      const t = buf.join(' ').replace(/\s+/g, ' ').trim();
+      // O índice (sumário) repete os títulos sem texto; o corpo vem depois e prevalece.
+      if (!out.has(id) || out.get(id).length < t.length) out.set(id, t);
+    }
+    buf = null;
+  };
+  for (const l of lines.slice(ini + 1, fim)) {
+    let m;
+    if ((m = /^BOOK ([IVXL]+)\./.exec(l))) {
+      flush();
+      book = roman(m[1]);
+      chap = 0;
+      par = 0;
+      skip = false;
+    } else if ((m = /^CHAPTER (\d+)\./.exec(l))) {
+      flush();
+      chap = +m[1];
+      par = 0;
+      skip = false;
+    } else if (/FOOTNOTES/.test(l)) {
+      flush();
+      skip = true;
+    } else if (!skip && book && chap && (m = /^(\d+)\. (.*)$/.exec(l)) && +m[1] === par + 1) {
+      flush();
+      par = +m[1];
+      buf = [m[2]];
+    } else if (buf && !skip) buf.push(l);
+  }
+  flush();
+  return out;
+}
+
+async function josefo() {
+  const ant = parseJosefo(await readFile(join(VENDOR, 'josefo', 'antiguidades.txt'), 'utf8'), 'Ant');
+  const gue = parseJosefo(await readFile(join(VENDOR, 'josefo', 'guerra.txt'), 'utf8'), 'Guerra');
+  const paragrafos = Object.fromEntries([...ant, ...gue]);
+  const indice = {};
+  for (const k of JOSEFO_CHAVES) {
+    const re = new RegExp(`\\b${k}`, k[0] === k[0].toUpperCase() ? '' : 'i');
+    indice[k] = Object.keys(paragrafos).filter((id) => re.test(paragrafos[id]));
+  }
+  const conta = (s) => Object.keys(paragrafos).filter((k) => k.startsWith(s + ' ')).length;
+  const livros = (s) => new Set(Object.keys(paragrafos).filter((k) => k.startsWith(s + ' ')).map((k) => k.split(/[ .]/)[1])).size;
+  await mkdir(BASE, { recursive: true });
+  await writeFile(
+    join(BASE, 'josefo.json'),
+    JSON.stringify({ fonte: (await readJson('versoes.json')).josefo, paragrafos, indice }, null, 1) + '\n',
+  );
+  console.log(`OK: Antiguidades ${conta('Ant')} parágrafos em ${livros('Ant')} livros · Guerra ${conta('Guerra')} em ${livros('Guerra')} livros`);
+  console.log('    → scripts/contexto-base/josefo.json');
+  for (const id of ['Ant 18.5.1', 'Ant 18.5.2', 'Ant 18.5.4', 'Ant 18.3.3', 'Guerra 2.9.2'])
+    console.log(`    ${id}: ${(paragrafos[id] || '— FALTA —').slice(0, 90)}…`);
+  console.log('    chaves sem resultado:', JOSEFO_CHAVES.filter((k) => !indice[k].length).join(', ') || 'nenhuma');
+}
+
 const [cmd, ...args] = process.argv.slice(2);
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === join(process.argv[1]);
 if (isMain) {
-  const run = { fetch: () => fetchAll(args.includes('--force')), base: () => base(args[0]) }[cmd];
+  const run = { fetch: () => fetchAll(args.includes('--force')), base: () => base(args[0]), josefo }[cmd];
   if (!run) {
-    console.log('Uso: node scripts/build-contexto.mjs fetch [--force] | base MRK');
+    console.log('Uso: node scripts/build-contexto.mjs fetch [--force] | base MRK | josefo');
     process.exit(1);
   }
   run().catch((e) => {
