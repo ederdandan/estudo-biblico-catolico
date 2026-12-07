@@ -1,0 +1,38 @@
+{
+  "id": "LUK.5.12",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Healing the Leper"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Cheio de lepra",
+      "texto": "Lucas descreve o homem como \"cheio de lepra\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 5:12",
+      "original": "apareceu um homem cheio de lepra"
+    },
+    {
+      "titulo": "A lei de Moisés",
+      "texto": "Jesus manda o curado mostrar-se ao sacerdote e oferecer o que Moisés ordenou; a lei da lepra está em Levítico 13 e 14.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 5:14",
+        "easton:Leprosy"
+      ],
+      "original": "We have the description of the disease, as well as the regulations connected with it, in Lev. 13; 14"
+    },
+    {
+      "titulo": "Retirava-se para rezar",
+      "texto": "Só Lucas diz que Jesus se retirava para lugares desertos e fazia oração.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 5:16",
+      "original": "retirava-se para lugares desertos, e fazia oração"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,97 @@
+{
+  "id": "LUK.5.1",
+  "quando": {
+    "ano": 27,
+    "aprox": true,
+    "nota": "O evento está datado de c. 27; os versículos, de c. 31.",
+    "fonte": "theographic:event/Fishers of Men"
+  },
+  "lugares": [
+    {
+      "nome": "Genesaré",
+      "versos": [
+        "5:1"
+      ],
+      "ident": "El Ghuweir",
+      "lat": 32.860556,
+      "lon": 35.507222,
+      "fonte": "openbible:Gennesaret"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "5:3"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Tiago",
+      "versos": [
+        "5:10"
+      ],
+      "resumo": "Filho de Zebedeu e de Salomé, irmão mais velho do apóstolo João; pescador, sócio de Pedro.",
+      "original": "The son of Zebedee and Salome; an elder brother of John the apostle. He was one of the twelve. He was by trade a fisherman, in partnership with Peter",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 1"
+    },
+    {
+      "nome": "João",
+      "versos": [
+        "5:10"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    },
+    {
+      "nome": "Zebedeu",
+      "versos": [
+        "5:10"
+      ],
+      "resumo": "Pescador galileu, pai de Tiago e João; parece ter tido certa posição em Cafarnaum, pois tinha dois barcos e empregados.",
+      "original": "He seems to have been a man of some position in Capernaum, for he had two boats (Luke 5:4) and “hired servants” (Mark 1:20) of his own",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebedee"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Só em Lucas",
+      "texto": "Só Lucas conta a pesca milagrosa no chamado de Pedro; Mateus e Marcos contam apenas o chamado à beira do mar.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 5:6",
+        "ms:MRK 1:16"
+      ],
+      "original": "apanharam tão grande quantidade de peixes, que a sua rede rompia-se"
+    },
+    {
+      "titulo": "Toda a noite",
+      "texto": "Pedro tinha trabalhado a noite inteira sem apanhar nada.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 5:5",
+      "original": "tendo trabalhado toda a noite, não apanhamos nada"
+    },
+    {
+      "titulo": "Sou um homem pecador",
+      "texto": "Diante da pesca, Pedro cai aos pés de Jesus: \"Retira-te de mim, Senhor, pois eu sou um homem pecador\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 5:8",
+      "original": "Retira-te de mim, Senhor, pois eu sou um homem pecador"
+    },
+    {
+      "titulo": "O lago segundo Josefo",
+      "texto": "Josefo dá ao lago de Genesaré quarenta estádios de largura e cento e quarenta de comprimento, e elogia as suas águas doces.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 3.10.7",
+      "original": "Its breadth is forty furlongs, and its length one hundred and forty; its waters are sweet"
+    }
+  ],
+  "revisado": false
+}

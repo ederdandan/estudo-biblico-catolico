@@ -1,0 +1,45 @@
+{
+  "id": "LUK.5.17",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Healing the Man with Palsy"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "De toda parte",
+      "texto": "Lucas diz que havia fariseus e doutores da lei vindos da Galileia, da Judeia e de Jerusalém.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 5:17",
+      "original": "vindos de todas as aldeias da Galileia, da Judeia e de Jerusalém"
+    },
+    {
+      "titulo": "As telhas",
+      "texto": "Lucas fala em levantar as telhas; Marcos, em descobrir o teto.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 5:19",
+        "ms:MRK 2:4"
+      ],
+      "original": "levantando as telhas"
+    },
+    {
+      "titulo": "Quatro carregadores",
+      "texto": "Marcos diz que o paralítico era levado por quatro.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 2:3",
+      "original": "que era transportado por quatro"
+    },
+    {
+      "titulo": "Os mais hábeis na lei",
+      "texto": "Josefo descreve os fariseus como os mais hábeis na interpretação exata das leis.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.8.14",
+      "original": "the Pharisees are those who are esteemed most skillful in the exact explication of their laws"
+    }
+  ],
+  "revisado": false
+}
