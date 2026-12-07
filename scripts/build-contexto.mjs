@@ -76,15 +76,16 @@ export const readJson = async (f) => JSON.parse(await readFile(join(VENDOR, f), 
 export const BASE = join(ROOT, 'scripts', 'contexto-base');
 const NOMES = join(ROOT, 'scripts', 'contexto-nomes.json');
 const OSIS = { MAT: 'Matt', MRK: 'Mark', LUK: 'Luke', JHN: 'John' };
-export const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const OSIS_ID = Object.fromEntries(Object.entries(OSIS).map(([k, v]) => [v, k]));
+export const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 // Texto do Easton como a aba o cita: links markdown "[Mark 10:46](/mark#...)" viram "Mark 10:46".
-// O validador (6.5) compara `original` com este mesmo texto limpo.
+// Quebras de parágrafo viram um espaço. O validador (6.5) compara `original` com este mesmo texto limpo.
 export const cleanDict = (s) =>
   String(s ?? '')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/<[^>]+>/g, '')
-    .replace(/[ \t]+/g, ' ')
+    .replace(/\s+/g, ' ')
     .trim();
 
 const SEM_CONFERIR = new Set(['God', 'Jesus Christ', 'Holy Spirit']);
@@ -222,7 +223,17 @@ async function base(ID) {
     });
     const eventos = [...eventosM].map(([id, vs]) => {
       const f = S.events.get(id)?.fields || {};
-      return { titulo: f.title, ano: f.startDate != null ? Number(f.startDate) : null, duracao: f.duration || null, fonte: `theographic:event/${f.title}`, versos: sortK(vs), total_versos: (f.verses || []).length };
+      // Paralelos: versículos do mesmo evento nos outros Evangelhos, já no Matos Soares.
+      const par = {};
+      for (const vid of f.verses || []) {
+        const ref = S.verseById.get(vid)?.fields.osisRef || '';
+        const [bk, c, v] = ref.split('.');
+        const B = OSIS_ID[bk];
+        if (!B || B === ID) continue;
+        for (const x of toMS(B, +c, +v)) (par[B] ||= new Set()).add(`${x.c}:${x.v}`);
+      }
+      const paralelos = Object.fromEntries(Object.entries(par).map(([B, s]) => [B, sortK(s)]));
+      return { titulo: f.title, ano: f.startDate != null ? Number(f.startDate) : null, duracao: f.duration || null, fonte: `theographic:event/${f.title}`, versos: sortK(vs), total_versos: (f.verses || []).length, paralelos };
     });
     // OpenBible pelos versículos (inclui lugares que o Theographic não marca, ex.: Gerasa).
     const obM = new Map();

@@ -5,6 +5,7 @@
 //   node scripts/estudo.mjs contexto MRK 10.46 imprime o texto Matos Soares + trechos da Catena da perícope
 //   node scripts/estudo.mjs check [MRK]        valida índice e arquivos de estudo
 //   node scripts/estudo.mjs status [MRK]       lista perícopes feitas / pendentes / revisadas
+//   node scripts/estudo.mjs contexto-hist MRK 5.1   base histórica da perícope (Theographic, OpenBible, Easton, Josefo)
 
 import { readFile, writeFile, readdir, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -110,6 +111,136 @@ async function cmdContexto(id, key) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Fase 6: contexto histórico. Imprime só material verificável: a IA escreve
+// docs/data/contexto/{ID}/{c}.{v}.json usando apenas o que sai aqui.
+// ---------------------------------------------------------------------------
+
+const CBASE = join(ROOT, 'scripts', 'contexto-base');
+const CTX = join(DATA, 'contexto');
+const SEM_EASTON = new Set(['Jesus Christ', 'God', 'Holy Spirit']);
+// Nome do Theographic/OpenBible → grafia de Whiston (chaves do índice de Josefo).
+const WHISTON = {
+  'Herod Antipas': 'Herod', Herod: 'Herod', Herodias: 'Herodias', 'Daughter of Herodias': 'Salome', Salome: 'Salome',
+  Archelaus: 'Archelaus', 'Pontius Pilate': 'Pilate', Caiaphas: 'Caiaphas', Annas: 'Ananus', Cyrenius: 'Cyrenius',
+  Lysanias: 'Lysanias', Abilene: 'Abila', Tiberius: 'Tiberius', Augustus: 'Augustus', 'John the Baptist': 'Baptist',
+  'Mount Gerizim': 'Gerizzim', Capernaum: 'Capharnaum', Bethsaida: 'Bethsaida', Tiberias: 'Tiberias',
+  'Sea of Tiberias': 'Tiberias', Gennesaret: 'Gennesareth', Gadara: 'Gadara', Gerasa: 'Gerasa', Decapolis: 'Decapolis',
+  Jericho: 'Jericho', Samaria: 'Samaria', Idumea: 'Idumea', Trachonitis: 'Trachonitis', Ituraea: 'Iturea',
+  Siloam: 'Siloam', 'Mount of Olives': 'Olives', Kidron: 'Cedron', 'Brook Kidron': 'Cedron', Tyre: 'Tyre',
+  Sidon: 'Sidon', 'Caesarea Philippi': 'Cesarea', Cana: 'Cana', Emmaus: 'Emmaus', Bethlehem: 'Bethlehem',
+};
+// Palavras do Matos Soares (já sem acento) → chave de Josefo.
+const TEMAS = [
+  [/\bfariseu/, 'Pharisees'], [/\bsaduceu/, 'Sadducees'], [/\bsamarit/, 'Samaritans'], [/\bpublican/, 'publican'],
+  [/\btribut/, 'tribute'], [/\brecenseamento|\bcenso\b/, 'taxing'], [/\bpascoa\b/, 'Passover'],
+  [/\btabernaculos\b/, 'feast of tabernacles'], [/\bdedicacao\b/, 'Lights'], [/\bpontific|sumo sacerdote|principe dos sacerdotes/, 'high priest'],
+  [/\bsinedrio|\bconselho\b/, 'Sanhedrim'], [/\bcesar\b/, 'Caesar'], [/\btemplo\b/, 'Temple'], [/\bpretorio\b/, 'Antonia'],
+  [/\bherodian/, 'Herod'],
+];
+const foldPt = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+
+async function cmdContextoHist(id, key) {
+  const [c, v] = key.split(/[.:,]/).map(Number);
+  const baseP = join(CBASE, `${id}.json`);
+  if (!existsSync(baseP)) throw new Error(`falta scripts/contexto-base/${id}.json: rode "node scripts/build-contexto.mjs base ${id}"`);
+  const base = await json(baseP);
+  const per = base.pericopes.find((p) => p.id === `${id}.${c}.${v}`) || base.pericopes.find((p) => p.versos.includes(`${c}:${v}`));
+  if (!per) throw new Error('perícope não encontrada');
+  const MAX = +(process.env.MAX || 600); // corte dos verbetes do Easton
+  const JMAX = +(process.env.JMAX || 1200); // parágrafo maior que isso sai em recortes
+  const JOS = +(process.env.JOS || 5); // quantos parágrafos de Josefo
+  const cut = (s, n) => (s.length > n ? s.slice(0, n) + '…' : s);
+  const books = {};
+  const ms = async (B, k) => {
+    books[B] ||= await json(join(DATA, 'books', `${B}.json`));
+    const [cc, vv] = k.split(':').map(Number);
+    return books[B][cc - 1]?.[vv - 1] ?? '';
+  };
+  const out = (s = '') => console.log(s);
+
+  out(`# ${per.id} · ${per.referencia} · ${per.titulo}`);
+  out('Regra: toda frase aponta para um trecho impresso aqui. `original` = cópia exata (substring) do texto entre «».\n');
+  out('## Texto (Matos Soares)');
+  for (const k of per.versos) out(`${k} ${await ms(id, k)}`);
+
+  out('\n## Quando (Theographic: estimativas, sempre "c.")');
+  for (const e of per.eventos) {
+    out(`- [${e.fonte}] ano ${e.ano ?? '?'} · duração ${e.duracao ?? '?'} · versos ${e.versos.join(' ')} (${e.total_versos} no total, com os paralelos)`);
+  }
+  if (!per.eventos.length) out('- (nenhum evento)');
+  out(`- ano marcado nos versículos: ${Object.entries(per.anos_versos).map(([a, vs]) => `${a} (${vs.length} v.)`).join(' · ') || '—'}`);
+
+  const paralelos = {};
+  for (const e of per.eventos) for (const [B, vs] of Object.entries(e.paralelos || {})) for (const k of vs) (paralelos[B] ||= new Set()).add(k);
+  if (Object.keys(paralelos).length) {
+    out('\n## Paralelos no Matos Soares (pelos eventos do Theographic; citar como "ms:MAT 8:28")');
+    for (const [B, set] of Object.entries(paralelos)) for (const k of set) out(`[ms:${B} ${k}] ${await ms(B, k)}`);
+  }
+
+  out('\n## Onde');
+  for (const l of per.lugares) {
+    const o = l.openbible;
+    out(`- ${l.nome ?? '?'} (${l.en}) · versos ${l.versos.join(' ')} · ${l.tipo ?? ''} [${l.fonte}]`);
+    if (o) out(`    [${o.fonte}] identificação: ${o.ident ?? '—'} · lat ${o.lat} lon ${o.lon}${o.outras.length ? ` · outras: ${o.outras.join('; ')}` : ''}`);
+    for (const e of l.easton) out(`    [${e.fonte}] «${cut(e.texto, MAX)}»`);
+  }
+  const jaOB = new Set(per.lugares.map((l) => l.openbible?.fonte).filter(Boolean));
+  for (const o of per.openbible.filter((x) => !jaOB.has(x.fonte)))
+    out(`- ${o.nome ?? '?'} [${o.fonte}] · versos ${o.versos.join(' ')} · identificação: ${o.ident ?? '—'} · lat ${o.lat} lon ${o.lon}${o.outras.length ? ` · outras: ${o.outras.join('; ')}` : ''}`);
+  if (!per.lugares.length && !per.openbible.length) out('- (nenhum lugar)');
+
+  out('\n## Quem');
+  for (const p of per.pessoas) {
+    out(`- ${p.nome ?? '?'} (${p.en}) · versos ${p.versos.join(' ')} [${p.fonte}]`);
+    if (!SEM_EASTON.has(p.en)) for (const e of p.easton) out(`    [${e.fonte}] «${cut(e.texto, MAX)}»`);
+  }
+  if (!per.pessoas.length) out('- (ninguém marcado)');
+
+  // Josefo: parágrafos que citam os nomes e temas da perícope, os mais específicos primeiro.
+  const jos = await json(join(CBASE, 'josefo.json'));
+  const texto = foldPt((await Promise.all(per.versos.map((k) => ms(id, k)))).join(' '));
+  const chaves = new Set();
+  for (const x of [...per.pessoas, ...per.lugares, ...per.openbible]) {
+    const en = String(x.en).replace(/ \d+$/, '');
+    if (WHISTON[en]) chaves.add(WHISTON[en]);
+  }
+  for (const [re, k] of TEMAS) if (re.test(texto)) chaves.add(k);
+  const score = new Map();
+  for (const k of chaves) {
+    const ids = jos.indice[k] || [];
+    for (const pid of ids) {
+      const s = score.get(pid) || { n: 0, ks: [] };
+      s.n += 1 / ids.length;
+      s.ks.push(k);
+      score.set(pid, s);
+    }
+  }
+  const top = [...score].sort((a, b) => b[1].ks.length - a[1].ks.length || b[1].n - a[1].n).slice(0, JOS);
+  out(`\n## Josefo (Whiston; chaves: ${[...chaves].join(', ') || '—'}) · [colchetes] = acréscimo do tradutor`);
+  // Parágrafo longo: recortes (substrings exatas) em volta de cada chave, separados por " … ".
+  const trechos = (t, ks) => {
+    if (t.length <= JMAX) return `«${t}»`;
+    const W = 280;
+    const win = [[0, 200]];
+    for (const k of ks) {
+      const re = new RegExp(`\\b${k}`, k[0] === k[0].toUpperCase() ? 'g' : 'gi');
+      let m, n = 0;
+      while ((m = re.exec(t)) && n++ < 2) win.push([Math.max(0, m.index - W), Math.min(t.length, m.index + W)]);
+    }
+    win.sort((a, b) => a[0] - b[0]);
+    const merged = [];
+    for (const w of win) {
+      if (merged.length && w[0] <= merged.at(-1)[1]) merged.at(-1)[1] = Math.max(merged.at(-1)[1], w[1]);
+      else merged.push([...w]);
+    }
+    return merged.map(([a, b]) => `«${t.slice(a, b)}»`).join(' … ');
+  };
+  for (const [pid, s] of top) out(`- [josefo:${pid}] (${s.ks.join(', ')}) ${trechos(jos.paragrafos[pid], s.ks)}`);
+  if (!top.length) out('- (nenhum parágrafo)');
+  out(`\nArquivo: docs/data/contexto/${id}/${per.versos[0].replace(':', '.')}.json · depois: node scripts/estudo.mjs check-contexto ${id}`);
+}
+
 const ORIGENS = new Set(['ia', 'ia+fonte', 'fonte', 'tabela', 'indice']);
 
 async function checkBook(id, errs, stats) {
@@ -181,6 +312,7 @@ async function books(arg) {
 const [cmd, a1, a2] = process.argv.slice(2);
 if (cmd === 'index') await cmdIndex(a1);
 else if (cmd === 'contexto') await cmdContexto(a1, a2);
+else if (cmd === 'contexto-hist') await cmdContextoHist(a1, a2);
 else if (cmd === 'check' || cmd === 'status') {
   const errs = [];
   for (const id of await books(a1)) {
