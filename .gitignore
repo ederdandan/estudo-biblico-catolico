@@ -7,3 +7,6 @@ node_modules/
 
 # rascunhos de design (canvas)
 .design/
+
+# fontes brutas da Fase 6 (grandes; versão fixada em scripts/build-contexto.mjs)
+scripts/vendor/contexto/
