@@ -1,0 +1,65 @@
+{
+  "id": "LUK.1.57",
+  "quando": {
+    "ano": -4,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/Birth of John the Baptist"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Zacarias",
+      "versos": [
+        "1:59",
+        "1:67"
+      ],
+      "resumo": "Sacerdote da turma de Abias; os sacerdotes serviam no Templo duas vezes por ano, uma semana de cada vez.",
+      "original": "The priests served at the temple twice each year, and only for a week each time",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zacharias 1"
+    },
+    {
+      "nome": "João Batista",
+      "versos": [
+        "1:60",
+        "1:63"
+      ],
+      "resumo": "De família sacerdotal: o pai, Zacarias, da turma de Abias; a mãe, Isabel, das filhas de Arão.",
+      "original": "He was of priestly descent. His father, Zacharias, was a priest of the course of Abia (1 Chr. 24:10), and his mother, Elisabeth, was of the daughters of Aaron",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ao oitavo dia",
+      "texto": "Na circuncisão, ao oitavo dia, queriam dar ao menino o nome do pai.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:59",
+      "original": "chamavam-lhe Zacarias do nome de seu pai"
+    },
+    {
+      "titulo": "Uma tabuinha",
+      "texto": "Ainda mudo, Zacarias pede uma tabuinha e escreve: \"O seu nome é João\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:63",
+      "original": "pedindo uma tabuinha, escreveu assim"
+    },
+    {
+      "titulo": "O sol nascente",
+      "texto": "O Benedictus anuncia a visita do \"sol nascente\" para iluminar os que estão nas trevas.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:78",
+      "original": "a visita do sol nascente"
+    },
+    {
+      "titulo": "Nos desertos",
+      "texto": "João cresce e vive nos desertos até se manifestar a Israel.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:80",
+      "original": "habitou nos desertos até ao dia da sua manifestação a Israel"
+    }
+  ],
+  "revisado": false
+}

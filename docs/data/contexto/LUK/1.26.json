@@ -1,0 +1,87 @@
+{
+  "id": "LUK.1.26",
+  "quando": {
+    "ano": -4,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/The Annunciation"
+  },
+  "lugares": [
+    {
+      "nome": "Nazaré",
+      "versos": [
+        "1:26"
+      ],
+      "ident": "Nazareth",
+      "lat": 32.70214,
+      "lon": 35.29769,
+      "fonte": "openbible:Nazareth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "1:27"
+      ],
+      "resumo": "Pai adotivo do Senhor; vivia em Nazaré, na Galileia, e era carpinteiro. É chamado \"homem justo\".",
+      "original": "The foster-father of our Lord (Matt. 1:16; Luke 3:23). He lived at Nazareth in Galilee (Luke 2:4). He is called a “just man.” He was by trade a carpenter",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 4"
+    },
+    {
+      "nome": "Maria",
+      "versos": [
+        "1:27"
+      ],
+      "resumo": "Esposa de José e mãe de Jesus.",
+      "original": "The wife of Joseph, the mother of Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 1"
+    },
+    {
+      "nome": "Gabriel",
+      "versos": [
+        "1:26"
+      ],
+      "resumo": "Anunciou o nascimento de João Batista e o do Messias. Apresenta-se como o que está na presença de Deus.",
+      "original": "He announced also the birth of John the Baptist (Luke 1:11), and of the Messiah (26). He describes himself in the words, “I am Gabriel, who stand in the presence of God” (1:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gabriel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O sexto mês",
+      "texto": "A Anunciação acontece no sexto mês da gravidez de Isabel.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:26",
+      "original": "Estando Isabel no sexto mês"
+    },
+    {
+      "titulo": "Nazaré, o rebento",
+      "texto": "Nazaré costuma ser explicada pelo hebraico netser, \"rebento\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nazareth",
+      "original": "generally supposed to be the Greek form of the Hebrew netser, a “shoot” or “sprout.”"
+    },
+    {
+      "titulo": "Parentas",
+      "texto": "Maria era aparentada com Isabel, que era da linhagem de Arão.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Mary 1",
+        "ms:LUK 1:36"
+      ],
+      "original": "She was connected by marriage with Elisabeth, who was of the lineage of Aaron"
+    },
+    {
+      "titulo": "O relato de Mateus",
+      "texto": "Mateus conta a mesma concepção do ponto de vista de José.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 1:18",
+      "original": "Estando Maria, sua mãe, desposada com José"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,97 @@
+{
+  "id": "LUK.2.21",
+  "quando": {
+    "ano": -3,
+    "aprox": true,
+    "nota": "O Theographic data o evento de c. 3 a.C.; marca estes versículos com o ano 4.",
+    "fonte": "theographic:event/Temple Presentation of Jesus"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:22"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "2:34"
+      ],
+      "resumo": "Esposa de José e mãe de Jesus.",
+      "original": "The wife of Joseph, the mother of Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 1"
+    },
+    {
+      "nome": "Ana",
+      "versos": [
+        "2:36"
+      ],
+      "resumo": "O nome quer dizer \"graça\". Viúva idosa, filha de Fanuel, profetisa como Míriam, Débora e Hulda.",
+      "original": "Grace, an aged widow, the daughter of Phanuel. She was a “prophetess,” like Miriam, Deborah, and Huldah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Anna"
+    },
+    {
+      "nome": "Fanuel",
+      "versos": [
+        "2:36"
+      ],
+      "resumo": "O nome quer dizer \"face de Deus\"; pai da profetisa Ana.",
+      "original": "Face of God, father of the prophetess Anna",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phanuel"
+    },
+    {
+      "nome": "Aser",
+      "versos": [
+        "2:36"
+      ],
+      "resumo": "O nome quer dizer \"feliz\"; oitavo filho de Jacob, cuja mãe foi Zelfa.",
+      "original": "Happy, Jacob’s eigth son; his mother was Zilpah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asher"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A oferta dos pobres",
+      "texto": "Pela lei, a oferta da purificação podia ser um par de rolas ou dois pombinhos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 2:24",
+      "original": "um par de rolas ou dois pombinhos (Lv 12, 8; Lv 5, 11)"
+    },
+    {
+      "titulo": "O primogênito consagrado",
+      "texto": "Todo primogênito varão devia ser consagrado ao Senhor.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 2:23",
+      "original": "Todo o varão primogênito será consagrado ao Senhor"
+    },
+    {
+      "titulo": "Uma espada",
+      "texto": "Simeão anuncia a Maria que uma espada trespassará a sua alma.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 2:35",
+      "original": "uma espada trespassará a tua alma"
+    },
+    {
+      "titulo": "Oitenta e quatro anos",
+      "texto": "Ana vivera sete anos casada e estava viúva até os oitenta e quatro anos, sem se afastar do Templo.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 2:36",
+        "ms:LUK 2:37"
+      ],
+      "original": "tinha permanecido viúva até aos oitenta e quatro anos"
+    }
+  ],
+  "revisado": false
+}

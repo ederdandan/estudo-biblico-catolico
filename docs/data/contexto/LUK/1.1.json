@@ -1,0 +1,48 @@
+{
+  "id": "LUK.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Teófilo",
+      "versos": [
+        "1:3"
+      ],
+      "resumo": "O nome quer dizer \"amigo de Deus\". A ele Lucas dedicou o Evangelho e os Atos; fora isso, nada se sabe dele.",
+      "original": "Lover of God, a Christian, probably a Roman, to whom Luke dedicated both his Gospel (Luke 1:3) and the Acts of the Apostles (1:1). Nothing beyond this is known of him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Theophilus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Excelentíssimo",
+      "texto": "O título \"excelentíssimo\" é o mesmo que Paulo usa para os governadores Félix e Festo; por isso se conclui que Teófilo era pessoa de posição.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Theophilus",
+      "original": "the same title Paul uses in addressing Felix (Acts 23:26; 24:3) and Festus (26:25), it has been concluded that Theophilus was a person of rank"
+    },
+    {
+      "titulo": "Muitos antes dele",
+      "texto": "Lucas reconhece que muitos já tinham escrito a narração dos fatos, a partir das testemunhas desde o princípio.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:1",
+      "original": "muitos já empreenderam pôr em ordem a narração"
+    },
+    {
+      "titulo": "Investigou tudo",
+      "texto": "Lucas diz ter investigado diligentemente tudo desde o princípio antes de escrever por ordem.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:3",
+      "original": "depois de ter investigado diligentemente tudo desde o princípio"
+    },
+    {
+      "titulo": "Os Atos",
+      "texto": "O mesmo Teófilo é o destinatário dos Atos dos Apóstolos.",
+      "origem": "fonte",
+      "fonte": "ms:ACT 1:1",
+      "original": "ó Teófilo"
+    }
+  ],
+  "revisado": false
+}

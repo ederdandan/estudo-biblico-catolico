@@ -1,0 +1,111 @@
+{
+  "id": "LUK.2.1",
+  "quando": {
+    "ano": -3,
+    "aprox": true,
+    "nota": "O Theographic data o nascimento de c. 3 a.C.; marca estes versículos com o ano 4.",
+    "fonte": "theographic:event/Birth of Jesus"
+  },
+  "lugares": [
+    {
+      "nome": "Nazaré",
+      "versos": [
+        "2:4"
+      ],
+      "ident": "Nazareth",
+      "lat": 32.70214,
+      "lon": 35.29769,
+      "fonte": "openbible:Nazareth"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "2:4",
+        "2:15"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "2:4"
+      ],
+      "resumo": "Pai adotivo do Senhor; vivia em Nazaré, na Galileia, e era carpinteiro. É chamado \"homem justo\".",
+      "original": "The foster-father of our Lord (Matt. 1:16; Luke 3:23). He lived at Nazareth in Galilee (Luke 2:4). He is called a “just man.” He was by trade a carpenter",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 4"
+    },
+    {
+      "nome": "Maria",
+      "versos": [
+        "2:5"
+      ],
+      "resumo": "Esposa de José e mãe de Jesus.",
+      "original": "The wife of Joseph, the mother of Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 1"
+    },
+    {
+      "nome": "César Augusto",
+      "versos": [
+        "2:1"
+      ],
+      "resumo": "Cognome do primeiro imperador romano, C. Júlio César Otaviano. \"Augusto\" era um título (\"majestade\", \"venerável\") dado pelo Senado em 27 a.C.",
+      "original": "This name being simply a title meaning “majesty” or “venerable,” first given to him by the senate (B.C. 27)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Augustus"
+    },
+    {
+      "nome": "Quirino",
+      "versos": [
+        "2:2"
+      ],
+      "resumo": "Forma grecizada de Quirinus; o nome completo era Públio Sulpício Quirino.",
+      "original": "The Grecized form of Quirinus. His full name was Publius Sulpicius Quirinus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cyrenius"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O recenseamento de Quirino",
+      "texto": "Josefo conta que Quirino, senador romano, veio à Síria para fazer o recenseamento dos bens, quando a Judeia foi anexada à província. O texto de Lucas, nesta tradução, diz que o recenseamento do nascimento foi anterior a esse.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 18.1.1",
+        "ms:LUK 2:2"
+      ],
+      "original": "Cyrenius came himself into Judea, which was now added to the province of Syria, to take an account of their substance"
+    },
+    {
+      "titulo": "De Nazaré a Belém",
+      "texto": "Pelas coordenadas do OpenBible, Belém fica a 111,3 km de Nazaré.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Nazareth",
+        "openbible:Bethlehem 1"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Belém Efrata",
+      "texto": "Belém se chamava originalmente Efrata e é também chamada \"cidade de David\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethlehem 1",
+      "original": "It was originally called Ephrath"
+    },
+    {
+      "titulo": "Numa manjedoura",
+      "texto": "Não havia lugar na estalagem, e o menino foi reclinado numa manjedoura.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 2:7",
+      "original": "não havia lugar para eles na estalagem"
+    }
+  ],
+  "revisado": false
+}

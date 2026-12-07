@@ -1,0 +1,74 @@
+{
+  "id": "LUK.2.41",
+  "quando": {
+    "ano": 9,
+    "aprox": true,
+    "nota": "O evento está datado de c. 9; os versículos, de c. 8.",
+    "fonte": "theographic:event/Jesus as a child in the Temple"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:41"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Nazaré",
+      "versos": [
+        "2:51"
+      ],
+      "ident": "Nazareth",
+      "lat": 32.70214,
+      "lon": 35.29769,
+      "fonte": "openbible:Nazareth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "2:43"
+      ],
+      "resumo": "É mencionado pela última vez nesta viagem a Jerusalém, quando Jesus tinha doze anos; é provável que tenha morrido antes do ministério público.",
+      "original": "He is last mentioned in connection with the journey to Jerusalem, when Jesus was twelve years old. It is probable that he died before Jesus entered on his public ministry",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Todos os anos",
+      "texto": "Os pais de Jesus iam todos os anos a Jerusalém pela Páscoa.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 2:41",
+      "original": "iam todos os anos a Jerusalém, pela festa da Páscoa"
+    },
+    {
+      "titulo": "Uma multidão incontável",
+      "texto": "Josefo descreve a Páscoa como a festa em que mais sacrifícios se ofereciam e em que uma multidão incontável subia a Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 17.9.3",
+      "original": "they are required to slay more sacrifices in number than at any other festival; and when an innumerable multitude came thither out of the country"
+    },
+    {
+      "titulo": "Uma jornada",
+      "texto": "Pensando que ele estava na comitiva, os pais caminharam um dia inteiro antes de procurá-lo.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 2:44",
+      "original": "caminharam uma jornada"
+    },
+    {
+      "titulo": "A primeira palavra",
+      "texto": "A primeira palavra de Jesus em Lucas: \"devo ocupar-me nas coisas de meu Pai\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 2:49",
+      "original": "devo ocupar-me nas coisas de meu Pai"
+    }
+  ],
+  "revisado": false
+}

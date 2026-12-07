@@ -1,0 +1,87 @@
+{
+  "id": "LUK.1.5",
+  "quando": {
+    "ano": -5,
+    "aprox": true,
+    "nota": "O evento está datado de c. 5 a.C.; os versículos, de c. 4 a.C.",
+    "fonte": "theographic:event/John's birth predicted"
+  },
+  "lugares": [
+    {
+      "nome": "lugar santo",
+      "versos": [
+        "1:9"
+      ],
+      "ident": "on Mount Moriah",
+      "lat": 31.777778,
+      "lon": 35.235556,
+      "fonte": "openbible:Holy Place 2"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Zacarias",
+      "versos": [
+        "1:5"
+      ],
+      "resumo": "Sacerdote da turma de Abias, a oitava das vinte e quatro turmas em que David dividira os sacerdotes.",
+      "original": "A priest of the course of Abia, the eighth of the twenty-four courses into which the priests had been originally divided by David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zacharias 1"
+    },
+    {
+      "nome": "Isabel",
+      "versos": [
+        "1:5"
+      ],
+      "resumo": "O nome quer dizer \"Deus é o seu juramento\"; mãe de João Batista, descendente de Arão.",
+      "original": "God her oath, the mother of John the Baptist (Luke 1:5). She was a descendant of Aaron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisabeth"
+    },
+    {
+      "nome": "Gabriel",
+      "versos": [
+        "1:19"
+      ],
+      "resumo": "O nome quer dizer \"campeão de Deus\"; é o anjo enviado também a Daniel.",
+      "original": "Champion of God, used as a proper name to designate the angel who was sent to Daniel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gabriel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma semana, duas vezes por ano",
+      "texto": "Os sacerdotes serviam no Templo duas vezes por ano, uma semana de cada vez.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zacharias 1",
+      "original": "The priests served at the temple twice each year, and only for a week each time"
+    },
+    {
+      "titulo": "As vinte e quatro turmas",
+      "texto": "Josefo conta que David dividiu os sacerdotes em vinte e quatro turmas, cada uma servindo oito dias, de sábado a sábado, por sorteio.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.7",
+      "original": "he found of these priests twenty-four courses, sixteen of the house of Eleazar, and eight of that of Ithamar; and he ordained that one course should minister to God eight days, from sabbath to sabbath"
+    },
+    {
+      "titulo": "Por sorte",
+      "texto": "A Zacarias coube por sorte entrar no santuário para oferecer o incenso, enquanto o povo rezava do lado de fora.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 1:9",
+        "ms:LUK 1:10"
+      ],
+      "original": "tocou-lhe por sorte entrar no templo do Senhor a oferecer o incenso"
+    },
+    {
+      "titulo": "Com o espírito de Elias",
+      "texto": "O anjo compara João a Elias e cita Malaquias sobre reconduzir os corações dos pais aos filhos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:17",
+      "original": "com o espírito e a fortaleza de Elias"
+    }
+  ],
+  "revisado": false
+}

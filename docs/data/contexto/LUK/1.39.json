@@ -1,0 +1,63 @@
+{
+  "id": "LUK.1.39",
+  "quando": {
+    "ano": -4,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/Mary Visits Elizabeth"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "1:39"
+      ],
+      "resumo": "Esposa de José e mãe de Jesus.",
+      "original": "The wife of Joseph, the mother of Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 1"
+    },
+    {
+      "nome": "Isabel",
+      "versos": [
+        "1:40"
+      ],
+      "resumo": "Ela e o marido Zacarias eram ambos justos diante de Deus.",
+      "original": "She and her husband Zacharias (q.v.) “were both righteous before God”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisabeth"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A cidade de Judá",
+      "texto": "Lucas não diz o nome da cidade de Zacarias: só que ficava nas montanhas de Judá.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:39",
+      "original": "foi com pressa às montanhas, a uma cidade de Judá"
+    },
+    {
+      "titulo": "O menino saltou",
+      "texto": "Ao ouvir a saudação de Maria, o menino saltou no ventre de Isabel.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:41",
+      "original": "o menino saltou no seu ventre"
+    },
+    {
+      "titulo": "Todas as gerações",
+      "texto": "No Magnificat, Maria diz que todas as gerações a chamarão bem-aventurada.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:48",
+      "original": "todas as gerações me chamarão bem-aventurada"
+    },
+    {
+      "titulo": "Três meses",
+      "texto": "Maria fica com Isabel cerca de três meses e depois volta para casa.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 1:56",
+      "original": "Maria ficou com Isabel cerca de três meses"
+    }
+  ],
+  "revisado": false
+}
