@@ -3,7 +3,7 @@
 > Documento de continuidade. Se a conversa com o Claude for limpa (`/clear`), comece por:
 > **"Leia PLANO-ESTUDO.md e continue da próxima fase pendente."**
 
-Última atualização: 2026-11-29 (Fase 5: etapas 5.0–5.7 e 5.9 feitas; 5.8 com o ano B completo, 63 Lectios. Ver §3)
+Última atualização: 2026-12-07 (Fase 6 planejada: contexto histórico dos Evangelhos. Ver §3)
 
 ---
 
@@ -164,6 +164,79 @@ Pedir **uma etapa por vez**: "Faça a etapa 5.N do PLANO-ESTUDO.md". Ao concluir
 
 Depois da Fase 5: fase 1.2 (CIC, provavelmente usando `catechism-cross-reference/etl/output/catechism_by_chapter.json`, que já liga parágrafos do CIC a capítulos e versículos; só cobre citações no corpo do texto, não nas notas de rodapé) e 1.3 (o campo `usos` pode ser preenchido a partir da mesma API, em vez de uma tabela do Lecionário).
 
+### Fase 6: Contexto histórico e curiosidades: Evangelhos ⏳ (aprovada em 2026-12-07)
+
+Esboço aprovado: https://claude.ai/artifact/T65zZY8uABasRhx4hCDkNy (painel + 3 exemplos reais: Mc 5,1-20 · Mc 6,14-29 · Mc 10,46-52).
+Escopo: **só os 4 Evangelhos (308 perícopes)**, nesta ordem: Marcos 75 → Mateus 107 → Lucas 78 → João 48. Resto do NT e AT ficam para depois.
+Pedir **uma etapa por vez**: "Faça a etapa 6.N do PLANO-ESTUDO.md". Ao concluir: marcar ✅ aqui, commit + push.
+
+**Decisões (não rediscutir):**
+| Decisão | Motivo |
+|---|---|
+| Fontes: **Theographic Bible Metadata** (pessoas, lugares, eventos e datas por versículo; traz o texto do **Easton**, 1897) · **OpenBible.info Geocoding** (identificação moderna + coordenadas) · **Josefo**, *Antiguidades Judaicas* e *Guerra Judaica* (trad. Whiston, Project Gutenberg). Haydock e Catholic Encyclopedia: fase posterior. | Públicas e verificáveis; nada vem da memória da IA |
+| Arquivo **separado**: `docs/data/contexto/{ID}/{c}.{v}.json`, carregado sob demanda. Não mexe nos JSON de estudo. | Gerar e revisar de forma independente |
+| Cada item tem `origem`: `fonte` (copiado) · `calculo` (feito pelo script: distâncias, datas) · `ia+fonte` (tradução ou resumo da IA, **com o trecho original** em `original`). Não existe `origem: "ia"` pura nesta aba. | O validador confere cada fato |
+| `original` precisa ser **substring exata** do texto da fonte (verbete do Easton ou parágrafo de Josefo). | Impede citação inventada |
+| Datas do Theographic são estimativas: sempre "c."; se a fonte diverge entre evento e versículos, mostrar a margem. | Honestidade |
+| Curiosidades: **0 a 4 por perícope**, nunca forçadas. Perícope sem nada → a aba mostra só o que houver; sem dado nenhum, a aba some. | Evitar enchimento |
+| Nomes em português: tabela `scripts/contexto-nomes.json` (inglês → forma do Matos Soares), revisável. | Theographic está em inglês |
+| `docs/` é público (GitHub Pages): os JSON derivados seguem a **CC BY-SA 4.0** (Theographic) e os créditos aparecem na aba e no README. | Exigência das licenças |
+| Downloads brutos em `scripts/vendor/contexto/` **fora do git** (`.gitignore`); o script fixa a versão (commit SHA / n.º do Gutenberg). | Os JSON do Theographic são grandes |
+
+| # | Etapa | Status |
+|---|---|---|
+| 6.0 | **Pendência rápida:** errata Mc 5,20 "lhe linha feito" → "tinha" (lista `ERRATA` do `build-data.mjs`, `DATA_VERSION` +1 no `sw.js`). | ⏳ |
+| 6.1 | **Baixar e fixar as fontes.** `scripts/build-contexto.mjs fetch`: Theographic (`json/` do repositório `robertrouse/theographic-bible-metadata`), OpenBible (`data/ancient.jsonl` de `openbibleinfo/Bible-Geocoding-Data`), Josefo (Gutenberg, *Antiguidades* n.º 2848 e *Guerra Judaica*). Grava a versão de cada um. | ⏳ |
+| 6.2 | **Base por perícope, sem IA.** `build-contexto.mjs base MRK`: para cada perícope, versos convertidos para o Matos Soares com `docs/js/versification.js` (Mc 8,39 = 9,1 moderno; Jo 6,51b; Mt 5,4↔5,5; Mt 17) → pessoas, lugares (+ OpenBible), eventos com data, verbete Easton de cada um. Saída intermediária em `scripts/contexto-base/{ID}.json` (fora de `docs/`). Inclui a tabela de nomes (6.2b). | ⏳ |
+| 6.3 | **Índice de Josefo.** Partir *Antiguidades* e *Guerra* em parágrafos (`Ant 18.5.2`, `Guerra 2.9.2`) → `scripts/contexto-base/josefo.json`. Busca por palavra-chave (Herod, Pilate, Caiaphas, Annas, Archelaus, Quirinius, Machaerus, Pharisees, Sadducees, Essenes, Samaritans, Temple, Capernaum…). | ⏳ |
+| 6.4 | **Comando de geração.** `node scripts/estudo.mjs contexto-hist MRK 5.1` imprime a base da perícope, os verbetes Easton cortados e os parágrafos candidatos de Josefo com identificador. A IA só usa o que está impresso. | ⏳ |
+| 6.5 | **Validador.** `estudo.mjs check-contexto {ID}`: schema; todo item com `fonte`; `original` é substring exata da fonte citada; coordenadas e datas iguais às da base; versos dentro da perícope; sem texto bíblico copiado além de citações curtas. | ⏳ |
+| 6.6 | **Aba Contexto no app.** Quarta aba em `studyView` e em `dayReadingView` (Texto · 4 Sentidos · Padres & CIC · Contexto): Quando (data ou linha do tempo) · Onde (mini-mapa SVG feito com as coordenadas, sem imagem externa) · Quem · Curiosidades (etiqueta de origem + "Ver original") · Fontes. Cache `contexto-1` no `sw.js`, `VERSION` +1, modo escuro, créditos no README. Testar no navegador com os 3 exemplos do esboço. | ⏳ |
+| 6.7 | **Marcos (piloto, 75).** Fluxo: `contexto-hist` → escrever `docs/data/contexto/MRK/{c}.{v}.json` → `check-contexto MRK`. Começar pelos 3 do esboço. Medir o consumo do Pro por perícope. Commit + push ao fechar. | ⏳ 0/75 |
+| 6.8 | **Mateus (107).** Atenção às divergências de versificação (5,4↔5,5; cap. 17). | ⏳ 0/107 |
+| 6.9 | **Lucas (78).** | ⏳ 0/78 |
+| 6.10 | **João (48).** Jo 6: MS = moderno + 1 a partir de 6,52. | ⏳ 0/48 |
+| 6.11 | **Revisão** pelo usuário (`revisado: true`) e decisão sobre ampliar para Atos/NT e incluir Haydock e Catholic Encyclopedia. | ⏳ |
+
+**Schema** (`docs/data/contexto/{ID}/{c}.{v}.json`):
+```json
+{
+  "id": "MRK.10.46",
+  "quando": { "ano": 30, "aprox": true, "nota": null, "fonte": "theographic:event/Healing Blind Bartimaeus" },
+  "lugares": [{ "nome": "Jericó", "versos": ["10:46"], "ident": "Tell el-Alayiq",
+                "lat": 31.851872, "lon": 35.436238, "fonte": "openbible:Jericho 2" }],
+  "pessoas": [{ "nome": "Bartimeu", "versos": ["10:46"],
+                "resumo": "Filho de Timeu, um dos dois mendigos cegos de Jericó.",
+                "original": "Son of Timaeus, one of the two blind beggars of Jericho",
+                "origem": "ia+fonte", "fonte": "easton:Bartimaeus" }],
+  "curiosidades": [{ "titulo": "Duas Jericós",
+                     "texto": "A Jericó do tempo de Jesus fica a 2,3 km da Jericó de Josué.",
+                     "origem": "calculo", "fonte": ["openbible:Jericho 1", "openbible:Jericho 2"],
+                     "original": null }],
+  "revisado": false
+}
+```
+Identificadores de fonte: `theographic:event/<título>` · `theographic:person/<slug>` · `openbible:<friendly_id>` · `easton:<verbete>` · `josefo:Ant 18.5.2` · `josefo:Guerra 2.9.2` · `ms:MAT 8:28` (paralelo no Matos Soares).
+
+**Para retomar numa sessão nova:** "Leia PLANO-ESTUDO.md e faça a próxima etapa pendente da Fase 6." Cada etapa termina com ✅ nesta tabela + commit + push. Durante 6.7–6.10, atualizar o contador `n/total` a cada lote.
+
+**Notas técnicas (levantadas em 2026-12-07, ao montar o esboço):**
+- **Theographic** (`json/`): `verses.json` (31.102; `fields.osisRef` = `"Mark.5.1"`, `people`/`places` = ids, `yearNum`), `people.json` (`displayTitle`, `slug`, `minYear`/`maxYear`, `dictText` = verbete do Easton), `places.json` (`displayTitle`, `latitude`/`longitude`, `dictText`), `events.json` (`title`, `startDate` = ano, `verses`). Ids no formato `recXXXX`: montar um `Map` id → registro. Numeração **KJV** e nomes em **inglês**.
+- **OpenBible** (`data/ancient.jsonl`, uma linha por lugar): `friendly_id` (ex.: `"Jericho 2"`), `verses[].osis`, `identifications[0].description` (nome moderno, com tags HTML a remover) e `.resolutions[0].lonlat` (`"lon,lat"`, nessa ordem). Lugares fora da Bíblia (ex.: Maqueronte) não estão lá.
+- **Josefo** (Gutenberg 2848, Whiston): títulos `BOOK XVIII.` e `CHAPTER 5.`, parágrafos começam com `"2. "` no início da linha. Colchetes `[...]` são acréscimos do tradutor (ex.: "Herod [Philip]"): manter no `original`, mas não tratar como palavra de Josefo.
+- As datas do Theographic podem divergir entre o evento e os versículos (Mc 5: evento 28, versículos 31).
+- Distâncias: haversine sobre as coordenadas do OpenBible, arredondadas a 0,1 km.
+- Script de extração usado no esboço: ler os JSON, filtrar `verses` pelo intervalo da perícope, juntar pessoas, lugares e eventos e cruzar com `ancient.jsonl` por `osis`. Serve de base para a 6.2.
+
+**Fatos já conferidos para os 3 exemplos do esboço** (reaproveitar na 6.7):
+- **Mc 5,1-20**: evento "Gadarene Demoniacs" c. 28 (versículos marcados como 31). Lugares: Country of the Gerasenes (5,1), Decapolis (5,20). OpenBible: Gerasa = Jerash (32.272281, 35.891397), Gadara = Umm Qais (32.655998, 35.679352; só Mt 8,28), Gergesa = Kursi (32.826086, 35.650378). Distâncias até Kursi: Jerash 65,6 km, Umm Qais 19,1 km. Matos Soares: Mc 5,1 "gerasenos", Lc 8,26 "Gerasenos", Mt 8,28 "Gadarenos" e dois endemoninhados. Easton "Decapolis": "a district on the east and south-east of the Sea of Galilee containing 'ten cities,' which were chiefly inhabited by Greeks".
+- **Mc 6,14-29**: eventos "John the Baptist Imprisoned" c. 27 e "John Beheaded" c. 29. Easton: Antipas = "Herod's son by Malthace"; Herodíades = "the daughter of Aristobulus and Bernice"; Filipe = "son of Herod the Great, and the first husband of Herodias, and the father of Salome". Josefo, Ant 18.5.1: o acordo de repudiar a filha de Aretas, a guerra e o exército de Herodes destruído; Ant 18.5.2: João "a good man", Herodes temia uma revolta, "he was sent a prisoner, out of Herod's suspicious temper, to Macherus, the castle I before mentioned, and was there put to death"; Ant 18.5.4: "who had a daughter, Salome".
+- **Mc 10,46-52**: evento "Healing Blind Bartimaeus" c. 30. OpenBible: Jericho 2 = Tell el-Alayiq (NT; 31.851872, 35.436238), Jericho 1 = Tell es-Sultan (AT; 31.871719, 35.444564), 2,3 km entre elas. Easton: Bartimaeus "Son of Timaeus, one of the two blind beggars of Jericho"; Barabbas "son of Abba or of a father"; Bartholomew "Son of Tolmai". Matos Soares: Mc 10,46 e Mt 20,29 "ao sair de Jericó", Lc 18,35 "aproximando-se de Jericó", Mt 20,30 dois cegos.
+
+**Cuidados aprendidos no esboço:** no rascunho saíram duas frases que eram dedução da IA, e não fato da fonte ("por isso se fala do território, e não da cidade"; "o rei de quem o Messias devia descender"). Foram retiradas. Regra: se a frase não pode apontar para um trecho impresso pelo `contexto-hist`, ela não entra.
+
+**Em aberto:** a tabela de nomes inglês → português (6.2) deve conferir cada nome com o texto do Matos Soares; o usuário revisa.
+
 ---
 
 ## 4. Schema do arquivo de estudo (por perícope)
@@ -267,6 +340,7 @@ Aviso esperado do script: `JHN 6:47–51 sobrepõe 6:51`. A sobreposição já e
 2. Dica de fidelidade: os excertos de `contexto` com MAX vêm truncados; para sintetizar um excerto além do trecho visível, conferir o texto integral em `docs/data/catena/{ID}.json` (blocos[].trechos[i].texto).
    - **Atenção (Mateus)**: a Catena de MAT usa a numeração moderna, sem mapa. Divergências com Matos Soares: 5,4↔5,5 (mansos/choram invertidos) e o capítulo 17 a partir de ~17,15 (Vulgata une versículos). Ancorar cada Padre pelo conteúdo, não pelo número do bloco.
 3. **Fase 5 (aba Hoje) feita.** Pendente dela: teste num celular. Lectio escrita do ano C (a partir de 28/11/2027) quando chegar a hora: `node scripts/lectio.mjs lista 2027-11-28 2028-11-30`.
-4. Depois: fase 1.2 (CIC) e 1.3 (Lecionário, campo `usos`).
+4. **Agora: Fase 6 (contexto histórico dos Evangelhos), a partir da etapa 6.0.**
+5. Depois: fase 1.2 (CIC) e 1.3 (Lecionário, campo `usos`).
 
 Fase 1.2, quando chegar a hora: encontrar uma fonte confiável do "Index of Citations" do Catecismo (vatican.va ou equivalente), extrair por script, aplicar o mapa de versificação e validar com casos conhecidos: Lc 15,11-32 → 1439; Mt 5,8 → 2518–2519; Mt 5,9 → 2305.
