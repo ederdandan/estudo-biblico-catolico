@@ -1,0 +1,65 @@
+{
+  "id": "LUK.24.13",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Emaús",
+      "versos": [
+        "24:13"
+      ],
+      "ident": "Qalunya",
+      "lat": 31.79289,
+      "lon": 35.16419,
+      "fonte": "openbible:Emmaus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Cléofas",
+      "versos": [
+        "24:18"
+      ],
+      "resumo": "Abreviação de Cleópatros; um dos dois discípulos de Emaús. Nada se sabe com certeza sobre ele.",
+      "original": "We know nothing definitely regarding him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cleopas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sessenta estádios",
+      "texto": "Emaús ficava a sessenta estádios de Jerusalém. O local é muito discutido: o Easton cita el-Kubeibeh, a mais de 7 milhas a noroeste, e Khurbet Khamasa, a cerca de 8 milhas a sudoeste.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 24:13",
+        "easton:Emmaus"
+      ],
+      "original": "Its site, however has been much disputed"
+    },
+    {
+      "titulo": "Uma das opções",
+      "texto": "Pelas coordenadas do OpenBible (identificação Qalunya), Emaús fica a 6,9 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Emmaus",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Fica connosco",
+      "texto": "\"Fica connosco, porque faz-se tarde, e o dia declina.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:29",
+      "original": "Fica connosco, porque faz-se tarde"
+    },
+    {
+      "titulo": "Ao partir o pão",
+      "texto": "Os discípulos reconhecem Jesus quando ele parte o pão.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:35",
+      "original": "como o tinham reconhecido ao partir o pão"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,69 @@
+{
+  "id": "LUK.23.44",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Arimateia",
+      "versos": [
+        "23:50"
+      ],
+      "ident": "Rantis",
+      "lat": 32.028056,
+      "lon": 35.019444,
+      "fonte": "openbible:Arimathea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José de Arimateia",
+      "versos": [
+        "23:50"
+      ],
+      "resumo": "Natural de Arimateia, homem rico e membro do Sinédrio.",
+      "original": "A native of Arimathea, probably the Ramah of the Old Testament (1 Sam. 1:19), a man of wealth, and a member of the Sanhedrim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 5"
+    },
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "23:52"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nas tuas mãos",
+      "texto": "Em Lucas, a última palavra de Jesus é: \"Pai, nas tuas mãos encomendo o meu espírito.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:46",
+      "original": "Pai, nas tuas mãos encomendo o meu espírito"
+    },
+    {
+      "titulo": "Este homem era justo",
+      "texto": "O centurião diz em Lucas: \"Na verdade este homem era justo.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:47",
+      "original": "Na verdade este homem era justo"
+    },
+    {
+      "titulo": "Não tinha concordado",
+      "texto": "Lucas diz que José, membro do Sinédrio, não tinha concordado com a decisão dos outros.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:51",
+      "original": "que não tinha concordado com a determinação dos outros"
+    },
+    {
+      "titulo": "Repouso do sábado",
+      "texto": "As mulheres prepararam aromas e, no sábado, descansaram, segundo a lei.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:56",
+      "original": "No sábado, estiveram em repouso, segundo a lei"
+    }
+  ],
+  "revisado": false
+}

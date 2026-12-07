@@ -1,0 +1,68 @@
+{
+  "id": "LUK.24.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Maria Madalena",
+      "versos": [
+        "24:10"
+      ],
+      "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+      "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene"
+    },
+    {
+      "nome": "Joana",
+      "versos": [
+        "24:10"
+      ],
+      "resumo": "Mulher de Cusa, administrador de Herodes Antipas; uma das mulheres que serviam o Senhor e a quem ele apareceu depois da ressurreição.",
+      "original": "The wife of Chuza, the steward of Herod Antipas, tetrarch of Galilee",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joanna 2"
+    },
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "24:12"
+      ],
+      "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.",
+      "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dois homens",
+      "texto": "Em Lucas, aparecem às mulheres dois homens com vestes resplandecentes.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:4",
+      "original": "dois homens com vestidos resplandecentes"
+    },
+    {
+      "titulo": "Por que buscais entre os mortos?",
+      "texto": "\"Porque buscais entre os mortos o que está vivo?\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:5",
+      "original": "Porque buscais entre os mortos o que está vivo?"
+    },
+    {
+      "titulo": "Pareciam delírio",
+      "texto": "Os apóstolos acharam que o relato das mulheres era delírio e não acreditaram.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:11",
+      "original": "pareciam-lhes como que um delírio"
+    },
+    {
+      "titulo": "Os lençóis",
+      "texto": "Pedro corre ao sepulcro e vê só os lençóis.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:12",
+      "original": "viu só os lençóis"
+    }
+  ],
+  "revisado": false
+}

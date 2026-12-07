@@ -1,0 +1,73 @@
+{
+  "id": "LUK.23.26",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cirene",
+      "versos": [
+        "23:26"
+      ],
+      "ident": "Cyrene",
+      "lat": 32.820946,
+      "lon": 21.851229,
+      "fonte": "openbible:Cyrene"
+    },
+    {
+      "nome": "Calvário",
+      "versos": [
+        "23:33"
+      ],
+      "ident": "Church of the Holy Sepulchre",
+      "lat": 31.778444,
+      "lon": 35.22975,
+      "fonte": "openbible:Golgotha"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão Cireneu",
+      "versos": [
+        "23:26"
+      ],
+      "resumo": "Judeu de Cirene, no Norte da África, então província da Líbia; os soldados o agarraram quando passava e puseram nele a cruz.",
+      "original": "A Jew of Cyrene, in North Africa, then a province of Libya",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 6"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De Cirene",
+      "texto": "Cirene era uma cidade grega da Líbia, com muitos judeus; os judeus cirenenses tinham sinagoga em Jerusalém. Pelas coordenadas do OpenBible, fica a 1262,4 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Cyrene",
+        "openbible:Cyrene",
+        "openbible:Jerusalem"
+      ],
+      "original": "Cyrenian Jews had a synagogue at Jerusalem"
+    },
+    {
+      "titulo": "Calvário",
+      "texto": "\"Calvário\" é o nome latino (Calvaria) que traduz o grego Kranion, \"lugar da caveira\". O Easton nota que a Escritura nunca o chama de \"monte\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Calvary",
+      "original": "It is nowhere in Scripture called a “hill.”"
+    },
+    {
+      "titulo": "Filhas de Jerusalém",
+      "texto": "Só Lucas traz as mulheres que choravam no caminho e a resposta de Jesus a elas.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:28",
+      "original": "Filhas de Jerusalém, não choreis sobre mim"
+    },
+    {
+      "titulo": "O bom ladrão",
+      "texto": "Só Lucas conta o diálogo com o ladrão arrependido: \"Hoje estarás comigo no paraíso.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 23:43",
+      "original": "Hoje estarás comigo no paraíso"
+    }
+  ],
+  "revisado": false
+}
