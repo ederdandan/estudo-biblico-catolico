@@ -1,0 +1,48 @@
+{
+  "id": "JHN.20.19",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Tomé",
+      "versos": [
+        "20:24"
+      ],
+      "resumo": "O nome quer dizer \"gêmeo\"; era chamado também Dídimo, o equivalente grego do nome hebraico.",
+      "original": "Twin, one of the twelve (Matt. 10:3; Mark 3:18, etc.). He was also called Didymus (John 11:16; 20:24), which is the Greek equivalent of the Hebrew name",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thomas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Oito dias depois",
+      "texto": "A segunda aparição, com Tomé presente, acontece oito dias depois.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 20:26",
+      "original": "Oito dias depois, estavam os discípulos outra vez em casa"
+    },
+    {
+      "titulo": "Tomé, Mateus e Tiago",
+      "texto": "Como Tomé aparece sempre junto de Mateus nas listas dos apóstolos, e os dois são seguidos por Tiago, filho de Alfeu, já se supôs que os três fossem irmãos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thomas",
+      "original": "From the circumstance that in the lists of the apostles he is always mentioned along with Matthew, who was the son of Alphaeus (Mark 3:18), and that these two are always followed by James, who was also the son of Alphaeus, it has been supposed that these three, Matthew, Thomas, and James, were brothers."
+    },
+    {
+      "titulo": "Apalpai e vede",
+      "texto": "Lucas também conta que Jesus convidou os discípulos a tocá-lo, porque um espírito não tem carne nem ossos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:39",
+      "original": "apalpai, e vede, porque um espírito não tem carne, nem ossos"
+    },
+    {
+      "titulo": "Onde e quando foi escrito",
+      "texto": "O Easton julga que este Evangelho foi escrito provavelmente em Éfeso, por volta do ano 90.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John, Gospel of",
+      "original": "It was probably written at Ephesus, which, after the destruction of Jerusalem (A.D. 70), became the centre of Christian life and activity in the East, about A.D. 90."
+    }
+  ],
+  "revisado": false
+}

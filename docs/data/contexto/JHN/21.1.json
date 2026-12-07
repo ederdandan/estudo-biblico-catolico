@@ -1,0 +1,89 @@
+{
+  "id": "JHN.21.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "mar de Tiberíades",
+      "versos": [
+        "21:1"
+      ],
+      "ident": "Sea of Galilee",
+      "lat": 32.818906,
+      "lon": 35.590033,
+      "fonte": "openbible:Sea of Galilee"
+    },
+    {
+      "nome": "Caná",
+      "versos": [
+        "21:2"
+      ],
+      "ident": "Horbat Qana",
+      "lat": 32.8222,
+      "lon": 35.30269,
+      "fonte": "openbible:Cana"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tomé",
+      "versos": [
+        "21:2"
+      ],
+      "resumo": "O nome quer dizer \"gêmeo\"; era chamado também Dídimo, o equivalente grego do nome hebraico.",
+      "original": "Twin, one of the twelve (Matt. 10:3; Mark 3:18, etc.). He was also called Didymus (John 11:16; 20:24), which is the Greek equivalent of the Hebrew name",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thomas"
+    },
+    {
+      "nome": "Natanael",
+      "versos": [
+        "21:2"
+      ],
+      "resumo": "Foi um dos que viram o Senhor vivo depois da ressurreição, junto ao mar de Tiberíades.",
+      "original": "He was one of those to whom the Lord showed himself alive after his resurrection, at the Sea of Tiberias.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nathanael"
+    },
+    {
+      "nome": "Zebedeu",
+      "versos": [
+        "21:2"
+      ],
+      "resumo": "Pescador da Galileia, marido de Salomé e pai de Tiago e João.",
+      "original": "A Galilean fisherman, the husband of Salome (q.v.), and the father of James and John",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebedee"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um lago rico em peixe",
+      "texto": "O lago tem forma oval e é muito rico em peixe.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Galilee, Sea of 2",
+      "original": "It is of an oval shape, and abounds in fish."
+    },
+    {
+      "titulo": "Duzentos côvados",
+      "texto": "O côvado comum media cerca de 20,24 polegadas (uns 51 cm); duzentos côvados dão pouco mais de 100 m da praia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cubit",
+      "original": "The common computation as to the length of the cubit makes it 20.24 inches for the ordinary cubit"
+    },
+    {
+      "titulo": "Cento e cinquenta e três",
+      "texto": "João anota o número exato de peixes, e que a rede não se rompeu.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 21:11",
+      "original": "cento e cinqüenta e três grandes peixes"
+    },
+    {
+      "titulo": "A terceira vez",
+      "texto": "João conta esta como a terceira manifestação de Jesus aos discípulos depois da ressurreição.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 21:14",
+      "original": "Foi esta a terceira vez que Jesus se manifestou aos seus discípulos"
+    }
+  ],
+  "revisado": false
+}

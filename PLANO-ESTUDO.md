@@ -195,7 +195,7 @@ Pedir **uma etapa por vez**: "Faça a etapa 6.N do PLANO-ESTUDO.md". Ao concluir
 | 6.7 | **Marcos (piloto, 75).** Fluxo: `contexto-hist` → escrever `docs/data/contexto/MRK/{c}.{v}.json` → `check-contexto MRK`. Começar pelos 3 do esboço. Medir o consumo do Pro por perícope. Commit + push ao fechar. | ✅ 75/75 — 11 lotes de 4–9 perícopes. Da entrada em Jerusalém (11,1) em diante `quando` é null: o Theographic não dá ano aos eventos da Semana Santa. |
 | 6.8 | **Mateus (107).** Atenção às divergências de versificação (5,4↔5,5; cap. 17). | ✅ 107/107 — 12 lotes; a partir de Mt 13 com `ctx-gen.mjs` (especificação curta) e `CURTO=1`. Da entrada em Jerusalém (21,1) em diante `quando` é null. |
 | 6.9 | **Lucas (78).** | ✅ 78/78 — 15 lotes, modo completo (texto + paralelos + Easton + Josefo). Da entrada em Jerusalém (19,28) em diante `quando` é null. |
-| 6.10 | **João (48).** Jo 6: MS = moderno + 1 a partir de 6,52. | 🔄 44/48 |
+| 6.10 | **João (48).** Jo 6: MS = moderno + 1 a partir de 6,52. | ✅ 48/48 — 10 lotes, modo completo. Festa dos Tabernáculos, Dedicação e Semana Santa sem ano no Theographic: `quando` null de Jo 7 em diante (exceto Jo 8–11, que têm evento datado). Nos discursos (Jo 14–17) as curiosidades são poucas (2–4), sem enchimento. |
 | 6.11 | **Revisão** pelo usuário (`revisado: true`) e decisão sobre ampliar para Atos/NT e incluir Haydock e Catholic Encyclopedia. | ⏳ |
 
 **Schema** (`docs/data/contexto/{ID}/{c}.{v}.json`):

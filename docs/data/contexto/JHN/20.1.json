@@ -1,0 +1,48 @@
+{
+  "id": "JHN.20.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Maria Madalena",
+      "versos": [
+        "20:1"
+      ],
+      "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+      "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O primeiro dia da semana",
+      "texto": "Nos primeiros séculos cristãos, \"dia do Senhor\" designava o primeiro dia da semana, que comemorava a ressurreição do Senhor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lord’s day",
+      "original": "was in the early Christian ages used to denote the first day of the week, which commemorated the Lord’s resurrection"
+    },
+    {
+      "titulo": "Pedro corre ao sepulcro",
+      "texto": "Lucas também conta que Pedro correu ao sepulcro e viu só os lençóis.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 24:12",
+      "original": "Pedro, levantando-se, correu ao sepulcro"
+    },
+    {
+      "titulo": "Primeiro a Madalena",
+      "texto": "Marcos diz que o Ressuscitado apareceu primeiro a Maria Madalena.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 16:9",
+      "original": "apareceu primeiramente a Maria Madalena"
+    },
+    {
+      "titulo": "Rabbouni",
+      "texto": "O título só aparece duas vezes no Novo Testamento (aqui e em Mc 10,51); era o mais honroso de todos os títulos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rabboni",
+      "original": "occurs only twice in the New Testament (Mark 10:51, A.V., “Lord,” R.V., “Rabboni;” John 20:16). It was the most honourable of all the titles."
+    }
+  ],
+  "revisado": false
+}

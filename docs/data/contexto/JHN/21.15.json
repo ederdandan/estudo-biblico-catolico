@@ -1,0 +1,48 @@
+{
+  "id": "JHN.21.15",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João, pai de Pedro",
+      "versos": [
+        "21:15"
+      ],
+      "resumo": "Pai dos apóstolos Pedro e André. O Easton nota que a leitura certa é \"João\", e não \"Jonas\".",
+      "original": "The father of the apostles Peter (John 21:15-17) and Andrew; but the reading should be (also in 1:42), as in the Revised Version, “John,” instead of Jonas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonas 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Outro te cingirá",
+      "texto": "João explica que Jesus indicava com que morte Pedro havia de glorificar a Deus.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 21:19",
+      "original": "indicando com que gênero de morte havia Pedro de dar glória a Deus"
+    },
+    {
+      "titulo": "A morte de Pedro",
+      "texto": "Onde e quando Pedro morreu não se sabe com certeza; o Easton calcula que provavelmente entre 64 e 67 d.C.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter",
+      "original": "Where or when he died is not certainly known. Probably he died between A.D. 64 and 67."
+    },
+    {
+      "titulo": "O discípulo amado",
+      "texto": "O Easton identifica o discípulo que Jesus amava com o apóstolo João.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3",
+      "original": "He was the disciple whom Jesus loved."
+    },
+    {
+      "titulo": "Aquele discípulo não morreria?",
+      "texto": "Segundo o Easton, João sofreu perseguição, foi desterrado em Patmos, voltou a Éfeso e ali morreu, provavelmente por volta do ano 98.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3",
+      "original": "He suffered under persecution, and was banished to Patmos (1:9); whence he again returned to Ephesus, where he died, probably about A.D. 98"
+    }
+  ],
+  "revisado": false
+}
