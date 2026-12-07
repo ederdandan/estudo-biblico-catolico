@@ -1,0 +1,77 @@
+{
+  "id": "LUK.11.14",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 33.",
+    "fonte": "theographic:event/Blind and Dumb Demoniac and Following Discourse"
+  },
+  "lugares": [
+    {
+      "nome": "Nínive",
+      "versos": [
+        "11:30"
+      ],
+      "ident": "Nineveh",
+      "lat": 36.3594,
+      "lon": 43.1528,
+      "fonte": "openbible:Nineveh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jonas",
+      "versos": [
+        "11:29"
+      ],
+      "resumo": "O nome quer dizer \"pomba\"; filho de Amati, de Gat-Hefer, profeta de Israel.",
+      "original": "A dove, the son of Amittai of Gath-hepher. He was a prophet of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonah"
+    },
+    {
+      "nome": "Salomão",
+      "versos": [
+        "11:31"
+      ],
+      "resumo": "Filho de David e Betsabé; o primeiro rei de Israel \"nascido na púrpura\".",
+      "original": "He was the first king of Israel “born in the purple.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O dedo de Deus",
+      "texto": "Em Lucas, Jesus expulsa os demônios \"pelo dedo de Deus\"; em Mateus, \"pela virtude do Espírito de Deus\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 11:20",
+        "ms:MAT 12:28"
+      ],
+      "original": "pelo dedo de Deus"
+    },
+    {
+      "titulo": "Bem-aventurado o ventre",
+      "texto": "Só Lucas traz a mulher que louva a mãe de Jesus e a resposta sobre ouvir e praticar a palavra.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 11:27",
+      "original": "Bem-aventurado o ventre que te trouxe"
+    },
+    {
+      "titulo": "Sinal para os ninivitas",
+      "texto": "Em Lucas, o sinal é o próprio Jonas: como ele foi sinal para os ninivitas, assim o Filho do homem.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 11:30",
+      "original": "assim como Jonas foi um sinal para os ninivitas"
+    },
+    {
+      "titulo": "Nínive",
+      "texto": "Nínive, capital do império assírio, era grande e populosa no tempo de Jonas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nineveh",
+      "original": "a great and populous city, the flourishing capital of the Assyrian"
+    }
+  ],
+  "revisado": false
+}

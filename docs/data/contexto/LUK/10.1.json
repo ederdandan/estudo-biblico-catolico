@@ -1,0 +1,87 @@
+{
+  "id": "LUK.10.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/70 Sent Out"
+  },
+  "lugares": [
+    {
+      "nome": "Corozain",
+      "versos": [
+        "10:13"
+      ],
+      "ident": "Khirbet Karraza",
+      "lat": 32.911389,
+      "lon": 35.563889,
+      "fonte": "openbible:Chorazin"
+    },
+    {
+      "nome": "Betsaida",
+      "versos": [
+        "10:13"
+      ],
+      "ident": "At Tell",
+      "lat": 32.91038,
+      "lon": 35.63096,
+      "fonte": "openbible:Bethsaida 1"
+    },
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "10:15"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Satanás",
+      "versos": [
+        "10:18"
+      ],
+      "resumo": "O nome quer dizer adversário, acusador.",
+      "original": "Adversary; accuser",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Setenta e dois",
+      "texto": "Só Lucas conta o envio de outros setenta e dois discípulos, dois a dois.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 10:1",
+      "original": "o Senhor escolheu outros setenta e dois mandou-os dois a dois"
+    },
+    {
+      "titulo": "Não saudeis ninguém",
+      "texto": "Os enviados não deviam levar bolsa, alforge nem calçado, e não deviam parar para saudar ninguém pelo caminho.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 10:4",
+      "original": "pelo caminho não saudeis ninguém"
+    },
+    {
+      "titulo": "Satanás como um raio",
+      "texto": "Na volta dos discípulos, Jesus diz: \"Eu vi Satanás cair do céu como um raio\".",
+      "origem": "fonte",
+      "fonte": "ms:LUK 10:18",
+      "original": "Eu vi Satanás cair do céu como um raio"
+    },
+    {
+      "titulo": "Corozain",
+      "texto": "Pelas coordenadas do OpenBible, Corozain fica a 3,5 km de Cafarnaum.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Chorazin",
+        "openbible:Capernaum"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

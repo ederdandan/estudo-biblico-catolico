@@ -1,0 +1,59 @@
+{
+  "id": "LUK.11.37",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Woes and Parables with Pharisees"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Zacarias",
+      "versos": [
+        "11:51"
+      ],
+      "resumo": "Filho ou neto do sumo sacerdote Joiada; censurou o rei e o povo e foi apedrejado por ordem do rei.",
+      "original": "The son or grandson of Jehoiada, the high priest in the times of Ahaziah and Joash. After the death of Jehoiada he boldly condemned both the king and the people for their rebellion against God (2 Chr. 24:20), which so stirred up their resentment against him that at the king’s commandment they stoned",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zechariah 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sem se lavar",
+      "texto": "O fariseu estranhou que Jesus não se lavasse antes de comer.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 11:38",
+      "original": "não se tivesse lavado antes de comer"
+    },
+    {
+      "titulo": "Hortelã e arruda",
+      "texto": "Em Lucas, o dízimo é da hortelã, da arruda e de toda erva; em Mateus, da hortelã, do endro e do cominho.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 11:42",
+        "ms:MAT 23:23"
+      ],
+      "original": "da hortelã, da arruda, de toda a casta de ervas"
+    },
+    {
+      "titulo": "Sepulcros que não se veem",
+      "texto": "Em Lucas, os fariseus são sepulcros escondidos, sobre os quais se anda sem saber; em Mateus, sepulcros branqueados.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 11:44",
+        "ms:MAT 23:27"
+      ],
+      "original": "sois como os sepulcros que não se vêem"
+    },
+    {
+      "titulo": "A chave da ciência",
+      "texto": "Os doutores da lei tomaram a chave da ciência: nem entram nem deixam entrar.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 11:52",
+      "original": "usurpastes a chave da ciência"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,66 @@
+{
+  "id": "LUK.10.38",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Jesus meets Martha and Mary"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Marta",
+      "versos": [
+        "10:38"
+      ],
+      "resumo": "O nome quer dizer \"amargura\"; irmã de Lázaro e Maria, provavelmente a mais velha, moradores de Betânia.",
+      "original": "Bitterness, the sister of Lazarus and Mary, and probably the eldest of the family, who all resided at Bethany",
+      "origem": "ia+fonte",
+      "fonte": "easton:Martha"
+    },
+    {
+      "nome": "Maria",
+      "versos": [
+        "10:39"
+      ],
+      "resumo": "Irmã de Lázaro; aparece nas visitas de Jesus a Betânia, em contraste com Marta.",
+      "original": "Mary the sister of Lazarus is brought to our notice in connection with the visits of our Lord to Bethany",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma aldeia",
+      "texto": "Lucas não diz o nome da aldeia; o Easton, a partir de João, diz que a família morava em Betânia.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 10:38",
+        "easton:Martha"
+      ],
+      "original": "who all resided at Bethany"
+    },
+    {
+      "titulo": "A casa de Marta",
+      "texto": "Como a casa é chamada \"de Marta\", alguns supuseram que ela era viúva.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Martha",
+      "original": "From the residence being called “her house,” some have supposed that she was a widow"
+    },
+    {
+      "titulo": "Aos pés do Senhor",
+      "texto": "Maria fica sentada aos pés de Jesus, ouvindo a sua palavra.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 10:39",
+      "original": "sentada aos pés do Senhor, ouvia a sua palavra"
+    },
+    {
+      "titulo": "A melhor parte",
+      "texto": "\"Maria escolheu a melhor parte, que lhe não será tirada.\"",
+      "origem": "fonte",
+      "fonte": "ms:LUK 10:42",
+      "original": "Maria escolheu a melhor parte"
+    }
+  ],
+  "revisado": false
+}

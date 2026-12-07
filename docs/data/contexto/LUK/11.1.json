@@ -1,0 +1,59 @@
+{
+  "id": "LUK.11.1",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 33.",
+    "fonte": "theographic:event/Lord's Prayer Taught"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Como João ensinou",
+      "texto": "Os discípulos pedem uma oração, como João tinha ensinado aos seus.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 11:1",
+      "original": "assim como também João ensinou aos seus discípulos"
+    },
+    {
+      "titulo": "Um Pai-nosso mais curto",
+      "texto": "O Pai-nosso de Lucas começa só com \"Pai\"; o de Mateus, com \"Pai nosso, que estás nos céus\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 11:2",
+        "ms:MAT 6:9"
+      ],
+      "original": "Pai nosso, que estás nos céus"
+    },
+    {
+      "titulo": "O amigo à meia-noite",
+      "texto": "Só Lucas traz a parábola do amigo que bate à porta à meia-noite pedindo três pães.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 11:5",
+      "original": "Amigo, empresta-me três pães"
+    },
+    {
+      "titulo": "O Espírito Santo",
+      "texto": "Onde Mateus diz que o Pai dará \"coisas boas\", Lucas diz que dará o Espírito Santo.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 11:13",
+        "ms:MAT 7:11"
+      ],
+      "original": "dará o Espírito Santo aos que lho pedirem"
+    }
+  ],
+  "revisado": false
+}

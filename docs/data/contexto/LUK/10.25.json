@@ -1,0 +1,72 @@
+{
+  "id": "LUK.10.25",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Good Samaritan Parable Taught"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "10:30"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "10:30"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A descida para Jericó",
+      "texto": "O homem \"descia\" de Jerusalém para Jericó. Pelas coordenadas do OpenBible, as duas cidades estão a 22,5 km uma da outra.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jerusalem",
+        "openbible:Jericho 1"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Cidade das palmeiras",
+      "texto": "O Easton descreve Jericó como uma cidade fortificada no meio de um grande palmeiral, na planície do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jericho",
+      "original": "Place of fragrance, a fenced city in the midst of a vast grove of palm trees, in the plain of Jordan"
+    },
+    {
+      "titulo": "Azeite e vinho",
+      "texto": "O samaritano trata as feridas com azeite e vinho e paga dois dinheiros ao estalajadeiro.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 10:34",
+        "ms:LUK 10:35"
+      ],
+      "original": "lançando nelas azeite e vinho"
+    },
+    {
+      "titulo": "Sacerdote, levita, samaritano",
+      "texto": "Passam um sacerdote e um levita; quem tem compaixão é um samaritano, povo que Josefo descreve com desconfiança.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "ms:LUK 10:33",
+        "josefo:Ant 11.8.6"
+      ],
+      "original": "when the Jews are in adversity, they deny that they are of kin to them"
+    }
+  ],
+  "revisado": false
+}
