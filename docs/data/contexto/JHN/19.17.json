@@ -1,0 +1,82 @@
+{
+  "id": "JHN.19.17",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gólgota",
+      "versos": [
+        "19:17"
+      ],
+      "ident": "Church of the Holy Sepulchre",
+      "lat": 31.778444,
+      "lon": 35.22975,
+      "fonte": "openbible:Golgotha"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "19:25"
+      ],
+      "resumo": "Esposa de José e mãe de Jesus.",
+      "original": "The wife of Joseph, the mother of Jesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mary 1"
+    },
+    {
+      "nome": "Maria Madalena",
+      "versos": [
+        "19:25"
+      ],
+      "resumo": "O sobrenome vem de Magdala, a sua terra natal, e a distingue das outras Marias. O Easton chama de engano a ideia de que ela fosse a pecadora de Lucas 7.",
+      "original": "A surname derived from Magdala, the place of her nativity, given to one of the Marys of the Gospels to distinguish her from the other Marys (Matt. 27:56, 61; 28:1, etc.). A mistaken notion has prevailed that this Mary was a woman of bad character",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magdalene"
+    },
+    {
+      "nome": "Cléofas",
+      "versos": [
+        "19:25"
+      ],
+      "resumo": "O Easton não tem certeza de que seja o mesmo Cléofas do caminho de Emaús.",
+      "original": "It is not certain that he was the Clopas of John 19:25",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cleopas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gólgota",
+      "texto": "O nome é a forma grega do aramaico Gulgaltha, \"caveira\", o mesmo que Calvário. Era um pequeno outeiro arredondado como um crânio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Golgotha",
+      "original": "This name represents in Greek letters the Aramaic word Gulgaltha, which is the Hebrew Gulgoleth (Num. 1:2; 1 Chr. 23:3, 24; 2 Kings 9:35), meaning “a skull.” It is identical with the word Calvary (q.v.). It was a little knoll rounded like a bare skull."
+    },
+    {
+      "titulo": "Onde ficava",
+      "texto": "O OpenBible identifica o Gólgota com a Igreja do Santo Sepulcro. O Easton (1897) julgava essa ideia insustentável e preferia o outeiro acima da Gruta de Jeremias, ao norte da cidade.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Golgotha",
+        "openbible:Golgotha"
+      ],
+      "original": "Hence it is an untenable idea that it is embraced within the present “Church of the Holy Sepulchre.” The hillock above Jeremiah’s Grotto, to the north of the city, is in all probability the true site of Calvary."
+    },
+    {
+      "titulo": "Quatro soldados",
+      "texto": "O Easton nota que o relato concorda com os costumes romanos: Jesus foi crucificado entre dois malfeitores e vigiado por um grupo de quatro soldados com o seu centurião.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Crucifixion",
+      "original": "The accounts given of the crucifixion of our Lord are in entire agreement with the customs and practices of the Roman in such cases. He was crucified between two “malefactors” (Isa. 53:12; Luke 23:32), and was watched by a party of four soldiers (John 19:23; Matt. 27:36, 54), with their centurion."
+    },
+    {
+      "titulo": "Josefo e a cruz",
+      "texto": "No texto de Josefo traduzido por Whiston se lê que Pilatos, por sugestão dos principais dos judeus, condenou Jesus à cruz.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.3.3",
+      "original": "And when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross"
+    }
+  ],
+  "revisado": false
+}

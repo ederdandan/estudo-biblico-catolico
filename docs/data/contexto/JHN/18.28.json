@@ -1,0 +1,72 @@
+{
+  "id": "JHN.18.28",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Lithostrotos",
+      "versos": [
+        "19:13"
+      ],
+      "ident": "within 500 m of Herod’s palace",
+      "lat": 31.776083,
+      "lon": 35.228036,
+      "fonte": "openbible:Gabbatha"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Pilatos",
+      "versos": [
+        "18:29"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    },
+    {
+      "nome": "Barrabás",
+      "versos": [
+        "18:40"
+      ],
+      "resumo": "O nome quer dizer \"filho de Abba\" ou \"filho do pai\"; era um ladrão famoso.",
+      "original": "I.e., son of Abba or of a father, a notorious robber",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barabbas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gábata",
+      "texto": "Gab Baitha, \"o dorso da casa\", seria o monte do Templo, onde estava a fortaleza Antônia, coberto por um pavimento de pedras (lithostroton). Ali se punha a cadeira do juiz, fora do pretório. O OpenBible localiza o lugar a menos de 500 m do palácio de Herodes.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gabbatha",
+        "openbible:Gabbatha"
+      ],
+      "original": "Gab Baitha, i.e., “the ridge of the house” = “the temple-mound,” on a part of which the fortress of Antonia was built. This “temple-mound” was covered with a tesselated “pavement” (Gr. lithostroton, i.e., “stone-paved”). A judgement-seat (bema) was placed on this “pavement” outside the hall of the “praetorium” (q.v.), the judgment-hall (John 18:28; 19:13)."
+    },
+    {
+      "titulo": "As insígnias de César",
+      "texto": "Josefo conta que Pilatos, enviado por Tibério, mandou levar de noite para Jerusalém as insígnias com as imagens de César, o que provocou grande tumulto entre os judeus.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.9.2",
+      "original": "Now Pilate, who was sent as procurator into Judea by Tiberius, sent by night those images of Caesar that are called ensigns into Jerusalem. This excited a very great tumult among the Jews when it was day"
+    },
+    {
+      "titulo": "O aqueduto",
+      "texto": "Josefo conta também que Pilatos levou uma corrente de água a Jerusalém usando o dinheiro sagrado.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.3.2",
+      "original": "But Pilate undertook to bring a current of water to Jerusalem, and did it with the sacred money"
+    },
+    {
+      "titulo": "O sonho da mulher de Pilatos",
+      "texto": "Mateus acrescenta que a mulher de Pilatos lhe mandou dizer que nada tivesse com aquele justo.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 27:19",
+      "original": "Nada haja entre ti e esse justo"
+    }
+  ],
+  "revisado": false
+}

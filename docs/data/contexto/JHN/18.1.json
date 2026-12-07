@@ -1,0 +1,83 @@
+{
+  "id": "JHN.18.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cedron",
+      "versos": [
+        "18:1"
+      ],
+      "ident": "Kidron River",
+      "lat": 31.780278,
+      "lon": 35.24,
+      "fonte": "openbible:Kidron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "18:2"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    },
+    {
+      "nome": "Malco",
+      "versos": [
+        "18:10"
+      ],
+      "resumo": "O nome quer dizer \"o que reina\"; servo pessoal do sumo sacerdote Caifás. Só João diz o seu nome.",
+      "original": "Reigning, the personal servant or slave of the high priest Caiaphas. He is mentioned only by John.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Malchus"
+    },
+    {
+      "nome": "Anás",
+      "versos": [
+        "18:13",
+        "18:24"
+      ],
+      "resumo": "Foi sumo sacerdote de 7 a 14 d.C.; em 25 d.C. o seu genro Caifás chegou ao cargo.",
+      "original": "Was high priest A.D. 7-14. In A.D. 25 Caiaphas, who had married the daughter of Annas (John 18:13), was raised to that office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Annas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A torrente do Cedron",
+      "texto": "O nome quer dizer \"torrente negra\": o riacho que corre na ravina abaixo do muro oriental de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cedron",
+      "original": "The black torrent, the brook flowing through the ravine below the eastern wall of Jerusalem (John 18:1)."
+    },
+    {
+      "titulo": "O horto",
+      "texto": "Mateus e Marcos chamam o lugar de Getsemani, que quer dizer \"lagar de azeite\": um olival ao pé do monte das Oliveiras, aonde Jesus costumava retirar-se com os discípulos.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gethsemane",
+        "ms:MAT 26:36"
+      ],
+      "original": "Oil-press, the name of an olive-yard at the foot of the Mount of Olives, to which Jesus was wont to retire (Luke 22:39) with his disciples"
+    },
+    {
+      "titulo": "A orelha curada",
+      "texto": "Lucas acrescenta que Jesus tocou a orelha do servo e o curou.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 22:51",
+      "original": "tendo-lhe tocado a orelha, o sarou"
+    },
+    {
+      "titulo": "Anás em Josefo",
+      "texto": "Josefo conta que Quirino nomeou sumo sacerdote \"Anano, filho de Set\", o Anás dos Evangelhos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.2.1",
+      "original": "he appointed Ananus, the son of Seth, to be high priest"
+    }
+  ],
+  "revisado": false
+}

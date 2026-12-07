@@ -1,0 +1,72 @@
+{
+  "id": "JHN.19.31",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Arimateia",
+      "versos": [
+        "19:38"
+      ],
+      "ident": "Rantis",
+      "lat": 32.028056,
+      "lon": 35.019444,
+      "fonte": "openbible:Arimathea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José de Arimateia",
+      "versos": [
+        "19:38"
+      ],
+      "resumo": "Natural de Arimateia, homem rico e membro do Sinédrio.",
+      "original": "A native of Arimathea, probably the Ramah of the Old Testament (1 Sam. 1:19), a man of wealth, and a member of the Sanhedrim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 5"
+    },
+    {
+      "nome": "Nicodemos",
+      "versos": [
+        "19:39"
+      ],
+      "resumo": "Depois deste episódio não se ouve mais falar dele.",
+      "original": "We hear nothing more of him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicodemus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "As pernas quebradas",
+      "texto": "Quebrar as pernas dos crucificados servia para apressar a morte e acabar com o sofrimento.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Crucifixion",
+      "original": "The “breaking of the legs” of the malefactors was intended to hasten death, and put them out of misery (John 19:31)"
+    },
+    {
+      "titulo": "Cem libras de mirra e aloés",
+      "texto": "Nicodemos traz quase cem libras de mirra e aloés.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 19:39",
+      "original": "quase cem libras de mirra e de aloés"
+    },
+    {
+      "titulo": "O aloés",
+      "texto": "A madeira de aloés era usada pelos egípcios para embalsamar os mortos. Nicodemos a levou moída, mas não é certo que fosse a mesma planta citada noutros textos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aloes",
+      "original": "Aloewood was used by the Egyptians for embalming dead bodies. Nicodemus brought it (pounded aloe-wood) to embalm the body of Christ (John 19:39); but whether this was the same as that mentioned elsewhere is uncertain."
+    },
+    {
+      "titulo": "De Arimateia a Jerusalém",
+      "texto": "Pela identificação do OpenBible (Rantis), Arimateia fica a 34,5 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Arimathea",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}
