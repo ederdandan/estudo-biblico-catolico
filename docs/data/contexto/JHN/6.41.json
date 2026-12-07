@@ -1,0 +1,53 @@
+{
+  "id": "JHN.6.41",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Bread of Life Sermon"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "6:42"
+      ],
+      "resumo": "Pai adotivo do Senhor; vivia em Nazaré, na Galileia, e era carpinteiro. É chamado \"homem justo\".",
+      "original": "The foster-father of our Lord (Matt. 1:16; Luke 3:23). He lived at Nazareth in Galilee (Luke 2:4). He is called a “just man.” He was by trade a carpenter",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O filho de José",
+      "texto": "Os ouvintes objetam que conhecem o pai e a mãe de Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 6:42",
+      "original": "não é este aquele Jesus, filho de José, cujo pai e mãe nós conhecemos"
+    },
+    {
+      "titulo": "José já tinha morrido?",
+      "texto": "O Easton julga provável que José tenha morrido antes do ministério público, porque só Maria aparece nas bodas de Caná.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 4",
+      "original": "It is probable that he died before Jesus entered on his public ministry. This is concluded from the fact that Mary only was present at the marriage feast in Cana of Galilee."
+    },
+    {
+      "titulo": "Ensinados por Deus",
+      "texto": "Jesus cita os profetas (Isaías): \"E serão todos ensinados por Deus\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 6:45",
+      "original": "E serão todos ensinados por Deus"
+    },
+    {
+      "titulo": "Quanto tempo durou o maná",
+      "texto": "O maná caiu pela primeira vez depois do oitavo acampamento, no deserto de Sin, e foi dado todos os dias, menos no sábado, até o acampamento de Gálgala, depois da travessia do Jordão, quando cessou de repente.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Manna",
+      "original": "It fell for the first time after the eighth encampment in the desert of Sin, and was daily furnished, except on the Sabbath, for all the years of the wanderings, till they encamped at Gilgal, after crossing the Jordan, when it suddenly ceased"
+    }
+  ],
+  "revisado": false
+}

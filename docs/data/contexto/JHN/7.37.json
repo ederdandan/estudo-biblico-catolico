@@ -1,0 +1,69 @@
+{
+  "id": "JHN.7.37",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Belém",
+      "versos": [
+        "7:42"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "7:42"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    },
+    {
+      "nome": "Nicodemos",
+      "versos": [
+        "7:50"
+      ],
+      "resumo": "Fariseu e membro do Sinédrio; aparece pela primeira vez quando vai ter com Jesus de noite.",
+      "original": "a Pharisee and a member of the Sanhedrin. He is first noticed as visiting Jesus by night",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicodemus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A água de Siloé",
+      "texto": "Mais tarde os judeus acrescentaram à festa o rito de tirar água da piscina de Siloé e derramá-la sobre o altar, em memória da água da rocha do Horeb. O Easton liga esse rito a Jo 7,37.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacles, Feast of",
+      "original": "(1) that of drawing water from the Pool of Siloam, and pouring it upon the altar (John 7:2, 37), as a memorial of the water from the rock in Horeb"
+    },
+    {
+      "titulo": "Da aldeia de Belém",
+      "texto": "Alguns objetam que o Cristo devia vir da descendência de David e de Belém, e não da Galileia.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 7:42",
+      "original": "o Cristo há-de vir da geração de David e da aldeia de Belém"
+    },
+    {
+      "titulo": "Os guardas voltam",
+      "texto": "Os guardas voltam sem prendê-lo: \"Nunca homem algum falou como este homem\".",
+      "origem": "fonte",
+      "fonte": "ms:JHN 7:46",
+      "original": "Nunca homem algum falou como este homem"
+    },
+    {
+      "titulo": "Nicodemos intervém",
+      "texto": "Nicodemos lembra aos fariseus que a lei não condena ninguém antes de ouvi-lo.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 7:51",
+      "original": "A nossa lei condena, porventura, algum homem, antes de o ouvir"
+    }
+  ],
+  "revisado": false
+}

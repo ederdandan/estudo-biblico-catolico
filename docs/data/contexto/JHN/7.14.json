@@ -1,0 +1,59 @@
+{
+  "id": "JHN.7.14",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "7:25"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "7:19"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sem ter estudado",
+      "texto": "Os judeus se admiram de que Jesus conheça as Escrituras sem ter estudado.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 7:15",
+      "original": "Como sabe este as Escrituras, não tendo estudado?"
+    },
+    {
+      "titulo": "Os peritos da lei",
+      "texto": "Josefo descreve os fariseus como uma seita que se gabava muito do conhecimento exato da lei dos pais.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 17.2.4",
+      "original": "who valued themselves highly upon the exact skill they had in the law of their fathers"
+    },
+    {
+      "titulo": "Circuncisão no sábado",
+      "texto": "Jesus lembra que os judeus circuncidavam até em dia de sábado.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 7:22",
+      "original": "circuncidais-vos, mesmo em dia de sábado"
+    },
+    {
+      "titulo": "Guardas enviados",
+      "texto": "Os príncipes dos sacerdotes e os fariseus mandam guardas para prendê-lo.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 7:32",
+      "original": "enviaram guardas para o prenderem"
+    }
+  ],
+  "revisado": false
+}

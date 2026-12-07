@@ -1,0 +1,49 @@
+{
+  "id": "JHN.7.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Galileia",
+      "versos": [
+        "7:1",
+        "7:9"
+      ],
+      "ident": "Galilee",
+      "lat": 32.76,
+      "lon": 35.527,
+      "fonte": "openbible:Galilee 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A festa dos Tabernáculos",
+      "texto": "Era celebrada logo depois da colheita, no mês de Tisri, e durava oito dias; nesse tempo o povo deixava as casas e morava em cabanas feitas de ramos de árvores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacles, Feast of",
+      "original": "It was celebrated immediately after the harvest, in the month Tisri, and the celebration lasted for eight days (Lev. 23:33-43). During that period the people left their homes and lived in booths formed of the branches of trees."
+    },
+    {
+      "titulo": "O sentido da festa",
+      "texto": "A festa lembrava a peregrinação no deserto, quando o povo morou em tendas, e era uma ação de graças pela colheita.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacles, Feast of",
+      "original": "This feast was designed (1) to be a memorial of the wilderness wanderings, when the people dwelt in booths (Lev. 23:43), and (2) to be a harvest thanksgiving"
+    },
+    {
+      "titulo": "Cidades vazias",
+      "texto": "Josefo conta que, numa festa dos Tabernáculos, o general romano encontrou Lida sem os seus homens: toda a multidão tinha subido a Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 2.19.1",
+      "original": "he found the city empty of its men, for the whole multitude 28 were gone up to Jerusalem to the feast of tabernacles"
+    },
+    {
+      "titulo": "Nem os irmãos",
+      "texto": "João anota que nem os irmãos de Jesus criam nele.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 7:5",
+      "original": "Nem mesmo os seus irmãos criam nele"
+    }
+  ],
+  "revisado": false
+}

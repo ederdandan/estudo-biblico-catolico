@@ -1,0 +1,84 @@
+{
+  "id": "JHN.6.60",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": "O evento está datado de c. 29; os versículos, de c. 32.",
+    "fonte": "theographic:event/Bread of Life Sermon"
+  },
+  "lugares": [
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "6:60"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "6:69"
+      ],
+      "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.",
+      "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Judas Iscariotes",
+      "versos": [
+        "6:72"
+      ],
+      "resumo": "Filho de Simão; Iscariotes quer dizer \"homem de Cariot\". O seu nome é sempre o último na lista dos apóstolos.",
+      "original": "Son of Simon (John 6:71; 13:2, 26), surnamed Iscariot, i.e., a man of Kerioth (Josh. 15:25). His name is uniformly the last in the list of the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judas 2"
+    },
+    {
+      "nome": "Simão",
+      "versos": [
+        "6:72"
+      ],
+      "resumo": "Pai de Judas Iscariotes.",
+      "original": "The father of Judas Iscariot",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Na sinagoga",
+      "texto": "Todo o discurso do pão da vida foi feito na sinagoga de Cafarnaum.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 6:60",
+      "original": "ensinando em Cafarnaum, na Sinagoga"
+    },
+    {
+      "titulo": "Sinagoga",
+      "texto": "A palavra vem do grego sunagoge, \"assembleia\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Synagogue",
+      "original": "(Gr. sunagoge, i.e., “an assembly”)"
+    },
+    {
+      "titulo": "A fonte Cafarnaum",
+      "texto": "Josefo conta que a terra de Genesaré era regada por uma fonte muito fértil, que o povo da região chamava Cafarnaum.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Guerra 3.10.8",
+      "original": "it is also watered from a most fertile fountain. The people of the country call it Capharnaum."
+    },
+    {
+      "titulo": "Muitos voltam atrás",
+      "texto": "Depois deste discurso, muitos discípulos deixaram de andar com Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:JHN 6:67",
+      "original": "muitos de seus discípulos tornaram atrás, e já não andavam com ele"
+    }
+  ],
+  "revisado": false
+}
