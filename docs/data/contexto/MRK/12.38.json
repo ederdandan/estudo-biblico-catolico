@@ -1,0 +1,11 @@
+{
+  "id": "MRK.12.38",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Um quarto de asse", "texto": "Marcos explica aos seus leitores o valor das duas pequenas moedas: um quarto de um asse, moeda romana.", "origem": "fonte", "fonte": "ms:MRK 12:42", "original": "duas pequenas moedas, que valem um quarto de um asse" },
+    { "titulo": "O gazofilácio", "texto": "O gazofilácio era o lugar das ofertas no Templo. Josefo conta que o rei Agripa pendurou ali, acima do tesouro, uma corrente de ouro em memória do seu cativeiro.", "origem": "ia+fonte", "fonte": ["ms:MRK 12:41", "josefo:Ant 19.6.1"], "original": "he hung it up within the limits of the temple, over the treasury" }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,36 @@
+{
+  "id": "MRK.12.35",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "12:35",
+        "12:36",
+        "12:37"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Salmo 109",
+      "texto": "A citação vem do Salmo 109, na numeração da Vulgata seguida pelo Matos Soares.",
+      "origem": "fonte",
+      "fonte": "ms:MRK 12:36",
+      "original": "(Sl 109, 1)"
+    },
+    {
+      "titulo": "Ninguém mais ousou",
+      "texto": "Mateus encerra os debates dizendo que, desde aquele dia, ninguém ousou mais interrogar Jesus.",
+      "origem": "fonte",
+      "fonte": "ms:MAT 22:46",
+      "original": "não houve mais quem ousasse interrogá-lo"
+    }
+  ],
+  "revisado": false
+}

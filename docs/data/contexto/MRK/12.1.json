@@ -1,0 +1,12 @@
+{
+  "id": "MRK.12.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A vinha de Isaías", "texto": "A vinha cercada, com lagar e torre, retoma o cântico da vinha de Isaías 5,1-2.", "origem": "fonte", "fonte": "ms:MRK 12:1", "original": "edificou uma torre (Is 5, 1-2)" },
+    { "titulo": "Por muito tempo", "texto": "Lucas acrescenta que o dono se ausentou por muito tempo.", "origem": "fonte", "fonte": "ms:LUK 20:9", "original": "ausentou-se para longe durante muito tempo" },
+    { "titulo": "A um povo que dê frutos", "texto": "Mateus conclui com a sentença: o reino será dado a um povo que produza os seus frutos.", "origem": "fonte", "fonte": "ms:MAT 21:43", "original": "será dado a um povo que produza os frutos dele" }
+  ],
+  "revisado": false
+}

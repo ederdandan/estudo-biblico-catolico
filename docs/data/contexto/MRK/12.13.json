@@ -1,0 +1,12 @@
+{
+  "id": "MRK.12.13",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Um imposto contestado", "texto": "Josefo conta que, no recenseamento de Quirino, Judas, de Gamala, chamou o imposto de introdução à escravidão e exortou o povo a defender a sua liberdade.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.1.1", "original": "who both said that this taxation was no better than an introduction to slavery, and exhorted the nation to assert their liberty" },
+    { "titulo": "A moeda do tributo", "texto": "Mateus chama a moeda pedida por Jesus de \"moeda do tributo\"; era um dinheiro.", "origem": "fonte", "fonte": "ms:MAT 22:19", "original": "Mostrai-me a moeda do tributo" },
+    { "titulo": "Espiões", "texto": "Lucas diz que os que perguntaram eram espiões disfarçados de homens de bem, para entregar Jesus ao governador.", "origem": "fonte", "fonte": "ms:LUK 20:20", "original": "mandaram espias que se disfarçassem em homens de bem" }
+  ],
+  "revisado": false
+}

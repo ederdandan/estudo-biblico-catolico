@@ -1,0 +1,15 @@
+{
+  "id": "MRK.11.27",
+  "quando": null,
+  "lugares": [
+    { "nome": "Jerusalém", "versos": ["11:27"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["11:30", "11:32"], "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" }
+  ],
+  "curiosidades": [
+    { "titulo": "Um verdadeiro profeta", "texto": "Os chefes temiam o povo, porque todos tinham João por verdadeiro profeta.", "origem": "fonte", "fonte": "ms:MRK 11:32", "original": "todos tinham a João por um verdadeiro profeta" },
+    { "titulo": "Um homem bom", "texto": "Josefo também fala bem de João Batista: um homem bom, que exortava os judeus à virtude, à justiça e à piedade, e a virem ao batismo.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.5.2", "original": "for Herod slew him, who was a good man, and commanded the Jews to exercise virtue, both as to righteousness towards one another, and piety towards God, and so to come to baptism" }
+  ],
+  "revisado": false
+}

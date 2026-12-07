@@ -1,0 +1,12 @@
+{
+  "id": "MRK.12.28",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Um doutor da lei", "texto": "Mateus chama o interlocutor de doutor da lei e diz que ele perguntou para tentar Jesus; em Marcos, o escriba concorda com ele.", "origem": "fonte", "fonte": ["ms:MAT 22:35", "ms:MRK 12:34"], "original": "Um deles, doutor da lei, tentando-o" },
+    { "titulo": "Não estás longe", "texto": "Só em Marcos Jesus elogia o escriba: \"Não estás longe do reino de Deus.\"", "origem": "fonte", "fonte": "ms:MRK 12:34", "original": "Não estás longe do reino de Deus" },
+    { "titulo": "Toda a Lei e os Profetas", "texto": "Mateus acrescenta que desses dois mandamentos dependem toda a Lei e os Profetas.", "origem": "fonte", "fonte": "ms:MAT 22:40", "original": "Destes dois mandamentos depende toda a lei e os profetas" }
+  ],
+  "revisado": false
+}

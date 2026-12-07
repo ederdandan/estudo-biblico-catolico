@@ -1,0 +1,72 @@
+{
+  "id": "MRK.12.18",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "12:19",
+        "12:26"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Abraão",
+      "versos": [
+        "12:26"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "12:26"
+      ],
+      "resumo": "Filho único de Abraão e Sara; o patriarca que mais viveu.",
+      "original": "The only son of Abraham by Sarah. He was the longest lived of the three patriarchs",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    },
+    {
+      "nome": "Jacob",
+      "versos": [
+        "12:26"
+      ],
+      "resumo": "O nome quer dizer \"o que vem no calcanhar\", suplantador; o segundo dos gêmeos de Isaac e Rebeca.",
+      "original": "One who follows on another’s heels; supplanter, (Gen. 25:26; 27:36; Hos. 12:2-4), the second born of the twin sons of Isaac by Rebekah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A alma morre com o corpo",
+      "texto": "Josefo resume a doutrina dos saduceus: as almas morrem com os corpos, e só se observa o que a Lei manda.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.4",
+      "original": "But the doctrine of the Sadducees is this: That souls die with the bodies; nor do they regard the observation of any thing besides what the law enjoins them"
+    },
+    {
+      "titulo": "Poucos, mas importantes",
+      "texto": "Josefo acrescenta que essa doutrina era aceita por poucos, mas por homens da mais alta dignidade.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.1.4",
+      "original": "this doctrine is received but by a few, yet by those still of the greatest dignity"
+    },
+    {
+      "titulo": "Filhos da ressurreição",
+      "texto": "Lucas acrescenta que os ressuscitados já não podem morrer, são semelhantes aos anjos e filhos da ressurreição.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 20:36",
+      "original": "visto serem filhos da ressurreição"
+    }
+  ],
+  "revisado": false
+}

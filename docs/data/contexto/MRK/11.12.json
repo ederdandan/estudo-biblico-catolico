@@ -1,0 +1,18 @@
+{
+  "id": "MRK.11.12",
+  "quando": null,
+  "lugares": [
+    { "nome": "Betânia", "versos": ["11:12"], "ident": "Al Eizariya", "lat": 31.771661, "lon": 35.255903, "fonte": "openbible:Bethany 1" },
+    { "nome": "Jerusalém", "versos": ["11:15"], "ident": "Jerusalem", "lat": 31.776667, "lon": 35.234167, "fonte": "openbible:Jerusalem" }
+  ],
+  "pessoas": [
+    { "nome": "Simão (Pedro)", "versos": ["11:21"], "resumo": "Filho de Jona; a sua mãe nunca é nomeada na Escritura.", "original": "He was the son of Jona (Matt. 16:17). His mother is nowhere named in Scripture", "origem": "ia+fonte", "fonte": "easton:Peter" }
+  ],
+  "curiosidades": [
+    { "titulo": "Não era tempo de figos", "texto": "Só Marcos observa que não era tempo de figos. Em Mateus, a figueira seca imediatamente; em Marcos, os discípulos só a veem seca na manhã seguinte.", "origem": "fonte", "fonte": ["ms:MRK 11:13", "ms:MAT 21:19", "ms:MRK 11:20"], "original": "E, imediatamente, a figueira secou" },
+    { "titulo": "Um azorrague de cordas", "texto": "João narra a expulsão dos vendilhões no início do ministério e conta que Jesus fez um azorrague de cordas.", "origem": "fonte", "fonte": "ms:JHN 2:15", "original": "Tendo feito um azorrague de cordas" },
+    { "titulo": "Proibido aos estrangeiros", "texto": "Josefo descreve as colunas que separavam o pátio exterior do santuário, com avisos em grego e latim: nenhum estrangeiro podia entrar ali.", "origem": "ia+fonte", "fonte": "josefo:Guerra 5.5.2", "original": "declaring the law of purity, some in Greek, and some in Roman letters, that \"no foreigner should go within that sanctuary\"" },
+    { "titulo": "Sob pena de morte", "texto": "Nas Antiguidades, Josefo acrescenta que a inscrição proibia o estrangeiro de entrar sob pena de morte.", "origem": "ia+fonte", "fonte": "josefo:Ant 15.11.5", "original": "with an inscription, which forbade any foreigner to go in under pain of death" }
+  ],
+  "revisado": false
+}
