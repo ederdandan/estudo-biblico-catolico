@@ -1,0 +1,11 @@
+{
+  "id": "MAT.9.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Healing the Man with Palsy" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "A sua cidade", "texto": "Mateus diz que Jesus voltou para a sua cidade; o Easton lembra que Cafarnaum se tornou a \"própria cidade\" de Jesus.", "origem": "ia+fonte", "fonte": ["easton:Capernaum", "ms:MAT 9:1"], "original": "Capernaum became his “own city.”" },
+    { "titulo": "Pelo telhado", "texto": "Mateus não conta como o paralítico chegou a Jesus; Marcos e Lucas dizem que o desceram por uma abertura no telhado.", "origem": "fonte", "fonte": ["ms:MRK 2:4", "ms:LUK 5:19"], "original": "subiram ao telhado e, levantando as telhas, desceram-no com o seu leito" }
+  ],
+  "revisado": false
+}

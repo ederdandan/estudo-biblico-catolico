@@ -1,0 +1,15 @@
+{
+  "id": "MAT.8.28",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Gadarene Demoniacs" },
+  "lugares": [
+    { "nome": "Gadara", "versos": ["8:28"], "ident": "Umm Qais", "lat": 32.655998, "lon": 35.679352, "fonte": "openbible:Gadara" }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Dois endemoninhados", "texto": "Mateus fala de dois endemoninhados; Marcos e Lucas, de um só.", "origem": "fonte", "fonte": ["ms:MAT 8:28", "ms:MRK 5:2"], "original": "saíram-lhe ao encontro dois endemoninhados" },
+    { "titulo": "Gerasenos, gadarenos, gergesenos", "texto": "Mateus fala dos gadarenos; Marcos e Lucas, dos gerasenos. O Easton registra ainda a forma \"gergesenos\" em Mt 8,28.", "origem": "ia+fonte", "fonte": "easton:Gadarenes", "original": "In Matt. 8:28 they are called Gergesenes" },
+    { "titulo": "Gadara e Kursi", "texto": "O OpenBible identifica Gadara com Umm Qais. Ela fica a 19,1 km de Kursi, onde o OpenBible situa Gergesa.", "origem": "calculo", "fonte": ["openbible:Gadara", "openbible:Gergesa"], "original": null },
+    { "titulo": "Dois mil porcos", "texto": "Marcos dá o tamanho da vara de porcos: cerca de dois mil.", "origem": "fonte", "fonte": "ms:MRK 5:13", "original": "a vara, que era de cerca de dois mil" }
+  ],
+  "revisado": false
+}

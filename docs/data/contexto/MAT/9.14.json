@@ -1,0 +1,14 @@
+{
+  "id": "MAT.9.14",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Fasting Question" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "João Batista", "versos": ["9:14"], "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.", "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent", "origem": "ia+fonte", "fonte": "easton:John the Baptist" }
+  ],
+  "curiosidades": [
+    { "titulo": "Odres", "texto": "Os odres eram vasilhas de pele para vinho, leite ou água; o vinho novo, fermentando, podia rebentar um odre velho.", "origem": "ia+fonte", "fonte": "easton:Bottle", "original": "A vessel made of skins for holding wine" },
+    { "titulo": "O velho é melhor", "texto": "Lucas acrescenta: quem bebeu vinho velho não quer do novo.", "origem": "fonte", "fonte": "ms:LUK 5:39", "original": "Ninguém depois de ter bebido vinho velho, quer do novo" },
+    { "titulo": "Os fariseus segundo Josefo", "texto": "Josefo conta que os fariseus viviam com simplicidade e desprezavam as delícias da mesa.", "origem": "ia+fonte", "fonte": "josefo:Ant 18.1.3", "original": "Now, for the Pharisees, they live meanly, and despise delicacies in diet" }
+  ],
+  "revisado": false
+}

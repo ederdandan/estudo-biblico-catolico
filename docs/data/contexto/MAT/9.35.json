@@ -1,0 +1,34 @@
+{
+  "id": "MAT.9.35",
+  "quando": {
+    "ano": 29,
+    "aprox": true,
+    "nota": null,
+    "fonte": "theographic:event/3rd Tour of Galilee"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Ovelhas sem pastor",
+      "texto": "Jesus se compadece das multidões, \"como ovelhas sem pastor\"; Marcos usa a mesma imagem antes da multiplicação dos pães.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 9:36",
+        "ms:MRK 6:34"
+      ],
+      "original": "como ovelhas sem pastor"
+    },
+    {
+      "titulo": "Os setenta e dois",
+      "texto": "Lucas põe o dito sobre a messe no envio de outros setenta e dois discípulos, dois a dois.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 10:1",
+        "ms:LUK 10:2"
+      ],
+      "original": "o Senhor escolheu outros setenta e dois mandou-os dois a dois"
+    }
+  ],
+  "revisado": false
+}

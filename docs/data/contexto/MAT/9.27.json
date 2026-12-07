@@ -1,0 +1,45 @@
+{
+  "id": "MAT.9.27",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Capernaum Miracles"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "9:27"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Filho de David",
+      "texto": "Os cegos chamam Jesus de \"Filho de David\", o mesmo título com que Mateus abre a genealogia.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 9:27",
+        "ms:MAT 1:1"
+      ],
+      "original": "Genealogia de Jesus Cristo, filho de David"
+    },
+    {
+      "titulo": "A acusação dos fariseus",
+      "texto": "A reação dos fariseus antecipa a controvérsia de Belzebu: \"expulsa os demônios por meio do príncipe dos demônios\".",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MAT 9:34",
+        "ms:MAT 12:24"
+      ],
+      "original": "Ele expulsa os demônios por meio do príncipe dos demônios"
+    }
+  ],
+  "revisado": false
+}

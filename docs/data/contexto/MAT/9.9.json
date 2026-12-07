@@ -1,0 +1,49 @@
+{
+  "id": "MAT.9.9",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Jesus Calls Matthew"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Mateus",
+      "versos": [
+        "9:9"
+      ],
+      "resumo": "O nome quer dizer \"dom de Deus\". Filho de Alfeu, era publicano, cobrador de impostos em Cafarnaum.",
+      "original": "Gift of God, a common Jewish name after the Exile. He was the son of Alphaeus, and was a publican or tax-gatherer at Capernaum",
+      "origem": "ia+fonte",
+      "fonte": "easton:Matthew"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mateus ou Levi",
+      "texto": "Neste Evangelho o publicano se chama Mateus; Marcos e Lucas o chamam de Levi.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:MRK 2:14",
+        "ms:LUK 5:27"
+      ],
+      "original": "viu Levi, filho de Alfeu, sentado no telónio"
+    },
+    {
+      "titulo": "Misericórdia e não sacrifício",
+      "texto": "Só Mateus traz aqui a citação de Oseias 6,6: \"Quero misericórdia e não sacrifício\".",
+      "origem": "fonte",
+      "fonte": "ms:MAT 9:13",
+      "original": "Quero misericórdia e não sacrifício (Os 6, 6)"
+    },
+    {
+      "titulo": "Os publicanos",
+      "texto": "Os publicanos arrendavam a cobrança dos impostos devidos a Roma, e por isso eram desprezados pelos judeus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Publican",
+      "original": "In New Testament times these taxes were paid to the Romans, and hence were regarded by the Jews as a very heavy burden"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "MAT.9.18",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Capernaum Miracles" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Morta ou nas últimas", "texto": "Em Mateus, o chefe diz que a filha acaba de morrer; em Marcos, que ela está nas últimas.", "origem": "fonte", "fonte": ["ms:MAT 9:18", "ms:MRK 5:23"], "original": "Senhor, morreu agora minha filha" },
+    { "titulo": "Jairo", "texto": "Mateus não diz o nome do chefe; Marcos o chama de Jairo, chefe da sinagoga.", "origem": "fonte", "fonte": "ms:MRK 5:22", "original": "Chegou um dos chefes da sinagoga, chamado Jairo" },
+    { "titulo": "A fímbria do vestido", "texto": "Mateus precisa que a mulher tocou a fímbria do vestido de Jesus.", "origem": "fonte", "fonte": "ms:MAT 9:20", "original": "tocou a fímbria do seu vestido" },
+    { "titulo": "Os tocadores de flauta", "texto": "Só Mateus menciona os tocadores de flauta na casa do chefe.", "origem": "fonte", "fonte": "ms:MAT 9:23", "original": "viu os tocadores de flauta" }
+  ],
+  "revisado": false
+}

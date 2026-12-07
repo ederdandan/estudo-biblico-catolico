@@ -1,0 +1,12 @@
+{
+  "id": "MAT.8.23",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Seaside Parables and Miracle" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Na popa, sobre um travesseiro", "texto": "Mateus diz apenas que Jesus dormia; Marcos acrescenta que era na popa, sobre um travesseiro.", "origem": "fonte", "fonte": ["ms:MAT 8:24", "ms:MRK 4:38"], "original": "Jesus estava dormindo na popa, sobre um travesseiro" },
+    { "titulo": "Mestre, Mestre!", "texto": "Em Lucas, os discípulos gritam: \"Mestre, Mestre! nós perecemos.\"", "origem": "fonte", "fonte": "ms:LUK 8:24", "original": "Mestre, Mestre! nós perecemos" },
+    { "titulo": "O lago", "texto": "O Easton dá ao lago 12 milhas e meia de comprimento e diz que a sua superfície está 682 pés abaixo do nível do Mediterrâneo.", "origem": "ia+fonte", "fonte": "easton:Galilee, Sea of 2", "original": "This lake is 12 1/2 miles long, and from 4 to 7 1/2 broad. Its surface is 682 feet below the level of the Mediterranean" }
+  ],
+  "revisado": false
+}

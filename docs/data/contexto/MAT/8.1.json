@@ -1,0 +1,14 @@
+{
+  "id": "MAT.8.1",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Healing the Leper" },
+  "lugares": [],
+  "pessoas": [
+    { "nome": "Moisés", "versos": ["8:4"], "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".", "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)", "origem": "ia+fonte", "fonte": "easton:Moses" }
+  ],
+  "curiosidades": [
+    { "titulo": "A palavra lepra", "texto": "O nome hebraico, tsara'ath, quer dizer \"golpe\", porque a doença era vista como um castigo direto da Providência; \"lepra\" vem do grego, pela aparência escamosa.", "origem": "ia+fonte", "fonte": "easton:Leprosy", "original": "(Heb. tsara’ath, a “smiting,” a “stroke,” because the disease was regarded as a direct providential infliction). This name is from the Greek lepra, by which the Greek physicians designated the disease from its scaliness" },
+    { "titulo": "Ao descer do monte", "texto": "Mateus situa a cura logo depois do Sermão da Montanha; Lucas, numa cidade.", "origem": "fonte", "fonte": ["ms:MAT 8:1", "ms:LUK 5:12"], "original": "encontrando-se Jesus numa cidade" },
+    { "titulo": "Cheio de lepra", "texto": "Lucas descreve o homem como \"cheio de lepra\".", "origem": "fonte", "fonte": "ms:LUK 5:12", "original": "apareceu um homem cheio de lepra" }
+  ],
+  "revisado": false
+}

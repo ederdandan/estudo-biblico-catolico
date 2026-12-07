@@ -1,0 +1,17 @@
+{
+  "id": "MAT.8.5",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Healing Centurion's Servant" },
+  "lugares": [
+    { "nome": "Cafarnaum", "versos": ["8:5"], "ident": "Tell Hum", "lat": 32.881111, "lon": 35.575, "fonte": "openbible:Capernaum" }
+  ],
+  "pessoas": [
+    { "nome": "Abraão", "versos": ["8:11"], "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.", "original": "Father of a multitude, son of Terah", "origem": "ia+fonte", "fonte": "easton:Abraham" }
+  ],
+  "curiosidades": [
+    { "titulo": "O centurião", "texto": "O centurião era um oficial romano que comandava cem homens.", "origem": "ia+fonte", "fonte": "easton:Centurion", "original": "A Roman officer in command of a hundred men" },
+    { "titulo": "Por intermediários", "texto": "Em Lucas, o centurião não vai pessoalmente: envia anciãos dos judeus, que intercedem por ele.", "origem": "fonte", "fonte": "ms:LUK 7:3", "original": "enviou-lhe alguns anciães dos Judeus a pedir-lhe que viesse curar o seu servo" },
+    { "titulo": "Construiu a sinagoga", "texto": "Os anciãos lembram que ele era amigo da nação e lhes tinha edificado a sinagoga.", "origem": "fonte", "fonte": "ms:LUK 7:5", "original": "até nos edificou a sinagoga" },
+    { "titulo": "Do Oriente e do Ocidente", "texto": "Só Mateus traz aqui o anúncio de que muitos virão do Oriente e do Ocidente sentar-se com Abraão, Isaac e Jacob.", "origem": "fonte", "fonte": "ms:MAT 8:11", "original": "virão muitos do Oriente e do Ocidente" }
+  ],
+  "revisado": false
+}

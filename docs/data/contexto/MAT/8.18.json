@@ -1,0 +1,11 @@
+{
+  "id": "MAT.8.18",
+  "quando": { "ano": 28, "aprox": true, "nota": "O evento está datado de c. 28; os versículos, de c. 31.", "fonte": "theographic:event/Seaside Parables and Miracle" },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    { "titulo": "Um escriba", "texto": "Em Mateus, quem se oferece para seguir Jesus é um escriba; em Lucas, simplesmente \"um homem\", pelo caminho.", "origem": "fonte", "fonte": ["ms:MAT 8:19", "ms:LUK 9:57"], "original": "veio um homem que lhe disse" },
+    { "titulo": "As raposas", "texto": "A raposa da Síria era a única espécie nativa da Palestina; vivia em tocas que cavava no chão.", "origem": "ia+fonte", "fonte": ["easton:Fox", "ms:MAT 8:20"], "original": "the Vulpes thaleb, or Syrian fox, the only species of this animal indigenous to Palestine. It burrows" }
+  ],
+  "revisado": false
+}
