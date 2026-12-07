@@ -1,0 +1,56 @@
+{
+  "id": "LUK.7.11",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Widow's Son Resurrected"
+  },
+  "lugares": [
+    {
+      "nome": "Naim",
+      "versos": [
+        "7:11"
+      ],
+      "ident": "Nein",
+      "lat": 32.630694,
+      "lon": 35.350139,
+      "fonte": "openbible:Nain"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Só em Lucas",
+      "texto": "A ressurreição do filho da viúva de Naim só aparece em Lucas.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:12",
+      "original": "filho único de uma viúva"
+    },
+    {
+      "titulo": "Naim",
+      "texto": "Naim vem do hebraico \"pastagens verdes\", \"amável\"; é identificada com a aldeia de Nein, na encosta do Pequeno Hermon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nain",
+      "original": "(from Heb. nain, “green pastures,” “lovely”), the name of a town near the gate of which Jesus raised to life a widow’s son (Luke 7:11-17). It is identified with the village called Nein"
+    },
+    {
+      "titulo": "Perto de Nazaré",
+      "texto": "Pelas coordenadas do OpenBible, Naim fica a 9,3 km de Nazaré.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Nain",
+        "openbible:Nazareth"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Tocou no esquife",
+      "texto": "Jesus toca no esquife, os carregadores param, e ele manda o jovem levantar-se.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:14",
+      "original": "tocou no esquife, e os que o levavam pararam"
+    }
+  ],
+  "revisado": false
+}

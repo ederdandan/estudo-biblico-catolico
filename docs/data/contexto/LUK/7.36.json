@@ -1,0 +1,57 @@
+{
+  "id": "LUK.7.36",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Anointed by a Sinner Woman"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simão, o fariseu",
+      "versos": [
+        "7:40"
+      ],
+      "resumo": "Fariseu em cuja casa uma pecadora ungiu os pés de Jesus.",
+      "original": "A Pharisee in whose house “a woman of the city which was a sinner” anointed our Lord’s feet with ointment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simon 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Vaso de alabastro",
+      "texto": "O Easton nota que o alabastro só aparece no Novo Testamento nos vasos de perfume das unções de Jesus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Alabaster",
+      "original": "Occurs only in the New Testament in connection with the box"
+    },
+    {
+      "titulo": "Os gestos de hospitalidade",
+      "texto": "Jesus lembra a Simão o que ele não fez: água para os pés, o ósculo, a unção da cabeça.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 7:44",
+        "ms:LUK 7:45",
+        "ms:LUK 7:46"
+      ],
+      "original": "Não me deste o ósculo"
+    },
+    {
+      "titulo": "Quinhentos e cinquenta",
+      "texto": "Na parábola, um devedor devia quinhentos dinheiros e o outro cinquenta.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:41",
+      "original": "um devia-lhe quinhentos dinheiros, o outro cinquenta"
+    },
+    {
+      "titulo": "Por detrás dele",
+      "texto": "A mulher se põe aos pés de Jesus, por detrás dele, enquanto ele está à mesa.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:38",
+      "original": "Colocando-se a seus pés, por detrás dele"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,56 @@
+{
+  "id": "LUK.7.18",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Jesus' Message on John the Baptist"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João Batista",
+      "versos": [
+        "7:18"
+      ],
+      "resumo": "O \"precursor de nosso Senhor\"; era de família sacerdotal.",
+      "original": "The “forerunner of our Lord.” We have but fragmentary and imperfect accounts of him in the Gospels. He was of priestly descent",
+      "origem": "ia+fonte",
+      "fonte": "easton:John the Baptist"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Na mesma hora",
+      "texto": "Só Lucas diz que, enquanto os mensageiros estavam ali, Jesus curou muitos doentes e deu vista a cegos.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:21",
+      "original": "Naquela mesma ocasião Jesus curou muitos"
+    },
+    {
+      "titulo": "Os que não se batizaram",
+      "texto": "Lucas registra que o povo e os publicanos receberam o batismo de João, mas os fariseus e doutores da lei não.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 7:29",
+        "ms:LUK 7:30"
+      ],
+      "original": "não se fazendo baptizar por ele"
+    },
+    {
+      "titulo": "Malaquias",
+      "texto": "Jesus aplica a João a profecia de Malaquias 3,1 sobre o mensageiro que prepara o caminho.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:27",
+      "original": "Eis que eu envio o meu mensageiro adiante de ti"
+    },
+    {
+      "titulo": "Pregava a virtude",
+      "texto": "Josefo descreve João como um homem bom, que exortava os judeus à justiça e à piedade e a virem ao batismo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 18.5.2",
+      "original": "who was a good man, and commanded the Jews to exercise virtue, both as to righteousness towards one another, and piety towards God, and so to come to baptism"
+    }
+  ],
+  "revisado": false
+}

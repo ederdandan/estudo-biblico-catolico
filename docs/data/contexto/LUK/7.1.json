@@ -1,0 +1,57 @@
+{
+  "id": "LUK.7.1",
+  "quando": {
+    "ano": 28,
+    "aprox": true,
+    "nota": "O evento está datado de c. 28; os versículos, de c. 31.",
+    "fonte": "theographic:event/Healing Centurion's Servant"
+  },
+  "lugares": [
+    {
+      "nome": "Cafarnaum",
+      "versos": [
+        "7:1"
+      ],
+      "ident": "Tell Hum",
+      "lat": 32.881111,
+      "lon": 35.575,
+      "fonte": "openbible:Capernaum"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Um servo muito querido",
+      "texto": "Lucas diz que o servo estava quase morrendo e era muito querido do centurião.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:2",
+      "original": "um servo que lhe era muito querido"
+    },
+    {
+      "titulo": "Por intermediários",
+      "texto": "Em Lucas o centurião não vai pessoalmente: manda anciãos dos judeus e depois amigos.",
+      "origem": "fonte",
+      "fonte": [
+        "ms:LUK 7:3",
+        "ms:LUK 7:6",
+        "ms:MAT 8:5"
+      ],
+      "original": "enviou-lhe alguns anciães dos Judeus"
+    },
+    {
+      "titulo": "Construiu a sinagoga",
+      "texto": "Os anciãos dizem que o centurião era amigo da nação e lhes tinha edificado a sinagoga.",
+      "origem": "fonte",
+      "fonte": "ms:LUK 7:5",
+      "original": "até nos edificou a sinagoga"
+    },
+    {
+      "titulo": "O centurião",
+      "texto": "O centurião era um oficial romano que comandava cem homens.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Centurion",
+      "original": "A Roman officer in command of a hundred men"
+    }
+  ],
+  "revisado": false
+}
