@@ -69,12 +69,202 @@ async function fetchAll(force) {
 
 export const readJson = async (f) => JSON.parse(await readFile(join(VENDOR, f), 'utf8'));
 
+// ---------------------------------------------------------------------------
+// Etapa 6.2: base por perícope (sem IA)
+// ---------------------------------------------------------------------------
+
+export const BASE = join(ROOT, 'scripts', 'contexto-base');
+const NOMES = join(ROOT, 'scripts', 'contexto-nomes.json');
+const OSIS = { MAT: 'Matt', MRK: 'Mark', LUK: 'Luke', JHN: 'John' };
+export const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+// Texto do Easton como a aba o cita: links markdown "[Mark 10:46](/mark#...)" viram "Mark 10:46".
+// O validador (6.5) compara `original` com este mesmo texto limpo.
+export const cleanDict = (s) =>
+  String(s ?? '')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/<[^>]+>/g, '')
+    .replace(/[ \t]+/g, ' ')
+    .trim();
+
+const SEM_CONFERIR = new Set(['God', 'Jesus Christ', 'Holy Spirit']);
+const GENERICAS = new Set('filha filho filhos mulher terra monte mar lugar porta portico dos das'.split(' '));
+
+async function loadSources() {
+  const [verses, people, places, events, easton] = await Promise.all(
+    ['verses', 'people', 'places', 'events', 'easton'].map((f) => readJson(`theographic/${f}.json`)),
+  );
+  const byId = (arr) => new Map(arr.map((x) => [x.id, x]));
+  // Verbetes com o mesmo título (Kadesh, Salmon) ganham "#n" no identificador.
+  const count = {};
+  for (const e of easton) count[e.fields.dictLookup] = (count[e.fields.dictLookup] || 0) + 1;
+  const eastonId = (e) =>
+    count[e.fields.dictLookup] > 1 ? `${e.fields.dictLookup}#${e.fields.itemNum}` : e.fields.dictLookup;
+  const ob = (await readFile(join(VENDOR, 'openbible', 'ancient.jsonl'), 'utf8'))
+    .trim()
+    .split('\n')
+    .map((l) => JSON.parse(l));
+  return {
+    verseByOsis: new Map(verses.map((v) => [v.fields.osisRef, v])),
+    verseById: byId(verses),
+    people: byId(people),
+    places: byId(places),
+    events: byId(events),
+    easton: byId(easton),
+    eastonId,
+    openbible: ob,
+    obById: new Map(ob.map((x) => [x.id, x])),
+  };
+}
+
+// Identificação moderna e coordenadas de um lugar do OpenBible (a primeira, a de maior pontuação).
+function obInfo(x) {
+  const id0 = x.identifications?.[0];
+  const res = id0?.resolutions?.[0];
+  const [lon, lat] = (res?.lonlat || '').split(',').map(Number);
+  return {
+    fonte: `openbible:${x.friendly_id}`,
+    ident: id0 ? cleanDict(id0.description) : null,
+    lat: Number.isFinite(lat) ? lat : null,
+    lon: Number.isFinite(lon) ? lon : null,
+    outras: (x.identifications || []).slice(1, 4).map((i) => cleanDict(i.description)),
+  };
+}
+
+async function base(ID) {
+  const osis = OSIS[ID];
+  if (!osis) throw new Error(`Só os Evangelhos nesta fase: ${Object.keys(OSIS).join(' ')}`);
+  const idx = JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'estudo', ID, 'index.json'), 'utf8'));
+  const book = JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'books', `${ID}.json`), 'utf8'));
+  const { setData, toMS } = await import('../docs/js/versification.js');
+  setData(JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'versificacao.json'), 'utf8')));
+  let nomes = {};
+  try {
+    nomes = JSON.parse(await readFile(NOMES, 'utf8'));
+  } catch {}
+  const S = await loadSources();
+
+  // Cada versículo do Theographic (numeração KJV) → versículos do Matos Soares.
+  const msOf = new Map(); // "c:v" MS → [verse records]
+  const msKeysOf = new Map(); // osisRef → ["c:v" MS]
+  for (const [ref, v] of S.verseByOsis) {
+    if (!ref.startsWith(osis + '.')) continue;
+    const [, c, n] = ref.split('.').map(Number);
+    const keys = toMS(ID, c, n).map((x) => `${x.c}:${x.v}`);
+    msKeysOf.set(ref, keys);
+    for (const k of keys) (msOf.get(k) || msOf.set(k, []).get(k)).push(v);
+  }
+  // OpenBible por versículo (osis moderno).
+  const obOf = new Map();
+  for (const x of S.openbible)
+    for (const v of x.verses || [])
+      if (v.osis?.startsWith(osis + '.')) (obOf.get(v.osis) || obOf.set(v.osis, []).get(v.osis)).push(x);
+
+  const faltam = new Map(); // nome inglês → tipo, para a tabela de nomes
+  const ptName = (tipo, en) => {
+    const pt = nomes[tipo]?.[en];
+    if (!pt) faltam.set(`${tipo}:${en}`, { tipo, en });
+    return pt ? [pt].flat() : null; // [exibido, ...variantes]
+  };
+  const avisos = [];
+
+  const out = { livro: ID, versoes: await readJson('versoes.json'), pericopes: [] };
+  for (const p of idx.pericopes) {
+    const keys = [];
+    for (let c = p.ini.c; c <= p.fim.c; c++) {
+      const last = c === p.fim.c ? p.fim.v : book[c - 1].length;
+      for (let v = c === p.ini.c ? p.ini.v : 1; v <= last; v++) keys.push(`${c}:${v}`);
+    }
+    const inPeri = new Set(keys);
+    const recs = [...new Set(keys.flatMap((k) => msOf.get(k) || []))];
+    const versosDe = (rec) => (msKeysOf.get(rec.fields.osisRef) || []).filter((k) => inPeri.has(k));
+    const texto = fold(keys.map((k) => { const [c, v] = k.split(':').map(Number); return book[c - 1][v - 1]; }).join(' '));
+
+    const acc = (map, id, rec) => {
+      const e = map.get(id) || map.set(id, new Set()).get(id);
+      for (const k of versosDe(rec)) e.add(k);
+    };
+    const pessoasM = new Map(), lugaresM = new Map(), eventosM = new Map(), anos = new Map();
+    for (const r of recs) {
+      for (const id of r.fields.people || []) acc(pessoasM, id, r);
+      for (const id of r.fields.places || []) acc(lugaresM, id, r);
+      for (const id of r.fields.event || []) acc(eventosM, id, r);
+      if (r.fields.yearNum != null) acc(anos, r.fields.yearNum, r);
+    }
+    const sortK = (a) => [...a].sort((x, y) => { const [a1, b1] = x.split(':').map(Number), [a2, b2] = y.split(':').map(Number); return a1 - a2 || b1 - b2; });
+    const easton = (ids) =>
+      (ids || []).map((id) => S.easton.get(id)).filter(Boolean).map((e) => ({ fonte: `easton:${S.eastonId(e)}`, texto: cleanDict(e.fields.dictText) }));
+    // Basta uma palavra própria do nome (sem a terminação) aparecer na perícope. Deus, Jesus e o
+    // Espírito são marcados pelo Theographic também em pronomes e títulos: não se conferem.
+    const confere = (tipo, en, pts) => {
+      if (!pts) return null;
+      if (SEM_CONFERIR.has(en)) return pts[0];
+      const ws = pts.flatMap((pt) => fold(pt).split(/\s+/)).filter((w) => w.length >= 3 && !GENERICAS.has(w));
+      if (!ws.some((w) => texto.includes(w.slice(0, Math.max(3, w.length - 2)))))
+        avisos.push(`${p.id}: ${tipo} "${pts[0]}" (${en}) não aparece no texto da perícope`);
+      return pts[0];
+    };
+
+    const pessoas = [...pessoasM].map(([id, vs]) => {
+      const f = S.people.get(id)?.fields || {};
+      const nome = confere('pessoa', f.displayTitle, ptName('pessoas', f.displayTitle));
+      return { en: f.displayTitle, nome, slug: f.slug, fonte: `theographic:person/${f.slug}`, versos: sortK(vs), anos: f.minYear != null ? [f.minYear, f.maxYear] : null, easton: easton(f.eastons) };
+    });
+    const lugares = [...lugaresM].map(([id, vs]) => {
+      const f = S.places.get(id)?.fields || {};
+      const nome = confere('lugar', f.displayTitle, ptName('lugares', f.displayTitle));
+      const obId = f.openBibleUri?.split('/').pop();
+      const obx = obId && S.obById.get(obId);
+      return {
+        en: f.displayTitle, nome, slug: f.slug, fonte: `theographic:place/${f.slug}`, tipo: f.featureType || null,
+        versos: sortK(vs), openbible: obx ? obInfo(obx) : null, easton: easton(f.eastons),
+      };
+    });
+    const eventos = [...eventosM].map(([id, vs]) => {
+      const f = S.events.get(id)?.fields || {};
+      return { titulo: f.title, ano: f.startDate != null ? Number(f.startDate) : null, duracao: f.duration || null, fonte: `theographic:event/${f.title}`, versos: sortK(vs), total_versos: (f.verses || []).length };
+    });
+    // OpenBible pelos versículos (inclui lugares que o Theographic não marca, ex.: Gerasa).
+    const obM = new Map();
+    for (const r of recs)
+      for (const x of obOf.get(r.fields.osisRef) || []) {
+        const e = obM.get(x.id) || obM.set(x.id, { x, vs: new Set() }).get(x.id);
+        for (const k of versosDe(r)) e.vs.add(k);
+      }
+    const openbible = [...obM.values()].map(({ x, vs }) => {
+      const nome = ptName('lugares', x.friendly_id.replace(/ \d+$/, ''))?.[0] ?? null;
+      return { ...obInfo(x), en: x.friendly_id, nome, versos: sortK(vs) };
+    });
+
+    out.pericopes.push({
+      id: p.id, referencia: p.referencia, titulo: p.titulo, versos: keys,
+      kjv: recs.map((r) => r.fields.osisRef),
+      anos_versos: Object.fromEntries([...anos].map(([a, vs]) => [a, sortK(vs)])),
+      eventos, pessoas, lugares, openbible,
+    });
+  }
+
+  await mkdir(BASE, { recursive: true });
+  await writeFile(join(BASE, `${ID}.json`), JSON.stringify(out, null, 1) + '\n');
+  const n = (k) => out.pericopes.reduce((s, p) => s + p[k].length, 0);
+  console.log(`OK: ${out.pericopes.length} perícopes → scripts/contexto-base/${ID}.json`);
+  console.log(`    eventos ${n('eventos')} · pessoas ${n('pessoas')} · lugares ${n('lugares')} · OpenBible ${n('openbible')}`);
+  if (faltam.size) {
+    console.log(`\nFaltam ${faltam.size} nomes em scripts/contexto-nomes.json:`);
+    for (const { tipo, en } of faltam.values()) console.log(`  ${tipo}: ${en}`);
+  }
+  if (avisos.length) {
+    console.log(`\n${avisos.length} avisos (conferir a tabela de nomes):`);
+    for (const a of avisos) console.log('  ' + a);
+  }
+}
+
 const [cmd, ...args] = process.argv.slice(2);
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === join(process.argv[1]);
 if (isMain) {
-  const run = { fetch: () => fetchAll(args.includes('--force')) }[cmd];
+  const run = { fetch: () => fetchAll(args.includes('--force')), base: () => base(args[0]) }[cmd];
   if (!run) {
-    console.log('Uso: node scripts/build-contexto.mjs fetch [--force]');
+    console.log('Uso: node scripts/build-contexto.mjs fetch [--force] | base MRK');
     process.exit(1);
   }
   run().catch((e) => {
