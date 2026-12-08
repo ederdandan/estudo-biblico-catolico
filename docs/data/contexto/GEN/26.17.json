@@ -1,0 +1,114 @@
+{
+  "id": "GEN.26.17",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "vale de Gerara",
+      "versos": [
+        "26:17",
+        "26:19"
+      ],
+      "ident": "about 3 km around Gerar",
+      "lat": 31.3821,
+      "lon": 34.6065,
+      "fonte": "openbible:Valley of Gerar"
+    },
+    {
+      "nome": "poço Contenda",
+      "versos": [
+        "26:20"
+      ],
+      "ident": "in the region between Gerar and Beersheba",
+      "lat": 31.424497,
+      "lon": 34.6062,
+      "fonte": "openbible:Esek"
+    },
+    {
+      "nome": "poço Inimizade",
+      "versos": [
+        "26:21"
+      ],
+      "ident": "within 15 km of Rehoboth 1",
+      "lat": 31.031111,
+      "lon": 34.565833,
+      "fonte": "openbible:Sitnah"
+    },
+    {
+      "nome": "poço Largura",
+      "versos": [
+        "26:22"
+      ],
+      "ident": "Ruheibeh",
+      "lat": 31.031111,
+      "lon": 34.565833,
+      "fonte": "openbible:Rehoboth 1"
+    },
+    {
+      "nome": "Bersabeia",
+      "versos": [
+        "26:23",
+        "26:33"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abimelech",
+      "versos": [
+        "26:26"
+      ],
+      "resumo": "Foi depois visitar Isaac, acampado em Bersabeia, e quis renovar a aliança que tinham feito os pais de ambos.",
+      "original": "Abimelech afterwards visited him when he was encamped at Beer-sheba, and expressed a desire to renew the covenant which had been entered into between their fathers (Gen. 26:26-31).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abimelech 2"
+    },
+    {
+      "nome": "Ficol",
+      "versos": [
+        "26:26"
+      ],
+      "resumo": "O nome quer dizer \"grande\"; general do exército de Abimelech, rei filisteu de Gerara.",
+      "original": "Great, the chief captain of the army of Abimelech, the Philistine king of Gerar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phicol"
+    },
+    {
+      "nome": "Esaú",
+      "versos": [
+        "26:34"
+      ],
+      "resumo": "Com quarenta anos, para grande desgosto dos pais, casou com duas cananeias: Judith, filha de Beeri, e Bademath, filha de Elom.",
+      "original": "At the age of forty years, to the great grief of his parents, he married (Gen. 26:34, 35) two Canaanitish maidens, Judith, the daughter of Beeri, and Bashemath, the daughter of Elon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os nomes dos poços",
+      "texto": "Josefo traduz os nomes: Rehoboth, \"grande espaço\"; Escon, \"contenda\"; Sitenna, \"inimizade\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.18.2",
+      "original": "He named this well Rehoboth, which denotes a large space; but of the former wells, one was called Escon, which denotes strife, the other Sitenna, name signifies enmity."
+    },
+    {
+      "titulo": "Onde ficava Inimizade",
+      "texto": "O poço foi identificado com a atual Shutneh, no vale de Gerara, a oeste de Rehoboth (Largura), cerca de 20 milhas (uns 32 km) ao sul de Bersabeia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sitnah",
+      "original": "It has been identified with the modern Shutneh, in the valley of Gerar, to the west of Rehoboth, about 20 miles south of Beersheba."
+    },
+    {
+      "titulo": "As mulheres de Esaú",
+      "texto": "As três mulheres de Esaú têm, na genealogia dos edomitas (cap. 36), nomes diferentes dos que recebem na narração (26,34; 28,9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bashemath 1",
+      "original": "It is noticeable that Esau’s three wives receive different names in the genealogical table of the Edomites (Gen. 36) from those given to them in the history (Gen. 26:34; 28:9)."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,102 @@
+{
+  "id": "GEN.29.31",
+  "quando": {
+    "ano": -1757,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao nascimento de Ruben (29,32); os irmãos nascem nos anos seguintes.",
+    "fonte": "theographic:event/Birth of Reuben"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Ruben",
+      "versos": [
+        "29:32",
+        "30:14"
+      ],
+      "resumo": "O nome quer dizer \"eis um filho!\"; primogênito de Jacob e Lia.",
+      "original": "Behold a son!, the eldest son of Jacob and Leah (Gen. 29:32).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Reuben"
+    },
+    {
+      "nome": "Judá",
+      "versos": [
+        "29:35"
+      ],
+      "resumo": "O nome quer dizer \"louvor\"; quarto filho de Jacob e Lia. O nome vem das palavras de louvor de Lia ao Senhor pelo seu nascimento.",
+      "original": "Praise, the fourth son of Jacob by Leah. The name originated in Leah’s words of praise to the Lord on account of his birth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judah"
+    },
+    {
+      "nome": "Zelfa",
+      "versos": [
+        "30:9",
+        "30:10",
+        "30:12"
+      ],
+      "resumo": "Serva de Lia e mãe de Gad e Aser.",
+      "original": "Leah’s handmaid, and the mother of Gad and Asher (Gen. 30:9-13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zilpah"
+    },
+    {
+      "nome": "Bala",
+      "versos": [
+        "30:3",
+        "30:4",
+        "30:5",
+        "30:7"
+      ],
+      "resumo": "Serva de Raquel, que a deu a Jacob; mãe de Dan e Neftali.",
+      "original": "Rachel’s handmaid, whom she gave to Jacob (Gen. 29:29). She was the mother of Dan and Naphtali (Gen. 30:3-8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bilhah"
+    },
+    {
+      "nome": "Zabulon",
+      "versos": [
+        "30:20"
+      ],
+      "resumo": "O nome quer dizer \"morada\"; sexto e último filho de Jacob e Lia.",
+      "original": "Dwelling, the sixth and youngest son of Jacob and Leah (Gen. 30:20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebulun"
+    },
+    {
+      "nome": "José",
+      "versos": [
+        "30:24"
+      ],
+      "resumo": "O mais velho dos dois filhos de Jacob e Raquel.",
+      "original": "The elder of the two sons of Jacob by Rachel (Gen. 30:23, 24)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "As mandrágoras",
+      "texto": "Em hebraico dudaim, \"plantas do amor\"; a palavra só aparece aqui (30,14-16) e no Cântico dos Cânticos (7,13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mandrakes",
+      "original": "Hebrew dudaim; i.e., “love-plants”, occurs only in Gen. 30:14-16 and Cant. 7:13."
+    },
+    {
+      "titulo": "Maçã do amor",
+      "texto": "O fruto da mandrágora foi chamado \"maçã do amor\"; os árabes chamam-lhe \"maçã de Satanás\". A planta ainda cresce perto de Jerusalém e noutras partes da Palestina.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mandrakes",
+      "original": "It has been called the “love-apple.” The Arabs call it “Satan’s apple.” It still grows near Jerusalem, and in other parts of Palestine."
+    },
+    {
+      "titulo": "Os nomes segundo Josefo",
+      "texto": "Josefo interpreta: Simeão, \"Deus ouviu a minha oração\"; Levi, \"o que firma a amizade\"; Judá, \"ação de graças\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.19.8",
+      "original": "Simeon, which name signifies that God had hearkened to her prayer. Then she bare Levi, the confirmer of their friendship. After him was born Judah, which denotes thanksgiving."
+    }
+  ],
+  "revisado": false
+}

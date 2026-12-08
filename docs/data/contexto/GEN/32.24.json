@@ -1,0 +1,49 @@
+{
+  "id": "GEN.32.24",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Fanuel",
+      "versos": [
+        "32:30",
+        "32:31"
+      ],
+      "ident": "Tell edh Dhahab esh Sherqiyeh",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Penuel"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Israel",
+      "texto": "Israel é o nome dado a Jacob depois da luta em Fanuel (32,28); tornou-se o nome comum dos seus descendentes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Israel",
+      "original": "The name conferred on Jacob after the great prayer-struggle at Peniel (Gen. 32:28), because “as a prince he had power with God and prevailed.” This is the common name given to Jacob’s descendants."
+    },
+    {
+      "titulo": "Israel segundo Josefo",
+      "texto": "Josefo explica que Israel, em hebraico, quer dizer \"o que lutou com o anjo divino\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.20.2",
+      "original": "He also commanded him to be called Israel, which in the Hebrew tongue signifies one that struggled with the divine angel."
+    },
+    {
+      "titulo": "Fanuel",
+      "texto": "Fanuel quer dizer \"face de Deus\"; ficava perto de Socoth, a leste do Jordão e ao norte do Jaboc.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Penuel",
+      "original": "Face of God, a place not far from Succoth, on the east of the Jordan and north of the river Jabbok."
+    },
+    {
+      "titulo": "O nervo da coxa",
+      "texto": "Josefo diz que, por causa da dor no nervo largo, Jacob deixou de comer esse nervo, e que por isso os judeus ainda não o comem.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.20.2",
+      "original": "Now when he felt pain, by this struggling, upon his broad sinew, he abstained from eating that sinew himself afterward; and for his sake it is still not eaten by us."
+    }
+  ],
+  "revisado": false
+}

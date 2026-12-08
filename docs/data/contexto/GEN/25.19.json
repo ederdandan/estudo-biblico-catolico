@@ -1,0 +1,81 @@
+{
+  "id": "GEN.25.19",
+  "quando": {
+    "ano": -1835,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao nascimento dos gêmeos (25,24-26).",
+    "fonte": "theographic:event/Birth of Jacob and Esau"
+  },
+  "lugares": [
+    {
+      "nome": "Mesopotâmia",
+      "versos": [
+        "25:20"
+      ],
+      "ident": "another name for Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Paddan-aram"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Esaú",
+      "versos": [
+        "25:25",
+        "25:26",
+        "25:27",
+        "25:28",
+        "25:29",
+        "25:30",
+        "25:32",
+        "25:34"
+      ],
+      "resumo": "O nome quer dizer \"peludo\"; primogênito dos gêmeos de Rebeca. Também foi chamado Edom, \"vermelho\", por causa do cozinhado vermelho de lentilhas pelo qual vendeu a primogenitura.",
+      "original": "Hairy, Rebekah’s first-born twin son (Gen. 25:25). The name of Edom, “red”, was also given to him from his conduct in connection with the red lentil “pottage” for which he sold his birthright (30, 31).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau"
+    },
+    {
+      "nome": "Jacob",
+      "versos": [
+        "25:26",
+        "25:27",
+        "25:28",
+        "25:29",
+        "25:30",
+        "25:31",
+        "25:33",
+        "25:34"
+      ],
+      "resumo": "O nome quer dizer \"o que vem agarrado ao calcanhar\", \"suplantador\"; o segundo dos gêmeos de Isaac e Rebeca.",
+      "original": "One who follows on another’s heels; supplanter, (Gen. 25:26; 27:36; Hos. 12:2-4), the second born of the twin sons of Isaac by Rebekah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A primogenitura",
+      "texto": "O direito de primogenitura dava: a primazia na família (49,3), porção dobrada da herança paterna (Dt 21,17), o ofício sacerdotal na família (Nm 8,17-19) e a promessa da descendência em que seriam abençoadas todas as nações (22,18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob",
+      "original": "The birthright secured to him who possessed it (1) superior rank in his family (Gen. 49:3); (2) a double portion of the paternal inheritance (Deut. 21:17); (3) the priestly office in the family (Num. 8:17-19); and (4) the promise of the Seed in which all nations of the earth were to be blessed (Gen. 22:18)."
+    },
+    {
+      "titulo": "As lentilhas",
+      "texto": "As lentilhas (em hebraico adashim) eram comuns na Síria, onde se chamam addas; o cozinhado vermelho que Jacob preparou era delas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lentiles",
+      "original": "(Heb. ‘adashim), a species of vetch (Gen. 25:34; 2 Sam. 23:11), common in Syria under the name addas. The red pottage made by Jacob was of lentils (Gen. 25:29-34)."
+    },
+    {
+      "titulo": "Edom e Idumeia",
+      "texto": "Josefo explica que os hebreus chamam Adom ao que é vermelho; daí o nome da terra de Esaú, que os gregos pronunciaram de modo mais agradável: Idumeia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.1.1",
+      "original": "for the Hebrews call what is red Adom; and this was the name given to the country; but the Greeks gave it a more agreeable pronunciation, and named it Idumea."
+    }
+  ],
+  "revisado": false
+}

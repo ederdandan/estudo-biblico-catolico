@@ -1,0 +1,81 @@
+{
+  "id": "GEN.28.10",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Bersabeia",
+      "versos": [
+        "28:10"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Haran",
+      "versos": [
+        "28:10"
+      ],
+      "ident": "Harran",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Haran"
+    },
+    {
+      "nome": "Lusa",
+      "versos": [
+        "28:19"
+      ],
+      "ident": "another name for Bethel 1",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Luz 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "28:19"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Uma pedra por travesseiro",
+      "texto": "Josefo conta que Jacob, por não gostar da gente do país, não se hospedava com ninguém: dormia ao ar livre, com a cabeça sobre um monte de pedras que tinha juntado.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.19.1",
+      "original": "because he hated the people of that country, he would not lodge with any of them, but took up his lodging in the open air, and laid his head on a heap of stones that he had gathered together."
+    },
+    {
+      "titulo": "Casa de Deus",
+      "texto": "Josefo diz que Jacob chamou o lugar Betel, nome que em grego se interpreta \"casa de Deus\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.19.3",
+      "original": "gave it the name of Bethel, which, in the Greek, is interpreted, The House of God."
+    },
+    {
+      "titulo": "Lusa e Betel",
+      "texto": "Betel ficava no centro da Palestina, cerca de 10 milhas (uns 16 km) ao norte de Jerusalém, no alto da passagem de Macmas e Hai; era antes a cidade real cananeia de Lusa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethel 1",
+      "original": "A place in Central Palestine, about 10 miles north of Jerusalem, at the head of the pass of Michmash and Ai. It was originally the royal Canaanite city of Luz (Gen. 28:19)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Bersabeia fica a 734,4 km de Haran.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Beersheba 1",
+        "openbible:Haran"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

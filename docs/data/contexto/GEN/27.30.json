@@ -1,0 +1,58 @@
+{
+  "id": "GEN.27.30",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Haran",
+      "versos": [
+        "27:43"
+      ],
+      "ident": "Harran",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Haran"
+    },
+    {
+      "nome": "Mesopotâmia da Síria",
+      "versos": [
+        "28:2",
+        "28:5",
+        "28:6",
+        "28:7"
+      ],
+      "ident": "another name for Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Paddan-aram"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Maeleth",
+      "versos": [
+        "28:9"
+      ],
+      "resumo": "Filha de Ismael, a última das três mulheres de Esaú; do seu filho Rauel descenderam quatro tribos edomitas. Em 28,9 chama-se Maeleth; no cap. 36, Basemath.",
+      "original": "The daughter of Ishmael, the last of Esau’s three wives (Gen. 36:3, 4, 13), from whose son Reuel four tribes of the Edomites sprung. She is also called Mahalath (Gen. 28:9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bashemath 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A bênção de Esaú",
+      "texto": "Segundo Josefo, Isaac disse a Esaú que ele se distinguiria na caça, na força do corpo e nas armas, e teria glória para sempre, ele e a sua descendência, mas serviria ao irmão.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.18.7",
+      "original": "he should excel in hunting and strength of body, in arms, and all such sorts of work; and should obtain glory for ever on those accounts, he and his posterity after him; but still should serve his brother."
+    },
+    {
+      "titulo": "Para Haran",
+      "texto": "A conselho de Rebeca, Isaac mandou Jacob para Haran, a cerca de 400 milhas ou mais (uns 640 km), buscar mulher entre os primos, a família de Labão, o sírio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob",
+      "original": "at the suggestion of Rebekah Isaac sent him away to Haran, 400 miles or more, to find a wife among his cousins, the family of Laban, the Syrian (28)."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,101 @@
+{
+  "id": "GEN.35.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betel",
+      "versos": [
+        "35:1",
+        "35:3",
+        "35:6",
+        "35:7",
+        "35:8",
+        "35:9",
+        "35:15"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "35:4"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Luza",
+      "versos": [
+        "35:6"
+      ],
+      "ident": "another name for Bethel 1",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Luz 1"
+    },
+    {
+      "nome": "Carvalho do pranto",
+      "versos": [
+        "35:8"
+      ],
+      "ident": "within 1 km of Bethel 1",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Allon-bacuth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Débora",
+      "versos": [
+        "35:8"
+      ],
+      "resumo": "Ama de Rebeca; acompanhou a sua senhora quando esta deixou a casa paterna para casar com Isaac (24,59). Muitos anos depois morreu em Betel e foi sepultada debaixo do \"carvalho do pranto\".",
+      "original": "Rebekah’s nurse. She accompanied her mistress when she left her father’s house in Padan-aram to become the wife of Isaac (Gen. 24:59). Many years afterwards she died at Bethel, and was buried under the “oak of weeping”, Allon-bachuth (35:8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Deborah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Árvores como marcos",
+      "texto": "As árvores grandes, raras nas planícies da Palestina, serviam muitas vezes de marco no terreno.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Allon-bachuth",
+      "original": "Large trees, from their rarity in the plains of Palestine, were frequently designated as landmarks."
+    },
+    {
+      "titulo": "Os deuses de Labão",
+      "texto": "Josefo diz que, ao purificar a sua gente, Jacob achou os deuses de Labão e escondeu-os na terra, debaixo de um carvalho, em Siquem.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.21.2",
+      "original": "he lighted upon the gods of Laban; [for he did not before know they were stolen by Rachel;] and he hid them in the earth, under an oak, in Shechem."
+    },
+    {
+      "titulo": "El-Betel",
+      "texto": "O nome hebraico que Jacob deu ao lugar, El-Betel, quer dizer \"Deus de Betel\"; o MS traduz \"casa de Deus\" (35,7).",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:El-Bethel",
+        "ms:GEN 35:7"
+      ],
+      "original": "God of Bethel, the name of the place where Jacob had the vision of the ladder, and where he erected an altar (Gen. 31:13; 35:7)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Siquem fica a 32,6 km de Betel.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Shechem",
+        "openbible:Bethel 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

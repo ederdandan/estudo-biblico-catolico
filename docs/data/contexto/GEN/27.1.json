@@ -1,0 +1,40 @@
+{
+  "id": "GEN.27.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Jacob",
+      "versos": [
+        "27:6",
+        "27:11",
+        "27:15",
+        "27:17",
+        "27:19",
+        "27:21",
+        "27:22"
+      ],
+      "resumo": "Quando Isaac tinha cerca de 160 anos, Jacob e a mãe combinaram enganar o velho patriarca, para que a primogenitura passasse a Jacob.",
+      "original": "When Isaac was about 160 years of age, Jacob and his mother conspired to deceive the aged patriarch (Gen. 27), with the view of procuring the transfer of the birthright to himself.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A caça e a súplica",
+      "texto": "Segundo Josefo, Isaac disse a Esaú que, além da cegueira, a velhice o impedia de prestar culto a Deus; por isso lhe pediu caça para uma ceia, depois da qual faria a súplica a Deus por ele.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.18.5",
+      "original": "he called Esau to him, and told him, that besides his blindness, and the disorder of his eyes, his very old age hindered him from his worship of God"
+    },
+    {
+      "titulo": "A pele do cabrito",
+      "texto": "Josefo diz que Jacob pôs a pele do cabrito em volta do braço para, pela aspereza do pelo, passar por Esaú: sendo gêmeos e em tudo o mais iguais, só nisso diferiam.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.18.6",
+      "original": "he took a goat's skin, and put it about his arm, that by reason of its hairy roughness, he might by his father be believed to be Esau; for they being twins, and in all things else alike, differed only in this thing."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,135 @@
+{
+  "id": "GEN.35.16",
+  "quando": {
+    "ano": -1738,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Raquel (35,16-20); a morte de Isaac (35,28-29) é datada de c. 1715 a.C.",
+    "fonte": "theographic:event/Rachel dies giving birth to Benjamin"
+  },
+  "lugares": [
+    {
+      "nome": "Efrata",
+      "versos": [
+        "35:16",
+        "35:19"
+      ],
+      "ident": "another name for Bethlehem 1",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Ephrath"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "35:19"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Torre do rebanho",
+      "versos": [
+        "35:21"
+      ],
+      "ident": "Khirbet es Siyar el Ghanam",
+      "lat": 31.707306,
+      "lon": 35.230111,
+      "fonte": "openbible:Eder 1"
+    },
+    {
+      "nome": "Mambré",
+      "versos": [
+        "35:27"
+      ],
+      "ident": "Ramat el Khalil",
+      "lat": 31.556536,
+      "lon": 35.105336,
+      "fonte": "openbible:Mamre"
+    },
+    {
+      "nome": "Arbeia (Hebron)",
+      "versos": [
+        "35:27"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Benjamim",
+      "versos": [
+        "35:18",
+        "35:24"
+      ],
+      "resumo": "Filho mais novo de Jacob e Raquel, nascido em Efrata, a pouca distância de Belém. A mãe morreu ao dá-lo à luz e, no último suspiro, chamou-lhe Benoni, \"filho da minha dor\"; o pai mudou o nome para Benjamim.",
+      "original": "The younger son of Jacob by Rachel (Gen. 35:18). His birth took place at Ephrath, on the road between Bethel and Bethlehem, at a short distance from the latter place. His mother died in giving him birth, and with her last breath named him Ben-oni, son of my pain, a name which was changed by his father into Benjamin.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benjamin 1"
+    },
+    {
+      "nome": "Raquel",
+      "versos": [
+        "35:16",
+        "35:19",
+        "35:20",
+        "35:24",
+        "35:25"
+      ],
+      "resumo": "O seu sepulcro ainda é muito venerado pelos judeus.",
+      "original": "Her sepulchre is still regarded with great veneration by the Jews.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rachel"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "35:27",
+        "35:28",
+        "35:29"
+      ],
+      "resumo": "Morreu em Mambré, \"velho e cheio de dias\", com cento e oitenta anos, e foi sepultado na caverna de Macpela.",
+      "original": "He died at Mamre, “being old and full of days” (35:27-29), one hundred and eighty years old, and was buried in the cave of Machpelah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Raquel chora os filhos",
+      "texto": "Jeremias (31,15-17) usa o nome de Raquel, em linguagem poética, para o povo de Deus que chora as suas desgraças; Mateus cita a passagem a propósito do pranto em Belém pela matança dos meninos por ordem de Herodes (Mt 2,17-18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rachel",
+      "original": "This name is used poetically by Jeremiah (31:15-17) to denote God’s people mourning under their calamities. This passage is also quoted by Matthew as fulfilled in the lamentation at Bethlehem on account of the slaughter of the infants there at the command of Herod (Matt. 2:17, 18)."
+    },
+    {
+      "titulo": "Longe de Hebron",
+      "texto": "Josefo observa que Raquel foi a única da família de Jacob que não teve a honra de ser sepultada em Hebron.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.21.3",
+      "original": "she was the only one of Jacob's kindred that had not the honor of burial at Hebron."
+    },
+    {
+      "titulo": "Belém Efrata",
+      "texto": "Efrata é o nome antigo de Belém de Judá; em Miqueias (5,2) aparece \"Belém Efrata\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephratah 2",
+      "original": "The ancient name of Bethlehem in Judah (Gen. 35:16, 19; 48:7). In Ruth 1:2 it is called “Bethlehem-Judah,” but the inhabitants are called “Ephrathites;” in Micah 5:2, “Bethlehem-Ephratah;”"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Betel fica a 24,5 km de Efrata.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethel 1",
+        "openbible:Ephrath"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

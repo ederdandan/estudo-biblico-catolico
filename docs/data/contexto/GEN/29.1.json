@@ -1,0 +1,72 @@
+{
+  "id": "GEN.29.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Haran",
+      "versos": [
+        "29:4"
+      ],
+      "ident": "Harran",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Haran"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Raquel",
+      "versos": [
+        "29:6",
+        "29:9",
+        "29:10",
+        "29:11",
+        "29:12",
+        "29:16",
+        "29:17",
+        "29:18",
+        "29:20",
+        "29:25",
+        "29:28",
+        "29:29",
+        "29:30"
+      ],
+      "resumo": "Filha mais nova de Labão e mulher de Jacob, que serviu catorze anos por ela, tão grande era o seu afeto.",
+      "original": "younger daughter” of Laban, and one of Jacob’s wives (Gen. 29:6, 28). He served Laban fourteen years for her, so deep was Jacob’s affection for her.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rachel"
+    },
+    {
+      "nome": "Lia",
+      "versos": [
+        "29:16",
+        "29:17",
+        "29:23",
+        "29:24",
+        "29:25",
+        "29:30"
+      ],
+      "resumo": "O nome quer dizer \"cansada\"; filha mais velha de Labão e irmã de Raquel. Jacob casou com ela por um engano do pai dela.",
+      "original": "Weary, the eldest daughter of Laban, and sister of Rachel (Gen. 29:16). Jacob took her to wife through a deceit of her father (Gen. 29:23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Leah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Poucos dias",
+      "texto": "Labão só consentiu em dar-lhe a filha depois de sete anos de serviço; mas a Jacob esses anos pareceram poucos dias, pelo amor que lhe tinha (29,20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob",
+      "original": "Laban would not consent to give him his daughter in marriage till he had served seven years; but to Jacob these years “seemed but a few days, for the love he had to her.”"
+    },
+    {
+      "titulo": "As servas",
+      "texto": "Josefo diz que cada uma das filhas recebeu do pai uma serva: Zelfa a Lia e Bala a Raquel, de modo nenhum escravas, mas sujeitas às suas senhoras.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.19.8",
+      "original": "Now each of these had handmaids, by their father's donation. Zilpha was handmaid to Lea, and Bilha to Rachel; by no means slaves"
+    }
+  ],
+  "revisado": false
+}

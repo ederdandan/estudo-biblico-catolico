@@ -1,0 +1,76 @@
+{
+  "id": "GEN.26.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gerara",
+      "versos": [
+        "26:1",
+        "26:6"
+      ],
+      "ident": "Tel Haror",
+      "lat": 31.3821,
+      "lon": 34.6065,
+      "fonte": "openbible:Gerar"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "26:2"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abimelech",
+      "versos": [
+        "26:1",
+        "26:8",
+        "26:9",
+        "26:10",
+        "26:11",
+        "26:16"
+      ],
+      "resumo": "Rei de Gerara no tempo de Isaac, provavelmente filho do Abimelech do tempo de Abraão.",
+      "original": "A king of Gerar in the time of Isaac, probably the son of the preceeding (Gen. 26:1-22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abimelech 2"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "26:1",
+        "26:6",
+        "26:8",
+        "26:9",
+        "26:12",
+        "26:16"
+      ],
+      "resumo": "Por causa de uma fome foi para Gerara, onde, como o pai tinha feito no Egito (12,12-20) e em Gerara (20,2), não disse que Rebeca era sua mulher.",
+      "original": "In consequence of a famine (Gen. 26:1) Isaac went to Gerar, where he practised deception as to his relation to Rebekah, imitating the conduct of his father in Egypt (12:12-20) and in Gerar (20:2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Egito ou Gerara",
+      "texto": "Josefo conta que, com a fome, Isaac resolveu ir para o Egito, terra boa, mas foi para Gerara por ordem de Deus; ali o rei Abimelech o recebeu, porque Abraão tinha vivido com ele e fora seu amigo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.18.2",
+      "original": "When there was a famine in the land, Isaac resolved to go into Egypt, the land there being good; but he went to Gerar, as God commanded him. Here Abimelech the king received him, because Abraham had formerly lived with him, and had been his friend."
+    },
+    {
+      "titulo": "O cêntuplo",
+      "texto": "Gerara parece ter sido uma rica terra de pastagens; ali Isaac colheu o cêntuplo (26,12).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gerar",
+      "original": "It seems to have been a rich pastoral country (2 Chr. 14:12-18). Isaac here reaped an hundred-fold, and was blessed of God (Gen. 26:12)."
+    }
+  ],
+  "revisado": false
+}

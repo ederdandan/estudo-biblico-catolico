@@ -1,0 +1,135 @@
+{
+  "id": "GEN.36.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte de Seir",
+      "versos": [
+        "36:8",
+        "36:9",
+        "36:30"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "36:9",
+        "36:16",
+        "36:17",
+        "36:20",
+        "36:21",
+        "36:31",
+        "36:32",
+        "36:40",
+        "36:43"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Bosra",
+      "versos": [
+        "36:33"
+      ],
+      "ident": "Buseira",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Bozrah 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Esaú",
+      "versos": [
+        "36:1",
+        "36:2",
+        "36:4",
+        "36:5",
+        "36:6",
+        "36:8",
+        "36:9",
+        "36:10",
+        "36:12",
+        "36:13",
+        "36:14",
+        "36:15",
+        "36:16",
+        "36:17",
+        "36:18",
+        "36:19",
+        "36:21",
+        "36:31",
+        "36:32",
+        "36:40",
+        "36:43"
+      ],
+      "resumo": "Deixou Canaan para sempre e estabeleceu-se como chefe poderoso e rico na terra de Edom.",
+      "original": "Esau now permanently left Canaan, and established himself as a powerful and wealthy chief in the land of Edom (q.v.).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau"
+    },
+    {
+      "nome": "Elifás",
+      "versos": [
+        "36:4",
+        "36:10",
+        "36:11",
+        "36:12",
+        "36:15",
+        "36:16"
+      ],
+      "resumo": "Filho de Esaú e de sua mulher Ada; pai de várias tribos edomitas.",
+      "original": "The son of Esau by his wife Adah, and father of several Edomitish tribes (Gen. 36:4, 10, 11, 16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliphaz 2"
+    },
+    {
+      "nome": "Amalech",
+      "versos": [
+        "36:12",
+        "36:16"
+      ],
+      "resumo": "O nome quer dizer \"habitante do vale\"; filho de Elifás e neto de Esaú, chefe de uma tribo idumeia. A mãe era horreia.",
+      "original": "Dweller in a valley, the son of Eliphaz and grandson of Esau (Gen. 36:12; 1 Chr. 1:36); the chief of an Idumean tribe (Gen. 36:16). His mother was a Horite",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amalek"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os horreus",
+      "texto": "Os horreus (36,20) eram \"homens das cavernas\", que viviam nas grutas de calcário, abundantes em Edom. O seu antepassado era Seir, que provavelmente deu o nome à região.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Horites",
+      "original": "Cave-men, a race of Troglodytes who dwelt in the limestone caves which abounded in Edom. Their ancestor was “Seir,” who probably gave his name to the district where he lived."
+    },
+    {
+      "titulo": "Bosra",
+      "texto": "Bosra, cidade de Jobab (36,33), é hoje el-Busseireh; fica na região montanhosa de Petra, cerca de 20 milhas (uns 32 km) a sudeste do mar Morto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bozrah 1",
+      "original": "Its modern representative is el-Busseireh. It lies in the mountain district of Petra, 20 miles to the south-east of the Dead Sea."
+    },
+    {
+      "titulo": "Amalech e Tamna",
+      "texto": "Josefo diz que Amalech não era filho legítimo, mas de uma concubina chamada Tamna, e que a parte da Idumeia onde viveram os seus descendentes se chamou Amalecítide.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.1.2",
+      "original": "for Amalek was not legitimate, but by a concubine, whose name was Thamna. These dwelt in that part of Idumea which is called Gebalitis, and that denominated from Amalek, Amalekitis"
+    },
+    {
+      "titulo": "Esaú deixa Hebron",
+      "texto": "Josefo diz que, depois da morte de Isaac, Esaú deixou a cidade de Hebron ao irmão, foi morar em Seir e governou a Idumeia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.1.1",
+      "original": "but Esau departed from the city of Hebron, and left it to his brother, and dwelt in Seir, and ruled over Idumea."
+    }
+  ],
+  "revisado": false
+}

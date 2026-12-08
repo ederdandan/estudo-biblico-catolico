@@ -1,0 +1,80 @@
+{
+  "id": "GEN.34.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Siquem",
+      "versos": [
+        "34:2"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Dina",
+      "versos": [
+        "34:1",
+        "34:3",
+        "34:5",
+        "34:13",
+        "34:25",
+        "34:26"
+      ],
+      "resumo": "O nome quer dizer \"julgada, vingada\"; filha de Jacob e Lia, irmã de Simeão e Levi.",
+      "original": "Judged; vindicated, daughter of Jacob by Leah, and sister of Simeon and Levi (Gen. 30:21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dinah"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "34:2",
+        "34:4",
+        "34:6",
+        "34:8",
+        "34:11",
+        "34:13",
+        "34:18",
+        "34:20",
+        "34:24",
+        "34:26"
+      ],
+      "resumo": "Filho de Hemor, o heveu.",
+      "original": "The son of Hamor the Hivite (Gen. 33:19; 34).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shechem 1"
+    },
+    {
+      "nome": "Simeão",
+      "versos": [
+        "34:25",
+        "34:30"
+      ],
+      "resumo": "Segundo filho de Jacob e Lia; com Levi, executou a terrível vingança contra Hemor e os siquimitas.",
+      "original": "The second son of Jacob by Leah (Gen. 29:33). He was associated with Levi in the terrible act of vengeance against Hamor and the Shechemites (34:25, 26).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simeon 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os heveus",
+      "texto": "Os heveus eram uma das tribos primitivas espalhadas pela Palestina, do Hermon até Gabaon, ao sul; o nome é interpretado como \"os do interior\" ou \"aldeões\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hivites",
+      "original": "One of the original tribes scattered over Palestine, from Hermon to Gibeon in the south. The name is interpreted as “midlanders” or “villagers” (Gen. 10:17; 1 Chr. 1:15)."
+    },
+    {
+      "titulo": "Uma festa em Siquem",
+      "texto": "Josefo conta que Dina, a única filha de Jacob, foi à cidade durante uma festa dos siquimitas, para ver os enfeites das mulheres da terra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.21.1",
+      "original": "Now as the Shechemites were keeping a festival Dina, who was the only daughter of Jacob, went into the city to see the finery of the women of that country."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "GEN.31.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betel",
+      "versos": [
+        "31:13"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Mesopotâmia da Síria",
+      "versos": [
+        "31:18"
+      ],
+      "ident": "another name for Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Paddan-aram"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "31:18"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    },
+    {
+      "nome": "monte de Galaad",
+      "versos": [
+        "31:21"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os ídolos de Labão",
+      "texto": "Os \"ídolos\" que Raquel furtou (31,19) eram os terafins do pai: \"doadores de prosperidade\", ídolos de forma humana, grandes ou pequenos, comparáveis às imagens dos antepassados que os romanos veneravam.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Rachel",
+        "easton:Teraphim"
+      ],
+      "original": "Givers of prosperity, idols in human shape, large or small, analogous to the images of ancestors which were revered by the Romans."
+    },
+    {
+      "titulo": "Por que Raquel os levou",
+      "texto": "Josefo diz que Raquel levou as imagens, embora Jacob lhe tivesse ensinado a desprezar esse culto, para, se fossem alcançados pelo pai, obter com elas o perdão dele.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.19.9",
+      "original": "But the reason why Rachel took the images of the gods, although Jacob had taught her to despise such worship of those gods, was this, That in case they were pursued, and taken by her father, she might have recourse to these images, in order to obtain his pardon."
+    },
+    {
+      "titulo": "Galaad",
+      "texto": "O nome quer dizer \"monte do testemunho\"; é uma região montanhosa a leste do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gilead",
+      "original": "Hill of testimony, (Gen. 31:21), a mountainous region east of Jordan."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Haran (na Mesopotâmia da Síria) fica a 603,4 km de Galaad.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Paddan-aram",
+        "openbible:Gilead 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

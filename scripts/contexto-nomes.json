@@ -432,7 +432,10 @@
     "Pudens": "Pudente",
     "Quartus": "Quarto",
     "Rahab": "Raab",
-    "Reuben": "Rúben",
+    "Reuben": [
+      "Rúben",
+      "Ruben"
+    ],
     "Samson": "Sansão",
     "Sarah": [
       "Sara",
@@ -483,7 +486,36 @@
     "Keturah": "Cetura",
     "Midian": "Madian",
     "Kedar": "Cedar",
-    "Nebajoth": "Nabajoth"
+    "Nebajoth": "Nabajoth",
+    "Leah": "Lia",
+    "Zilpah": "Zelfa",
+    "Bilhah": "Bala",
+    "Judah (patriarch)": "Judá",
+    "Dan": "Dan",
+    "Dinah": "Dina",
+    "Deborah": "Débora",
+    "Eliphaz": [
+      "Elifás",
+      "Efifás"
+    ],
+    "Amalek": "Amalech",
+    "Ahuzzath": "Ocozath",
+    "Aholibamah": "Oolibama",
+    "Adah": "Ada",
+    "Heth": "Heth",
+    "Hivite": "Heveu",
+    "Beeri": "Beeri",
+    "Elon": [
+      "Elon",
+      "Elom"
+    ],
+    "Reuel": "Rauel",
+    "Teman": "Teman",
+    "Anah": "Ana",
+    "Zibeon": "Sebeon",
+    "Seir": "Seir",
+    "Kenaz": "Cenez",
+    "Omar": "Omar"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -842,6 +874,42 @@
       "Lachai-Roi",
       "do que vive e do que vê"
     ],
-    "Havilah (of Arabia)": "Hevila"
+    "Havilah (of Arabia)": "Hevila",
+    "Paddan-aram": [
+      "Mesopotâmia da Síria",
+      "Mesopotâmia"
+    ],
+    "Luz": [
+      "Lusa",
+      "Luza"
+    ],
+    "Gilead": "Galaad",
+    "Galeed": "Galaad",
+    "Jegar-sahadutha": "Cabeço da testemunha",
+    "Mahanaim": "Maanaim",
+    "Seir": "Seir",
+    "Edom": "Edom",
+    "Jabbok": "Jaboc",
+    "Peniel": "Fanuel",
+    "Penuel": "Fanuel",
+    "Succoth": "Socoth",
+    "Ephrath": "Efrata",
+    "Eder": "Torre do rebanho",
+    "Kiriath-arba": "Arbeia",
+    "Bozrah": "Bosra",
+    "Moab": "Moab",
+    "Valley of Gerar": "vale de Gerara",
+    "Esek": "Contenda",
+    "Sitnah": "Inimizade",
+    "Rehoboth": [
+      "Largura",
+      "Rooboth",
+      "Rechoboth-Ir"
+    ],
+    "Shibah": "Abundância",
+    "El-bethel": "casa de Deus",
+    "Allon-bacuth": "Carvalho do pranto",
+    "Avith": "Avith",
+    "Pau": "Fau"
   }
 }

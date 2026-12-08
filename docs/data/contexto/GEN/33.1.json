@@ -1,0 +1,104 @@
+{
+  "id": "GEN.33.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Seir",
+      "versos": [
+        "33:14",
+        "33:16"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Socoth",
+      "versos": [
+        "33:17"
+      ],
+      "ident": "Tell Deir Alla",
+      "lat": 32.1966,
+      "lon": 35.62118,
+      "fonte": "openbible:Succoth 1"
+    },
+    {
+      "nome": "Mesopotâmia da Síria",
+      "versos": [
+        "33:18"
+      ],
+      "ident": "another name for Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Paddan-aram"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "33:18",
+        "33:20"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "33:18"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hemor",
+      "versos": [
+        "33:19"
+      ],
+      "resumo": "O nome quer dizer \"jumento\"; heveu de quem Jacob comprou o pedaço de campo onde mais tarde foi sepultado José.",
+      "original": "He-ass, a Hivite from whom Jacob purchased the plot of ground in which Joseph was afterwards buried (Gen. 33:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hamor"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Seir",
+      "texto": "Seir é a região montanhosa dos edomitas, ao longo do lado leste da Arabá, do extremo sudeste do mar Morto até perto de Ácaba, o braço oriental do mar Vermelho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Seir 2",
+      "original": "The name of a mountainous region occupied by the Edomites, extending along the eastern side of the Arabah from the south-eastern extremity of the Dead Sea to near the Akabah, or the eastern branch of the Red Sea."
+    },
+    {
+      "titulo": "Aspereza",
+      "texto": "Josefo diz que Esaú voltou para Seir, onde morava, e que deu ao lugar o nome de \"Aspereza\", por causa do seu próprio aspecto peludo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.20.3",
+      "original": "Esau returned to Seir, for there was his place of habitation, he having named the place Roughness, from his own hairy roughness."
+    },
+    {
+      "titulo": "Socoth",
+      "texto": "Socoth foi identificada com Tell Dar’ala, um monte alto de ruínas na planície ao norte do Jaboc, a cerca de 1 milha (uns 1,6 km) do rio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Succoth 2",
+      "original": "A city on the east of Jordan, identified with Tell Dar’ala, a high mound, a mass of debris, in the plain north of Jabbok and about one mile from it (Josh. 13:27)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Socoth fica a 32,0 km de Siquem.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Succoth 1",
+        "openbible:Shechem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

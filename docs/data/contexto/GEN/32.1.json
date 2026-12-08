@@ -1,0 +1,88 @@
+{
+  "id": "GEN.32.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Maanaim",
+      "versos": [
+        "32:2"
+      ],
+      "ident": "Tell edh Dhahab el Gharbi",
+      "lat": 32.18575,
+      "lon": 35.68667,
+      "fonte": "openbible:Mahanaim"
+    },
+    {
+      "nome": "Seir",
+      "versos": [
+        "32:3"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "32:3"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "32:10"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "vau de Jaboc",
+      "versos": [
+        "32:22"
+      ],
+      "ident": "Zarqa River",
+      "lat": 32.11525,
+      "lon": 35.543056,
+      "fonte": "openbible:Jabbok"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Maanaim",
+      "texto": "Maanaim quer dizer \"dois acampamentos\"; o nome passou depois à cidade construída nesse lugar, perto do Jaboc, além do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mahanaim",
+      "original": "Two camps, a place near the Jabbok, beyond Jordan, where Jacob was met by the “angels of God,” and where he divided his retinue into “two hosts” on his return from Padan-aram (Gen. 32:2). This name was afterwards given to the town which was built at that place."
+    },
+    {
+      "titulo": "O Jaboc",
+      "texto": "O Jaboc nasce do lado leste dos montes de Galaad e corre cerca de 65 milhas (uns 105 km) por um barranco selvagem e profundo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jabbok",
+      "original": "It rises on the eastern side of the mountains of Gilead, and runs a course of about 65 miles in a wild and deep ravine."
+    },
+    {
+      "titulo": "O rio azul",
+      "texto": "Hoje o Jaboc se chama Zerka, o \"rio azul\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jabbok",
+      "original": "This river is now called the Zerka, or blue river."
+    },
+    {
+      "titulo": "Os presentes",
+      "texto": "Josefo diz que os que levavam os presentes iam a certa distância uns dos outros, para que, vindo seguidos, parecessem mais numerosos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.20.1",
+      "original": "Those who were sent went at certain intervals of space asunder, that, by following thick, one after another, they might appear to be more numerous"
+    }
+  ],
+  "revisado": false
+}

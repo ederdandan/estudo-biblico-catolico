@@ -1,0 +1,33 @@
+{
+  "id": "GEN.30.25",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Jacob",
+      "versos": [
+        "30:25",
+        "30:31",
+        "30:36",
+        "30:37",
+        "30:40",
+        "30:41",
+        "30:42"
+      ],
+      "resumo": "Acabados os catorze anos de serviço, quis voltar para os pais; a pedido de Labão, ficou mais seis anos a cuidar dos rebanhos dele (31,41).",
+      "original": "At the close of the fourteen years of service, Jacob desired to return to his parents, but at the entreaty of Laban he tarried yet six years with him, tending his flocks (31:41).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A paga mudada",
+      "texto": "Segundo Josefo, Labão prometeu a Jacob ora as crias brancas, ora as pretas; mas, quando as que lhe cabiam se multiplicavam, não cumpria a palavra e adiava a paga para o ano seguinte, por inveja dos bens de Jacob.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.19.10",
+      "original": "he promised him, that of the young cattle which should be born, he should have sometimes what was of a white color, and sometimes what should be of a black color; but when those that came to Jacob's share proved numerous, he did not keep his faith with him, but said he would give them to him the next year, because of his envying him the multitude of his possessions."
+    }
+  ],
+  "revisado": false
+}
