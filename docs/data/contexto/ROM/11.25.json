@@ -1,0 +1,30 @@
+{
+  "id": "ROM.11.25",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Sião",
+      "versos": [
+        "11:26"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Zion"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jacob",
+      "versos": [
+        "11:26"
+      ],
+      "resumo": "O nome quer dizer \"o que vem agarrado ao calcanhar\", \"suplantador\". O segundo dos gêmeos de Isaac e Rebeca; aqui o nome designa o povo que dele descende.",
+      "original": "the second born of the twin sons of Isaac by Rebekah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ROM.10.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "10:5",
+        "10:19"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Isaías",
+      "versos": [
+        "10:16",
+        "10:20"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

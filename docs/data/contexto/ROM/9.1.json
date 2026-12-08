@@ -1,0 +1,88 @@
+{
+  "id": "ROM.9.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "9:7"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "9:7",
+        "9:10"
+      ],
+      "resumo": "Filho único de Abraão e Sara; o que mais viveu dos três patriarcas.",
+      "original": "The only son of Abraham by Sarah. He was the longest lived of the three patriarchs",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    },
+    {
+      "nome": "Sara",
+      "versos": [
+        "9:9"
+      ],
+      "resumo": "O nome quer dizer \"princesa\". Mulher de Abraão e, ao mesmo tempo, sua meia-irmã (Gn 11,29; 20,12).",
+      "original": "Princess, the wife and at the same time the half-sister of Abraham",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah"
+    },
+    {
+      "nome": "Jacob",
+      "versos": [
+        "9:13"
+      ],
+      "resumo": "O nome quer dizer \"o que vem agarrado ao calcanhar\", \"suplantador\". O segundo dos gêmeos de Isaac e Rebeca.",
+      "original": "the second born of the twin sons of Isaac by Rebekah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    },
+    {
+      "nome": "Esaú",
+      "versos": [
+        "9:13"
+      ],
+      "resumo": "\"Peludo\", o primeiro dos gêmeos de Rebeca. Chamaram-lhe também Edom, \"vermelho\", por causa do cozinhado de lentilhas vermelhas pelo qual vendeu a primogenitura.",
+      "original": "The name of Edom, “red”, was also given to him from his conduct in connection with the red lentil “pottage” for which he sold his birthright",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "9:15"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Faraó",
+      "versos": [
+        "9:17"
+      ],
+      "resumo": "O Faraó do Êxodo seria provavelmente Menefta I, filho de Ramsés II; o Easton nota que ainda se discute se não foi Seti II.",
+      "original": "It is still a question, however, whether Seti II. or his father Menephtah was the Pharaoh of the Exodus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh 5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os gêmeos e as duas nações",
+      "texto": "Paulo cita \"o maior servirá ao menor\". O Easton nota que as circunstâncias do nascimento de Esaú e Jacob prenunciavam a inimizade que haveria entre os dois irmãos e entre as nações que deles nasceram (Gn 25,22-23.26).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau",
+      "original": "The circumstances connected with his birth foreshadowed the enmity which afterwards subsisted between the twin brothers and the nations they founded"
+    }
+  ],
+  "revisado": false
+}

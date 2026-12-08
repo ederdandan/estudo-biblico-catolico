@@ -1,0 +1,41 @@
+{
+  "id": "ROM.1.8",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Roma",
+      "versos": [
+        "1:15"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Como o Evangelho chegou a Roma",
+      "texto": "Paulo ainda não tinha estado em Roma. Para o Easton, é muito provável que o cristianismo tenha sido levado para lá por alguns dos que estavam em Jerusalém no dia de Pentecostes (At 2,10).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Romans, Epistle to the",
+      "original": "It is highly probable that Christianity was planted in Rome by some of those who had been at Jerusalem on the day of Pentecost (Acts 2:10)."
+    },
+    {
+      "titulo": "Uma Igreja de judeus e gentios",
+      "texto": "Os judeus eram então muito numerosos em Roma, e as suas sinagogas eram provavelmente frequentadas também por romanos; assim se formou ali uma Igreja composta de judeus e de gentios.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Romans, Epistle to the",
+      "original": "At this time the Jews were very numerous in Rome, and their synagogues were probably resorted to by Romans also"
+    },
+    {
+      "titulo": "O tema da carta",
+      "texto": "O Easton divide a carta assim: introdução (1,1-15); a justificação pela fé (1,16–11,36); exortações práticas (12,1–15,13); conclusão com notícias pessoais e saudações (15,14–16,27). Estes versículos fazem a passagem da introdução para o tema.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Romans, Epistle to the",
+      "original": "After the introduction (1:1-15), the apostle presents in it divers aspects and relations the doctrine of justification by faith (1:16-11:36)"
+    }
+  ],
+  "revisado": false
+}

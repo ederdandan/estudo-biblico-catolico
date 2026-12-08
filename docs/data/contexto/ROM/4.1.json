@@ -1,0 +1,53 @@
+{
+  "id": "ROM.4.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "4:1",
+        "4:2",
+        "4:3",
+        "4:9",
+        "4:12",
+        "4:13",
+        "4:16"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "David",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    },
+    {
+      "nome": "Sara",
+      "versos": [
+        "4:19"
+      ],
+      "resumo": "O nome quer dizer \"princesa\". Mulher de Abraão e, ao mesmo tempo, sua meia-irmã (Gn 11,29; 20,12).",
+      "original": "Princess, the wife and at the same time the half-sister of Abraham",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A idade de Sara",
+      "texto": "Sara morreu com 127 anos: segundo o Easton, é o único caso na Escritura em que se registra a idade de uma mulher.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah",
+      "original": "Her death, at the age of one hundred and twenty-seven years (the only instance in Scripture where the age of a woman is recorded)"
+    }
+  ],
+  "revisado": false
+}

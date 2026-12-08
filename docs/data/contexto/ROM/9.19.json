@@ -1,0 +1,49 @@
+{
+  "id": "ROM.9.19",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Sião",
+      "versos": [
+        "9:33"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Zion"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Oseias",
+      "versos": [
+        "9:25"
+      ],
+      "resumo": "O nome quer dizer \"salvação\". Filho de Beeri, autor do livro de profecias que leva o seu nome; pertencia ao reino de Israel (o do norte).",
+      "original": "Salvation, the son of Beeri, and author of the book of prophecies bearing his name. He belonged to the kingdom of Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hosea"
+    },
+    {
+      "nome": "Isaías",
+      "versos": [
+        "9:27",
+        "9:29"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sodoma e Gomorra",
+      "texto": "Eram duas das cinco cidades da planície de Sidim destruídas pelo fogo. Para o Easton, ficavam provavelmente próximas uma da outra, perto da extremidade norte do atual Mar Morto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gomorrah",
+      "original": "These cities probably stood close together, and were near the northern extremity of what is now the Dead Sea."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ROM.11.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Benjamim",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "O filho mais novo de Jacob e Raquel. A mãe morreu ao dá-lo à luz e, no último suspiro, chamou-lhe Benoni, \"filho da minha dor\"; o pai mudou-lhe o nome para Benjamim.",
+      "original": "His mother died in giving him birth, and with her last breath named him Ben-oni, son of my pain, a name which was changed by his father into Benjamin.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benjamin 1"
+    },
+    {
+      "nome": "Elias",
+      "versos": [
+        "11:2"
+      ],
+      "resumo": "\"O Tesbita\", o Elias do Novo Testamento.",
+      "original": "“The Tishbite,” the “Elias” of the New Testament",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    },
+    {
+      "nome": "Baal",
+      "versos": [
+        "11:4"
+      ],
+      "resumo": "Nome do principal deus masculino dos fenícios; o culto a Baal foi depois a religião das dez tribos do norte.",
+      "original": "The name appropriated to the principal male god of the Phoenicians.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal 1"
+    },
+    {
+      "nome": "David",
+      "versos": [
+        "11:9"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

@@ -1,0 +1,205 @@
+{
+  "id": "ROM.16.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cêncreas",
+      "versos": [
+        "16:1"
+      ],
+      "ident": "Kechries",
+      "lat": 37.884335,
+      "lon": 22.996816,
+      "fonte": "openbible:Cenchreae"
+    },
+    {
+      "nome": "Ásia",
+      "versos": [
+        "16:5"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Febe",
+      "versos": [
+        "16:1"
+      ],
+      "resumo": "\"Diaconisa da Igreja de Cencris\", o porto de Corinto. Foi provavelmente a portadora da Carta aos Romanos.",
+      "original": "She was probably the bearer of Paul’s epistle to the Romans.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phebe"
+    },
+    {
+      "nome": "Prisca",
+      "versos": [
+        "16:3"
+      ],
+      "resumo": "Mulher de Áquila, nunca mencionada sem ele; às vezes o nome dela vem antes do dele, como aqui.",
+      "original": "Her name sometimes takes the precedence of his (Rom. 16:3; 2 Tim. 4:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Priscilla"
+    },
+    {
+      "nome": "Áquila",
+      "versos": [
+        "16:3"
+      ],
+      "resumo": "O nome quer dizer \"águia\". Natural do Ponto, fabricante de tendas. Com a mulher tinha deixado Roma por causa do decreto de Cláudio (ano 50) que mandava todos os judeus sair da cidade.",
+      "original": "he had fled from Rome in consequence of a decree (A.D. 50) by Claudius commanding all Jews to leave the city",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aquila"
+    },
+    {
+      "nome": "Epeneto",
+      "versos": [
+        "16:5"
+      ],
+      "resumo": "O nome quer dizer \"louvável\". Como primeiro convertido da sua região, era especialmente querido do Apóstolo.",
+      "original": "As being the first convert in that region, he was peculiarly dear to the apostle.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Epaenetus"
+    },
+    {
+      "nome": "Andrônico",
+      "versos": [
+        "16:7"
+      ],
+      "resumo": "O nome quer dizer \"vencedor de homens\". Cristão de origem judaica, parente e companheiro de prisão de Paulo.",
+      "original": "Man-conquering, a Jewish Christian, the kinsman and fellowprisoner of Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Andronicus"
+    },
+    {
+      "nome": "Narciso",
+      "versos": [
+        "16:11"
+      ],
+      "resumo": "Romano cuja casa Paulo saúda. Há quem pense que era o secretário particular do imperador Cláudio, mas o Easton diz que é muito incerto.",
+      "original": "He is supposed to have been the private secretary of the emperor Claudius. This is, however, quite uncertain.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Narcissus"
+    },
+    {
+      "nome": "Rufo",
+      "versos": [
+        "16:13"
+      ],
+      "resumo": "Provavelmente o filho de Simão de Cirene, o homem obrigado a levar a cruz do Senhor (Mc 15,21). A mãe dele também era cristã estimada pelo Apóstolo.",
+      "original": "Probably it is the same person who is again mentioned in Rom. 16:13 as a disciple at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rufus"
+    },
+    {
+      "nome": "Hermas",
+      "versos": [
+        "16:14"
+      ],
+      "resumo": "Cristão de Roma. Há quem o tenha como autor do célebre O Pastor, mas o Easton acha muito provável que essa obra seja de uma geração posterior.",
+      "original": "Some suppose him to have been the author of the celebrated religious romance called The Shepherd, but it is very probable that that work is the production of a later generation.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hermas"
+    },
+    {
+      "nome": "Júlia",
+      "versos": [
+        "16:15"
+      ],
+      "resumo": "Cristã de Roma; supõe-se que fosse a mulher de Filólogo.",
+      "original": "supposed to be the wife of Philologus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Julia"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "16:21"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens; do pai só se sabe que era grego.",
+      "original": "We know nothing of his father but that he was a Greek",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    },
+    {
+      "nome": "Lúcio",
+      "versos": [
+        "16:21"
+      ],
+      "resumo": "De Cirene, mestre cristão em Antioquia (At 13,1) e parente de Paulo. O nome é latino, mas a terra natal indica que era um dos judeus de Cirene, no norte da África.",
+      "original": "His name is Latin, but his birthplace seems to indicate that he was one of the Jews of Cyrene, in North Africa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lucius"
+    },
+    {
+      "nome": "Jasão",
+      "versos": [
+        "16:21"
+      ],
+      "resumo": "O que hospedou Paulo e Silas em Tessalônica; os judeus assaltaram a sua casa e o arrastaram diante dos magistrados (At 17,5-9).",
+      "original": "the host of Paul and Silas in Thessalonica",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jason"
+    },
+    {
+      "nome": "Sosipatro",
+      "versos": [
+        "16:21"
+      ],
+      "resumo": "Provavelmente o mesmo Sópatro de Bereia que acompanhou Paulo à Ásia (At 20,4-6).",
+      "original": "probably the same as Sosipater, a kinsman of Paul (Rom. 16:21), a Christian of the city of Berea who accompanied Paul into Asia (Acts 20:4-6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sopater"
+    },
+    {
+      "nome": "Tércio",
+      "versos": [
+        "16:22"
+      ],
+      "resumo": "O nome quer dizer \"o terceiro\". Cristão romano que Paulo usou como secretário para escrever esta carta.",
+      "original": "a Roman Christian whom Paul employed as his amanuensis in writing his epistle to the Romans (16:22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tertius"
+    },
+    {
+      "nome": "Caio",
+      "versos": [
+        "16:23"
+      ],
+      "resumo": "Macedônio, companheiro de viagem de Paulo, que o hospedou em Corinto quando ele escreveu esta carta; Paulo batizou-o com a sua família (1Cor 1,14).",
+      "original": "his host at Corinth when he wrote his Epistle to the Romans (16:23)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaius 1"
+    },
+    {
+      "nome": "Erasto",
+      "versos": [
+        "16:23"
+      ],
+      "resumo": "O tesoureiro da cidade de Corinto e discípulo de Paulo: um funcionário público de grande dignidade.",
+      "original": "As treasurer of such a city he was a public officer of great dignity",
+      "origem": "ia+fonte",
+      "fonte": "easton:Erastus 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Cencris, o porto oriental de Corinto",
+      "texto": "Cencris ficava a cerca de 9 milhas a leste de Corinto e era a saída do seu comércio com a costa asiática do Mediterrâneo. Pelo modo como Paulo fala, havia ali, quando escreveu, uma Igreja organizada.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cenchrea",
+      "original": "In Rom. 16:1 he speaks as if there were at the time of his writing that epistle an organized church there."
+    },
+    {
+      "titulo": "Vinte e quatro nomes",
+      "texto": "As saudações finais trazem os nomes de vinte e quatro cristãos de Roma. Para o Easton, há indícios de que os cristãos já eram ali numerosos e tinham provavelmente mais de um lugar de reunião (16,14-15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Romans, Epistle to the",
+      "original": "There are evidences that Christians were then in Rome in considerable numbers, and had probably more than one place of meeting (Rom. 16:14, 15)."
+    }
+  ],
+  "revisado": false
+}

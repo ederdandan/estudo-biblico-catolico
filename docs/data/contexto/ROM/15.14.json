@@ -1,0 +1,112 @@
+{
+  "id": "ROM.15.14",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "15:19",
+        "15:25",
+        "15:26",
+        "15:31"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Ilíria",
+      "versos": [
+        "15:19"
+      ],
+      "ident": "Illyricum",
+      "lat": 43.539444,
+      "lon": 16.483056,
+      "fonte": "openbible:Illyricum"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "15:24"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    },
+    {
+      "nome": "Espanha",
+      "versos": [
+        "15:24",
+        "15:28"
+      ],
+      "ident": "Hispania",
+      "lat": 40.21,
+      "lon": -4.35,
+      "fonte": "openbible:Spain"
+    },
+    {
+      "nome": "Acaia",
+      "versos": [
+        "15:26"
+      ],
+      "ident": "Achaia",
+      "lat": 38.72,
+      "lon": 22.54,
+      "fonte": "openbible:Achaia"
+    },
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "15:26"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Judeia",
+      "versos": [
+        "15:31"
+      ],
+      "ident": "Judea 1",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Judea 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Até à Ilíria",
+      "texto": "A Ilíria ficava a noroeste da Macedônia, na costa oriental do Adriático. Segundo o Easton, foi o ponto mais distante que Paulo alcançou pregando o Evangelho, na terceira viagem missionária.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Illyricum",
+      "original": "It was the farthest district he had reached in preaching the gospel of Christ."
+    },
+    {
+      "titulo": "Chegou a ir à Espanha?",
+      "texto": "Paulo diz que pretende passar por Roma a caminho da Espanha. Não há prova de que o tenha feito, embora alguns pensem que foi lá entre a primeira e a segunda prisão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Spain",
+      "original": "There is, however, no evidence that he ever carried it into effect, although some think that he probably did so between his first and second imprisonment."
+    },
+    {
+      "titulo": "Quando a carta foi escrita",
+      "texto": "A carta foi escrita quando Paulo estava para ir a Jerusalém levar a coleta para os santos (15,25): no fim da segunda estada na Grécia, no inverno anterior à última visita a Jerusalém, no começo do ano 58, segundo o Easton.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Romans, Epistle to the",
+      "original": "at the close of his second visit to Greece, during the winter preceding his last visit to that city (Rom. 15:25; comp. Acts 19:21; 20:2, 3, 16; 1 Cor. 16:1-4), early in A.D. 58."
+    },
+    {
+      "titulo": "Acaia e Macedônia",
+      "texto": "Quando a Grécia caiu sob o domínio romano, foi dividida em duas províncias: a Acaia (o Peloponeso e o sul da Grécia) e a Macedônia. As duas aparecem aqui como as Igrejas que fizeram a coleta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achaia",
+      "original": "It was then one of the two provinces (Macedonia being the other) into which they divided the country when it fell under their dominion."
+    }
+  ],
+  "revisado": false
+}

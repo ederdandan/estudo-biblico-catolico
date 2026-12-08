@@ -1,0 +1,55 @@
+{
+  "id": "ROM.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Roma",
+      "versos": [
+        "1:7"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "David",
+      "versos": [
+        "1:3"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Escrita provavelmente em Corinto",
+      "texto": "O Easton julga que a carta foi escrita provavelmente em Corinto e levada a Roma por Febe, de Cêncreas (Rm 16,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Romans, Epistle to the",
+      "original": "This epistle was probably written at Corinth. Phoebe (Rom. 16:1) of Cenchrea conveyed it to Rome"
+    },
+    {
+      "titulo": "Roma no tempo do Novo Testamento",
+      "texto": "Quando se escreveu o Novo Testamento, Roma teria cerca de 1.200.000 habitantes, metade deles escravos, com gente de quase todas as nações então conhecidas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rome",
+      "original": "contained a population estimated at 1,200,000, of which the half were slaves, and including representatives of nearly every nation then known"
+    }
+  ],
+  "revisado": false
+}

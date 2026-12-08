@@ -1,0 +1,29 @@
+{
+  "id": "ROM.5.12",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Adão",
+      "versos": [
+        "5:14"
+      ],
+      "resumo": "\"Vermelho\": palavra babilônica que é o nome genérico do homem, com o mesmo sentido em hebraico e em assírio; foi dada ao primeiro homem.",
+      "original": "Red, a Babylonian word, the generic name for man, having the same meaning in the Hebrew and the Assyrian languages.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adam"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "5:14"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

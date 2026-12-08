@@ -1,0 +1,37 @@
+{
+  "id": "ROM.15.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Isaías",
+      "versos": [
+        "15:12"
+      ],
+      "resumo": "Filho de Amós; exerceu o ofício de profeta nos reinados de Ozias, Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    },
+    {
+      "nome": "Jessé",
+      "versos": [
+        "15:12"
+      ],
+      "resumo": "Filho de Obed, neto de Booz e Rute; pai de oito filhos, o mais novo dos quais era David.",
+      "original": "a son of Obed, the son of Boaz and Ruth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jesse"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A raiz de Jessé",
+      "texto": "Paulo cita Isaías: \"Aparecerá a raiz de Jessé\". O Easton nota que \"tronco de Jessé\" designa a família de David (Is 11,1) e \"raiz de Jessé\", o Messias (Is 11,10; Ap 5,5).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jesse",
+      "original": "The phrase “stem of Jesse” is used for the family of David (Isa. 11:1), and “root of Jesse” for the Messiah (Isa. 11:10; Rev. 5:5)."
+    }
+  ],
+  "revisado": false
+}
