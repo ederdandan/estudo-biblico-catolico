@@ -81,9 +81,46 @@ const OSIS = {
   '1TH': '1Thess', '2TH': '2Thess', '1TI': '1Tim', '2TI': '2Tim', TIT: 'Titus', PHM: 'Phlm',
   HEB: 'Heb', JAS: 'Jas', '1PE': '1Pet', '2PE': '2Pet', '1JN': '1John', '2JN': '2John', '3JN': '3John',
   JUD: 'Jude', REV: 'Rev',
+  // Antigo Testamento (Fase 7): só os protocanônicos; os deuterocanônicos não estão no Theographic.
+  GEN: 'Gen', EXO: 'Exod', LEV: 'Lev', NUM: 'Num', DEU: 'Deut', JOS: 'Josh', JDG: 'Judg', RUT: 'Ruth',
+  '1SA': '1Sam', '2SA': '2Sam', '1KI': '1Kgs', '2KI': '2Kgs', '1CH': '1Chr', '2CH': '2Chr', EZR: 'Ezra', NEH: 'Neh',
+  EST: 'Esth', JOB: 'Job', PSA: 'Ps', PRO: 'Prov', ECC: 'Eccl', SNG: 'Song', ISA: 'Isa', JER: 'Jer', LAM: 'Lam',
+  EZE: 'Ezek', DAN: 'Dan', HOS: 'Hos', JOE: 'Joel', AMO: 'Amos', OBA: 'Obad', JON: 'Jonah', MIC: 'Mic', NAH: 'Nah',
+  HAB: 'Hab', ZEP: 'Zeph', HAG: 'Hag', ZEC: 'Zech', MAL: 'Mal',
 };
 const OSIS_RE = new RegExp(`^(${Object.values(OSIS).join('|')})\\.`);
 const OSIS_ID = Object.fromEntries(Object.entries(OSIS).map(([k, v]) => [v, k]));
+// O Theographic e o OpenBible numeram como a KJV (eng.vrs); versificacao.json parte da numeração
+// moderna (hebraica no AT, org.vrs). No AT: KJV → hebraica (regras do eng.vrs, UBS, MIT) → Matos Soares.
+// Títulos dos Salmos (v. 0 na KJV) não existem no Theographic; Dn 3,24-90 e Est 10,4–16,24 do MS
+// (acréscimos gregos) ficam sem versículo do Theographic.
+const UBS_ID = { EZK: 'EZE', JOL: 'JOE', NAM: 'NAH' };
+let ENG = null;
+export async function engToOrg() {
+  if (ENG) return ENG;
+  ENG = new Map(); // "ID c:v" KJV → [{c, v}] hebraico
+  const txt = await readFile(join(ROOT, 'scripts', 'vendor', 'eng.vrs'), 'utf8');
+  for (const l of txt.split(/\r?\n/)) {
+    const m = l.match(/^([1-3A-Z]{3}) (\d+):(\d+)(?:-(\d+))? = \1 (\d+):(\d+)(?:-(\d+))?\s*$/);
+    if (!m) continue;
+    const B = UBS_ID[m[1]] || m[1];
+    if (!OSIS[B]) continue;
+    const [c, v1, v2, C, w1] = [m[2], m[3], m[4] || m[3], m[5], m[6]].map(Number);
+    for (let v = v1; v <= v2; v++) {
+      const k = `${B} ${c}:${v}`;
+      (ENG.get(k) || ENG.set(k, []).get(k)).push({ c: C, v: w1 + (v - v1) });
+    }
+  }
+  return ENG;
+}
+// Dn 3: a numeração moderna do versificacao.json (CNBB) segue a Vulgata em Dn 3, não a hebraica,
+// então KJV Dn 3,24-30 e 4,1-3 vão direto para MS 3,91-100 (o hebraico teria 3,24-33).
+const KJV_MS = { DAN: [[3, 24, 30, 3, 91], [4, 1, 3, 3, 98]] };
+// Versículo KJV (osis do Theographic/OpenBible) → versículos do Matos Soares.
+export const kjvToMS = (toMS, B, c, v) => {
+  for (const [rc, v1, v2, C, V] of KJV_MS[B] || []) if (rc === c && v >= v1 && v <= v2) return [{ c: C, v: V + v - v1 }];
+  return (ENG.get(`${B} ${c}:${v}`) || [{ c, v }]).flatMap((x) => toMS(B, x.c, x.v));
+};
 export const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 // Texto do Easton como a aba o cita: links markdown "[Mark 10:46](/mark#...)" viram "Mark 10:46".
@@ -142,11 +179,12 @@ function obInfo(x) {
 
 async function base(ID) {
   const osis = OSIS[ID];
-  if (!osis) throw new Error(`Livro fora do NT do contexto: ${Object.keys(OSIS).join(' ')}`);
+  if (!osis) throw new Error(`Livro sem base do Theographic: ${Object.keys(OSIS).join(' ')}`);
   const idx = JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'estudo', ID, 'index.json'), 'utf8'));
   const book = JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'books', `${ID}.json`), 'utf8'));
   const { setData, toMS } = await import('../docs/js/versification.js');
   setData(JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'versificacao.json'), 'utf8')));
+  await engToOrg();
   let nomes = {};
   try {
     nomes = JSON.parse(await readFile(NOMES, 'utf8'));
@@ -159,7 +197,7 @@ async function base(ID) {
   for (const [ref, v] of S.verseByOsis) {
     if (!ref.startsWith(osis + '.')) continue;
     const [, c, n] = ref.split('.').map(Number);
-    const keys = toMS(ID, c, n).map((x) => `${x.c}:${x.v}`);
+    const keys = kjvToMS(toMS, ID, c, n).map((x) => `${x.c}:${x.v}`);
     msKeysOf.set(ref, keys);
     for (const k of keys) (msOf.get(k) || msOf.set(k, []).get(k)).push(v);
   }
@@ -248,7 +286,7 @@ async function base(ID) {
         const [bk, c, v] = ref.split('.');
         const B = OSIS_ID[bk];
         if (!B || B === ID) continue;
-        const msRefs = toMS(B, +c, +v).map((x) => `${x.c}:${x.v}`);
+        const msRefs = kjvToMS(toMS, B, +c, +v).map((x) => `${x.c}:${x.v}`);
         for (const k of msRefs) (par[B] ||= new Set()).add(k);
         // Lugares do OpenBible nos paralelos (ex.: Gadara e Gergesa só em Mt 8,28).
         for (const x of obOfAll.get(ref) || []) {

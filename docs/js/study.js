@@ -59,9 +59,11 @@ export function headingsFor(index, c) {
   return out;
 }
 
-// Contexto histórico (Fase 6): data/contexto/<LIVRO>/<c>.<v>.json, nos Evangelhos e em Atos.
+// Contexto histórico (Fase 6): data/contexto/<LIVRO>/<c>.<v>.json, no NT e no AT protocanônico.
 // Perícope sem arquivo devolve null e a aba Contexto não aparece.
-const CTX_BOOKS = new Set(['MAT', 'MRK', 'LUK', 'JHN', 'ACT', 'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'HEB', 'JAS', '1PE', '2PE', '1JN', '2JN', '3JN', 'JUD', 'REV']);
+const CTX_BOOKS = new Set(['MAT', 'MRK', 'LUK', 'JHN', 'ACT', 'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'HEB', 'JAS', '1PE', '2PE', '1JN', '2JN', '3JN', 'JUD', 'REV',
+  'GEN', 'EXO', 'LEV', 'NUM', 'DEU', 'JOS', 'JDG', 'RUT', '1SA', '2SA', '1KI', '2KI', '1CH', '2CH', 'EZR', 'NEH', 'EST', 'JOB', 'PSA', 'PRO', 'ECC', 'SNG', 'ISA', 'JER', 'LAM', 'EZE', 'DAN', 'HOS', 'JOE', 'AMO', 'OBA', 'JON', 'MIC', 'NAH', 'HAB', 'ZEP', 'HAG', 'ZEC', 'MAL',
+]);
 const ctxCache = new Map();
 export function contexto(id, c, v) {
   if (!CTX_BOOKS.has(id)) return Promise.resolve(null);

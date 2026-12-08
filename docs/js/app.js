@@ -7,7 +7,7 @@ import * as ST from './study.js';
 import * as D from './daily.js';
 import { trackView, trackEvent } from './analytics.js';
 
-const APP_VERSION = '1.12.0';
+const APP_VERSION = '1.13.0';
 
 // ---------- Utilidades ----------
 const $ = (sel, root = document) => root.querySelector(sel);

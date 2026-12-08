@@ -541,7 +541,8 @@ else if (cmd === 'contexto') await cmdContexto(a1, a2);
 else if (cmd === 'contexto-hist') await cmdContextoHist(a1, a2);
 else if (cmd === 'check-contexto' || cmd === 'status-contexto') {
   const errs = [];
-  const ids = a1 ? [a1] : ['MRK', 'MAT', 'LUK', 'JHN', 'ACT', 'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'HEB', 'JAS', '1PE', '2PE', '1JN', '2JN', '3JN', 'JUD', 'REV'];
+  const ids = a1 ? [a1] : ['MRK', 'MAT', 'LUK', 'JHN', 'ACT', 'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM', 'HEB', 'JAS', '1PE', '2PE', '1JN', '2JN', '3JN', 'JUD', 'REV',
+    'GEN', 'EXO', 'LEV', 'NUM', 'DEU', 'JOS', 'JDG', 'RUT', '1SA', '2SA', '1KI', '2KI', '1CH', '2CH', 'EZR', 'NEH', 'EST', 'JOB', 'PSA', 'PRO', 'ECC', 'SNG', 'ISA', 'JER', 'LAM', 'EZE', 'DAN', 'HOS', 'JOE', 'AMO', 'OBA', 'JON', 'MIC', 'NAH', 'HAB', 'ZEP', 'HAG', 'ZEC', 'MAL'];
   for (const id of ids) {
     const stats = { feitas: 0, pendentes: 0, revisadas: 0 };
     await checkContexto(id, errs, stats);
