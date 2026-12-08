@@ -3,7 +3,7 @@
 > Documento de continuidade. Se a conversa com o Claude for limpa (`/clear`), comece por:
 > **"Leia PLANO-ESTUDO.md e continue da próxima fase pendente."**
 
-Última atualização: 2026-12-07 (Fase 6 planejada: contexto histórico dos Evangelhos. Ver §3)
+Última atualização: 2026-12-08 (Fase 6: Evangelhos e Atos prontos; Fase 6b planejada: resto do NT. Ver §3)
 
 ---
 
@@ -197,7 +197,37 @@ Pedir **uma etapa por vez**: "Faça a etapa 6.N do PLANO-ESTUDO.md". Ao concluir
 | 6.9 | **Lucas (78).** | ✅ 78/78 — 15 lotes, modo completo (texto + paralelos + Easton + Josefo). Da entrada em Jerusalém (19,28) em diante `quando` é null. |
 | 6.10 | **João (48).** Jo 6: MS = moderno + 1 a partir de 6,52. | ✅ 48/48 — 10 lotes, modo completo. Festa dos Tabernáculos, Dedicação e Semana Santa sem ano no Theographic: `quando` null de Jo 7 em diante (exceto Jo 8–11, que têm evento datado). Nos discursos (Jo 14–17) as curiosidades são poucas (2–4), sem enchimento. Errata Jo 12,29 "linha" → "tinha" (DATA_VERSION 4). Jo 19,17 cita Josefo, Ant 18.3.3 (Testimonium), mantido por decisão do usuário. |
 | 6.11 | **Revisão** pelo usuário (`revisado: true`) e decisão sobre ampliar para o resto do NT/AT e incluir Haydock e Catholic Encyclopedia. | ⏳ |
-| 6.12 | **Atos (36), piloto da ampliação.** `OSIS` e o filtro do OpenBible com `Acts`; ~190 nomes novos em `contexto-nomes.json`; Josefo com chaves de Atos (Agripa, Félix, Festo, Teudas, Judas Galileu, o egípcio, sicários, fome sob Cláudio…) e `PREFER` para os parágrafos certos; `CTX_BOOKS` com `ACT`; `VERSION` 1.20.0, app 1.10.0. | ✅ 36/36 — 11 lotes, modo completo (texto bíblico lido só quando citado). O Theographic data os eventos de Atos (30–57), mas os versículos de outro modo (33–62): a nota de `quando` mostra os dois. Avisos restantes da tabela de nomes: Trogílio (o Matos Soares não o tem em 20,15), Cis (no MS é "Quis"). Consumo medido pelo usuário com `/usage` (74% antes). |
+| 6.12 | **Atos (36), piloto da ampliação.** `OSIS` e o filtro do OpenBible com `Acts`; ~190 nomes novos em `contexto-nomes.json`; Josefo com chaves de Atos (Agripa, Félix, Festo, Teudas, Judas Galileu, o egípcio, sicários, fome sob Cláudio…) e `PREFER` para os parágrafos certos; `CTX_BOOKS` com `ACT`; `VERSION` 1.20.0, app 1.10.0. | ✅ 36/36 — 11 lotes, modo completo (texto bíblico lido só quando citado). O Theographic data os eventos de Atos (30–57), mas os versículos de outro modo (33–62): a nota de `quando` mostra os dois. Avisos restantes da tabela de nomes: Trogílio (o Matos Soares não o tem em 20,15), Cis (no MS é "Quis"). Consumo: 74% → 99% do `/usage` (~0,7% por perícope, numa conversa só, que foi crescendo). |
+
+### Fase 6b: Contexto do resto do Novo Testamento (epístolas e Apocalipse) ⏳ (decidida em 2026-12-08)
+
+Escopo: **223 perícopes** em 21 livros (Rm 30 · 1Cor 26 · 2Cor 16 · Gl 11 · Ef 12 · Fl 10 · Cl 8 · 1Ts 8 · 2Ts 4 · 1Tm 10 · 2Tm 6 · Tt 3 · Fm 2 · Hb 17 · Tg 9 · 1Pd 9 · 2Pd 5 · 1Jo 10 · 2Jo 1 · 3Jo 1 · Jd 2 · Ap 23). Mesmo schema, mesmo validador, mesmas regras da Fase 6.
+
+**Regras para gastar menos** (aprendidas em Atos):
+1. **Uma conversa nova a cada 2–3 lotes** (`/clear` e o prompt de retomada abaixo). O que mais custou em Atos foi a conversa longa sendo relida a cada passo.
+2. **Ler a base com `bash scripts/ctx-show.sh LIVRO c.v c.v …`**: omite o texto bíblico (`TXT=1` mostra), Deus/Jesus/Espírito, linhas repetidas do OpenBible e os verbetes do Easton já vistos no livro. Para citar o Matos Soares, ler só o versículo: `node -e "console.log(require('./docs/data/books/ROM.json')[c-1][v-1])"`.
+3. **Escrever com `node scripts/ctx-gen.mjs LIVRO spec.json`** (spec curta; ver o cabeçalho do script) e distâncias com `node scripts/ctx-dist.mjs "A|B"` (friendly_id do OpenBible).
+4. **Perícope sem conteúdo não ganha arquivo.** Epístolas têm poucos lugares, pessoas e eventos: só criar o JSON quando houver pelo menos 2 itens de verdade (pessoa com verbete, lugar com coordenada, curiosidade com fonte). Sem arquivo, a aba Contexto simplesmente não aparece. Anotar as puladas na linha do livro.
+5. **Nada de enchimento**: 0–4 curiosidades; frase que não aponta para trecho impresso não entra (regra da Fase 6).
+
+| # | Etapa | Status |
+|---|---|---|
+| 6b.0 | **Preparo (uma conversa).** Em `build-contexto.mjs`: `OSIS` com os 21 livros (conferir os nomes no `verses.json` do Theographic: `Rom`, `1Cor`, `2Cor`, `Gal`, `Eph`, `Phil`, `Col`, `1Thess`, `2Thess`, `1Tim`, `2Tim`, `Titus`, `Phlm`, `Heb`, `Jas`, `1Pet`, `2Pet`, `1John`, `2John`, `3John`, `Jude`, `Rev`) e o filtro do OpenBible gerado a partir de `OSIS` (hoje é uma regex fixa). `base` de cada livro → completar `contexto-nomes.json` com os nomes que faltarem (conferir a grafia no Matos Soares). Josefo: chaves novas só se servirem (ex.: Nero, Laodicea, Smyrna, Pergamus, Colosse, Galatia, Crete, Illyricum). `CTX_BOOKS` em `study.js` e a lista padrão do `check-contexto` com os 21 livros. `VERSION` +1. Commit + push. | ⏳ |
+| 6b.1 | **Romanos (30)**, 4–5 lotes. | ⏳ |
+| 6b.2 | **1 Coríntios (26)**, 4 lotes. | ⏳ |
+| 6b.3 | **2 Coríntios (16) + Gálatas (11)**, 4 lotes. | ⏳ |
+| 6b.4 | **Efésios (12) + Filipenses (10) + Colossenses (8) + Filêmon (2)**, 4–5 lotes. | ⏳ |
+| 6b.5 | **1–2 Tessalonicenses (12) + 1–2 Timóteo (16) + Tito (3)**, 4–5 lotes. | ⏳ |
+| 6b.6 | **Hebreus (17) + Tiago (9)**, 4 lotes. | ⏳ |
+| 6b.7 | **1–2 Pedro (14) + 1–3 João (12) + Judas (2)**, 4 lotes. | ⏳ |
+| 6b.8 | **Apocalipse (23)**, 3–4 lotes (as sete Igrejas da Ásia têm muito lugar e Easton). | ⏳ |
+| 6b.9 | Teste no navegador (uma perícope de cada bloco), `VERSION` +1, commit + push. | ⏳ |
+
+Cada etapa termina com: `node scripts/estudo.mjs check-contexto LIVRO` em "tudo certo" → atualizar a linha aqui (`n/total`, puladas) → commit + push. Lote = 6–8 perícopes.
+
+**Custo esperado:** com conversa curta e perícopes vazias puladas, algo como 0,3–0,4% do `/usage` por perícope, ~70–90% no total. Medir no fim da 6b.1 e ajustar.
+
+**Prompt de retomada (conversa nova):** "Leia o PLANO-ESTUDO.md, seção Fase 6b, e faça a próxima etapa pendente. Siga as regras para gastar menos."
 
 **Schema** (`docs/data/contexto/{ID}/{c}.{v}.json`):
 ```json
