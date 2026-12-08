@@ -231,7 +231,7 @@ Cada etapa termina com: `node scripts/estudo.mjs check-contexto LIVRO` em "tudo 
 
 **Modo de trabalho usado na 6b.4–6b.8 (2026-12-08):** um subagente novo por etapa (contexto limpo, equivale ao `/clear`), que lê este plano, faz a etapa, atualiza a linha, faz commit + push e atualiza o MEMORY.md; a conversa principal só confere `git status`, o commit e o `check-contexto` e abre o próximo. Funcionou bem: ~90–130 mil tokens por etapa de 25–40 perícopes.
 
-### Fase 7: Contexto do Antigo Testamento ⏳ (planejada em 2026-12-08, aguardando as decisões D1–D3)
+### Fase 7: Contexto do Antigo Testamento 🔄 (planejada em 2026-12-08; D1–D3 decididas: as recomendadas)
 
 Escopo: **~1.260 perícopes em 46 livros** (as do estudo, `scripts/pericopes/*.txt`). Mesmo schema, validador, `ctx-gen`/`ctx-show`/`ctx-dist` e regras da Fase 6 e 6b (nada inventado; regra 4: só arquivo com 2+ itens de verdade; 0–4 curiosidades; nomes na grafia do Matos Soares; numeração do MS).
 
@@ -242,14 +242,14 @@ Escopo: **~1.260 perícopes em 46 livros** (as do estudo, `scripts/pericopes/*.t
 - **Salmos:** numeração da Vulgata (o título é o v. 1); a conversão para o Theographic usa `versificacao.json`, que já cobre PSA.
 - **O Easton é protestante e do séc. XIX:** chama os deuterocanônicos de "apócrifos" e às vezes data os profetas pela crítica da época. Não usar frases sobre canonicidade nem polêmica confessional (regra já aplicada em Tg, 1Pd e Ap).
 
-**Decisões pendentes (do usuário):**
+**Decisões (aprovadas pelo usuário em 2026-12-08: seguir as recomendadas):**
 - **D1. Deuterocanônicos.** (a) Base manual só com Josefo e Easton por palavra-chave, reaproveitando as coordenadas do OpenBible de lugares que também aparecem nos protocanônicos (Jerusalém, Jope, Antioquia, Nínive, Ecbátana…). Vale a pena em 1–2 Macabeus (Josefo é paralelo direto), Tobias e Judite. (b) Pular os sapienciais deuterocanônicos (Sabedoria, Eclesiástico, Baruc), que quase não têm pessoa nem lugar. **Recomendado: (a) para 1–2Mc, Tb e Jt; (b) para Sb, Eclo e Br.**
 - **D2. Datas antigas.** O Theographic data os patriarcas e o Êxodo por uma cronologia tradicional (ex.: os 430 anos de Gl 3,17 começam em c. 1920 a.C.). Mostrar sempre com "c." e uma nota fixa ("cronologia tradicional do Theographic, estimativa"), ou não mostrar `quando` antes da monarquia. **Recomendado: mostrar com a nota.**
 - **D3. Ordem.** Começar pelos narrativos (mais leitura e mais fonte) e deixar Salmos e sapienciais por último. **Recomendado: a ordem da tabela abaixo.**
 
 | # | Etapa | Status |
 |---|---|---|
-| 7.0 | **Preparo.** Em `build-contexto.mjs`: `OSIS` com os 39 protocanônicos, nos nomes do Theographic (`Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal`). Conferir a conversão MS → moderno nos casos difíceis (Salmos, Jl 3 / Ml 4, Dn 3, Ester). `base` dos 39 livros: relatório de nomes sem tradução por livro, que **não** são traduzidos aqui. Se D1 = (a): comando `base-manual` para os deuterocanônicos (Josefo + Easton + lugares por nome). `CTX_BOOKS` e a lista do `check-contexto` com o AT. `VERSION` +1. Commit + push. | ⏳ |
+| 7.0 | **Preparo.** Em `build-contexto.mjs`: `OSIS` com os 39 protocanônicos, nos nomes do Theographic (`Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal`). Conferir a conversão MS → moderno nos casos difíceis (Salmos, Jl 3 / Ml 4, Dn 3, Ester). `base` dos 39 livros: relatório de nomes sem tradução por livro, que **não** são traduzidos aqui. `CTX_BOOKS` e a lista do `check-contexto` com o AT. `VERSION` +1. Commit + push. | ⏳ |
 | 7.1 | **Gênesis I** (Gn 1–25, ~37), piloto do AT: medir o consumo. | ⏳ |
 | 7.2 | **Gênesis II** (Gn 25–50, ~37). | ⏳ |
 | 7.3 | **Êxodo (56)**, 2 etapas (Ex 1–18 · 19–40; o Tabernáculo em blocos). | ⏳ |
@@ -267,10 +267,11 @@ Escopo: **~1.260 perícopes em 46 livros** (as do estudo, `scripts/pericopes/*.t
 | 7.15 | **Jeremias (64) + Lamentações (5)**, 2 etapas. | ⏳ |
 | 7.16 | **Ezequiel (51) + Daniel (17)**, 2 etapas (Dn 13–14 conforme D1). | ⏳ |
 | 7.17 | **Profetas menores (69)**: Oseias a Malaquias, 2 etapas. | ⏳ |
-| 7.18 | **1–2 Macabeus (51)**, se D1 = (a): Josefo *Ant* 12–13. | ⏳ |
-| 7.19 | **Tobias (13) + Judite (16)**, se D1 = (a). | ⏳ |
+| 7.17b | **Base dos deuterocanônicos (D1 = a).** Comando `base-manual` em `build-contexto.mjs` para 1MA, 2MA, TOB e JDT: lugares por nome (via `contexto-nomes.json` ao contrário) com coordenadas do OpenBible, pessoas por nome com verbete Easton quando existir, Josefo por palavra-chave (*Ant* 12–13 para Macabeus). Mesma saída de `contexto-base/{ID}.json`, para `ctx-show`/`ctx-gen`/`check-contexto` funcionarem igual. | ⏳ |
+| 7.18 | **1–2 Macabeus (51)**: Josefo *Ant* 12–13. | ⏳ |
+| 7.19 | **Tobias (13) + Judite (16)**. | ⏳ |
 | 7.20 | **Jó (45) + Salmos (171)**, 2 etapas, regra 4 estrita (títulos dos salmos: Davi, Asaf, filhos de Coré; eventos da vida de Davi). | ⏳ |
-| 7.21 | **Provérbios (31), Eclesiastes (12), Cântico (9)** + Sabedoria, Eclesiástico e Baruc se D1 permitir. Espera-se pouco arquivo. | ⏳ |
+| 7.21 | **Provérbios (31), Eclesiastes (12), Cântico (9)**. Sabedoria, Eclesiástico e Baruc ficam de fora (D1 = b). Espera-se pouco arquivo. | ⏳ |
 | 7.22 | Teste no navegador (uma perícope de cada bloco), `VERSION` +1, commit + push. | ⏳ |
 
 Cada etapa: um subagente novo (modo de trabalho acima). Começa completando `contexto-nomes.json` com os nomes dos seus livros (o MS manda na grafia), depois `ctx-show` → spec → `ctx-gen` → `check-contexto` em "tudo certo" → linha desta tabela (`n/total`, puladas, avisos, possíveis erratas do MS só anotadas) → commit + push → MEMORY.md.
