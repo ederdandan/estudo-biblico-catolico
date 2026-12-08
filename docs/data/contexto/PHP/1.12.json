@@ -1,0 +1,23 @@
+{
+  "id": "PHP.1.12",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O Pretório",
+      "texto": "A palavra grega traduzida por \"Pretório\" (1,13) é militar: além do quartel-general e da residência do governador, designa a guarda pretoriana, os guardas imperiais a serviço direto do imperador.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Praetorium",
+      "original": "the praetorian guard, or the camp or quarters of the praetorian cohorts (Acts 28:16), the imperial guards in immediate attendance on the emperor"
+    },
+    {
+      "titulo": "A prisão não parou o Evangelho",
+      "texto": "A prisão de Paulo não impediu a pregação: o Evangelho se espalhou entre os soldados romanos com quem ele estava em contato constante.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippians, Epistle to",
+      "original": "The gospel spread very extensively among the Roman soldiers, with whom he was in constant contact"
+    }
+  ],
+  "revisado": false
+}

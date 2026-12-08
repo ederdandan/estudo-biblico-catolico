@@ -1,0 +1,91 @@
+{
+  "id": "PHM.1.8",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Onésimo",
+      "versos": [
+        "1:10"
+      ],
+      "resumo": "O nome quer dizer \"útil\". Escravo que, depois de roubar o seu senhor Filémon em Colossos, fugiu para Roma, onde Paulo o converteu e o mandou de volta com a carta.",
+      "original": "Useful, a slave who, after robbing his master Philemon (q.v.) at Colosse, fled to Rome, where he was converted by the apostle Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onesimus"
+    },
+    {
+      "nome": "Epafras",
+      "versos": [
+        "1:23"
+      ],
+      "resumo": "Paulo o chama \"muito amado companheiro no serviço\" e \"fiel ministro de Cristo\". Estava com ele em Roma; provavelmente foi o fundador da Igreja de Colossos. Em Filêmon é chamado \"companheiro de prisão\".",
+      "original": "He was a distinguished disciple, and probably the founder of the Colossian church.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Epaphras"
+    },
+    {
+      "nome": "Marcos",
+      "versos": [
+        "1:24"
+      ],
+      "resumo": "O evangelista, primo de Barnabé. Depois da \"grande desavença\" entre Paulo e Barnabé por sua causa, reconciliou-se com o apóstolo: estava com ele na primeira prisão em Roma.",
+      "original": "He, however, was evidently at length reconciled to the apostle, for he was with him in his first imprisonment at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mark"
+    },
+    {
+      "nome": "Aristarco",
+      "versos": [
+        "1:24"
+      ],
+      "resumo": "Natural de Tessalônica, companheiro de Paulo e, em Roma, seu \"companheiro de prisão\".",
+      "original": "He was Paul’s “fellow-prisoner” at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aristarchus"
+    },
+    {
+      "nome": "Demas",
+      "versos": [
+        "1:24"
+      ],
+      "resumo": "Companheiro e colaborador de Paulo na primeira prisão em Roma. Mais tarde o amor do mundo o venceu, e ele abandonou o apóstolo (2Tm 4,10).",
+      "original": "It appears, however, that the love of the world afterwards mastered him, and he deserted the apostle",
+      "origem": "ia+fonte",
+      "fonte": "easton:Demas"
+    },
+    {
+      "nome": "Lucas",
+      "versos": [
+        "1:24"
+      ],
+      "resumo": "O evangelista, um gentio, \"o médico amado\". Acompanhou Paulo a Roma e ficou com ele até o fim da primeira prisão.",
+      "original": "where he remains with him till the close of his first imprisonment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Luke"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "\"Útil\"",
+      "texto": "Onésimo quer dizer \"útil\": daí o jogo de Paulo, \"outrora te foi inútil, mas agora é muito útil\" (1,11).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onesimus",
+      "original": "Useful, a slave who"
+    },
+    {
+      "titulo": "Paulo paga a conta",
+      "texto": "Paulo se oferece para pagar a Filémon o que o escravo tivesse tirado e para assumir o dano que lhe causara.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onesimus",
+      "original": "Paul offers to pay to Philemon anything his slave had taken, and to bear the wrong he had done him."
+    },
+    {
+      "titulo": "Um preso que recebia visitas",
+      "texto": "A história do escravo fugitivo é uma prova notável da liberdade de acesso ao prisioneiro, concedida a todos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onesimus",
+      "original": "a remarkable evidence of the freedom of access to the prisoner which was granted to all"
+    }
+  ],
+  "revisado": false
+}

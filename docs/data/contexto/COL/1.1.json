@@ -1,0 +1,72 @@
+{
+  "id": "COL.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Colossos",
+      "versos": [
+        "1:2"
+      ],
+      "ident": "Colossae",
+      "lat": 37.78664,
+      "lon": 29.25994,
+      "fonte": "openbible:Colossae"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens. A mãe, Eunice, e a avó, Loide, eram conhecidas pela piedade; do pai só se sabe que era grego.",
+      "original": "We know nothing of his father but that he was a Greek",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    },
+    {
+      "nome": "Epafras",
+      "versos": [
+        "1:7"
+      ],
+      "resumo": "Paulo o chama \"muito amado companheiro no serviço\" e \"fiel ministro de Cristo\". Estava com ele em Roma; provavelmente foi o fundador da Igreja de Colossos. Em Filêmon é chamado \"companheiro de prisão\".",
+      "original": "He was a distinguished disciple, and probably the founder of the Colossian church.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Epaphras"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Paulo não conhecia Colossos",
+      "texto": "Ao que parece, Paulo ainda não tinha visitado Colossos quando escreveu; pelas menções a Epafras (1,7; 4,12) conclui-se que foi ele quem fundou a Igreja de lá.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Colossae",
+      "original": "It does not appear that Paul had visited this city when he wrote his letter to the church there"
+    },
+    {
+      "titulo": "Por que a carta",
+      "texto": "Paulo soube do estado da Igreja e escreveu para combater um falso ensino, que misturava o misticismo e o ascetismo orientais com o cristianismo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Colossians, Epistle to the",
+      "original": "Its object was to counteract false teaching."
+    },
+    {
+      "titulo": "Uma cidade de passagem",
+      "texto": "Colossos ficava na Frígia, junto ao rio Lico, perto da grande estrada de Éfeso ao Eufrates, e por isso tinha alguma importância comercial.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Colossae",
+      "original": "near the great road from Ephesus to the Euphrates, and was consequently of some mercantile importance"
+    }
+  ],
+  "revisado": false
+}

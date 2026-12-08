@@ -1,0 +1,37 @@
+{
+  "id": "PHP.2.19",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "2:19"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens. A mãe, Eunice, e a avó, Loide, eram conhecidas pela piedade; do pai só se sabe que era grego.",
+      "original": "We know nothing of his father but that he was a Greek",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    },
+    {
+      "nome": "Epafrodito",
+      "versos": [
+        "2:25"
+      ],
+      "resumo": "O mensageiro que veio de Filipos ter com Paulo, prisioneiro em Roma. Paulo fala dele com estima e afeto; ao voltar a Filipos, foi o portador da carta.",
+      "original": "On his return to Philippi he was the bearer of Paul’s letter to the church there.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Epaphroditus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A missão de Epafrodito",
+      "texto": "Os filipenses tinham mandado Epafrodito com donativos para as necessidades do apóstolo; quando ele voltou, Paulo mandou com ele esta carta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippians, Epistle to",
+      "original": "The Philippians had sent Epaphroditus, their messenger, with contributions to meet the necessities of the apostle"
+    }
+  ],
+  "revisado": false
+}

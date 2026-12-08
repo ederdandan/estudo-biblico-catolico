@@ -1,0 +1,67 @@
+{
+  "id": "PHM.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens. A mãe, Eunice, e a avó, Loide, eram conhecidas pela piedade; do pai só se sabe que era grego.",
+      "original": "We know nothing of his father but that he was a Greek",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    },
+    {
+      "nome": "Filémon",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Morador de Colossos, pessoa de certa importância. Conheceu o Evangelho por meio de Paulo e destacava-se na comunidade pela piedade e pela generosidade; o título de \"cooperador\" indica que ajudava a espalhar o Evangelho.",
+      "original": "He was brought to a knowledge of the gospel through the instrumentality of Paul (19)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philemon"
+    },
+    {
+      "nome": "Ápia",
+      "versos": [
+        "1:2"
+      ],
+      "resumo": "Cristã de Colossos; alguns pensam que era a mulher de Filémon.",
+      "original": "supposed by some to have been the wife of Philemon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apphia"
+    },
+    {
+      "nome": "Arquipo",
+      "versos": [
+        "1:2"
+      ],
+      "resumo": "\"Companheiro de armas\" de Paulo. Era da família de Filémon, provavelmente seu filho.",
+      "original": "He was a member of Philemon’s family, probably his son.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Archippus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma carta particular",
+      "texto": "É a única carta estritamente particular de Paulo que se conservou. Foi escrita em Roma, na mesma época das cartas aos Colossenses e aos Efésios.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philemon, Epistle to",
+      "original": "This epistle has the character of a strictly private letter, and is the only one of such epistles preserved to us."
+    }
+  ],
+  "revisado": false
+}

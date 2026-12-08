@@ -1,0 +1,27 @@
+{
+  "id": "EPH.6.10",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Tíquico",
+      "versos": [
+        "6:21"
+      ],
+      "resumo": "Cristão da Ásia, \"fiel ministro no Senhor\". Esteve com Paulo em Roma, de onde o apóstolo o mandou a Éfeso, provavelmente para edificar e animar a Igreja de lá.",
+      "original": "as having been with Paul at Rome, whence he sent him to Ephesus, probably for the purpose of building up and encouraging the church there",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tychicus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O portador das cartas",
+      "texto": "Tíquico levou esta carta, e também as cartas aos Colossenses e a Filêmon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Colossians, Epistle to the 2",
+      "original": "Tychicus was the bearer of the letter, as he was also of that to the Ephesians and to Philemon"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,144 @@
+{
+  "id": "COL.4.2",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Laodiceia",
+      "versos": [
+        "4:13",
+        "4:15",
+        "4:16"
+      ],
+      "ident": "Laodicea on the Lycus",
+      "lat": 37.835833,
+      "lon": 29.1075,
+      "fonte": "openbible:Laodicea"
+    },
+    {
+      "nome": "Hierápolis",
+      "versos": [
+        "4:13"
+      ],
+      "ident": "Hierapolis",
+      "lat": 37.926616,
+      "lon": 29.127375,
+      "fonte": "openbible:Hierapolis"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tíquico",
+      "versos": [
+        "4:7"
+      ],
+      "resumo": "Cristão da Ásia, \"fiel ministro no Senhor\". Esteve com Paulo em Roma, de onde o apóstolo o mandou a Éfeso, provavelmente para edificar e animar a Igreja de lá.",
+      "original": "as having been with Paul at Rome, whence he sent him to Ephesus, probably for the purpose of building up and encouraging the church there",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tychicus"
+    },
+    {
+      "nome": "Onésimo",
+      "versos": [
+        "4:9"
+      ],
+      "resumo": "O nome quer dizer \"útil\". Escravo que, depois de roubar o seu senhor Filémon em Colossos, fugiu para Roma, onde Paulo o converteu e o mandou de volta com a carta.",
+      "original": "Useful, a slave who, after robbing his master Philemon (q.v.) at Colosse, fled to Rome, where he was converted by the apostle Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onesimus"
+    },
+    {
+      "nome": "Aristarco",
+      "versos": [
+        "4:10"
+      ],
+      "resumo": "Natural de Tessalônica, companheiro de Paulo e, em Roma, seu \"companheiro de prisão\".",
+      "original": "He was Paul’s “fellow-prisoner” at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aristarchus"
+    },
+    {
+      "nome": "Marcos",
+      "versos": [
+        "4:10"
+      ],
+      "resumo": "O evangelista, primo de Barnabé. Depois da \"grande desavença\" entre Paulo e Barnabé por sua causa, reconciliou-se com o apóstolo: estava com ele na primeira prisão em Roma.",
+      "original": "He, however, was evidently at length reconciled to the apostle, for he was with him in his first imprisonment at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mark"
+    },
+    {
+      "nome": "Epafras",
+      "versos": [
+        "4:12"
+      ],
+      "resumo": "Paulo o chama \"muito amado companheiro no serviço\" e \"fiel ministro de Cristo\". Estava com ele em Roma; provavelmente foi o fundador da Igreja de Colossos. Em Filêmon é chamado \"companheiro de prisão\".",
+      "original": "He was a distinguished disciple, and probably the founder of the Colossian church.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Epaphras"
+    },
+    {
+      "nome": "Lucas",
+      "versos": [
+        "4:14"
+      ],
+      "resumo": "O evangelista, um gentio, \"o médico amado\". Acompanhou Paulo a Roma e ficou com ele até o fim da primeira prisão.",
+      "original": "where he remains with him till the close of his first imprisonment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Luke"
+    },
+    {
+      "nome": "Demas",
+      "versos": [
+        "4:14"
+      ],
+      "resumo": "Companheiro e colaborador de Paulo na primeira prisão em Roma. Mais tarde o amor do mundo o venceu, e ele abandonou o apóstolo (2Tm 4,10).",
+      "original": "It appears, however, that the love of the world afterwards mastered him, and he deserted the apostle",
+      "origem": "ia+fonte",
+      "fonte": "easton:Demas"
+    },
+    {
+      "nome": "Arquipo",
+      "versos": [
+        "4:17"
+      ],
+      "resumo": "\"Companheiro de armas\" de Paulo. Era da família de Filémon, provavelmente seu filho.",
+      "original": "He was a member of Philemon’s family, probably his son.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Archippus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A carta de Laodiceia",
+      "texto": "A carta \"de Laodiceia\" (4,16) era provavelmente a Carta aos Efésios, feita para circular entre as Igrejas; chegaria aos colossenses passando por Laodiceia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Laodicea, Epistle from",
+      "original": "was probably the Epistle to the Ephesians, as designed for general circulation"
+    },
+    {
+      "titulo": "O \"Castelo de Algodão\"",
+      "texto": "A Igreja de Hierápolis foi fundada na mesma época que a de Colossos. Hoje o lugar se chama Pambuk-Kalek, \"Castelo de Algodão\", pela cor branca dos penhascos ao pé dos quais estão as ruínas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hierapolis",
+      "original": "It now bears the name of Pambuk-Kalek, i.e., “Cotton Castle”, from the white appearance of the cliffs"
+    },
+    {
+      "titulo": "De Laodiceia a Hierápolis",
+      "texto": "Pelas coordenadas do OpenBible, Laodiceia fica a 10,2 km de Hierápolis.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Laodicea",
+        "openbible:Hierapolis"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "A assinatura de Paulo",
+      "texto": "Depois das saudações, Paulo fecha a carta com a sua saudação de próprio punho, como costumava (4,18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Colossians, Epistle to the 2",
+      "original": "He then closes this brief but striking epistle with his usual autograph salutation."
+    }
+  ],
+  "revisado": false
+}

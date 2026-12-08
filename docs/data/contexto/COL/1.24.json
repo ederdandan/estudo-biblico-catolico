@@ -1,0 +1,27 @@
+{
+  "id": "COL.1.24",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Laodiceia",
+      "versos": [
+        "2:1"
+      ],
+      "ident": "Laodicea on the Lycus",
+      "lat": 37.835833,
+      "lon": 29.1075,
+      "fonte": "openbible:Laodicea"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Laodiceia",
+      "texto": "Chamou-se primeiro Diospólis e depois Roas; o nome Laodiceia vem de Laódice, mulher de Antíoco II, rei da Síria, que a reconstruiu. Foi uma das cidades mais importantes e prósperas da Ásia Menor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Laodicea",
+      "original": "It was originally called Diospolis and then Rhoas, but afterwards Laodicea, from Laodice, the wife of Antiochus II., king of Syria, who rebuilt it."
+    }
+  ],
+  "revisado": false
+}

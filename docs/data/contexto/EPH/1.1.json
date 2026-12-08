@@ -1,0 +1,52 @@
+{
+  "id": "EPH.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Paulo em Éfeso",
+      "texto": "Na segunda visita, Paulo ficou em Éfeso \"três anos\": via na cidade a chave das províncias ocidentais da Ásia Menor. De Éfeso o Evangelho se espalhou por quase toda a Ásia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephesians, Epistle to",
+      "original": "he remained at Ephesus “three years,” for he found it was the key to the western provinces of Asia Minor"
+    },
+    {
+      "titulo": "Uma carta sem polêmica",
+      "texto": "Ao contrário da Carta aos Colossenses, a aos Efésios não parece ter nascido de alguma circunstância especial: é uma carta que brota do amor de Paulo por aquela Igreja e do desejo de que fosse instruída a fundo nas doutrinas do Evangelho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephesians, Epistle to",
+      "original": "That to the Ephesians does not seem to have originated in any special circumstances"
+    },
+    {
+      "titulo": "A maior cidade da Ásia",
+      "texto": "No tempo dos romanos, Éfeso tinha o título de \"primeira e maior metrópole da Ásia\"; seu teatro, o maior do mundo, comportava 50.000 espectadores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephesus",
+      "original": "In the time of the Romans it bore the title of “the first and greatest metropolis of Asia.”"
+    }
+  ],
+  "revisado": false
+}

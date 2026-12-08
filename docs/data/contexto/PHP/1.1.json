@@ -1,0 +1,69 @@
+{
+  "id": "PHP.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Filipos",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Philippi",
+      "lat": 41.012072,
+      "lon": 24.284576,
+      "fonte": "openbible:Philippi"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens. A mãe, Eunice, e a avó, Loide, eram conhecidas pela piedade; do pai só se sabe que era grego.",
+      "original": "We know nothing of his father but that he was a Greek",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quando foi escrita",
+      "texto": "Paulo escreveu aos filipenses nos dois anos em que esteve \"em cadeias\" em Roma, provavelmente no começo do ano 62 ou no fim de 61.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippians, Epistle to",
+      "original": "probably early in the year A.D. 62 or in the end of 61"
+    },
+    {
+      "titulo": "A primeira Igreja da Europa",
+      "texto": "A Igreja de Filipos foi as primícias do cristianismo europeu, e a afeição entre ela e o apóstolo era muito grande.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippians, Epistle to",
+      "original": "The church at Philippi was the first-fruits of European Christianity."
+    },
+    {
+      "titulo": "Uma \"Roma em miniatura\"",
+      "texto": "No tempo de Augusto, Filipos tornou-se colônia romana, um povoado militar de soldados romanos, governado por magistrados nomeados diretamente de Roma.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippi 1",
+      "original": "It was a “miniature Rome,” under the municipal law of Rome"
+    },
+    {
+      "titulo": "O nome da cidade",
+      "texto": "Filipe da Macedônia fortificou a antiga cidade trácia de Crenides (\"a fonte\") e lhe deu o seu nome.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippi 1",
+      "original": "Philip of Macedonia fortified the old Thracian town of Crenides, and called it after his own name Philippi"
+    }
+  ],
+  "revisado": false
+}

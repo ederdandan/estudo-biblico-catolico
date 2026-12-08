@@ -1,0 +1,47 @@
+{
+  "id": "PHP.4.2",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Evódia",
+      "versos": [
+        "4:2"
+      ],
+      "resumo": "Cristã da Igreja de Filipos que trabalhou muito com Paulo pelo Evangelho. O pedido de concórdia faz pensar que estava em desavença com Síntique.",
+      "original": "From this it seems they had been at variance with each other.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euodias"
+    },
+    {
+      "nome": "Síntique",
+      "versos": [
+        "4:2"
+      ],
+      "resumo": "Cristã da Igreja de Filipos, a quem Paulo pede que tenha os mesmos sentimentos que Evódia.",
+      "original": "a female member of the church at Philippi, whom Paul beseeches to be of one mind with Euodias",
+      "origem": "ia+fonte",
+      "fonte": "easton:Syntyche"
+    },
+    {
+      "nome": "Clemente",
+      "versos": [
+        "4:3"
+      ],
+      "resumo": "Cristão de Filipos, colaborador de Paulo, cujo nome está \"no livro da vida\".",
+      "original": "a Christian of Philippi, Paul’s “fellow-labourer,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Clement"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Clemente de Roma?",
+      "texto": "Escritores antigos achavam que este Clemente era o Clemente de Roma, conhecido na história da Igreja, autor de uma Carta aos Coríntios cujo único manuscrito conhecido vem anexado ao Códice Alexandrino.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Clement",
+      "original": "It was an opinion of ancient writers that he was the Clement of Rome whose name is well known in church history"
+    }
+  ],
+  "revisado": false
+}

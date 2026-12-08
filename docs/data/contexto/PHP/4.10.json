@@ -1,0 +1,55 @@
+{
+  "id": "PHP.4.10",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "4:15"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Tessalonica",
+      "versos": [
+        "4:16"
+      ],
+      "ident": "Thessaloniki",
+      "lat": 40.637771,
+      "lon": 22.945767,
+      "fonte": "openbible:Thessalonica"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Epafrodito",
+      "versos": [
+        "4:18"
+      ],
+      "resumo": "O mensageiro que veio de Filipos ter com Paulo, prisioneiro em Roma. Paulo fala dele com estima e afeto; ao voltar a Filipos, foi o portador da carta.",
+      "original": "On his return to Philippi he was the bearer of Paul’s letter to the church there.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Epaphroditus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Só os filipenses ajudaram",
+      "texto": "Só os filipenses, entre todas as Igrejas, ajudaram Paulo com donativos, e ele o agradece (4,15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippians, Epistle to",
+      "original": "They alone of all the churches helped him by their contributions, which he gratefully acknowledges"
+    },
+    {
+      "titulo": "Pobres e generosos",
+      "texto": "Os convertidos da Macedônia eram, em geral, muito pobres (2Cor 8,2), e mesmo assim sustentavam de mão aberta o missionário e a sua obra.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippians, Epistle to",
+      "original": "It is remarkable that the Macedonian converts were, as a class, very poor (2 Cor. 8:2)"
+    }
+  ],
+  "revisado": false
+}

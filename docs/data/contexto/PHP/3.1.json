@@ -1,0 +1,30 @@
+{
+  "id": "PHP.3.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Benjamim",
+      "versos": [
+        "3:5"
+      ],
+      "resumo": "Filho mais novo de Jacó e Raquel; a mãe morreu ao dar-lhe à luz. Paulo diz ser \"da tribo de Benjamim\" (3,5).",
+      "original": "The younger son of Jacob by Rachel (Gen. 35:18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benjamin 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um nome benjamita",
+      "texto": "O primeiro rei dos judeus, Saul, era da tribo de Benjamim. Saulo era também o nome de circuncisão de Paulo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Benjamin 1",
+        "easton:Paul"
+      ],
+      "original": "The first king of the Jews was Saul, a Benjamite."
+    }
+  ],
+  "revisado": false
+}
