@@ -225,7 +225,7 @@ Escopo: **223 perícopes** em 21 livros (Rm 30 · 1Cor 26 · 2Cor 16 · Gl 11 ·
 
 Cada etapa termina com: `node scripts/estudo.mjs check-contexto LIVRO` em "tudo certo" → atualizar a linha aqui (`n/total`, puladas) → commit + push. Lote = 6–8 perícopes.
 
-**Custo esperado:** com conversa curta e perícopes vazias puladas, algo como 0,3–0,4% do `/usage` por perícope, ~70–90% no total. Medir no fim da 6b.1 e ajustar.
+**Custo esperado:** com conversa curta e perícopes vazias puladas, algo como 0,3–0,4% do `/usage` por perícope, ~70–90% no total. Medir no fim da 6b.1 e ajustar. **Medido (2026-12-08):** 6b.0 + 6b.1 numa conversa só = 0% → 23% do `/usage` (o preparo, com a tabela de ~110 nomes e as erratas, foi talvez metade disso). Romanos: ~0,4% por perícope do livro, ~1% por arquivo criado. Projeção para as 193 restantes: ~60–80%, dentro do previsto; manter conversas de 1 etapa (ou 2 etapas pequenas).
 
 **Prompt de retomada (conversa nova):** "Leia o PLANO-ESTUDO.md, seção Fase 6b, e faça a próxima etapa pendente. Siga as regras para gastar menos."
 
