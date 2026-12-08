@@ -1,0 +1,29 @@
+{
+  "id": "1PE.3.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Sara",
+      "versos": [
+        "3:6"
+      ],
+      "resumo": "Esposa e, ao mesmo tempo, meia-irmã de Abraão; morreu com 127 anos, a única mulher da Escritura cuja idade é registrada.",
+      "original": "the wife and at the same time the half-sister of Abraham",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah"
+    },
+    {
+      "nome": "Abraão",
+      "versos": [
+        "3:6"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

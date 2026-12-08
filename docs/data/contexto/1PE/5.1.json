@@ -1,0 +1,29 @@
+{
+  "id": "1PE.5.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Silvano",
+      "versos": [
+        "5:12"
+      ],
+      "resumo": "Silas, membro destacado da Igreja de Jerusalém, companheiro de Paulo na segunda viagem; nas cartas aparece com o nome de Silvano.",
+      "original": "He is referred to in the epistles under the name of Silvanus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Silas"
+    },
+    {
+      "nome": "Marcos",
+      "versos": [
+        "5:13"
+      ],
+      "resumo": "O evangelista. É provável que tenha sido convertido por Pedro na casa de sua mãe, Maria, em Jerusalém; por isso Pedro o chama de \"filho\".",
+      "original": "it is probable that it was here that he was converted by Peter, who calls him his “son” (1 Pet. 5:13)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mark"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

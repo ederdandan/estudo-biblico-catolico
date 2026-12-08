@@ -1,0 +1,142 @@
+{
+  "id": "JUD.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "1:5"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Sodoma",
+      "versos": [
+        "1:7"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Sodom"
+    },
+    {
+      "nome": "Gomorra",
+      "versos": [
+        "1:7"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Gomorrah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Judas",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Um dos dois apóstolos com este nome, chamado também Lebeu ou Tadeu (o outro é Judas Iscariotes).",
+      "original": "called also Lebbaeus or Thaddaeus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jude"
+    },
+    {
+      "nome": "Tiago",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Filho de Alfeu, ou Cléofas, \"irmão\" (parente próximo) do Senhor; chamado Tiago \"o Menor\", provavelmente por ser de baixa estatura.",
+      "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord (Gal. 1:18, 19), called James “the Less,” or “the Little,” probably because he was of low stature",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    },
+    {
+      "nome": "Miguel",
+      "versos": [
+        "1:9"
+      ],
+      "resumo": "Título de um dos principais anjos (Dn 10,13.21; 12,1), que tinha a seu cargo Israel como nação.",
+      "original": "He had special charge of Israel as a nation.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michael 1"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "1:9"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Caim",
+      "versos": [
+        "1:11"
+      ],
+      "resumo": "Primogênito de Adão e Eva, lavrador; matou o irmão Abel (1Jo 3,12).",
+      "original": "The first-born son of Adam and Eve",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cain 1"
+    },
+    {
+      "nome": "Balaão",
+      "versos": [
+        "1:11"
+      ],
+      "resumo": "Não podendo amaldiçoar Israel, sugeriu um modo de fazer cair sobre ele o desagrado divino (Nm 25).",
+      "original": "Though Balaam could not curse Israel, yet he suggested a mode by which the divine displeasure might be caused to descend upon them",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    },
+    {
+      "nome": "Coré",
+      "versos": [
+        "1:11"
+      ],
+      "resumo": "Levita, filho de Isaar; encabeçou, com Datã e Abirão, a rebelião contra Moisés e Aarão no deserto.",
+      "original": "a rebellion against Moses and Aaron, headed by Korah, Dathan, and Abiram",
+      "origem": "ia+fonte",
+      "fonte": "easton:Korah 2"
+    },
+    {
+      "nome": "Henoch",
+      "versos": [
+        "1:14"
+      ],
+      "resumo": "Filho de Jarede e pai de Matusalém; foi \"o sétimo depois de Adão\", distinto do filho de Caim. Só em Judas se fala da sua profecia.",
+      "original": "Mention is made of Enoch’s prophesying only in Jude 1:14.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Enoch 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O autor",
+      "texto": "O autor é \"Judas, irmão de Tiago\", o Menor, chamado também Lebeu (Mt 10,3) e Tadeu (Mc 3,18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jude, Epistle of",
+      "original": "The author was “Judas, the brother of James” the Less (Jude 1:1), called also Lebbaeus (Matt. 10:3) and Thaddaeus (Mark 3:18)."
+    },
+    {
+      "titulo": "Parente de 2 Pedro",
+      "texto": "A notável semelhança desta carta com 2 Pedro sugere que o autor de uma tinha visto a carta do outro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jude, Epistle of",
+      "original": "The striking resemblance this epistle bears to 2 Peter suggests the idea that the author of the one had seen the epistle of the other."
+    },
+    {
+      "titulo": "Coré segundo Josefo",
+      "texto": "Josefo descreve Coré como um hebreu de destaque pela família e pela riqueza, bom orador e hábil em persuadir o povo, que viu a grande dignidade de Moisés.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.2.2",
+      "original": "Corah, a Hebrew of principal account, both by his family and by his wealth, one that was also able to speak well, and one that could easily persuade the people by his speeches, saw that Moses was in an exceeding great dignity"
+    }
+  ],
+  "revisado": false
+}

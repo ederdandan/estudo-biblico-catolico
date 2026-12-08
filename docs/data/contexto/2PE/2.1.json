@@ -1,0 +1,78 @@
+{
+  "id": "2PE.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Sodoma",
+      "versos": [
+        "2:6"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Sodom"
+    },
+    {
+      "nome": "Gomorra",
+      "versos": [
+        "2:6"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Gomorrah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Noé",
+      "versos": [
+        "2:5"
+      ],
+      "resumo": "Neto de Matusalém e filho de Lamec. Enquanto a arca era construída, deu testemunho constante contra a incredulidade e a maldade da sua geração.",
+      "original": "Noah bore constant testimony against the unbelief and wickedness of that generation (1 Pet. 3:18-20; 2 Pet. 2:5)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Noah"
+    },
+    {
+      "nome": "Loth",
+      "versos": [
+        "2:7"
+      ],
+      "resumo": "Filho de Harã e sobrinho de Abraão. Separou-se do tio e foi morar em Sodoma, onde a sua alma justa se afligia dia após dia.",
+      "original": "the son of Haran, and nephew of Abraham",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lot"
+    },
+    {
+      "nome": "Balaão",
+      "versos": [
+        "2:15"
+      ],
+      "resumo": "Filho de Beor, homem de certa posição entre os madianitas, que morava em Petor, na Mesopotâmia. Chamado por Balac para amaldiçoar Israel, não o conseguiu; Pedro se refere ao fato como acontecimento histórico.",
+      "original": "The apostle Peter refers (2 Pet. 2:15, 16) to this as an historical event.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    },
+    {
+      "nome": "Bosor",
+      "versos": [
+        "2:15"
+      ],
+      "resumo": "Beor, pai de Balaão; em 2Pd 2,15 é chamado Bosor.",
+      "original": "In 2 Pet. 2:15 he is called Bosor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beor 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nenhum vestígio",
+      "texto": "O Easton (1897) observa que não se achou vestígio de Sodoma nem das outras cidades da planície, tão completa foi a sua destruição.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sodom",
+      "original": "No trace of it or of the other cities of the plain has been discovered, so complete was their destruction."
+    }
+  ],
+  "revisado": false
+}

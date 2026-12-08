@@ -1,0 +1,41 @@
+{
+  "id": "2PE.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Simeão Pedro",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.",
+      "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Pouco antes da morte",
+      "texto": "A carta parece ter sido escrita pouco antes da morte do apóstolo (1,14: \"dentro em breve, deixarei o meu tabernáculo\").",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter, Second Epistle of",
+      "original": "It appears to have been written shortly before the apostle’s death (1:14)."
+    },
+    {
+      "titulo": "Quando morreu Pedro",
+      "texto": "Onde e quando Pedro morreu não se sabe com certeza; o Easton diz que provavelmente entre os anos 64 e 67.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter",
+      "original": "Where or when he died is not certainly known. Probably he died between A.D. 64 and 67."
+    },
+    {
+      "titulo": "A autoria",
+      "texto": "A autenticidade da carta foi muito discutida, mas, segundo o Easton, o peso das provas é todo a favor de que seja obra do apóstolo cujo nome traz.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter, Second Epistle of",
+      "original": "the weight of evidence is wholly in favour of its claim to be the production of the apostle whose name it bears"
+    }
+  ],
+  "revisado": false
+}

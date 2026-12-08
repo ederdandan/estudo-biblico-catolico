@@ -1,0 +1,30 @@
+{
+  "id": "2JN.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A Senhora eleita",
+      "texto": "A carta é dirigida à \"Senhora eleita\" e termina com a saudação dos filhos de sua \"irmã Eleita\". Alguns leem, em vez de \"senhora\", o nome próprio Kyria.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John, Second Epistle of",
+      "original": "some would read instead of “lady” the proper name Kyria"
+    },
+    {
+      "titulo": "Sete de treze",
+      "texto": "Dos treze versículos desta carta, sete estão também na Primeira Carta de João.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John, Second Epistle of",
+      "original": "Of the thirteen verses composing this epistle seven are in the First Epistle."
+    },
+    {
+      "titulo": "Quando e de onde",
+      "texto": "A Segunda e a Terceira Cartas foram escritas provavelmente pouco depois da Primeira, em Éfeso.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John, Third Epistle of",
+      "original": "The Second and Third Epistles were probably written soon after the First, and from Ephesus."
+    }
+  ],
+  "revisado": false
+}

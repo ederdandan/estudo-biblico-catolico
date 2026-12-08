@@ -1,0 +1,23 @@
+{
+  "id": "1JN.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Quem escreveu e onde",
+      "texto": "É a quarta das cartas católicas ou \"gerais\". Foi escrita, evidentemente, por João evangelista, provavelmente também em Éfeso, quando o autor já estava em idade avançada.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John, First Epistle of",
+      "original": "The fourth of the catholic or “general” epistles. It was evidently written by John the evangelist, and probably also at Ephesus, and when the writer was in advanced age."
+    },
+    {
+      "titulo": "O propósito",
+      "texto": "O propósito do apóstolo (1,1-4) é anunciar o Verbo da vida aos destinatários, para que estejam em comunhão com o Pai e com o seu Filho Jesus Cristo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John, First Epistle of",
+      "original": "The purpose of the apostle (1:1-4) is to declare the Word of Life to those to whom he writes, in order that they might be united in fellowship with the Father and his Son Jesus Christ."
+    }
+  ],
+  "revisado": false
+}

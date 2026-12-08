@@ -1,0 +1,47 @@
+{
+  "id": "3JN.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Gaio",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Cristão a quem João dirigiu a sua terceira carta.",
+      "original": "to whom John addressed his third epistle",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaius 3"
+    },
+    {
+      "nome": "Diótrefes",
+      "versos": [
+        "1:9"
+      ],
+      "resumo": "O nome quer dizer \"nutrido por Júpiter\". Repreendido por João por causa do seu orgulho.",
+      "original": "Jove-nourished, rebuked by John for his pride",
+      "origem": "ia+fonte",
+      "fonte": "easton:Diotrephes"
+    },
+    {
+      "nome": "Demétrio",
+      "versos": [
+        "1:12"
+      ],
+      "resumo": "Cristão de quem se diz que tem bom testemunho de todos e da própria verdade.",
+      "original": "A Christian who is spoken of as having “a good report of all men, and of the truth itself”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Demetrius 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Por que foi escrita",
+      "texto": "Para recomendar a Gaio alguns cristãos que eram estrangeiros no lugar onde ele vivia e que tinham ido para lá pregar o Evangelho (v. 7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:John, Third Epistle of",
+      "original": "It was written for the purpose of commending to Gaius some Christians who were strangers in the place where he lived, and who had gone thither for the purpose of preaching the gospel (ver. 7)."
+    }
+  ],
+  "revisado": false
+}

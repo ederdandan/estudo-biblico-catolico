@@ -1,0 +1,27 @@
+{
+  "id": "2PE.3.11",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "3:15"
+      ],
+      "resumo": "Natural de Tarso, capital da Cilícia, província romana no sudeste da Ásia Menor.",
+      "original": "He was a native of Tarsus, the capital of Cilicia, a Roman province in the south-east of Asia Minor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Pedro cita as cartas de Paulo",
+      "texto": "A carta traz (3,15-16) uma notável referência às cartas de Paulo. Alguns pensam que se refere a 1Ts 4,13–5,11.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter, Second Epistle of",
+      "original": "It also contains (3:15, 16) a remarkable reference to Paul’s epistles. Some think this reference is to 1 Thess. 4:13-5:11."
+    }
+  ],
+  "revisado": false
+}

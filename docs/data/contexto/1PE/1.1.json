@@ -1,0 +1,92 @@
+{
+  "id": "1PE.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ponto",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Pontus",
+      "lat": 40.68,
+      "lon": 37.83,
+      "fonte": "openbible:Pontus"
+    },
+    {
+      "nome": "Galácia",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Galatia",
+      "lat": 39.266667,
+      "lon": 32.983333,
+      "fonte": "openbible:Galatia"
+    },
+    {
+      "nome": "Capadócia",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Cappadocia",
+      "lat": 38.670556,
+      "lon": 34.839167,
+      "fonte": "openbible:Cappadocia"
+    },
+    {
+      "nome": "Ásia",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    },
+    {
+      "nome": "Bitínia",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Bithynia",
+      "lat": 40.5,
+      "lon": 31,
+      "fonte": "openbible:Bithynia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Pedro",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.",
+      "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Aos dispersos",
+      "texto": "Segundo o Easton, a carta se dirige aos \"estrangeiros dispersos\", isto é, aos judeus da Dispersão (a Diáspora), para confirmá-los na doutrina que já tinham recebido.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter, First Epistle of",
+      "original": "This epistle is addressed to “the strangers scattered abroad”, i.e., to the Jews of the Dispersion (the Diaspora). Its object is to confirm its readers in the doctrines they had been already taught."
+    },
+    {
+      "titulo": "O apóstolo da esperança",
+      "texto": "Pedro já foi chamado \"o apóstolo da esperança\", porque esta carta é cheia de palavras de conforto e ânimo para sustentar uma \"esperança viva\" (1,3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter, First Epistle of",
+      "original": "Peter has been called “the apostle of hope,” because this epistle abounds with words of comfort and encouragement fitted to sustain a “lively hope.”"
+    },
+    {
+      "titulo": "Os cristãos da Bitínia",
+      "texto": "A Bitínia ficou conhecida na história da Igreja como a província governada por Plínio, procônsul romano, que, sem saber como proceder com os numerosos cristãos levados ao seu tribunal, escreveu ao imperador Trajano pedindo instruções (c. 107).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bithynia",
+      "original": "It is noted in church history as the province ruled over by Pliny as Roman proconsul, who was perplexed as to the course he should take with the numerous Christians brought before his tribunal on account of their profession of Christianity and their conduct, and wrote to Trajan, the emperor, for instructions (A.D. 107)."
+    }
+  ],
+  "revisado": false
+}
