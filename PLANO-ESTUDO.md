@@ -229,6 +229,56 @@ Cada etapa termina com: `node scripts/estudo.mjs check-contexto LIVRO` em "tudo 
 
 **Prompt de retomada (conversa nova):** "Leia o PLANO-ESTUDO.md, seção Fase 6b, e faça a próxima etapa pendente. Siga as regras para gastar menos."
 
+**Modo de trabalho usado na 6b.4–6b.8 (2026-12-08):** um subagente novo por etapa (contexto limpo, equivale ao `/clear`), que lê este plano, faz a etapa, atualiza a linha, faz commit + push e atualiza o MEMORY.md; a conversa principal só confere `git status`, o commit e o `check-contexto` e abre o próximo. Funcionou bem: ~90–130 mil tokens por etapa de 25–40 perícopes.
+
+### Fase 7: Contexto do Antigo Testamento ⏳ (planejada em 2026-12-08, aguardando as decisões D1–D3)
+
+Escopo: **~1.260 perícopes em 46 livros** (as do estudo, `scripts/pericopes/*.txt`). Mesmo schema, validador, `ctx-gen`/`ctx-show`/`ctx-dist` e regras da Fase 6 e 6b (nada inventado; regra 4: só arquivo com 2+ itens de verdade; 0–4 curiosidades; nomes na grafia do Matos Soares; numeração do MS).
+
+**O que muda em relação ao NT:**
+- **Fontes mais ricas nos livros narrativos.** O Theographic tem ~3.000 pessoas e 501 eventos datados, e o OpenBible tem milhares de lugares do AT (Josué, Jeremias, Isaías, Reis, Gênesis e Juízes são os que mais têm). Josefo, *Antiguidades* 1–11, reconta quase toda a história de Gênesis a Ester, e os livros 12–13 recontam 1 Macabeus. Os narrativos devem ter arquivo em quase todas as perícopes; os sapienciais e os Salmos, em poucas.
+- **Os deuterocanônicos não estão no Theographic nem no OpenBible:** Tobias, Judite, 1–2 Macabeus, Sabedoria, Eclesiástico, Baruc, Dn 13–14 e os acréscimos de Ester (~230 perícopes). Ver D1.
+- **Tabela de nomes:** o AT traz centenas de nomes novos, com grafias da Vulgata (Josué, Nabucodonosor, Ezequias, Isaí/Jessé…). Em vez de uma tabela gigante no preparo, **cada etapa completa `contexto-nomes.json` só com os nomes dos seus livros**, conferindo no MS.
+- **Salmos:** numeração da Vulgata (o título é o v. 1); a conversão para o Theographic usa `versificacao.json`, que já cobre PSA.
+- **O Easton é protestante e do séc. XIX:** chama os deuterocanônicos de "apócrifos" e às vezes data os profetas pela crítica da época. Não usar frases sobre canonicidade nem polêmica confessional (regra já aplicada em Tg, 1Pd e Ap).
+
+**Decisões pendentes (do usuário):**
+- **D1. Deuterocanônicos.** (a) Base manual só com Josefo e Easton por palavra-chave, reaproveitando as coordenadas do OpenBible de lugares que também aparecem nos protocanônicos (Jerusalém, Jope, Antioquia, Nínive, Ecbátana…). Vale a pena em 1–2 Macabeus (Josefo é paralelo direto), Tobias e Judite. (b) Pular os sapienciais deuterocanônicos (Sabedoria, Eclesiástico, Baruc), que quase não têm pessoa nem lugar. **Recomendado: (a) para 1–2Mc, Tb e Jt; (b) para Sb, Eclo e Br.**
+- **D2. Datas antigas.** O Theographic data os patriarcas e o Êxodo por uma cronologia tradicional (ex.: os 430 anos de Gl 3,17 começam em c. 1920 a.C.). Mostrar sempre com "c." e uma nota fixa ("cronologia tradicional do Theographic, estimativa"), ou não mostrar `quando` antes da monarquia. **Recomendado: mostrar com a nota.**
+- **D3. Ordem.** Começar pelos narrativos (mais leitura e mais fonte) e deixar Salmos e sapienciais por último. **Recomendado: a ordem da tabela abaixo.**
+
+| # | Etapa | Status |
+|---|---|---|
+| 7.0 | **Preparo.** Em `build-contexto.mjs`: `OSIS` com os 39 protocanônicos, nos nomes do Theographic (`Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal`). Conferir a conversão MS → moderno nos casos difíceis (Salmos, Jl 3 / Ml 4, Dn 3, Ester). `base` dos 39 livros: relatório de nomes sem tradução por livro, que **não** são traduzidos aqui. Se D1 = (a): comando `base-manual` para os deuterocanônicos (Josefo + Easton + lugares por nome). `CTX_BOOKS` e a lista do `check-contexto` com o AT. `VERSION` +1. Commit + push. | ⏳ |
+| 7.1 | **Gênesis I** (Gn 1–25, ~37), piloto do AT: medir o consumo. | ⏳ |
+| 7.2 | **Gênesis II** (Gn 25–50, ~37). | ⏳ |
+| 7.3 | **Êxodo (56)**, 2 etapas (Ex 1–18 · 19–40; o Tabernáculo em blocos). | ⏳ |
+| 7.4 | **Josué (27)**, com muitos lugares e distâncias. | ⏳ |
+| 7.5 | **Juízes (30) + Rute (4)**. | ⏳ |
+| 7.6 | **1 Samuel (36)**. | ⏳ |
+| 7.7 | **2 Samuel (30)**. | ⏳ |
+| 7.8 | **1 Reis (29)**. | ⏳ |
+| 7.9 | **2 Reis (30)**: Assíria, Babilônia, datas dos reis. | ⏳ |
+| 7.10 | **Números (36) + Levítico (29)**: Levítico quase todo pulado. | ⏳ |
+| 7.11 | **Deuteronômio (35)**. | ⏳ |
+| 7.12 | **1–2 Crônicas (61)**: muito paralelo com Samuel e Reis; reaproveitar verbetes e nomes. | ⏳ |
+| 7.13 | **Esdras (10) + Neemias (13) + Ester (16)**: Ciro, Artaxerxes, Susa; acréscimos de Ester conforme D1. | ⏳ |
+| 7.14 | **Isaías (64)**, 2 etapas. | ⏳ |
+| 7.15 | **Jeremias (64) + Lamentações (5)**, 2 etapas. | ⏳ |
+| 7.16 | **Ezequiel (51) + Daniel (17)**, 2 etapas (Dn 13–14 conforme D1). | ⏳ |
+| 7.17 | **Profetas menores (69)**: Oseias a Malaquias, 2 etapas. | ⏳ |
+| 7.18 | **1–2 Macabeus (51)**, se D1 = (a): Josefo *Ant* 12–13. | ⏳ |
+| 7.19 | **Tobias (13) + Judite (16)**, se D1 = (a). | ⏳ |
+| 7.20 | **Jó (45) + Salmos (171)**, 2 etapas, regra 4 estrita (títulos dos salmos: Davi, Asaf, filhos de Coré; eventos da vida de Davi). | ⏳ |
+| 7.21 | **Provérbios (31), Eclesiastes (12), Cântico (9)** + Sabedoria, Eclesiástico e Baruc se D1 permitir. Espera-se pouco arquivo. | ⏳ |
+| 7.22 | Teste no navegador (uma perícope de cada bloco), `VERSION` +1, commit + push. | ⏳ |
+
+Cada etapa: um subagente novo (modo de trabalho acima). Começa completando `contexto-nomes.json` com os nomes dos seus livros (o MS manda na grafia), depois `ctx-show` → spec → `ctx-gen` → `check-contexto` em "tudo certo" → linha desta tabela (`n/total`, puladas, avisos, possíveis erratas do MS só anotadas) → commit + push → MEMORY.md.
+
+**Custo esperado:** bem maior que o da 6b. São ~5,5 vezes mais perícopes, e os livros narrativos terão arquivo em quase todas, com mais pessoas e lugares. A estimativa grosseira é de 3 a 5 vezes o consumo da Fase 6b inteira, espalhado por várias janelas de uso. **Medir no piloto (7.1)** e ajustar o tamanho das etapas: se Gênesis I passar de ~150 mil tokens, dividir as próximas em etapas de 20–25 perícopes.
+
+**Prompt de retomada:** "Leia o PLANO-ESTUDO.md, seção Fase 7, e faça a próxima etapa pendente com um subagente novo por etapa."
+
 **Schema** (`docs/data/contexto/{ID}/{c}.{v}.json`):
 ```json
 {
