@@ -1,0 +1,45 @@
+{
+  "id": "HEB.4.14",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "5:4"
+      ],
+      "resumo": "Filho mais velho de Amrão e Jocabed, da tribo de Levi. Nasceu no Egito, três anos antes do irmão Moisés.",
+      "original": "He was born in Egypt three years before his brother Moses",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    },
+    {
+      "nome": "Melquisedeque",
+      "versos": [
+        "5:6",
+        "5:10"
+      ],
+      "resumo": "\"Rei de justiça\", rei de Salém. Tudo o que se sabe dele está em Gn 14,18-20; no Antigo Testamento só volta a aparecer no Salmo citado em 5,6 (Sl 109,4 no Matos Soares).",
+      "original": "All we know of him is recorded in Gen. 14:18-20. He is subsequently mentioned only once in the Old Testament, in Ps. 110:4.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melchizedek"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Figura do sacerdócio de Cristo",
+      "texto": "O ofício, as vestes e o ministério do sumo sacerdote eram figura do sacerdócio de Nosso Senhor (4,14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:High priest 4",
+      "original": "The office, dress, and ministration of the high priest were typical of the priesthood of our Lord (Heb. 4:14; 7:25; 9:12, etc.)."
+    },
+    {
+      "titulo": "De Aarão a Fanias",
+      "texto": "Calcula-se que houve ao todo 83 sumos sacerdotes, de Aarão (c. 1657 a.C.) a Fanias (70 d.C.).",
+      "origem": "ia+fonte",
+      "fonte": "easton:High priest 4",
+      "original": "It is supposed that there were in all eighty-three high priests, beginning with Aaron (B.C. 1657) and ending with Phannias (A.D. 70)."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,101 @@
+{
+  "id": "HEB.11.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abel",
+      "versos": [
+        "11:4"
+      ],
+      "resumo": "O nome quer dizer \"sopro\" ou \"vaidade\". Segundo filho de Adão e Eva, foi morto pelo irmão Caim.",
+      "original": "a breath, or vanity, the second son of Adam and Eve. He was put to death by his brother Cain",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abel"
+    },
+    {
+      "nome": "Henoch",
+      "versos": [
+        "11:5"
+      ],
+      "resumo": "Filho de Jared e pai de Matusalém. Depois do nascimento de Matusalém, \"andou com Deus\" trezentos anos e foi trasladado sem passar pela morte; viveu ao todo 365 anos.",
+      "original": "After the birth of Methuselah, Enoch “walked with God three hundred years” (Gen. 5:22-24), when he was translated without tasting death. His whole life on earth was three hundred and sixty-five years.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Enoch 2"
+    },
+    {
+      "nome": "Noé",
+      "versos": [
+        "11:7"
+      ],
+      "resumo": "O nome quer dizer \"descanso\". É visto como o elo entre o mundo antigo e o novo: o segundo grande antepassado da família humana.",
+      "original": "This patriarch is rightly regarded as the connecting link between the old and the new world. He is the second great progenitor of the human family.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Noah"
+    },
+    {
+      "nome": "Abraão",
+      "versos": [
+        "11:8"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "11:9"
+      ],
+      "resumo": "Filho único de Abraão e Sara; dos três patriarcas, o que viveu mais tempo.",
+      "original": "The only son of Abraham by Sarah. He was the longest lived of the three patriarchs",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    },
+    {
+      "nome": "Jacob",
+      "versos": [
+        "11:9"
+      ],
+      "resumo": "O nome quer dizer \"o que segue nos calcanhares\", \"suplantador\"; o segundo dos gêmeos de Isaac e Rebeca.",
+      "original": "One who follows on another’s heels; supplanter, (Gen. 25:26; 27:36; Hos. 12:2-4), the second born of the twin sons of Isaac by Rebekah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jacob"
+    },
+    {
+      "nome": "Sara",
+      "versos": [
+        "11:11"
+      ],
+      "resumo": "O nome quer dizer \"princesa\"; mulher e ao mesmo tempo meia-irmã de Abraão.",
+      "original": "Princess, the wife and at the same time the half-sister of Abraham",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Antes do dilúvio",
+      "texto": "Quando Henoch foi trasladado, só Adão, até onde se sabe, tinha morrido de morte natural, e Noé ainda não tinha nascido.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Enoch 2",
+      "original": "When he was translated, only Adam, so far as recorded, had as yet died a natural death, and Noah was not yet born."
+    },
+    {
+      "titulo": "A idade de Sara",
+      "texto": "Sara morreu com 127 anos: é o único caso na Escritura em que se registra a idade de uma mulher. A sua morte foi a ocasião em que Abraão comprou uma gruta para sepultura da família.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah",
+      "original": "Her death, at the age of one hundred and twenty-seven years (the only instance in Scripture where the age of a woman is recorded), was the occasion of Abraham’s purchasing the cave of Machpelah as a family burying-place."
+    },
+    {
+      "titulo": "A arca de Noé",
+      "texto": "A arca de 11,7 era de madeira de gofer, calafetada com betume: 300 côvados de comprimento, 50 de largura e 30 de altura, uma casa flutuante de três andares.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ark",
+      "original": "Noah’s ark, a building of gopher-wood, and covered with pitch, 300 cubits long, 50 cubits broad, and 30 cubits high (Gen. 6:14-16); an oblong floating house of three stories"
+    }
+  ],
+  "revisado": false
+}

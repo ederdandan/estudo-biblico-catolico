@@ -1,0 +1,41 @@
+{
+  "id": "JAS.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Tiago",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Filho de Alfeu, \"irmão\" (parente próximo) do Senhor, chamado Tiago \"o Menor\". Parece ter sido o chefe da Igreja de Jerusalém, onde presidiu ao concílio que tratou da questão dos gentios (At 15).",
+      "original": "He appears to have occupied the position of head of the Church at Jerusalem, where he presided at the council held to consider the case of the Gentiles",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma das colunas",
+      "texto": "O autor é Tiago o Menor, irmão do Senhor, um dos doze apóstolos; Paulo o conta entre as três \"colunas\" da Igreja (Gl 2,9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:James, Epistle of 1",
+      "original": "Author of, was James the Less, the Lord’s brother, one of the twelve apostles. He was one of the three pillars of the Church (Gal. 2:9)."
+    },
+    {
+      "titulo": "As doze tribos da Dispersão",
+      "texto": "Foi dirigida aos judeus da Dispersão, isto é, aos que viviam espalhados fora da Terra Santa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:James, Epistle of 2",
+      "original": "It was addressed to the Jews of the dispersion"
+    },
+    {
+      "titulo": "Onde e quando",
+      "texto": "Escrita em Jerusalém, onde Tiago morava, entre as duas prisões de Paulo em Roma, provavelmente c. 62.",
+      "origem": "ia+fonte",
+      "fonte": "easton:James, Epistle of 3",
+      "original": "The place and time of the writing of the epistle were Jerusalem, where James was residing, and, from internal evidence, the period between Paul’s two imprisonments at Rome, probably about A.D. 62."
+    }
+  ],
+  "revisado": false
+}

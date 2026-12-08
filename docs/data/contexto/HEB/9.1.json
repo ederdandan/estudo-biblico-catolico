@@ -1,0 +1,41 @@
+{
+  "id": "HEB.9.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "9:4"
+      ],
+      "resumo": "Irmão de Moisés. Deus o mandou ser a \"boca\" ou o \"profeta\" de Moisés, isto é, falar por ele, porque tinha facilidade de palavra.",
+      "original": "He was to be the “mouth” or “prophet” of Moses, i.e., was to speak for him, because he was a man of a ready utterance",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O Santo",
+      "texto": "A primeira parte do tabernáculo (9,2) não tinha abertura para a luz: era iluminada pelo candelabro de ouro. Ali ficavam a mesa dos pães da proposição e o altar de ouro do incenso.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Holy place",
+      "original": "It was illuminated by the golden candlestick, as it had no opening to admit the light. It contained the table of showbread (Ex. 25:23-29) and the golden altar of incense (30:1-11)."
+    },
+    {
+      "titulo": "O Santo dos Santos",
+      "texto": "A parte interior ficava em total escuridão; só o sumo sacerdote entrava ali, e só uma vez por ano (9,7). Guardava apenas a arca da aliança e tinha a forma de um cubo perfeito de 20 côvados.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Holy of holies",
+      "original": "It was left in total darkness. No one was permitted to enter it except the high priest, and that only once a year. It contained the ark of the covenant only (Ex. 25:10-16). It was in the form of a perfect cube of 20 cubits."
+    },
+    {
+      "titulo": "O propiciatório",
+      "texto": "A palavra hebraica kapporeth quer dizer \"cobertura\"; em grego é hilasterion e na Vulgata propitiatorium, de onde vem o \"propiciatório\" de 9,5. Era a tampa da arca da aliança.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mercy-seat",
+      "original": "(Heb. kapporeth, a “covering;” LXX. and N.T., hilasterion; Vulg., propitiatorium), the covering or lid of the ark of the covenant"
+    }
+  ],
+  "revisado": false
+}

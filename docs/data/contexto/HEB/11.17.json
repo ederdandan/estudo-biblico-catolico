@@ -1,0 +1,138 @@
+{
+  "id": "HEB.11.17",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egito",
+      "versos": [
+        "11:26",
+        "11:27"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Mar Vermelho",
+      "versos": [
+        "11:29"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "11:30"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Esaú",
+      "versos": [
+        "11:20"
+      ],
+      "resumo": "O nome quer dizer \"peludo\"; filho primogênito de Rebeca, gêmeo de Jacob.",
+      "original": "Hairy, Rebekah’s first-born twin son",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau"
+    },
+    {
+      "nome": "José",
+      "versos": [
+        "11:21",
+        "11:22"
+      ],
+      "resumo": "O mais velho dos dois filhos de Jacob e Raquel.",
+      "original": "The elder of the two sons of Jacob by Rachel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "11:23",
+        "11:24"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Filha de Faraó",
+      "versos": [
+        "11:24"
+      ],
+      "resumo": "A princesa que adotou o menino Moisés. É mencionada duas vezes no Novo Testamento: em At 7,21 e aqui.",
+      "original": "The princess who adopted the infant Moses (q.v.), Ex. 2:10. She is twice mentioned in the New Testament (Acts 7:21: Heb. 11:24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh’s daughters 1"
+    },
+    {
+      "nome": "Raab",
+      "versos": [
+        "11:31"
+      ],
+      "resumo": "A meretriz de Jericó que salvou os dois espiões enviados por Josué. Quando a cidade caiu, ela e toda a família foram poupadas, como os espiões tinham prometido, e incorporadas ao povo judeu.",
+      "original": "When the city of Jericho fell (6:17-25), Rahab and her whole family were preserved according to the promise of the spies, and were incorporated among the Jewish people.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rahab"
+    },
+    {
+      "nome": "Gedeão",
+      "versos": [
+        "11:32"
+      ],
+      "resumo": "O primeiro dos juízes cuja história é narrada em detalhe (Jz 6–8).",
+      "original": "was the first of the judges whose history is circumstantially narrated (Judg. 6-8)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gideon"
+    },
+    {
+      "nome": "Barac",
+      "versos": [
+        "11:32"
+      ],
+      "resumo": "O nome quer dizer \"relâmpago\". Chamado por Débora, fez guerra a Jabin.",
+      "original": "Lightning, the son of Abinoam (Judg. 4:6). At the summons of Deborah he made war against Jabin.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barak"
+    },
+    {
+      "nome": "Sansão",
+      "versos": [
+        "11:32"
+      ],
+      "resumo": "Nazareu consagrado a Deus desde o nascimento, o primeiro nazareu mencionado na Escritura.",
+      "original": "He was a “Nazarite unto God” from his birth, the first Nazarite mentioned in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Samson"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Raab na genealogia de Mateus",
+      "texto": "Raab casou-se depois com Salmon, príncipe da tribo de Judá; por isso aparece na genealogia de Jesus (Mt 1,5).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rahab",
+      "original": "She afterwards became the wife of Salmon, a prince of the tribe of Judah (Ruth 4:21; 1 Chr. 2:11; Matt. 1:5)."
+    },
+    {
+      "titulo": "O linho no telhado",
+      "texto": "Raab escondeu os espiões debaixo de feixes de linho no telhado (Js 2,6). Era o tempo da colheita da cevada, e no vale do Jordão o linho e a cevada amadurecem juntos: os feixes de linho deviam estar secando justamente naquela época.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rahab",
+      "original": "It was the time of the barley harvest, and flax and barley are ripe at the same time in the Jordan valley, so that the bundles of flax stalks might have been expected to be drying just then"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "JAS.2.14",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "2:21",
+        "2:23"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "2:21"
+      ],
+      "resumo": "Filho único de Abraão e Sara. O fato mais lembrado da sua vida é a ordem de Deus a Abraão para oferecê-lo em sacrifício num monte (Gn 22).",
+      "original": "The next memorable event in his life is that connected with the command of God given to Abraham to offer him up as a sacrifice on a mountain in the land of Moriah (Gen. 22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    },
+    {
+      "nome": "Raab",
+      "versos": [
+        "2:25"
+      ],
+      "resumo": "A meretriz de Jericó em cuja casa se abrigaram os dois espiões enviados por Josué, e que os salvou com a sua fidelidade.",
+      "original": "had been saved by the fidelity of Rahab the harlot, to whose house they had gone for protection",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rahab"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

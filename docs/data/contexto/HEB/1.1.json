@@ -1,0 +1,30 @@
+{
+  "id": "HEB.1.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Quem escreveu",
+      "texto": "Já se atribuiu a carta a Silas, a Clemente de Roma, a Lucas, a Barnabé, a Apolo ou a um cristão desconhecido de Alexandria. O Easton conclui que a opinião mais bem fundada, por indícios internos e externos, é que o autor é Paulo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hebrews, Epistle to 2",
+      "original": "the conclusion which we think is best supported, both from internal and external evidence, is that Paul was its author"
+    },
+    {
+      "titulo": "Para quem",
+      "texto": "Foi escrita claramente para judeus convertidos ao Evangelho, provavelmente para a Igreja de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hebrews, Epistle to 4",
+      "original": "Plainly it was intended for Jewish converts to the faith of the gospel, probably for the church at Jerusalem."
+    },
+    {
+      "titulo": "Duas partes",
+      "texto": "A carta tem duas partes: uma doutrinal (1,1–10,18) e outra prática (10,19 até o fim). Cita muitos trechos do Antigo Testamento; o Easton a chama de comentário inspirado do Levítico.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hebrews, Epistle to 6",
+      "original": "It consists of two parts: (a) doctrinal (1-10:18), (b) and practical (10:19-ch. 13). There are found in it many references to portions of the Old Testament. It may be regarded as a treatise supplementary to the Epistles to the Romans and Galatians, and as an inspired commentary on the book of Leviticus."
+    }
+  ],
+  "revisado": false
+}

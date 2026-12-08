@@ -1,0 +1,41 @@
+{
+  "id": "JAS.5.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Job",
+      "versos": [
+        "5:11"
+      ],
+      "resumo": "Patriarca árabe, atingido por uma série de duras provações, no meio das quais manteve a integridade. Ficou para as gerações seguintes como exemplo de integridade e de paciência submissa nas maiores calamidades (5,11).",
+      "original": "an example to succeeding generations of integrity (Ezek. 14:14, 20) and of submissive patience under the sorest calamities (James 5:11)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Job"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Job existiu",
+      "texto": "Para o Easton, o livro de Job é um poema histórico: Job foi uma pessoa real, e os lugares e nomes são reais, não fictícios. Já o autor do livro é totalmente incerto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Job, Book of",
+      "original": "Job was a historical person, and the localities and names were real and not fictious."
+    },
+    {
+      "titulo": "O Senhor dos exércitos",
+      "texto": "\"Exércitos\" (5,4) traduz o hebraico tsebha'oth (Sabaoth). Pode designar Deus como Senhor dos exércitos da terra, dos astros ou dos anjos, ou talvez tudo isso junto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sabaoth",
+      "original": "The transliteration of the Hebrew word tsebha’oth, meaning “hosts,” “armies” (Rom. 9:29; James 5:4)."
+    },
+    {
+      "titulo": "A grande lição: paciência",
+      "texto": "A grande lição da carta é a paciência: nas provações, nas boas obras, nas provocações, na opressão (5,7) e na perseguição (5,10). O fundamento dela é que a vinda do Senhor está próxima (5,8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:James, Epistle of 4",
+      "original": "the ground of their patience is that the coming of the Lord draweth nigh, which is to right all wrong (5:8)"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "HEB.7.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Salém",
+      "versos": [
+        "7:1",
+        "7:2"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Salem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Melquisedeque",
+      "versos": [
+        "7:1",
+        "7:10",
+        "7:11",
+        "7:15",
+        "7:17",
+        "7:21"
+      ],
+      "resumo": "Príncipe cananeu, adorador do verdadeiro Deus; pela sua história e caráter, figura de Nosso Senhor, o grande Sumo Sacerdote.",
+      "original": "Melchizedek was a Canaanitish prince, a worshipper of the true God, and in his peculiar history and character an instructive type of our Lord, the great High Priest",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melchizedek"
+    },
+    {
+      "nome": "Abraão",
+      "versos": [
+        "7:1",
+        "7:2",
+        "7:4",
+        "7:5",
+        "7:6",
+        "7:9"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Levi",
+      "versos": [
+        "7:5",
+        "7:9"
+      ],
+      "resumo": "Terceiro filho de Jacob e Lia. Desceu ao Egito com Jacob e os seus três filhos, e lá morreu com 137 anos.",
+      "original": "He and his three sons went down with Jacob (46:11) into Egypt, where he died at the age of one hundred and thirty-seven years",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levi 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Josefo e Melquisedeque",
+      "texto": "Josefo também explica que o nome quer dizer \"rei justo\", que por isso ele foi feito sacerdote de Deus, e que Salém foi depois chamada Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.10.2",
+      "original": "That name signifies, the righteous king: and such he was, without dispute, insomuch that, on this account, he was made the priest of God: however, they afterward called Salem Jerusalem."
+    },
+    {
+      "titulo": "Uma tradição judaica",
+      "texto": "É antiga tradição entre os judeus que Melquisedeque seria Sem, filho de Noé, que ainda poderia estar vivo naquela época.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melchizedek",
+      "original": "It is an old tradition among the Jews that he was Shem, the son of Noah, who may have survived to this time."
+    },
+    {
+      "titulo": "Uma carta de Amarna",
+      "texto": "Uma das tábuas de Amarna é de Ebed-Tob, rei de Jerusalém e \"sucessor de Melquisedeque\", que reivindica para si os mesmos atributos e a mesma dignidade que a Carta aos Hebreus dá a Melquisedeque.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melchizedek",
+      "original": "One of the Amarna tablets is from Ebed-Tob, king of Jerusalem, the successor of Melchizedek, in which he claims the very attributes and dignity given to Melchizedek in the Epistle to the Hebrews."
+    }
+  ],
+  "revisado": false
+}

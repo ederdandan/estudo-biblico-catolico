@@ -1,0 +1,45 @@
+{
+  "id": "HEB.13.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Itália",
+      "versos": [
+        "13:24"
+      ],
+      "ident": "Italy",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Italy"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "13:23"
+      ],
+      "resumo": "Jovem discípulo, companheiro de Paulo em muitas viagens. Quando Paulo estava preso em Roma, Timóteo juntou-se a ele, e parece que também foi preso (13,23).",
+      "original": "When the apostle was a prisoner at Rome, Timothy joined him (Phil. 1:1), where it appears he also suffered imprisonment (Heb. 13:23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Onde e quando",
+      "texto": "Muito provavelmente foi escrita em Roma, perto do fim dos dois anos de prisão de Paulo (13,19.24); com certeza antes da destruição de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hebrews, Epistle to 3",
+      "original": "It was in all probability written at Rome, near the close of Paul’s two years’ imprisonment (Heb. 13:19, 24). It was certainly written before the destruction of Jerusalem (13:10)."
+    },
+    {
+      "titulo": "A nota final",
+      "texto": "A nota que alguns manuscritos põem no fim da carta não tem autoridade e aqui está errada: Timóteo não podia ser o portador da carta (13,23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hebrews, Epistle to 4",
+      "original": "The subscription of this epistle is, of course, without authority. In this case it is incorrect, for obviously Timothy could not be the bearer of it (13:23)."
+    }
+  ],
+  "revisado": false
+}

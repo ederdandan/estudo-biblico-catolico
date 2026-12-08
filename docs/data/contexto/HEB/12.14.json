@@ -1,0 +1,78 @@
+{
+  "id": "HEB.12.14",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Monte Sinai",
+      "versos": [
+        "12:18"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    },
+    {
+      "nome": "Monte Sião",
+      "versos": [
+        "12:22"
+      ],
+      "ident": "Mount Zion",
+      "lat": 31.771667,
+      "lon": 35.228611,
+      "fonte": "openbible:Mount Zion"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Esaú",
+      "versos": [
+        "12:16"
+      ],
+      "resumo": "Também foi chamado Edom, \"vermelho\", por causa do prato de lentilhas vermelhas pelo qual vendeu a sua primogenitura.",
+      "original": "The name of Edom, “red”, was also given to him from his conduct in connection with the red lentil “pottage” for which he sold his birthright",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "12:21"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Abel",
+      "versos": [
+        "12:24"
+      ],
+      "resumo": "Segundo filho de Adão e Eva, morto pelo irmão Caim.",
+      "original": "the second son of Adam and Eve. He was put to death by his brother Cain",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Do Sinai a Sião",
+      "texto": "Pelas coordenadas do OpenBible (com o Sinai identificado com o Jebel Musa), os dois montes que 12,18-22 contrapõe ficam a 379,1 km um do outro.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Sinai",
+        "openbible:Mount Zion"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Sião",
+      "texto": "O nome quer dizer \"ensolarado\" ou \"altura\". Era uma das colinas sobre as quais Jerusalém foi construída: a do sudeste.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zion",
+      "original": "It was the south-eastern hill of Jerusalem"
+    }
+  ],
+  "revisado": false
+}
