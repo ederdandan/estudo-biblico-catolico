@@ -75,7 +75,14 @@ export const readJson = async (f) => JSON.parse(await readFile(join(VENDOR, f), 
 
 export const BASE = join(ROOT, 'scripts', 'contexto-base');
 const NOMES = join(ROOT, 'scripts', 'contexto-nomes.json');
-const OSIS = { MAT: 'Matt', MRK: 'Mark', LUK: 'Luke', JHN: 'John', ACT: 'Acts' };
+const OSIS = {
+  MAT: 'Matt', MRK: 'Mark', LUK: 'Luke', JHN: 'John', ACT: 'Acts',
+  ROM: 'Rom', '1CO': '1Cor', '2CO': '2Cor', GAL: 'Gal', EPH: 'Eph', PHP: 'Phil', COL: 'Col',
+  '1TH': '1Thess', '2TH': '2Thess', '1TI': '1Tim', '2TI': '2Tim', TIT: 'Titus', PHM: 'Phlm',
+  HEB: 'Heb', JAS: 'Jas', '1PE': '1Pet', '2PE': '2Pet', '1JN': '1John', '2JN': '2John', '3JN': '3John',
+  JUD: 'Jude', REV: 'Rev',
+};
+const OSIS_RE = new RegExp(`^(${Object.values(OSIS).join('|')})\\.`);
 const OSIS_ID = Object.fromEntries(Object.entries(OSIS).map(([k, v]) => [v, k]));
 export const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
@@ -135,7 +142,7 @@ function obInfo(x) {
 
 async function base(ID) {
   const osis = OSIS[ID];
-  if (!osis) throw new Error(`Só os Evangelhos nesta fase: ${Object.keys(OSIS).join(' ')}`);
+  if (!osis) throw new Error(`Livro fora do NT do contexto: ${Object.keys(OSIS).join(' ')}`);
   const idx = JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'estudo', ID, 'index.json'), 'utf8'));
   const book = JSON.parse(await readFile(join(ROOT, 'docs', 'data', 'books', `${ID}.json`), 'utf8'));
   const { setData, toMS } = await import('../docs/js/versification.js');
@@ -161,7 +168,7 @@ async function base(ID) {
   const obOfAll = new Map();
   for (const x of S.openbible)
     for (const v of x.verses || []) {
-      if (!/^(Matt|Mark|Luke|John|Acts)./.test(v.osis || '')) continue;
+      if (!OSIS_RE.test(v.osis || '')) continue;
       const arr = obOfAll.get(v.osis) || obOfAll.set(v.osis, []).get(v.osis);
       arr.push(x);
       for (const alt of Object.keys(v.alternate_roots || {})) {
@@ -314,6 +321,9 @@ export const JOSEFO_CHAVES = [
   'Drusilla', 'Bernice', 'Egyptian', 'famine', 'Joppa', 'Damascus', 'Tarsus', 'Lydda', 'Gaza', 'Azotus', 'Antipatris',
   'Cyprus', 'Antioch', 'Alexandria', 'Ptolemais', 'Gamaliel', 'Sicarii', 'Helena', 'Seleucia', 'Puteoli', 'Dicearchia',
   'Crete', 'Athens', 'Ephesus', 'Rome',
+  // Epístolas e Apocalipse
+  'Laodicea', 'Pergamus', 'Galatia', 'Corinth', 'Philippi', 'Spain', 'Dalmatia', 'Melchisedec', 'Balaam',
+  'Corah', 'Rahab', 'Jephtha', 'Gideon', 'Samson', 'Enoch',
 ];
 
 function parseJosefo(txt, sigla) {

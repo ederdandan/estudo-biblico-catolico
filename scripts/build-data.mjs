@@ -59,6 +59,8 @@ const ERRATA = {
   'PSA 79:16': ['a lua dextra', 'a tua dextra'],
   'MRK 5:20': ['lhe linha feito', 'lhe tinha feito'],
   'JHN 12:29': ['dizia que linha sido', 'dizia que tinha sido'],
+  '2CO 2:13': ['parti para a Mecedónia', 'parti para a Macedônia'],
+  '1PE 1:1': ['Ásia e Bilínia', 'Ásia e Bitínia'],
 };
 
 const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
