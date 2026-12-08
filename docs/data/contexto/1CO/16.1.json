@@ -1,0 +1,159 @@
+{
+  "id": "1CO.16.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Galácia",
+      "versos": [
+        "16:1"
+      ],
+      "ident": "Galatia",
+      "lat": 39.266667,
+      "lon": 32.983333,
+      "fonte": "openbible:Galatia"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "16:3"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "16:5"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "16:8"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    },
+    {
+      "nome": "Acaia",
+      "versos": [
+        "16:15"
+      ],
+      "ident": "Achaia",
+      "lat": 38.72,
+      "lon": 22.54,
+      "fonte": "openbible:Achaia"
+    },
+    {
+      "nome": "Ásia",
+      "versos": [
+        "16:19"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "16:10"
+      ],
+      "resumo": "Aparece pela primeira vez na segunda visita de Paulo a Listra, onde provavelmente morava.",
+      "original": "He is first brought into notice at the time of Paul’s second visit to Lystra (16:2), where he probably resided",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    },
+    {
+      "nome": "Apolo",
+      "versos": [
+        "16:12"
+      ],
+      "resumo": "Áquila e Priscila o instruíram mais perfeitamente no \"caminho de Deus\", isto é, no conhecimento de Cristo.",
+      "original": "Aquila and Priscilla instructed him more perfectly in “the way of God”, i.e., in the knowledge of Christ",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollos"
+    },
+    {
+      "nome": "Estéfanas",
+      "versos": [
+        "16:15",
+        "16:17"
+      ],
+      "resumo": "Alguns supuseram que fosse o carcereiro de Filipos (At 16,33).",
+      "original": "He has been supposed by some to have been the “jailer of Philippi”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Stephanas"
+    },
+    {
+      "nome": "Fortunato",
+      "versos": [
+        "16:17"
+      ],
+      "resumo": "O nome quer dizer \"afortunado\". Discípulo de Corinto que visitou Paulo em Éfeso.",
+      "original": "Fortunate, a disciple of Corinth who visited Paul at Ephesus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Fortunatus"
+    },
+    {
+      "nome": "Acaico",
+      "versos": [
+        "16:17"
+      ],
+      "resumo": "Membro da Igreja de Corinto. Com Fortunato e Estéfanas, foi provavelmente portador da carta dos coríntios a que o Apóstolo alude em 1Cor 7,1.",
+      "original": "These three probably were the bearers of the letter from Corinth to the apostle to which he alludes in 1 Cor. 7:1",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achaichus"
+    },
+    {
+      "nome": "Áquila",
+      "versos": [
+        "16:19"
+      ],
+      "resumo": "Fabricante de tendas, natural do Ponto; trabalhou com Paulo em Corinto no mesmo ofício, fazendo pano de pelo da Cilícia para tendas.",
+      "original": "they wrought together at their common trade, making Cilician hair-cloth for tents",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aquila"
+    },
+    {
+      "nome": "Priscila",
+      "versos": [
+        "16:19"
+      ],
+      "resumo": "Mulher de Áquila, nunca mencionada sem ele; com o marido instruiu Apolo.",
+      "original": "She took part with Aquila (q.v.) in insturcting Apollos",
+      "origem": "ia+fonte",
+      "fonte": "easton:Priscilla"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Maran Atha",
+      "texto": "São duas palavras aramaicas, Maran'athah, que querem dizer \"o nosso Senhor vem\" ou \"está para vir\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Maranatha",
+      "original": "consists of two Aramean words, Maran’athah, meaning, “our Lord comes,” or is “coming.”"
+    },
+    {
+      "titulo": "De Éfeso a Corinto",
+      "texto": "Pelas coordenadas do OpenBible, Éfeso, onde Paulo diz que ficará até o Pentecostes (16,8), fica a 391,4 km de Corinto.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ephesus",
+        "openbible:Corinth"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

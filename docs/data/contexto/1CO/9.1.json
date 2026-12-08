@@ -1,0 +1,47 @@
+{
+  "id": "1CO.9.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Cefas (Pedro)",
+      "versos": [
+        "9:5"
+      ],
+      "resumo": "Ao que parece, Simão já era casado antes de ser apóstolo.",
+      "original": "It would seem that Simon was married before he became an apostle",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Barnabé",
+      "versos": [
+        "9:6"
+      ],
+      "resumo": "\"Filho da consolação\", sobrenome de José, levita natural de Chipre. Quando Paulo voltou a Jerusalém depois da conversão, foi Barnabé quem o apresentou aos apóstolos.",
+      "original": "When Paul returned to Jerusalem after his conversion, Barnabas took him and introduced him to the apostles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barnabas"
+    },
+    {
+      "nome": "Moisés",
+      "versos": [
+        "9:9"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A mulher de Pedro nas viagens",
+      "texto": "O Easton lê em 1Cor 9,5 que Pedro, com toda a probabilidade, era acompanhado pela mulher nas viagens missionárias.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter",
+      "original": "He was in all probability accompanied by his wife on his missionary journeys (1 Cor. 9:5"
+    }
+  ],
+  "revisado": false
+}

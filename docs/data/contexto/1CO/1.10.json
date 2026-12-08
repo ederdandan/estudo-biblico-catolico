@@ -1,0 +1,77 @@
+{
+  "id": "1CO.1.10",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Cloé",
+      "versos": [
+        "1:11"
+      ],
+      "resumo": "Cristã cujos familiares informaram Paulo das divisões da Igreja de Corinto. Nada mais se sabe dela.",
+      "original": "some of whose household had informed Paul of the divided state of the Corinthian church. Nothing is known of her.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chloe"
+    },
+    {
+      "nome": "Apolo",
+      "versos": [
+        "1:12"
+      ],
+      "resumo": "Judeu nascido em Alexandria, versado nas Escrituras e eloquente.",
+      "original": "A Jew “born at Alexandria,” a man well versed in the Scriptures and eloquent",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollos"
+    },
+    {
+      "nome": "Cefas (Pedro)",
+      "versos": [
+        "1:12"
+      ],
+      "resumo": "Cefas é o nome que Jesus deu a Simão: palavra aramaica que corresponde ao grego Petros, \"pedra\".",
+      "original": "he would be called Cephas, an Aramaic name corresponding to the Greek Petros",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Crispo",
+      "versos": [
+        "1:14"
+      ],
+      "resumo": "Chefe da sinagoga de Corinto (At 18,8); convertido, foi batizado por Paulo com a sua família.",
+      "original": "the chief of the synagogue at Corinth (Acts 18:8). He was converted and, with his family, baptized by Paul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Crispus"
+    },
+    {
+      "nome": "Caio",
+      "versos": [
+        "1:14"
+      ],
+      "resumo": "Macedônio, companheiro de viagem de Paulo e seu anfitrião em Corinto quando escreveu a Carta aos Romanos (Rm 16,23).",
+      "original": "A Macedonian, Paul’s fellow-traveller, and his host at Corinth when he wrote his Epistle to the Romans",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaius 1"
+    },
+    {
+      "nome": "Estéfanas",
+      "versos": [
+        "1:16"
+      ],
+      "resumo": "Membro da Igreja de Corinto, cuja família estava entre os que o Apóstolo batizou.",
+      "original": "a member of the church at Corinth, whose family were among those the apostle had baptized",
+      "origem": "ia+fonte",
+      "fonte": "easton:Stephanas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Como Paulo soube das divisões",
+      "texto": "Segundo o Easton, as notícias das contendas em Corinto chegaram a Paulo primeiro por Apolo, depois por uma carta dos coríntios, por gente da \"casa de Cloé\" e por Estéfanas e dois amigos que o visitaram.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinthians, First Epistle to the",
+      "original": "He had heard of the abuses and contentions that had arisen among them, first from Apollos (Acts 19:1), and then from a letter they had written him on the subject, and also from some of the “household of Chloe,” and from Stephanas and his two friends who had visited him"
+    }
+  ],
+  "revisado": false
+}

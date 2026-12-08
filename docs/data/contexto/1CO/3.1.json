@@ -1,0 +1,40 @@
+{
+  "id": "1CO.3.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Apolo",
+      "versos": [
+        "3:4",
+        "3:5",
+        "3:6",
+        "3:22"
+      ],
+      "resumo": "Em Corinto foi muito útil em \"regar\" a boa semente que Paulo tinha semeado e em ganhar muitos para Cristo; os seus discípulos lhe eram muito apegados.",
+      "original": "He was there very useful in watering the good seed Paul had sown (1 Cor. 1:12), and in gaining many to Christ. His disciples were much attached to him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollos"
+    },
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "3:22"
+      ],
+      "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.",
+      "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Apolo, autor de Hebreus?",
+      "texto": "Alguns supuseram que Apolo fosse o autor da Carta aos Hebreus; o Easton acha que sem fundamento suficiente.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollos",
+      "original": "Some have supposed, although without sufficient ground, that he was the author of the Epistle to the Hebrews"
+    }
+  ],
+  "revisado": false
+}

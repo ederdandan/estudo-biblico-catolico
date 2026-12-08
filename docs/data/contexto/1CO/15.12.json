@@ -1,0 +1,45 @@
+{
+  "id": "1CO.15.12",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "15:32"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Adão",
+      "versos": [
+        "15:22"
+      ],
+      "resumo": "Palavra babilônica que quer dizer \"vermelho\"; é o nome genérico de homem, com o mesmo sentido em hebraico e em assírio.",
+      "original": "Red, a Babylonian word, the generic name for man, having the same meaning in the Hebrew and the Assyrian languages",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adam"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O teatro de Éfeso",
+      "texto": "Éfeso era famosa pelo templo de Diana e pelo seu teatro, o maior do mundo, com lugar para 50.000 espectadores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephesus",
+      "original": "It was distinguished for the Temple of Diana (q.v.), who there had her chief shrine; and for its theatre, which was the largest in the world, capable of containing 50,000 spectators"
+    },
+    {
+      "titulo": "Lutas com feras",
+      "texto": "Nesse teatro, aberto ao céu, exibiam-se lutas de feras e de homens contra feras; o Easton relaciona isso com a imagem de 1Cor 15,32.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephesus",
+      "original": "Here were exhibited the fights of wild beasts and of men with beasts. (Comp. 1 Cor. 4:9; 9:24, 25; 15:32.)"
+    }
+  ],
+  "revisado": false
+}

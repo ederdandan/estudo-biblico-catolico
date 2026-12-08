@@ -1,0 +1,37 @@
+{
+  "id": "1CO.4.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Apolo",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "Estava com Paulo em Éfeso quando este escreveu a Primeira Carta aos Coríntios.",
+      "original": "He was with Paul at Ephesus when he wrote the First Epistle to the Corinthians",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollos"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "4:17"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas das suas viagens.",
+      "original": "Honouring God, a young disciple who was Paul’s companion in many of his journeyings",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Timóteo enviado de Éfeso",
+      "texto": "O Easton nota que Timóteo, depois de alguns anos fora de vista, reaparece com o Apóstolo em Éfeso (At 19,22), de onde é enviado em missão à Macedônia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy",
+      "original": "is again noticed as with the apostle at Ephesus (Acts 19:22), whence he is sent on a mission into Macedonia"
+    }
+  ],
+  "revisado": false
+}

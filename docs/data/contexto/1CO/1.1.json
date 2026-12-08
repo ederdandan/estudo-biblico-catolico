@@ -1,0 +1,62 @@
+{
+  "id": "1CO.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Corinto",
+      "versos": [
+        "1:2"
+      ],
+      "ident": "Corinth",
+      "lat": 37.905785,
+      "lon": 22.878741,
+      "fonte": "openbible:Corinth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Natural de Tarso, capital da Cilícia, província romana no sudeste da Ásia Menor.",
+      "original": "He was a native of Tarsus, the capital of Cilicia, a Roman province in the south-east of Asia Minor",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Sóstenes",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Houve um Sóstenes chefe da sinagoga de Corinto, espancado pela multidão diante do procônsul Galião (At 18,12-17). Alguns o identificam com este \"irmão Sóstenes\", convertido à fé, mas o Easton diz que sem fundamento suficiente.",
+      "original": "Some identify him, but without sufficient grounds, with one whom Paul calls “Sosthenes our brother,” a convert to the faith",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sosthenes"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Escrita em Éfeso",
+      "texto": "Segundo o Easton, a carta foi escrita em Éfeso (1Cor 16,8), perto da Páscoa, no terceiro ano da estadia do Apóstolo ali, quando ele planejava passar pela Macedônia e voltar a Corinto (provavelmente no ano 57).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinthians, First Epistle to the",
+      "original": "Was written from Ephesus (1 Cor. 16:8) about the time of the Passover in the third year of the apostle’s sojourn there (Acts 19:10; 20:31), and when he had formed the purpose to visit Macedonia, and then return to Corinth (probably A.D. 57)"
+    },
+    {
+      "titulo": "Uma Corinto refundada",
+      "texto": "A Corinto antiga foi destruída pelos romanos em 146 a.C.; a do Novo Testamento era uma cidade nova, reconstruída cerca de um século depois e povoada por uma colônia de libertos vindos de Roma.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinth",
+      "original": "The ancient city was destroyed by the Romans (B.C. 146), and that mentioned in the New Testament was quite a new city, having been rebuilt about a century afterwards and peopled by a colony of freedmen from Rome"
+    },
+    {
+      "titulo": "Capital da Acaia",
+      "texto": "Sob os romanos, Corinto tornou-se a sede do governo do sul da Grécia, a Acaia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinth",
+      "original": "It became under the Romans the seat of government for Southern Greece or Achaia"
+    }
+  ],
+  "revisado": false
+}

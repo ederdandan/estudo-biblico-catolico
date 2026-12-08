@@ -1,0 +1,29 @@
+{
+  "id": "1CO.15.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Cefas (Pedro)",
+      "versos": [
+        "15:5"
+      ],
+      "resumo": "Foi o primeiro dos apóstolos a quem o Senhor ressuscitado se revelou, honra que mostra quanto o tinha restituído ao seu favor.",
+      "original": "To him, the first of the apostles, our risen Lord revealed himself, thus conferring on him a signal honour, and showing how fully he was restored to his favour",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Tiago",
+      "versos": [
+        "15:7"
+      ],
+      "resumo": "Filho de Alfeu, \"irmão\" (parente próximo) do Senhor. Teve um encontro à parte com o Senhor depois da ressurreição; mais tarde parece ter sido a cabeça da Igreja de Jerusalém.",
+      "original": "He had a separate interview with our Lord after his resurrection (1 Cor. 15:7)",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}
