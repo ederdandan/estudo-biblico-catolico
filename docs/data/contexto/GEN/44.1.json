@@ -1,0 +1,52 @@
+{
+  "id": "GEN.44.1",
+  "quando": {
+    "ano": -1705,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Joseph's brothers return to Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Canaan",
+      "versos": [
+        "44:8"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Judá",
+      "versos": [
+        "44:14",
+        "44:16",
+        "44:18"
+      ],
+      "resumo": "Teve papel principal nos acontecimentos que levaram, por fim, toda a família a descer ao Egito.",
+      "original": "taking a principal part in the events which led to the whole family at length going down into Egypt.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A taça da adivinhação",
+      "texto": "A arte de adivinhar por meio de uma taça (44,5) era praticada no Egito e, em geral, no Oriente.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cup",
+      "original": "The art of divining by means of a cup was practiced in Egypt (Gen. 44:2-17), and in the East generally."
+    },
+    {
+      "titulo": "A prova",
+      "texto": "Josefo diz que José mandou pôr a taça de ouro no saco de Benjamim para pôr os irmãos à prova: queria ver se ficariam ao lado de Benjamim, acusado de roubo e em perigo, ou se o deixariam e voltariam sem ele para o pai.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.6.7",
+      "original": "in order to make trial of his brethren, whether they would stand by Benjamin when he should be accused of having stolen the cup, and should appear to be in danger; or whether they would leave him, and, depending on their own innocency, go to their father without him."
+    }
+  ],
+  "revisado": false
+}

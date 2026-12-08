@@ -1,0 +1,123 @@
+{
+  "id": "GEN.37.12",
+  "quando": {
+    "ano": -1727,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Joseph sold to Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "vale de Hebron",
+      "versos": [
+        "37:14"
+      ],
+      "ident": "Valley of Hebron",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Valley of Hebron"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "37:12",
+        "37:13",
+        "37:14"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Dotain",
+      "versos": [
+        "37:17"
+      ],
+      "ident": "Tel Dotan",
+      "lat": 32.413528,
+      "lon": 35.239861,
+      "fonte": "openbible:Dothan"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "37:25"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "37:25",
+        "37:28",
+        "37:36"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ruben",
+      "versos": [
+        "37:21",
+        "37:22",
+        "37:29"
+      ],
+      "resumo": "Teve bondade para com José e foi o meio de lhe salvar a vida, quando os outros irmãos o queriam matar.",
+      "original": "He showed kindness to Joseph, and was the means of saving his life when his other brothers would have put him to death (37:21, 22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Reuben"
+    },
+    {
+      "nome": "Judá",
+      "versos": [
+        "37:26"
+      ],
+      "resumo": "Foi Judá quem intercedeu por José, de modo que lhe pouparam a vida.",
+      "original": "It was Judah that interposed in behalf of Joseph, so that his life was spared (Gen. 37:26, 27).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dotain",
+      "texto": "Dotain foi identificada com a atual Tell-Dothan, cerca de 12 milhas (uns 19 km) ao norte de Samaria, entre os montes de Gelboé. Os \"dois poços\" ainda existem, e um deles se chama \"poço de José\" (Jubb Yusuf).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dothan",
+      "original": "It is identified with the modern Tell-Dothan, on the south side of the plain of Jezreel, about 12 miles north of Samaria, among the hills of Gilboa. The “two wells” are still in existence, one of which bears the name of the “pit of Joseph” (Jubb Yusuf)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Hebron fica a 78,4 km de Siquem.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Hebron",
+        "openbible:Shechem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Vinte dinheiros",
+      "texto": "Os vinte dinheiros (siclos) de prata por que José foi vendido eram dez a menos que o preço corrente de um escravo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1",
+      "original": "twenty pieces (shekels) of silver (about $2, 10s.), ten pieces less than the current value of a slave"
+    },
+    {
+      "titulo": "Os mercadores",
+      "texto": "Josefo chama aos mercadores \"árabes, da descendência de Ismael\", que levavam aromas e mercadorias da Síria, de Galaad para os egípcios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.3.3",
+      "original": "seeing some Arabians, of the posterity of Ismael, carrying spices and Syrian wares out of the land of Gilead to the Egyptians"
+    }
+  ],
+  "revisado": false
+}

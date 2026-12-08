@@ -1,0 +1,120 @@
+{
+  "id": "GEN.47.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gessen",
+      "versos": [
+        "47:1",
+        "47:4",
+        "47:6",
+        "47:27"
+      ],
+      "ident": "Goshen 1",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Goshen 1"
+    },
+    {
+      "nome": "Ramsés",
+      "versos": [
+        "47:11"
+      ],
+      "ident": "Qantir",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Rameses"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "47:4",
+        "47:6",
+        "47:11",
+        "47:13",
+        "47:14",
+        "47:15",
+        "47:20",
+        "47:21",
+        "47:26",
+        "47:27",
+        "47:28",
+        "47:29",
+        "47:30"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "47:1",
+        "47:4",
+        "47:13",
+        "47:14",
+        "47:15"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "47:1",
+        "47:5",
+        "47:7",
+        "47:11",
+        "47:12",
+        "47:14",
+        "47:15",
+        "47:16",
+        "47:17",
+        "47:20",
+        "47:23",
+        "47:26",
+        "47:29"
+      ],
+      "resumo": "Juntou todo o dinheiro que havia no Egito e em Canaan, pelo trigo que compravam; depois, todo o gado e toda a terra e, por fim, os próprios egípcios passaram a ser propriedade do Faraó.",
+      "original": "Thus “Joseph gathered up all the money that was in the land of Egypt, and in the land of Canaan, for the corn which they bought.” Afterwards all the cattle and all the land, and at last the Egyptians themselves, became the property of Pharaoh.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A terra de Ramsés",
+      "texto": "A \"terra de Ramsés\" (47,11) era provavelmente a terra de Gessen; ganhou esse nome depois que os hebreus construíram Ramsés, uma das \"cidades-armazéns\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rameses",
+      "original": "“the land of” (Gen. 47:11), was probably “the land of Goshen” (q.v.) 45:10. After the Hebrews had built Rameses, one of the “treasure cities,” it came to be known as the “land” in which that city was built."
+    },
+    {
+      "titulo": "O melhor da terra",
+      "texto": "Gessen era \"o melhor da terra\" (47,6.11), mas hoje é um deserto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goshen 1",
+      "original": "It was “the best of the land” (Gen. 47:6, 11), but is now a desert."
+    },
+    {
+      "titulo": "Pastores",
+      "texto": "Josefo explica que José quis os irmãos bem aceitos pelos egípcios, sem ofício em comum com eles, porque aos egípcios era proibido apascentar ovelhas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.7.5",
+      "original": "that they might be acceptable to the Egyptians, by doing nothing that would be common to them with the Egyptians; for the Egyptians are prohibited to meddle with feeding of sheep."
+    },
+    {
+      "titulo": "A quinta parte",
+      "texto": "Josefo diz que a lei de pagar ao rei, como tributo, a quinta parte dos frutos durou até os reis posteriores.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.7.7",
+      "original": "Now this law, that they should pay the fifth part of their fruits as tribute, continued until their later kings."
+    }
+  ],
+  "revisado": false
+}

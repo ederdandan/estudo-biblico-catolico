@@ -1,0 +1,69 @@
+{
+  "id": "GEN.45.1",
+  "quando": {
+    "ano": -1705,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Joseph's brothers return to Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Gessen",
+      "versos": [
+        "45:10"
+      ],
+      "ident": "Goshen 1",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Goshen 1"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "45:4",
+        "45:8",
+        "45:9",
+        "45:13",
+        "45:18",
+        "45:19",
+        "45:20",
+        "45:23",
+        "45:25",
+        "45:26"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "45:17",
+        "45:25"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Gessen",
+      "texto": "Gessen, a região do Egito onde Jacob e a família se estabeleceram e ficaram até o Êxodo, ficava a leste do Nilo e, ao que parece, não longe da residência real.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goshen 1",
+      "original": "It lay on the east of the Nile, and apparently not far from the royal residence."
+    },
+    {
+      "titulo": "Os presentes do rei",
+      "texto": "Josefo conta que o rei, ao saber da vinda dos irmãos de José, ficou muito contente e deu-lhes carros cheios de trigo, ouro e prata para levarem ao pai.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.6.8",
+      "original": "Now the king, as soon as he heard that Joseph's brethren were come to him, was exceeding glad of it, as if it had been a part of his own good fortune; and gave them wagons full of corn and gold and silver, to be conveyed to his father."
+    }
+  ],
+  "revisado": false
+}

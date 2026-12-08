@@ -1,0 +1,93 @@
+{
+  "id": "GEN.41.1",
+  "quando": {
+    "ano": -1717,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à prisão de José (39,20); os sonhos do Faraó vêm \"dois anos depois\" (41,1).",
+    "fonte": "theographic:event/Joseph imprisoned"
+  },
+  "lugares": [
+    {
+      "nome": "Nilo",
+      "versos": [
+        "41:1",
+        "41:2",
+        "41:3",
+        "41:17",
+        "41:18",
+        "41:19"
+      ],
+      "ident": "Nile River",
+      "lat": 31.4653,
+      "lon": 30.3667,
+      "fonte": "openbible:Nile"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "41:8",
+        "41:19",
+        "41:29",
+        "41:30",
+        "41:33",
+        "41:34",
+        "41:36"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Faraó",
+      "versos": [
+        "41:1",
+        "41:4",
+        "41:7",
+        "41:8",
+        "41:9",
+        "41:10",
+        "41:14",
+        "41:15",
+        "41:16",
+        "41:17",
+        "41:25",
+        "41:28",
+        "41:32",
+        "41:33",
+        "41:34",
+        "41:35"
+      ],
+      "resumo": "Título oficial dos reis do Egito até a conquista do país pelos gregos. Para uns, vem de Ra, o deus-sol, com o artigo; para outros, talvez com mais razão, de Perao, \"a grande casa\", isto é, \"sua majestade\".",
+      "original": "The official title borne by the Egyptian kings down to the time when that country was conquered by the Greeks. The name is a compound, as some think, of the words Ra, the “sun” or “sun-god,” and the article phe, “the,” prefixed; hence phera, “the sun,” or “the sun-god.” But others, perhaps more correctly, think the name derived from Perao, “the great house” = his majesty",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh"
+    },
+    {
+      "nome": "José",
+      "versos": [
+        "41:14",
+        "41:15",
+        "41:16",
+        "41:17",
+        "41:25"
+      ],
+      "resumo": "Quando o Faraó também sonhou, o chefe dos copeiros lembrou-se de José, e por sugestão dele José foi tirado da prisão para interpretar os sonhos do rei.",
+      "original": "This led to Joseph’s being remembered subsequently by the chief butler when Pharaoh also dreamed. At his suggestion Joseph was brought from prison to interpret the king’s dreams.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O rio",
+      "texto": "O Antigo Testamento fala muitas vezes do Nilo sem lhe dar este nome: chama-o \"a corrente negra\" ou simplesmente \"o rio\", como em 41,1.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nile",
+      "original": "not found in Scripture, but frequently referred to in the Old Testament under the name of Sihor, i.e., “the black stream” (Isa. 23:3; Jer. 2:18) or simply “the river” (Gen. 41:1; Ex. 1:22, etc.)"
+    }
+  ],
+  "revisado": false
+}

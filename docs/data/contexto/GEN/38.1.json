@@ -1,0 +1,110 @@
+{
+  "id": "GEN.38.1",
+  "quando": {
+    "ano": -1720,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao nascimento de Farés (38,29).",
+    "fonte": "theographic:event/Birth of Perez"
+  },
+  "lugares": [
+    {
+      "nome": "Tamnas",
+      "versos": [
+        "38:12",
+        "38:13",
+        "38:14"
+      ],
+      "ident": "Tel Batash",
+      "lat": 31.784831,
+      "lon": 34.910297,
+      "fonte": "openbible:Timnah 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Judá",
+      "versos": [
+        "38:1",
+        "38:2",
+        "38:6",
+        "38:7",
+        "38:8",
+        "38:11",
+        "38:12",
+        "38:15",
+        "38:20",
+        "38:22",
+        "38:23",
+        "38:24",
+        "38:26"
+      ],
+      "resumo": "Pouco depois da venda de José aos ismaelitas, foi morar em Adulam, onde casou com uma mulher de Canaan.",
+      "original": "Soon after the sale of Joseph to the Ishmaelites, Judah went to reside at Adullam, where he married a woman of Canaan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judah"
+    },
+    {
+      "nome": "Sue",
+      "versos": [
+        "38:2",
+        "38:12"
+      ],
+      "resumo": "Cananeu cuja filha casou com Judá.",
+      "original": "A Canaanite whose daughter was married to Judah (1 Chr. 2:3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shua 1"
+    },
+    {
+      "nome": "Onan",
+      "versos": [
+        "38:4",
+        "38:8",
+        "38:9"
+      ],
+      "resumo": "O nome quer dizer \"forte\"; segundo filho de Judá. Morreu antes de Jacob e a família descerem ao Egito.",
+      "original": "Strong, the second son of Judah (Gen. 38:4-10; comp. Deut. 25:5; Matt. 22:24). He died before the going down of Jacob and his family into Egypt.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onan"
+    },
+    {
+      "nome": "Tamar",
+      "versos": [
+        "38:6",
+        "38:11",
+        "38:13",
+        "38:24"
+      ],
+      "resumo": "Nora de Judá, casada com o primogênito dele, Her. Depois da morte do marido, casou com o irmão dele, Onan; quando este morreu, Judá prometeu-lhe por marido o terceiro filho, Sela, promessa que não foi cumprida.",
+      "original": "The daughter-in-law of Judah, to whose eldest son, Er, she was married (Gen. 38:6). After her husband’s death, she was married to Onan, his brother (8), and on his death, Judah promised to her that his third son, Shelah, would become her husband. This promise was not fulfilled",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tamar 2"
+    },
+    {
+      "nome": "Farés",
+      "versos": [
+        "38:29"
+      ],
+      "resumo": "O nome quer dizer \"brecha\"; o mais velho dos gêmeos de Judá. Dele descende a linhagem real de Davi.",
+      "original": "Breach, the elder of the twin sons of Judah (Gen. 38:29). From him the royal line of David sprang (Ruth 4:18-22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharez"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tamnas",
+      "texto": "Tamnas era uma cidade de Judá, que os filisteus tomaram no tempo de Acaz; ficava cerca de 20 milhas (uns 32 km) a oeste de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timnah 1",
+      "original": "A town of Judah (Josh. 15:10). The Philistines took possession of it in the days of Ahaz (2 Chr. 28:18). It was about 20 miles west of Jerusalem."
+    },
+    {
+      "titulo": "O anel",
+      "texto": "O anel que Tamar pediu como penhor (38,18) era o selo, que comumente era um anel gravado com algum desenho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Seal",
+      "original": "Commonly a ring engraved with some device (Gen. 38:18, 25)."
+    }
+  ],
+  "revisado": false
+}

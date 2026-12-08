@@ -1,0 +1,81 @@
+{
+  "id": "GEN.42.1",
+  "quando": {
+    "ano": -1706,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Joseph's brothers go to Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egito",
+      "versos": [
+        "42:1",
+        "42:2",
+        "42:3",
+        "42:5",
+        "42:6",
+        "42:15"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "42:5",
+        "42:7",
+        "42:13",
+        "42:29",
+        "42:32"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ruben",
+      "versos": [
+        "42:22",
+        "42:37"
+      ],
+      "resumo": "Foi ele quem empenhou a vida dos próprios filhos quando Jacob não queria deixar Benjamim descer ao Egito.",
+      "original": "It was he also who pledged his life and the life of his sons when Jacob was unwilling to let Benjamin go down into Egypt.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Reuben"
+    },
+    {
+      "nome": "Simeão",
+      "versos": [
+        "42:24",
+        "42:36"
+      ],
+      "resumo": "Foi retido por José no Egito como refém.",
+      "original": "He was detained by Joseph in Egypt as a hostage (42:24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simeon 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Por que não o reconheceram",
+      "texto": "Josefo explica que os irmãos não reconheceram José porque ele era ainda moço quando os deixou e, com a idade, as feições tinham mudado; além disso, a grande dignidade em que aparecia não deixava sequer suspeitar que fosse ele.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.6.2",
+      "original": "for he was but a youth when he left them, and was now come to an age so much greater, that the lineaments of his face were changed, and he was not known by them: besides this, the greatness of the dignity wherein he appeared, suffered them not so much as to suspect it was he."
+    },
+    {
+      "titulo": "Trigo para estrangeiros",
+      "texto": "Segundo Josefo, José não abriu a venda de trigo só para os egípcios: também os estrangeiros podiam comprar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.6.1",
+      "original": "Nor did he open this market of corn for the people of that country only, but strangers had liberty to buy also"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,118 @@
+{
+  "id": "GEN.49.29",
+  "quando": {
+    "ano": -1688,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Death of Jacob"
+  },
+  "lugares": [
+    {
+      "nome": "dupla caverna",
+      "versos": [
+        "49:30",
+        "50:13"
+      ],
+      "ident": "Cave of the Patriarchs",
+      "lat": 31.524672,
+      "lon": 35.110758,
+      "fonte": "openbible:Machpelah"
+    },
+    {
+      "nome": "Mambré",
+      "versos": [
+        "49:30",
+        "50:13"
+      ],
+      "ident": "Ramat el Khalil",
+      "lat": 31.556536,
+      "lon": 35.105336,
+      "fonte": "openbible:Mamre"
+    },
+    {
+      "nome": "eira de Atad",
+      "versos": [
+        "50:10",
+        "50:11"
+      ],
+      "ident": "another name for Abel-mizraim",
+      "lat": 31.914888,
+      "lon": 35.530445,
+      "fonte": "openbible:Atad"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "50:10",
+        "50:11"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "50:7",
+        "50:11",
+        "50:14"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "50:1",
+        "50:2",
+        "50:4",
+        "50:7",
+        "50:8",
+        "50:14"
+      ],
+      "resumo": "Cumprindo a promessa que o pai lhe tinha exigido, subiu a Canaan para o sepultar no campo de Efron, o heteu. É o último ato de José que a Escritura registra.",
+      "original": "Jacob at length died, and in fulfilment of a promise which he had exacted, Joseph went up to Canaan to bury his father in “the field of Ephron the Hittite” (Gen. 47:29-31; 50:1-14). This was the last recorded act of Joseph",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O embalsamamento",
+      "texto": "O embalsamamento de Jacob e o de José seguiram o costume egípcio, que os judeus também seguiram em parte (2Cr 16,14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Embalming",
+      "original": "The embalming of Jacob and Joseph was according to the Egyptian custom, which was partially followed by the Jews (2 Chr. 16:14)"
+    },
+    {
+      "titulo": "Atad",
+      "texto": "Atad quer dizer \"espinheiro\". Ali José e os irmãos, a caminho de Hebron com o corpo do pai, fizeram durante sete dias um \"grande e profundo pranto\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Atad",
+      "original": "Buckthorn, a place where Joseph and his brethren, when on their way from Egypt to Hebron with the remains of their father Jacob, made for seven days a “great and very sore lamentation.”"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, a eira de Atad fica a 58,8 km de dupla caverna.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Atad",
+        "openbible:Machpelah"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "A sepultura em Hebron",
+      "texto": "Josefo diz que José, com licença do rei, levou o corpo do pai a Hebron e o sepultou ali com grande despesa.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.8.1",
+      "original": "But Joseph, by the king's permission, carried his father's dead body to Hebron, and there buried it, at a great expense."
+    }
+  ],
+  "revisado": false
+}

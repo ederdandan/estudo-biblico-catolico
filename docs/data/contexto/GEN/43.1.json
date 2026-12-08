@@ -1,0 +1,77 @@
+{
+  "id": "GEN.43.1",
+  "quando": {
+    "ano": -1705,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Joseph's brothers return to Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egito",
+      "versos": [
+        "43:2",
+        "43:15",
+        "43:20"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "43:1"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Judá",
+      "versos": [
+        "43:3",
+        "43:8"
+      ],
+      "resumo": "Tomou a dianteira nos negócios da família e \"prevaleceu entre os irmãos\".",
+      "original": "He took a lead in the affairs of the family, and “prevailed above his brethren” (Gen. 43:3-10; 44:14, 16-34; 46:28; 1 Chr. 5:2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judah"
+    },
+    {
+      "nome": "Benjamim",
+      "versos": [
+        "43:14",
+        "43:15",
+        "43:16",
+        "43:29",
+        "43:34"
+      ],
+      "resumo": "O filho mais novo de Jacob e Raquel.",
+      "original": "The younger son of Jacob by Rachel (Gen. 35:18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benjamin 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O bálsamo",
+      "texto": "Bálsamo (43,11) é o nome geral de muitas substâncias oleosas ou resinosas que escorrem de certas árvores ou plantas quando se faz uma incisão na casca.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balm",
+      "original": "a general name for many oily or resinous substances which flow or trickle from certain trees or plants when an incision is made through the bark."
+    },
+    {
+      "titulo": "À mesa de José",
+      "texto": "Josefo diz que José pôs os irmãos à mesa na mesma ordem em que costumavam sentar-se à mesa do pai.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.6.6",
+      "original": "they were set down in the same order as they used to sit at their father's table."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,77 @@
+{
+  "id": "GEN.49.1",
+  "quando": {
+    "ano": -1688,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Jacob, logo depois destas bênçãos (49,32).",
+    "fonte": "theographic:event/Death of Jacob"
+  },
+  "lugares": [
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "49:13"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simeão",
+      "versos": [
+        "49:5"
+      ],
+      "resumo": "Ao morrer, o pai pronunciou contra ele uma maldição (49,5-7).",
+      "original": "His father, when dying, pronounced a malediction against him (49:5-7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simeon 1"
+    },
+    {
+      "nome": "Issacar",
+      "versos": [
+        "49:14"
+      ],
+      "resumo": "A bênção profética de Jacob sobre Issacar corresponde à de Moisés (Dt 33,18-19).",
+      "original": "The prophetic blessing pronounced by Jacob on Issachar corresponds with that of Moses (Gen. 49:14, 15; comp. Deut. 33:18, 19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Issachar"
+    },
+    {
+      "nome": "Aser",
+      "versos": [
+        "49:20"
+      ],
+      "resumo": "O nome quer dizer \"feliz\"; oitavo filho de Jacob; a mãe era Zelfa, serva de Lia.",
+      "original": "Happy, Jacob’s eigth son; his mother was Zilpah, Leah’s handmaid (Gen. 30:13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asher"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sidónia",
+      "texto": "Sidónia, cujo nome quer dizer \"pescaria\", ficava na costa do Mediterrâneo, cerca de 25 milhas (uns 40 km) ao norte de Tiro. Foi a primeira morada dos fenícios na costa e a cidade-mãe de Tiro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zidon",
+      "original": "A fishery, a town on the Mediterranean coast, about 25 miles north of Tyre. It received its name from the “first-born” of Canaan, the grandson of Noah (Gen. 10:15, 19). It was the first home of the Phoenicians on the coast of Palestine, and from its extensive commercial relations became a “great” city (Josh. 11:8; 19:28). It was the mother city of Tyre."
+    },
+    {
+      "titulo": "O lobo de Benjamim",
+      "texto": "Alguns deduziram das palavras de Jacob (49,27) que a figura de um lobo estava no estandarte da tribo de Benjamim.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benjamin 1",
+      "original": "It has been inferred by some from the words of Jacob (Gen. 49:27) that the figure of a wolf was on the tribal standard."
+    },
+    {
+      "titulo": "Profecia",
+      "texto": "Josefo resume este capítulo dizendo que Jacob, antes de morrer, predisse profeticamente a cada filho como havia de habitar na terra de Canaan.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.8.1",
+      "original": "till he had foretold to them prophetically how every one of them was to dwell in the land of Canaan."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,91 @@
+{
+  "id": "GEN.48.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Luza",
+      "versos": [
+        "48:3"
+      ],
+      "ident": "another name for Bethel 1",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Luz 1"
+    },
+    {
+      "nome": "Efrata",
+      "versos": [
+        "48:7"
+      ],
+      "ident": "another name for Bethlehem 1",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Ephrath"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "48:7"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "48:3",
+        "48:4",
+        "48:7",
+        "48:21"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Manassés",
+      "versos": [
+        "48:1",
+        "48:5",
+        "48:13",
+        "48:14",
+        "48:17",
+        "48:20"
+      ],
+      "resumo": "O mais velho dos dois filhos de José. Ele e o irmão Efraim foram depois adotados por Jacob como seus próprios filhos.",
+      "original": "The elder of the two sons of Joseph. He and his brother Ephraim were afterwards adopted by Jacob as his own sons (48:1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Manasseh 1"
+    },
+    {
+      "nome": "Efraim",
+      "versos": [
+        "48:1",
+        "48:5",
+        "48:13",
+        "48:14",
+        "48:17",
+        "48:20"
+      ],
+      "resumo": "José queria que a mão direita do velho patriarca ficasse sobre a cabeça do mais velho dos dois; mas Jacob pôs Efraim, o mais novo, adiante do irmão, \"guiando as mãos de propósito\".",
+      "original": "The intention of Joseph was that the right hand of the aged patriarch should be placed on the head of the elder of the two; but Jacob set Ephraim the younger before his brother, “guiding his hands wittingly.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephraim"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dois filhos a mais",
+      "texto": "Josefo diz que Jacob mandou aos filhos que admitissem Efraim e Manassés no seu número e repartissem com eles a terra de Canaan.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.8.1",
+      "original": "He then commanded his own sons that they should admit Joseph's sons, Ephraim and Manasses, into their number, and divide the land of Canaan in common with them"
+    }
+  ],
+  "revisado": false
+}

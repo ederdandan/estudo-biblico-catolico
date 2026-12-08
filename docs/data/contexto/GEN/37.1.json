@@ -1,0 +1,59 @@
+{
+  "id": "GEN.37.1",
+  "quando": {
+    "ano": -1727,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à venda de José (37,28).",
+    "fonte": "theographic:event/Joseph sold to Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Canaan",
+      "versos": [
+        "37:1"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "37:2",
+        "37:3",
+        "37:5"
+      ],
+      "resumo": "O mais velho dos dois filhos de Jacob e Raquel. Ao nascer, a mãe disse: \"Deus tirou a minha afronta\" e \"O Senhor me acrescente outro filho\"; daí o nome.",
+      "original": "The elder of the two sons of Jacob by Rachel (Gen. 30:23, 24), who, on the occasion of his birth, said, “God hath taken away [Heb. ‘asaph] my reproach.” “The Lord shall add [Heb. yoseph] to me another son” (Gen. 30:24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A túnica",
+      "texto": "A túnica de 37,3 pode ser entendida como uma veste longa e ampla, como a que usavam os filhos dos nobres; ou como uma veste feita de muitos pedacinhos de várias cores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1",
+      "original": "a garment long and full, such as was worn by the children of nobles. This seems to be the correct rendering of the words. The phrase, however, may also be rendered, “a coat of many pieces”, i.e., a patchwork of many small pieces of divers colours."
+    },
+    {
+      "titulo": "Por que o pai o amava",
+      "texto": "Josefo diz que Jacob amava José mais que aos outros filhos pela beleza do corpo e pelas virtudes da alma, porque se avantajava a todos em prudência.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.2.1",
+      "original": "his father loved him above the rest of his sons, both because of the beauty of his body, and the virtues of his mind, for he excelled the rest in prudence."
+    },
+    {
+      "titulo": "O sonho dos feixes",
+      "texto": "Josefo situa o primeiro sonho no meio da colheita, quando o pai tinha mandado José com os irmãos recolher os frutos da terra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.2.2",
+      "original": "When they were in the middle of harvest, and Joseph was sent by his father, with his brethren, to gather the fruits of the earth, he saw a vision in a dream"
+    }
+  ],
+  "revisado": false
+}

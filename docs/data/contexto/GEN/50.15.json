@@ -1,0 +1,83 @@
+{
+  "id": "GEN.50.15",
+  "quando": {
+    "ano": -1634,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de José (50,25).",
+    "fonte": "theographic:event/Death of Joseph"
+  },
+  "lugares": [
+    {
+      "nome": "Egito",
+      "versos": [
+        "50:22",
+        "50:23",
+        "50:25"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "50:15",
+        "50:16",
+        "50:17",
+        "50:19",
+        "50:22",
+        "50:23",
+        "50:24",
+        "50:25"
+      ],
+      "resumo": "A promessa de levar os seus ossos foi cumprida: na saída do Egito, os descendentes levaram o corpo durante os quarenta anos no deserto e o sepultaram em Siquem, no campo que Jacob comprara aos filhos de Hemor.",
+      "original": "This promise was faithfully observed. Their descendants, long after, when the Exodus came, carried the body about with them during their forty years’ wanderings, and at length buried it in Shechem, in the parcel of ground which Jacob bought from the sons of Hamor (Josh. 24:32; comp. Gen. 33:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    },
+    {
+      "nome": "Maquir",
+      "versos": [
+        "50:22"
+      ],
+      "resumo": "O filho mais velho de Manassés, ou provavelmente o único.",
+      "original": "Manasseh’s oldest son (Josh. 17:1), or probably his only son (see 1 Chr. 7:14, 15; comp. Num. 26:29-33; Josh. 13:31).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Machir 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O caixão",
+      "texto": "O \"caixão\" de 50,25 era um sarcófago de múmia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Coffin",
+      "original": "Used in Gen. 50:26 with reference to the burial of Joseph. Here, it means a mummy-chest."
+    },
+    {
+      "titulo": "O medo dos irmãos",
+      "texto": "Josefo diz que, morto Jacob, os irmãos não queriam voltar com José, temendo que ele os castigasse; mas José os convenceu a não temer, levou-os consigo e deu-lhes grandes bens.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.8.1",
+      "original": "Now his brethren were at first unwilling to return back with him, because they were afraid lest, now their father was dead, he should punish them for their secret practices against him; since he was now gone, for whose sake he had been so gracious to them. But he persuaded them to fear no harm, and to entertain no suspicions of him: so he brought them along with him, and gave them great possessions, and never left off his particular concern for them."
+    },
+    {
+      "titulo": "Os ossos dos patriarcas",
+      "texto": "Segundo Josefo, os irmãos de José foram depois sepultados em Hebron pelos descendentes; os ossos de José foram levados para Canaan na saída do Egito, como ele os fizera jurar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.8.2",
+      "original": "Now the posterity and sons of these men, after some time, carried their bodies, and buried them at Hebron: but as to the bones of Joseph, they carried them into the land of Canaan afterward, when the Hebrews went out of Egypt, for so had Joseph made them promise him upon oath."
+    },
+    {
+      "titulo": "Fim de uma era",
+      "texto": "Com a morte de José terminou a era patriarcal da história de Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1",
+      "original": "With the death of Joseph the patriarchal age of the history of Israel came to a close."
+    }
+  ],
+  "revisado": false
+}

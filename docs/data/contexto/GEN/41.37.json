@@ -1,0 +1,118 @@
+{
+  "id": "GEN.41.37",
+  "quando": {
+    "ano": -1714,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à elevação de José (41,37-46); os sete anos de fome começam em c. 1707 a.C. (41,54).",
+    "fonte": "theographic:event/Joseph Promoted in Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Heliópolis",
+      "versos": [
+        "41:45",
+        "41:50"
+      ],
+      "ident": "Ain Shams",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Heliopolis"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "41:41",
+        "41:43",
+        "41:44",
+        "41:45",
+        "41:46",
+        "41:48",
+        "41:53",
+        "41:54",
+        "41:55",
+        "41:56",
+        "41:57"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "41:39",
+        "41:41",
+        "41:42",
+        "41:44",
+        "41:45",
+        "41:46",
+        "41:49",
+        "41:50",
+        "41:51",
+        "41:54",
+        "41:55",
+        "41:56",
+        "41:57"
+      ],
+      "resumo": "Casou com Aseneth, filha do sacerdote de On, e passou assim a fazer parte da classe sacerdotal. Tinha então cerca de trinta anos.",
+      "original": "He was married to Asenath, the daughter of the priest of On, and thus became a member of the priestly class. Joseph was now about thirty years of age.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    },
+    {
+      "nome": "Aseneth",
+      "versos": [
+        "41:45",
+        "41:50"
+      ],
+      "resumo": "Nome egípcio que quer dizer \"dom do deus-sol\"; filha de Putifar, sacerdote de On, ou Heliópolis, e mulher de José. Foi a mãe de Manassés e de Efraim.",
+      "original": "An Egyptian name, meaning “gift of the sun-god”, daughter of Potipherah, priest of On or Heliopolis, wife of Joseph (Gen. 41:45). She was the mother of Manasseh and Ephraim (50-52; 46:20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asenath"
+    },
+    {
+      "nome": "Efraim",
+      "versos": [
+        "41:52"
+      ],
+      "resumo": "O nome quer dizer \"fecundidade dobrada\" (\"porque Deus o fez frutificar na terra da sua aflição\"); segundo filho de José, nascido no Egito.",
+      "original": "Double fruitfulness (“for God had made him fruitful in the land of his affliction”). The second son of Joseph, born in Egypt (Gen. 41:52; 46:20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephraim"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O nome de José",
+      "texto": "O nome egípcio que o Faraó deu a José (41,45: \"Salvador do Mundo\", no Matos Soares) tem sido explicado de vários modos: \"criador\", \"conservador da vida\", \"revelador de segredos\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zaphnath-paaneah",
+      "original": "This is a pure Egyptian word, and has been variously explained. Some think it means “creator,” or “preserver of life.” Brugsch interprets it as “governor of the district of the place of life”, i.e., of Goshen, the chief city of which was Pithom, “the place of life.” Others explain it as meaning “a revealer of secrets,” or “the man to whom secrets are revealed.”"
+    },
+    {
+      "titulo": "Psothom Phanech",
+      "texto": "Josefo escreve o nome como Psothom Phanech e diz que o rei o deu a José por causa da sua grande sabedoria, pois significa \"o revelador de segredos\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.6.1",
+      "original": "who called him Psothom Phanech, out of regard to his prodigious degree of wisdom; for that name denotes the revealer of secrets."
+    },
+    {
+      "titulo": "Heliópolis",
+      "texto": "On (\"luz\", \"o sol\"), grande centro do culto ao sol, ficava na margem oriental do Nilo, poucas milhas ao norte de Mênfis, perto do Cairo. A Vulgata e os Setenta trazem \"Heliópolis\" (\"cidade do sol\") em lugar de On.",
+      "origem": "ia+fonte",
+      "fonte": "easton:On",
+      "original": "Light; the sun, (Gen. 41:45, 50), the great seat of sun-worship, called also Bethshemesh (Jer. 43:13) and Aven (Ezek. 30:17), stood on the east bank of the Nile, a few miles north of Memphis, and near Cairo, in the north-east. The Vulgate and the LXX. Versions have “Heliopolis” (“city of the sun”) instead of On in Genesis and of Aven in Ezekiel."
+    },
+    {
+      "titulo": "A grande fome",
+      "texto": "De todas as fomes de que fala a Escritura, a mais notável foi a do Egito no tempo de José, que durou sete anos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Famine",
+      "original": "But the most remarkable of all was that which arose in Egypt in the days of Joseph, which lasted for seven years (Gen. 41-45)."
+    }
+  ],
+  "revisado": false
+}

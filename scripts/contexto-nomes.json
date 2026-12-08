@@ -515,7 +515,15 @@
     "Zibeon": "Sebeon",
     "Seir": "Seir",
     "Kenaz": "Cenez",
-    "Omar": "Omar"
+    "Omar": "Omar",
+    "Potiphar": "Putifar",
+    "Hirah": ["Hirão", "Hiras"],
+    "Shuah": "Sue",
+    "Onan": "Onan",
+    "Shelah": "Sela",
+    "Asenath": "Aseneth",
+    "Poti-pherah": "Putifar",
+    "Machir": "Maquir"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -910,6 +918,15 @@
     "El-bethel": "casa de Deus",
     "Allon-bacuth": "Carvalho do pranto",
     "Avith": "Avith",
-    "Pau": "Fau"
+    "Pau": "Fau",
+    "Dothan": "Dotain",
+    "Vale of Hebron": "vale de Hebron",
+    "Timnah": "Tamnas",
+    "On": "Heliópolis",
+    "Goshen": "Gessen",
+    "Rameses": "Ramsés",
+    "Atad": "eira de Atad",
+    "Abel-mizraim": "Pranto do Egito",
+    "Paddan": "Mesopotâmia"
   }
 }

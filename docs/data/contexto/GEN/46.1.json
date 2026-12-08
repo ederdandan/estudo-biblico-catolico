@@ -1,0 +1,111 @@
+{
+  "id": "GEN.46.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "poço do juramento",
+      "versos": [
+        "46:1",
+        "46:5"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Heliópolis",
+      "versos": [
+        "46:20"
+      ],
+      "ident": "Ain Shams",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Heliopolis"
+    },
+    {
+      "nome": "Gessen",
+      "versos": [
+        "46:28",
+        "46:29",
+        "46:34"
+      ],
+      "ident": "Goshen 1",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Goshen 1"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "46:1",
+        "46:3",
+        "46:4",
+        "46:5",
+        "46:6",
+        "46:7",
+        "46:8",
+        "46:20",
+        "46:26",
+        "46:27"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Levi",
+      "versos": [
+        "46:11"
+      ],
+      "resumo": "Desceu ao Egito com Jacob e com os seus três filhos, e ali morreu com cento e trinta e sete anos.",
+      "original": "He and his three sons went down with Jacob (46:11) into Egypt, where he died at the age of one hundred and thirty-seven years (Ex. 6:16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levi 1"
+    },
+    {
+      "nome": "Caath",
+      "versos": [
+        "46:11"
+      ],
+      "resumo": "O nome quer dizer \"assembleia\"; segundo filho de Levi e pai de Amram. Desceu ao Egito com Jacob e viveu cento e trinta e três anos.",
+      "original": "Assembly, the second son of Levi, and father of Amram (Gen. 46:11). He came down to Egypt with Jacob, and lived to the age of one hundred and thirty-three years (Ex. 6:18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kohath"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O poço do juramento",
+      "texto": "Josefo diz que Jacob, ao oferecer sacrifício no Poço do Juramento, temia que a prosperidade do Egito levasse os descendentes a gostar dele e a ficar lá, esquecendo-se de voltar para Canaan.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.7.2",
+      "original": "When he came to the Well of the Oath, [Beersheba,] he offered sacrifice to God; and being afraid that the happiness there was in Egypt might tempt his posterity to fall in love with it, and settle in it, and no more think of removing into the land of Canaan"
+    },
+    {
+      "titulo": "A lista dos setenta",
+      "texto": "Josefo conta que pensou em não escrever os nomes da família de Jacob, difíceis de pronunciar para os gregos, mas resolveu dá-los para refutar os que diziam que os hebreus não vieram da Mesopotâmia e eram egípcios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.7.4",
+      "original": "I once, indeed, thought it best not to set down the names of this family, especially because of their difficult pronunciation [by the Greeks]; but, upon the whole, I think it necessary to mention those names, that I may disprove such as believe that we came not originally from Mesopotamia, but are Egyptians."
+    },
+    {
+      "titulo": "Heroópolis",
+      "texto": "Segundo Josefo, José saiu ao encontro do pai, e os dois se encontraram em Heroópolis.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.7.5",
+      "original": "he went out to meet him; and they met together at Heroopolis."
+    },
+    {
+      "titulo": "A terra de Gessen",
+      "texto": "As escavações de Naville mostraram que a terra de Gessen é o Wady Tumilat, entre Ismaília e Zagazig. Ali tinham pasto para os rebanhos, estavam perto da fronteira asiática do Egito e fora do caminho dos egípcios.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1",
+      "original": "The excavations of Dr. Naville have shown the land of Goshen to be the Wady Tumilat, between Ismailia and Zagazig. In Goshen (Egyptian Qosem) they had pasture for their flocks, were near the Asiatic frontier of Egypt, and were out of the way of the Egyptian people."
+    }
+  ],
+  "revisado": false
+}

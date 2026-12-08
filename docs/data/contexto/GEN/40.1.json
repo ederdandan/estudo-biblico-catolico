@@ -1,0 +1,60 @@
+{
+  "id": "GEN.40.1",
+  "quando": {
+    "ano": -1717,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à prisão de José (39,20).",
+    "fonte": "theographic:event/Joseph imprisoned"
+  },
+  "lugares": [
+    {
+      "nome": "Egito",
+      "versos": [
+        "40:1",
+        "40:5"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "40:3",
+        "40:4",
+        "40:6",
+        "40:8",
+        "40:9",
+        "40:12",
+        "40:16",
+        "40:18",
+        "40:22",
+        "40:23"
+      ],
+      "resumo": "O chefe dos copeiros e o chefe dos padeiros do Faraó foram lançados na mesma prisão; cada um teve um sonho na mesma noite, e José os interpretou, e tudo aconteceu como ele dissera.",
+      "original": "After a while the “chief of the cupbearers” and the “chief of the bakers” of Pharaoh’s household were cast into the same prison (40:2). Each of these new prisoners dreamed a dream in the same night, which Joseph interpreted, the event occurring as he had said.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O copeiro",
+      "texto": "O copeiro era o servo encarregado do vinho, cargo de grande responsabilidade e honra nas casas reais; Neemias foi copeiro do rei Artaxerxes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Butler",
+      "original": "Properly a servant in charge of the wine (Gen. 40:1-13; 41:9). The Hebrew word, mashkeh, thus translated is rendered also (plural) “cup-bearers” (1 Kings 10:5; 2 Chr. 9:4). Nehemiah (1:11) was cup-bearer to king Artaxerxes. It was a position of great responsibility and honour in royal households."
+    },
+    {
+      "titulo": "A taça",
+      "texto": "A taça do Faraó (40,11) era um copo de vinho; várias formas dele aparecem nos monumentos assírios e egípcios.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cup",
+      "original": "A wine-cup (Gen. 40:11, 21), various forms of which are found on Assyrian and Egyptian monuments."
+    }
+  ],
+  "revisado": false
+}

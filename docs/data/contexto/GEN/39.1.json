@@ -1,0 +1,78 @@
+{
+  "id": "GEN.39.1",
+  "quando": {
+    "ano": -1717,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à prisão de José (39,20).",
+    "fonte": "theographic:event/Joseph imprisoned"
+  },
+  "lugares": [
+    {
+      "nome": "Egito",
+      "versos": [
+        "39:1",
+        "39:5"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Putifar",
+      "versos": [
+        "39:1"
+      ],
+      "resumo": "O nome quer dizer \"dedicado a Rá\", isto é, ao deus-sol. Era \"capitão da guarda\", provavelmente chefe da polícia do Estado, que fazia parte do exército egípcio mas tinha também muitas funções civis.",
+      "original": "Dedicated to Ra; i.e., to the sun-god, the Egyptian to whom the Ishmaelites sold Joseph (Gen. 39:1). He was “captain of the guard”, i.e., chief, probably, of the state police, who, while they formed part of the Egyptian army, were also largely employed in civil duties",
+      "origem": "ia+fonte",
+      "fonte": "easton:Potiphar"
+    },
+    {
+      "nome": "José",
+      "versos": [
+        "39:1",
+        "39:2",
+        "39:4",
+        "39:5",
+        "39:6",
+        "39:7",
+        "39:10",
+        "39:11",
+        "39:20",
+        "39:21",
+        "39:22"
+      ],
+      "resumo": "Por causa de José, Deus fez prosperar a casa do egípcio, e Putifar o pôs à frente de tudo o que tinha. Acusado falsamente pela mulher de Putifar, foi logo lançado na prisão do Estado, onde ficou pelo menos dois anos.",
+      "original": "“The Lord blessed the Egyptian’s house for Joseph’s sake,” and Potiphar made him overseer over his house. At length a false charge having been brought against him by Potiphar’s wife, he was at once cast into the state prison (39; 40), where he remained for at least two years.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Educado como livre",
+      "texto": "Josefo acrescenta que Putifar deu a José a instrução própria de um homem livre e lhe permitiu uma alimentação melhor que a dos escravos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.4.1",
+      "original": "taught him the learning that became a free man, and gave him leave to make use of a diet better than was allotted to slaves"
+    },
+    {
+      "titulo": "A festa",
+      "texto": "Segundo Josefo, a mulher de Putifar fingiu-se doente num dia de festa pública, em que as mulheres costumavam ir à solenidade, para ficar sozinha e insistir com José.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.4.3",
+      "original": "When, therefore, there was a public festival coming on, in which it was the custom for women to come to the public solemnity; she pretended to her husband that she was sick, as contriving an opportunity for solitude and leisure, that she might entreat Joseph again."
+    },
+    {
+      "titulo": "Um paralelo egípcio",
+      "texto": "Um romance egípcio antigo, a \"História dos Dois Irmãos\", tem um episódio muito parecido com o de José e a mulher de Putifar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1",
+      "original": "The ‘Story of the Two Brothers,’ an Egyptian romance written for the son of the Pharaoh of the Oppression, contains an episode very similar to the Biblical account of Joseph’s treatment by Potiphar’s wife."
+    }
+  ],
+  "revisado": false
+}
