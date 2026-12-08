@@ -1,0 +1,65 @@
+{
+  "id": "1TI.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "1:3"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    },
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "1:3"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:2"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens. Segundo a tradição, depois da morte do apóstolo ficou em Éfeso, onde trabalhou e morreu mártir.",
+      "original": "According to tradition, after the apostle’s death he settled in Ephesus as his sphere of labour, and there found a martyr’s grave.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Entre as duas prisões",
+      "texto": "No intervalo entre a primeira e a segunda prisão, Paulo provavelmente revisitou a Grécia e a Ásia; deixou Timóteo em Éfeso (1,3) e foi para a Macedônia, de onde escreveu esta carta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy, First Epistle to",
+      "original": "During the interval between his first and second imprisonments he probably visited the scenes of his former labours in Greece and Asia"
+    },
+    {
+      "titulo": "Quando foi escrita",
+      "texto": "Provavelmente em Filipos ou em outra cidade da Macedônia, por volta do ano 66 ou 67.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy, First Epistle to",
+      "original": "It was probably written about A.D. 66 or 67."
+    }
+  ],
+  "revisado": false
+}

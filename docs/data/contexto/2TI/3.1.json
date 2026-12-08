@@ -1,0 +1,78 @@
+{
+  "id": "2TI.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Antioquia da Pisídia",
+      "versos": [
+        "3:11"
+      ],
+      "ident": "Antioch in Pisidia",
+      "lat": 38.306111,
+      "lon": 31.189167,
+      "fonte": "openbible:Antioch 2"
+    },
+    {
+      "nome": "Icónio",
+      "versos": [
+        "3:11"
+      ],
+      "ident": "Konya",
+      "lat": 37.872202,
+      "lon": 32.492331,
+      "fonte": "openbible:Iconium"
+    },
+    {
+      "nome": "Listra",
+      "versos": [
+        "3:11"
+      ],
+      "ident": "Tel Lystra",
+      "lat": 37.6017,
+      "lon": 32.3384,
+      "fonte": "openbible:Lystra"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Janes",
+      "versos": [
+        "3:8"
+      ],
+      "resumo": "Um dos egípcios que \"resistiram a Moisés\".",
+      "original": "One of the Egyptians who “withstood Moses”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jannes"
+    },
+    {
+      "nome": "Jambres",
+      "versos": [
+        "3:8"
+      ],
+      "resumo": "Um dos que se opuseram a Moisés no Egito.",
+      "original": "One of those who opposed Moses in Egypt",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jambres"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Timóteo e Listra",
+      "texto": "Timóteo provavelmente morava em Listra, e parece ter se convertido na primeira visita de Paulo à cidade: daí ter conhecido de perto as perseguições lembradas em 3,11.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy",
+      "original": "where it seems he was converted during Paul’s first visit to that place"
+    },
+    {
+      "titulo": "De Icónio a Listra",
+      "texto": "Pelas coordenadas do OpenBible, Icónio fica a 33,0 km de Listra.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Iconium",
+        "openbible:Lystra"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

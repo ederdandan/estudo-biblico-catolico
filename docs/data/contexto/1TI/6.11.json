@@ -1,0 +1,29 @@
+{
+  "id": "1TI.6.11",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Pôncio Pilatos",
+      "versos": [
+        "6:13"
+      ],
+      "resumo": "O sexto dos procuradores romanos da Judeia (26–36 d.C.); residia em Cesareia, mas subia com frequência a Jerusalém.",
+      "original": "He was the sixth in the order of the Roman procurators of Judea (A.D. 26-36). His headquarters were at Caesarea, but he frequently went up to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pilate, Pontius"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "6:20"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Quando Paulo esteve preso em Roma, Timóteo juntou-se a ele e parece que também foi preso (Hb 13,23).",
+      "original": "where it appears he also suffered imprisonment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

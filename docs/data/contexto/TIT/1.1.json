@@ -1,0 +1,59 @@
+{
+  "id": "TIT.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Creta",
+      "versos": [
+        "1:5"
+      ],
+      "ident": "Crete",
+      "lat": 35.309722,
+      "lon": 24.893333,
+      "fonte": "openbible:Crete"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tito",
+      "versos": [
+        "1:4"
+      ],
+      "resumo": "O nome quer dizer \"honrado\". Gentio, companheiro de Paulo, que não quis circuncidá-lo. Depois da primeira prisão do apóstolo, ficou em Creta para organizar a Igreja da ilha.",
+      "original": "when we find him engaged in the organization of the church in Crete, where the apostle had left him for this purpose",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Carta irmã de 1 Timóteo",
+      "texto": "Foi escrita provavelmente na mesma época que a Primeira Carta a Timóteo, com a qual tem muitas afinidades: as duas tratam sobretudo das qualidades a procurar nos que seriam postos nos ofícios da Igreja.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus, Epistle to",
+      "original": "Was probably written about the same time as the first epistle to Timothy, with which it has many affinities."
+    },
+    {
+      "titulo": "Quando Paulo esteve em Creta",
+      "texto": "A visita a Creta de que fala 1,5 não pode ser a de At 27,7, quando Paulo ia preso para Roma; supõe-se que, depois de libertado, ele passou pela ilha e ali deixou Tito.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus, Epistle to",
+      "original": "That visit could not be the one referred to in Acts 27:7"
+    },
+    {
+      "titulo": "O \"profeta\" dos cretenses",
+      "texto": "O \"profeta\" citado em 1,12 é o poeta cretense Epimênides.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Crete",
+      "original": "Paul’s quotation from “one of their own poets” (Epimenides)"
+    },
+    {
+      "titulo": "A ilha das \"cem cidades\"",
+      "texto": "Uma das maiores ilhas do Mediterrâneo, com cerca de 140 milhas de comprimento e 35 de largura. Já foi muito próspera e populosa, com \"cem cidades\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Crete",
+      "original": "It was at one time a very prosperous and populous island, having a “hundred cities.”"
+    }
+  ],
+  "revisado": false
+}

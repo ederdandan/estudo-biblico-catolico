@@ -1,0 +1,56 @@
+{
+  "id": "1TH.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Atenas",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Athens",
+      "lat": 37.971851,
+      "lon": 23.726738,
+      "fonte": "openbible:Athens"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "3:2",
+        "3:6"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens; seguiu o apóstolo até Atenas, de onde foi mandado a Tessalonica (3,2).",
+      "original": "Thence he followed Paul to Athens",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Por que a carta foi escrita",
+      "texto": "A ocasião da carta foi a volta de Timóteo da Macedônia com notícias da Igreja de Tessalonica (3,6). No conjunto eram boas, mas mostravam que tinham surgido erros e mal-entendidos sobre o ensinamento de Paulo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonians, Epistles to the",
+      "original": "The occasion of its being written was the return of Timotheus from Macedonia, bearing tidings from Thessalonica regarding the state of the church there"
+    },
+    {
+      "titulo": "Paulo em Atenas",
+      "texto": "Foi nesta passagem por Atenas, na segunda viagem missionária, que Paulo fez no Areópago o seu famoso discurso (At 17,22-31).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Athens",
+      "original": "On his second missionary journey Paul visited this city (Acts 17:15; comp. 1 Thess. 3:1), and delivered in the Areopagus his famous speech"
+    },
+    {
+      "titulo": "De Atenas a Tessalonica",
+      "texto": "Pelas coordenadas do OpenBible, Atenas fica a 304,0 km de Tessalonica.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Athens",
+        "openbible:Thessalonica"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

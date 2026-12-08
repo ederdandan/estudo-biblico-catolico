@@ -1,0 +1,94 @@
+{
+  "id": "1TH.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tessalonica",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Thessaloniki",
+      "lat": 40.637771,
+      "lon": 22.945767,
+      "fonte": "openbible:Thessalonica"
+    },
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "1:7",
+        "1:8"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Acaia",
+      "versos": [
+        "1:7",
+        "1:8"
+      ],
+      "ident": "Achaia",
+      "lat": 38.72,
+      "lon": 22.54,
+      "fonte": "openbible:Achaia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Silvano",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "É o Silas dos Atos, membro de destaque da Igreja de Jerusalém, escolhido por Paulo como companheiro na segunda viagem missionária. Nas cartas aparece com o nome de Silvano.",
+      "original": "He is referred to in the epistles under the name of Silvanus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Silas"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens; seguiu o apóstolo até Atenas e depois estava com ele em Corinto.",
+      "original": "We next find him at Corinth (1 Thess. 1:1; 2 Thess. 1:1) with Paul.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A primeira carta de Paulo",
+      "texto": "A Primeira Carta aos Tessalonicenses foi a primeira de todas as cartas de Paulo, escrita muito provavelmente em Corinto, por volta do fim do ano 52.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonians, Epistles to the",
+      "original": "The first epistle to the Thessalonians was the first of all Paul’s epistles."
+    },
+    {
+      "titulo": "A fundação da Igreja",
+      "texto": "Na segunda viagem missionária, Paulo pregou na sinagoga de Tessalonica, a principal dos judeus naquela parte da Macedônia, e lançou os fundamentos de uma Igreja (At 17,1-4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonica",
+      "original": "Paul preached in the synagogue here, the chief synagogue of the Jews in that part of Macedonia, and laid the foundations of a church"
+    },
+    {
+      "titulo": "Os \"politarcas\"",
+      "texto": "Os \"magistrados da cidade\" diante dos quais os judeus arrastaram Jasão (At 17,6) são, no original, \"politarcas\", palavra rara que foi encontrada inscrita num arco em Tessalonica: a descoberta confirma a exatidão do relato.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonica",
+      "original": "are in the original called politarchai, an unusual word, which was found, however, inscribed on an arch in Thessalonica"
+    }
+  ],
+  "revisado": false
+}

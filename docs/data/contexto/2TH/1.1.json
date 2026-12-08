@@ -1,0 +1,65 @@
+{
+  "id": "2TH.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tessalonica",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Thessaloniki",
+      "lat": 40.637771,
+      "lon": 22.945767,
+      "fonte": "openbible:Thessalonica"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Paulo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Nasceu mais ou menos na mesma época que o Senhor, em Tarso da Cilícia. Saulo era o seu nome de circuncisão; o nome Paulo, \"para uso no mundo gentio\", talvez lhe tenha sido dado também desde a infância.",
+      "original": "probably the name Paul was also given to him in infancy “for use in the Gentile world,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paul"
+    },
+    {
+      "nome": "Silvano",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "É o Silas dos Atos, membro de destaque da Igreja de Jerusalém, escolhido por Paulo como companheiro na segunda viagem missionária. Nas cartas aparece com o nome de Silvano.",
+      "original": "He is referred to in the epistles under the name of Silvanus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Silas"
+    },
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens; seguiu o apóstolo até Atenas e depois estava com ele em Corinto.",
+      "original": "We next find him at Corinth (1 Thess. 1:1; 2 Thess. 1:1) with Paul.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Poucos meses depois",
+      "texto": "A Segunda Carta aos Tessalonicenses foi provavelmente escrita também em Corinto, não muitos meses depois da primeira.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonians, Epistles to the",
+      "original": "The second epistle to the Thessalonians was probably also written from Corinth, and not many months after the first."
+    },
+    {
+      "titulo": "O nome da cidade",
+      "texto": "Tessalonica tinha o nome da mulher de Cassandro, que construiu a cidade; o pai dela, Filipe, assim a chamou porque soube do seu nascimento no dia de uma vitória sobre os tessálios.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonica",
+      "original": "It was named after Thessalonica, the wife of Cassander, who built the city."
+    }
+  ],
+  "revisado": false
+}

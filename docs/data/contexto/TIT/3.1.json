@@ -1,0 +1,58 @@
+{
+  "id": "TIT.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Nicópolis",
+      "versos": [
+        "3:12"
+      ],
+      "ident": "Nicopolis",
+      "lat": 39.023485,
+      "lon": 20.73736,
+      "fonte": "openbible:Nicopolis"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tíquico",
+      "versos": [
+        "3:12"
+      ],
+      "resumo": "Cristão da Ásia, \"fiel ministro no Senhor\". Acompanhou Paulo em parte da viagem da Macedônia a Jerusalém (At 20,4).",
+      "original": "accompanied Paul on a part of his journey from Macedonia to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tychicus"
+    },
+    {
+      "nome": "Zenas",
+      "versos": [
+        "3:13"
+      ],
+      "resumo": "Discípulo chamado \"o doutor da lei\", que Paulo queria que Tito levasse consigo. Nada mais se sabe dele.",
+      "original": "A disciple called “the lawyer,” whom Paul wished Titus to bring with him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zenas"
+    },
+    {
+      "nome": "Apolo",
+      "versos": [
+        "3:13"
+      ],
+      "resumo": "Judeu nascido em Alexandria, versado nas Escrituras e eloquente.",
+      "original": "A Jew “born at Alexandria,” a man well versed in the Scriptures and eloquent",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollos"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Qual Nicópolis?",
+      "texto": "O nome quer dizer \"cidade da vitória\", e havia várias. Esta era muito provavelmente a do Epiro, construída por César Augusto para comemorar a vitória de Áccio (31 a.C.).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicopolis",
+      "original": "The one here referred to was most probably that in Epirus, which was built by Augustus Caesar to commemorate his victory at the battle of Actium (B.C. 31)."
+    }
+  ],
+  "revisado": false
+}

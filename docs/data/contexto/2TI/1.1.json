@@ -1,0 +1,118 @@
+{
+  "id": "2TI.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ásia",
+      "versos": [
+        "1:15"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    },
+    {
+      "nome": "Roma",
+      "versos": [
+        "1:17"
+      ],
+      "ident": "Rome",
+      "lat": 41.8922,
+      "lon": 12.4852,
+      "fonte": "openbible:Rome"
+    },
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "1:18"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:2"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Jovem discípulo, companheiro de Paulo em muitas viagens; do pai só se sabe que era grego.",
+      "original": "We know nothing of his father but that he was a Greek",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    },
+    {
+      "nome": "Loide",
+      "versos": [
+        "1:5"
+      ],
+      "resumo": "Avó materna de Timóteo, elogiada por Paulo pela sua fé.",
+      "original": "The maternal grandmother of Timothy.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lois"
+    },
+    {
+      "nome": "Eunice",
+      "versos": [
+        "1:5"
+      ],
+      "resumo": "Mãe de Timóteo, judia crente casada com um grego. Educou o filho desde a infância no conhecimento das Escrituras (2Tm 3,15).",
+      "original": "She trained her son from his childhood in the knowledge of the Scriptures",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eunice"
+    },
+    {
+      "nome": "Figelo",
+      "versos": [
+        "1:15"
+      ],
+      "resumo": "Cristão da Ásia que se apartou de Paulo durante a segunda prisão em Roma. Nada mais se sabe dele.",
+      "original": "Nothing more is known of him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phygellus"
+    },
+    {
+      "nome": "Hermógenes",
+      "versos": [
+        "1:15"
+      ],
+      "resumo": "Antigo colaborador de Paulo na Ásia Menor, que depois o abandonou, com Figelo, provavelmente por causa dos perigos que os ameaçavam.",
+      "original": "probably on account of the perils by which they were beset",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hermogenes"
+    },
+    {
+      "nome": "Onesíforo",
+      "versos": [
+        "1:16"
+      ],
+      "resumo": "Cristão de Éfeso que mostrou grande bondade para com Paulo em Roma: serviu-o em muitas coisas e muitas vezes o reconfortou.",
+      "original": "an Ephesian Christian who showed great kindness to Paul at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onesiphorus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A última carta",
+      "texto": "Foi escrita provavelmente um ano ou pouco mais depois da primeira, de Roma, onde Paulo estava preso pela segunda vez, e levada a Timóteo por Tíquico.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy, Second Epistle to",
+      "original": "Was probably written a year or so after the first, and from Rome, where Paul was for a second time a prisoner, and was sent to Timothy by the hands of Tychicus."
+    },
+    {
+      "titulo": "De Éfeso a Roma",
+      "texto": "Pelas coordenadas do OpenBible, Éfeso fica a 1338,9 km de Roma.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ephesus",
+        "openbible:Rome"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

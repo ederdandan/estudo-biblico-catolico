@@ -1,0 +1,235 @@
+{
+  "id": "2TI.4.9",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tessalonica",
+      "versos": [
+        "4:9"
+      ],
+      "ident": "Thessaloniki",
+      "lat": 40.637771,
+      "lon": 22.945767,
+      "fonte": "openbible:Thessalonica"
+    },
+    {
+      "nome": "Galácia",
+      "versos": [
+        "4:10"
+      ],
+      "ident": "Galatia",
+      "lat": 39.266667,
+      "lon": 32.983333,
+      "fonte": "openbible:Galatia"
+    },
+    {
+      "nome": "Dalmácia",
+      "versos": [
+        "4:10"
+      ],
+      "ident": "Dalmatia",
+      "lat": 43.812761,
+      "lon": 16.218756,
+      "fonte": "openbible:Dalmatia"
+    },
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "4:12"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    },
+    {
+      "nome": "Trôade",
+      "versos": [
+        "4:13"
+      ],
+      "ident": "Alexandria Troas",
+      "lat": 39.751944,
+      "lon": 26.158611,
+      "fonte": "openbible:Troas"
+    },
+    {
+      "nome": "Corinto",
+      "versos": [
+        "4:20"
+      ],
+      "ident": "Corinth",
+      "lat": 37.905785,
+      "lon": 22.878741,
+      "fonte": "openbible:Corinth"
+    },
+    {
+      "nome": "Mileto",
+      "versos": [
+        "4:20"
+      ],
+      "ident": "Miletus",
+      "lat": 37.531111,
+      "lon": 27.275556,
+      "fonte": "openbible:Miletus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Demas",
+      "versos": [
+        "4:9"
+      ],
+      "resumo": "Companheiro e colaborador de Paulo na primeira prisão em Roma. Mais tarde o amor do mundo o venceu, e ele abandonou o apóstolo.",
+      "original": "It appears, however, that the love of the world afterwards mastered him, and he deserted the apostle",
+      "origem": "ia+fonte",
+      "fonte": "easton:Demas"
+    },
+    {
+      "nome": "Crescente",
+      "versos": [
+        "4:10"
+      ],
+      "resumo": "Um dos auxiliares de Paulo, provavelmente cristão de Roma.",
+      "original": "He was one of Paul’s assistants (2 Tim. 4:10), probably a Christian of Rome.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Crescens"
+    },
+    {
+      "nome": "Tito",
+      "versos": [
+        "4:10"
+      ],
+      "resumo": "O nome quer dizer \"honrado\". Esta é a última notícia dele: estava com Paulo em Roma, durante a segunda prisão. Não há registro da sua morte.",
+      "original": "The last notice of him is in 2 Tim. 4:10, where we find him with Paul at Rome during his second imprisonment.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus"
+    },
+    {
+      "nome": "Lucas",
+      "versos": [
+        "4:11"
+      ],
+      "resumo": "O evangelista, um gentio, \"o médico amado\". Acompanhou Paulo a Roma e ficou com ele até o fim da primeira prisão.",
+      "original": "where he remains with him till the close of his first imprisonment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Luke"
+    },
+    {
+      "nome": "Marcos",
+      "versos": [
+        "4:11"
+      ],
+      "resumo": "O evangelista, primo de Barnabé. Depois da \"grande desavença\" entre Paulo e Barnabé por sua causa, reconciliou-se com o apóstolo: estava com ele na primeira prisão em Roma.",
+      "original": "He, however, was evidently at length reconciled to the apostle, for he was with him in his first imprisonment at Rome",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mark"
+    },
+    {
+      "nome": "Tíquico",
+      "versos": [
+        "4:12"
+      ],
+      "resumo": "Cristão da Ásia, \"fiel ministro no Senhor\". Esteve com Paulo em Roma, de onde o apóstolo o mandou a Éfeso, provavelmente para edificar e animar a Igreja de lá.",
+      "original": "as having been with Paul at Rome, whence he sent him to Ephesus, probably for the purpose of building up and encouraging the church there",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tychicus"
+    },
+    {
+      "nome": "Alexandre",
+      "versos": [
+        "4:14"
+      ],
+      "resumo": "Latoeiro que, com Himeneu e outros, espalhou heresias sobre a ressurreição (1Tm 1,20).",
+      "original": "A coppersmith who, with Hymenaeus and others, promulgated certain heresies regarding the resurrection",
+      "origem": "ia+fonte",
+      "fonte": "easton:Alexander 4"
+    },
+    {
+      "nome": "Prisca",
+      "versos": [
+        "4:19"
+      ],
+      "resumo": "Mulher de Áquila, nunca mencionada sem ele; às vezes o nome dela vem antes do dele, como aqui.",
+      "original": "Her name sometimes takes the precedence of his (Rom. 16:3; 2 Tim. 4:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Priscilla"
+    },
+    {
+      "nome": "Áquila",
+      "versos": [
+        "4:19"
+      ],
+      "resumo": "O nome quer dizer \"águia\". Natural do Ponto, fabricante de tendas; Paulo o conheceu na primeira visita a Corinto.",
+      "original": "whom Paul met on his first visit to Corinth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aquila"
+    },
+    {
+      "nome": "Erasto",
+      "versos": [
+        "4:20"
+      ],
+      "resumo": "Companheiro de Paulo em Éfeso, mandado com Timóteo à Macedônia (At 19,22). Morava habitualmente em Corinto.",
+      "original": "Corinth was his usual place of abode (2 Tim. 4:20)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Erastus 2"
+    },
+    {
+      "nome": "Trófimo",
+      "versos": [
+        "4:20"
+      ],
+      "resumo": "Cristão de Éfeso que acompanhou Paulo em parte da terceira viagem missionária. Por causa dele, que os judeus pensaram ter sido levado ao Templo, houve o tumulto que terminou na prisão de Paulo.",
+      "original": "an Ephesian who accompanied Paul during a part of his third missionary journey",
+      "origem": "ia+fonte",
+      "fonte": "easton:Trophimus"
+    },
+    {
+      "nome": "Pudente",
+      "versos": [
+        "4:21"
+      ],
+      "resumo": "Cristão de Roma que mandou saudações a Timóteo.",
+      "original": "a Christian at Rome, who sent his greetings to Timothy",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pudens"
+    },
+    {
+      "nome": "Cláudia",
+      "versos": [
+        "4:21"
+      ],
+      "resumo": "Cristã mencionada só aqui. Há uma conjectura, com alguma probabilidade, de que fosse uma jovem britânica, filha do rei Cogidubno, aliado de Roma, e mulher de Pudente.",
+      "original": "It is a conjecture having some probability that she was a British maiden",
+      "origem": "ia+fonte",
+      "fonte": "easton:Claudia"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Trófimo doente em Mileto",
+      "texto": "Paulo diz que deixou Trófimo doente em Mileto (4,20): deve ser um fato que os Atos não contam.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Trophimus",
+      "original": "This must refer to some event not noticed in the Acts."
+    },
+    {
+      "titulo": "De Mileto a Éfeso",
+      "texto": "Pelas coordenadas do OpenBible, Mileto fica a 45,7 km de Éfeso.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Miletus",
+        "openbible:Ephesus"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Dalmácia",
+      "texto": "Região montanhosa na margem oriental do Adriático, parte da província romana do Ilírico. O próprio Paulo já tinha pregado naquela região (Rm 15,19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dalmatia",
+      "original": "Paul had himself formerly preached in that region (Rom. 15:19)."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2TH.2.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Satanás",
+      "versos": [
+        "2:9"
+      ],
+      "resumo": "O nome quer dizer adversário, acusador.",
+      "original": "Adversary; accuser",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O erro que a carta corrige",
+      "texto": "Os tessalonicenses tinham entendido que Paulo ensinara que \"o dia de Cristo\" estava às portas, isto é, que a vinda de Cristo ia acontecer logo. A carta corrige esse erro (2,1-12) e anuncia o que deve acontecer antes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thessalonians, Epistles to the",
+      "original": "The Thessalonians had embraced the idea that Paul had taught that “the day of Christ was at hand”, that Christ’s coming was just about to happen."
+    },
+    {
+      "titulo": "\"O homem do pecado\"",
+      "texto": "A expressão de 2,3 é um dos nomes do Anticristo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Man of sin",
+      "original": "A designation of Antichrist given in 2 Thess. 2:3-10"
+    }
+  ],
+  "revisado": false
+}

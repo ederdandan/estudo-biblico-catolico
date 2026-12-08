@@ -1,0 +1,29 @@
+{
+  "id": "1TI.1.12",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:18"
+      ],
+      "resumo": "O nome quer dizer \"que honra a Deus\". Companheiro de Paulo, foi designado para o ofício de evangelista (1Tm 4,14).",
+      "original": "He was designated to the office of an evangelist",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    },
+    {
+      "nome": "Alexandre",
+      "versos": [
+        "1:20"
+      ],
+      "resumo": "Latoeiro que, com Himeneu e outros, espalhou heresias sobre a ressurreição e naufragou na fé e na boa consciência. Paulo o excomungou.",
+      "original": "Paul excommunicated him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Alexander 4"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

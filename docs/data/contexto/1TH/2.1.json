@@ -1,0 +1,37 @@
+{
+  "id": "1TH.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Filipos",
+      "versos": [
+        "2:2"
+      ],
+      "ident": "Philippi",
+      "lat": 41.012072,
+      "lon": 24.284576,
+      "fonte": "openbible:Philippi"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Ultrajados em Filipos",
+      "texto": "Em Filipos, Paulo e Silas pregaram e formaram a primeira Igreja da Europa; esse sucesso despertou a inimizade do povo, e eles foram maltratados (At 16), as \"afrontas\" lembradas em 2,2.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philippi 1",
+      "original": "This success stirred up the enmity of the people, and they were “shamefully entreated” (Acts 16:9-40; 1 Thess. 2:2)."
+    },
+    {
+      "titulo": "De Filipos a Tessalonica",
+      "texto": "Pelas coordenadas do OpenBible, Filipos fica a 120,1 km de Tessalonica.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Philippi",
+        "openbible:Thessalonica"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}
