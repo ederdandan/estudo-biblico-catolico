@@ -1,0 +1,63 @@
+{
+  "id": "GEN.11.1",
+  "quando": {
+    "ano": -2245,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Tower of Babel"
+  },
+  "lugares": [
+    {
+      "nome": "Senaar",
+      "versos": [
+        "11:2"
+      ],
+      "ident": "another name for Babylonia",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Shinar"
+    },
+    {
+      "nome": "Babel",
+      "versos": [
+        "11:9"
+      ],
+      "ident": "another name for Babylon 1",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Babel"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Senaar",
+      "texto": "A Vulgata e os Setenta dizem \"Senaar\"; nas inscrições é \"Shumir\". Provavelmente é a Babilônia, a Mesopotâmia do sul, que se estende quase até o golfo Pérsico.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shinar, The Land of",
+      "original": "LXX. and Vulgate “Senaar;” in the inscriptions, “Shumir;” probably identical with Babylonia or Southern Mesopotamia, extending almost to the Persian Gulf."
+    },
+    {
+      "titulo": "Nemrod e a torre",
+      "texto": "Josefo atribui a Nemrod, neto de Cam, filho de Noé, a iniciativa de desafiar a Deus; era homem ousado e de grande força.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.4.2",
+      "original": "Now it was Nimrod who excited them to such an affront and contempt of God. He was the grandson of Ham, the son of Noah, a bold man, and of great strength of hand."
+    },
+    {
+      "titulo": "Tijolo e betume",
+      "texto": "Segundo Josefo, a torre foi feita de tijolo cozido, unido com argamassa de betume, para não deixar entrar a água.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.4.3",
+      "original": "It was built of burnt brick, cemented together with mortar, made of bitumen, that it might not be liable to admit water."
+    },
+    {
+      "titulo": "Nas tábuas babilônicas",
+      "texto": "Nas tábuas babilônicas há um relato deste acontecimento, e também da criação e do dilúvio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Babel, tower of",
+      "original": "In the Babylonian tablets there is an account of this event, and also of the creation and the deluge."
+    }
+  ],
+  "revisado": false
+}

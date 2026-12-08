@@ -1,0 +1,126 @@
+{
+  "id": "GEN.25.1",
+  "quando": {
+    "ano": -1820,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Death of Abraham"
+  },
+  "lugares": [
+    {
+      "nome": "dupla caverna (Macpela)",
+      "versos": [
+        "25:9"
+      ],
+      "ident": "Cave of the Patriarchs",
+      "lat": 31.524672,
+      "lon": 35.110758,
+      "fonte": "openbible:Machpelah"
+    },
+    {
+      "nome": "Mambré",
+      "versos": [
+        "25:9"
+      ],
+      "ident": "Ramat el Khalil",
+      "lat": 31.556536,
+      "lon": 35.105336,
+      "fonte": "openbible:Mamre"
+    },
+    {
+      "nome": "poço \"do que vive e do que vê\"",
+      "versos": [
+        "25:11"
+      ],
+      "ident": "Ain Muweileh",
+      "lat": 30.6875,
+      "lon": 34.333333,
+      "fonte": "openbible:Beer-lahai-roi"
+    },
+    {
+      "nome": "Hevila",
+      "versos": [
+        "25:18"
+      ],
+      "ident": "in Arabia 1",
+      "lat": 23,
+      "lon": 46,
+      "fonte": "openbible:Havilah 2"
+    },
+    {
+      "nome": "Sur",
+      "versos": [
+        "25:18"
+      ],
+      "ident": "region around Ar Ruwaysat",
+      "lat": 30.493333,
+      "lon": 32.956667,
+      "fonte": "openbible:Shur"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Cetura",
+      "versos": [
+        "25:1",
+        "25:4"
+      ],
+      "resumo": "O nome quer dizer \"incenso\". Abraão casou com ela provavelmente depois da morte de Sara; a sua nacionalidade é desconhecida.",
+      "original": "Incense, the wife of Abraham, whom he married probably after Sarah’s death (Gen. 25:1-6), by whom he had six sons, whom he sent away into the east country. Her nationality is unknown.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Keturah"
+    },
+    {
+      "nome": "Madian",
+      "versos": [
+        "25:2",
+        "25:4"
+      ],
+      "resumo": "O nome quer dizer \"contenda\"; quarto filho de Abraão e Cetura, pai dos madianitas.",
+      "original": "Strife, the fourth son of Abraham by Keturah, the father of the Midianites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Midian"
+    },
+    {
+      "nome": "Ismael",
+      "versos": [
+        "25:9",
+        "25:12",
+        "25:13",
+        "25:16",
+        "25:17"
+      ],
+      "resumo": "Tinha cerca de noventa anos quando Abraão morreu; no enterro, os dois irmãos encontraram-se depois de muito tempo separados.",
+      "original": "He was about ninety years of age when his father Abraham died, in connection with whose burial he once more for a moment reappears. On this occasion the two brothers met after being long separated.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ishmael 1"
+    },
+    {
+      "nome": "Cedar",
+      "versos": [
+        "25:13"
+      ],
+      "resumo": "O nome quer dizer \"moreno\"; designa as tribos nômades dos árabes, os beduínos, que viviam em tendas de pelo negro.",
+      "original": "Dark-skinned, the second son of Ishmael (Gen. 25:13). It is the name for the nomadic tribes of Arabs, the Bedouins generally",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kedar"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A Nabateia",
+      "texto": "Josefo diz que os doze filhos de Ismael habitaram toda a região do Eufrates ao mar Vermelho e lhe chamaram Nabateia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.12.4",
+      "original": "These inhabited all the country from Euphrates to the Red Sea, and called it Nabatene."
+    },
+    {
+      "titulo": "O amigo de Deus",
+      "texto": "Abraão é chamado \"amigo de Deus\" (Tg 2,23), \"o fiel Abraão\" (Gl 3,9) e \"pai de todos nós\" (Rm 4,16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham",
+      "original": "He is called “the friend of God” (James 2:23), “faithful Abraham” (Gal. 3:9), “the father of us all” (Rom. 4:16)."
+    }
+  ],
+  "revisado": false
+}

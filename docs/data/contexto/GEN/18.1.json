@@ -1,0 +1,37 @@
+{
+  "id": "GEN.18.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "18:6",
+        "18:7",
+        "18:11",
+        "18:13"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Fingiram comer",
+      "texto": "Josefo diz que os três visitantes apenas fingiram comer.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.11.2",
+      "original": "Now they made a show of eating"
+    },
+    {
+      "titulo": "Um para o filho, dois para Sodoma",
+      "texto": "Segundo Josefo, um dos anjos foi enviado para anunciar o filho, e os outros dois para a destruição de Sodoma.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.11.2",
+      "original": "one of them was sent to inform them about the child, and two of the overthrow of Sodom"
+    }
+  ],
+  "revisado": false
+}

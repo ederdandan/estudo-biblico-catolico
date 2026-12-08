@@ -1,0 +1,106 @@
+{
+  "id": "GEN.12.1",
+  "quando": {
+    "ano": -1920,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Abraham enters Canaan"
+  },
+  "lugares": [
+    {
+      "nome": "Haran",
+      "versos": [
+        "12:4",
+        "12:5"
+      ],
+      "ident": "Harran",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Haran"
+    },
+    {
+      "nome": "Siquém",
+      "versos": [
+        "12:6"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Moré",
+      "versos": [
+        "12:6"
+      ],
+      "ident": "within 1 km of Shechem",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Moreh 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "12:8"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Hai",
+      "versos": [
+        "12:8"
+      ],
+      "ident": "Et Tell",
+      "lat": 31.916944,
+      "lon": 35.261111,
+      "fonte": "openbible:Ai 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abrão",
+      "versos": [
+        "12:1",
+        "12:4",
+        "12:5",
+        "12:6",
+        "12:7",
+        "12:9"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um só Deus",
+      "texto": "Josefo diz que Abrão foi o primeiro a anunciar abertamente que há um só Deus, Criador do universo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.7.1",
+      "original": "for he was the first that ventured to publish this notion, That there was but one God, the Creator of the universe"
+    },
+    {
+      "titulo": "Betel",
+      "texto": "Betel fica no centro da Palestina, cerca de 10 milhas ao norte de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethel 1",
+      "original": "A place in Central Palestine, about 10 miles north of Jerusalem"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Haran fica a 620,7 km de Siquém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Haran",
+        "openbible:Shechem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

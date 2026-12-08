@@ -1,0 +1,48 @@
+{
+  "id": "GEN.9.18",
+  "quando": {
+    "ano": -2345,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Noah gets drunk and Canaan is cursed"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Jafeth",
+      "versos": [
+        "9:18",
+        "9:23",
+        "9:27"
+      ],
+      "resumo": "O nome quer dizer \"o que se estende\": \"Deus dilate Jafeth\" (9,27).",
+      "original": "Wide spreading: “God shall enlarge Japheth” (Heb. Yaphat Elohim le-Yephet, Gen. 9:27.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Japheth"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "9:18",
+        "9:22",
+        "9:25",
+        "9:26",
+        "9:27"
+      ],
+      "resumo": "Quarto filho de Cam. O seu primogênito, Sidon, foi pai dos sidônios e dos fenícios; teve onze filhos, que fundaram outras tantas tribos.",
+      "original": "His eldest son, Zidon, was the father of the Sidonians and Phoenicians. He had eleven sons, who were the founders of as many tribes (10:15-18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Canaan 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Josefo e a maldição",
+      "texto": "Josefo diz que Noé não amaldiçoou Cam, por ser tão próximo pelo sangue, mas a sua prosperidade.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.6.3",
+      "original": "but for Ham, he did not curse him, by reason of his nearness in blood, but cursed his prosperity"
+    }
+  ],
+  "revisado": false
+}

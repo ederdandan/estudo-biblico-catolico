@@ -1,0 +1,156 @@
+{
+  "id": "GEN.10.1",
+  "quando": {
+    "ano": -2181,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se a 10,8-10.",
+    "fonte": "theographic:event/Nimrod's kingdom begins"
+  },
+  "lugares": [
+    {
+      "nome": "Babilônia",
+      "versos": [
+        "10:10"
+      ],
+      "ident": "another name for Babylon 1",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Babel"
+    },
+    {
+      "nome": "Arach",
+      "versos": [
+        "10:10"
+      ],
+      "ident": "Uruk",
+      "lat": 31.322222,
+      "lon": 45.636111,
+      "fonte": "openbible:Erech"
+    },
+    {
+      "nome": "Acad",
+      "versos": [
+        "10:10"
+      ],
+      "ident": "Tell Sheshubar",
+      "lat": 33.025556,
+      "lon": 44.391944,
+      "fonte": "openbible:Accad"
+    },
+    {
+      "nome": "Senaar",
+      "versos": [
+        "10:10"
+      ],
+      "ident": "another name for Babylonia",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Shinar"
+    },
+    {
+      "nome": "Nínive",
+      "versos": [
+        "10:11",
+        "10:12"
+      ],
+      "ident": "Nineveh",
+      "lat": 36.3594,
+      "lon": 43.1528,
+      "fonte": "openbible:Nineveh"
+    },
+    {
+      "nome": "Calé",
+      "versos": [
+        "10:11",
+        "10:12"
+      ],
+      "ident": "Nimrud",
+      "lat": 36.098056,
+      "lon": 43.328889,
+      "fonte": "openbible:Calah"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "10:19"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    },
+    {
+      "nome": "Gaza",
+      "versos": [
+        "10:19"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Nemrod",
+      "versos": [
+        "10:8",
+        "10:9"
+      ],
+      "resumo": "O nome quer dizer \"firme\". Foi o primeiro a pretender ser \"poderoso na terra\"; Babel foi o princípio do seu reino.",
+      "original": "Firm, a descendant of Cush, the son of Ham. He was the first who claimed to be a “mighty one in the earth.” Babel was the beginning of his kingdom",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nimrod"
+    },
+    {
+      "nome": "Javan",
+      "versos": [
+        "10:2",
+        "10:4"
+      ],
+      "resumo": "Os seus descendentes fixaram-se na Grécia, isto é, na Jônia, que em hebraico se chama Javan.",
+      "original": "whose descendants settled in Greece, i.e., Ionia, which bears the name of Javan in Hebrew",
+      "origem": "ia+fonte",
+      "fonte": "easton:Javan 1"
+    },
+    {
+      "nome": "Madai",
+      "versos": [
+        "10:2"
+      ],
+      "resumo": "O nome quer dizer \"terra do meio\"; é o nome com que os medos aparecem nos monumentos assírios.",
+      "original": "Middle land, the third “son” of Japheth (Gen. 10:2), the name by which the Medes are known on the Assyrian monuments.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Madai"
+    },
+    {
+      "nome": "Heber",
+      "versos": [
+        "10:21",
+        "10:24",
+        "10:25"
+      ],
+      "resumo": "É tido pelo fundador da raça hebreia (10,21).",
+      "original": "He is regarded as the founder of the Hebrew race (10:21; Num. 24:24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eber 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "As ruínas de Calé",
+      "texto": "O lugar de Calé é marcado, provavelmente, pelas ruínas de Nimrud, na margem esquerda do Tigre.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Calah",
+      "original": "Its site is now marked probably by the Nimrud ruins on the left bank of the Tigris."
+    },
+    {
+      "titulo": "Jectan e os árabes",
+      "texto": "Há uma tradição árabe de que Jectan (em árabe Kahtan) foi o antepassado das tribos mais puras da Arábia central e do sul.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joktan",
+      "original": "There is an Arab tradition that Joktan (Arab. Kahtan) was the progenitor of all the purest tribes of Central and Southern Arabia."
+    }
+  ],
+  "revisado": false
+}

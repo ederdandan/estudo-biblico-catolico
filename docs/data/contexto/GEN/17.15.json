@@ -1,0 +1,46 @@
+{
+  "id": "GEN.17.15",
+  "quando": {
+    "ano": -1895,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. É a data do nascimento de Isaac, anunciado aqui (17,19-21).",
+    "fonte": "theographic:event/Birth of Isaac"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Sara",
+      "versos": [
+        "17:15",
+        "17:17",
+        "17:19",
+        "17:21"
+      ],
+      "resumo": "O nome quer dizer \"princesa\". Foi-lhe dado quando se anunciou a Abraão que ela seria a mãe do filho prometido.",
+      "original": "Princess, the wife and at the same time the half-sister of Abraham (Gen. 11:29; 20:12). This name was given to her at the time that it was announced to Abraham that she should be the mother of the promised child.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "17:19",
+        "17:21"
+      ],
+      "resumo": "Filho único de Abraão e Sara; dos três patriarcas, foi o que viveu mais tempo.",
+      "original": "The only son of Abraham by Sarah. He was the longest lived of the three patriarchs",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A circuncisão dos árabes",
+      "texto": "Josefo conta que os árabes circuncidam depois dos treze anos, porque Ismael, o fundador da sua nação, foi circuncidado nessa idade.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.12.2",
+      "original": "But as for the Arabians, they circumcise after the thirteenth year, because Ismael, the founder of their nation, who was born to Abraham of the concubine, was circumcised at that age"
+    }
+  ],
+  "revisado": false
+}

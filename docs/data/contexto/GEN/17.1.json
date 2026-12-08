@@ -1,0 +1,41 @@
+{
+  "id": "GEN.17.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Canaan",
+      "versos": [
+        "17:8"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "17:1",
+        "17:3",
+        "17:5",
+        "17:9"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Circuncisão",
+      "texto": "A palavra quer dizer \"cortar em volta\". O rito, praticado antes por vários povos, segundo alguns, foi dado por Deus como sinal próprio do seu povo escolhido.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Circumcision",
+      "original": "Cutting around. This rite, practised before, as some think, by divers races, was appointed by God to be the special badge of his chosen people"
+    }
+  ],
+  "revisado": false
+}

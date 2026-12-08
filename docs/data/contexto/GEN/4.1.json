@@ -1,0 +1,68 @@
+{
+  "id": "GEN.4.1",
+  "quando": {
+    "ano": -3874,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Cain kills Abel"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Caim",
+      "versos": [
+        "4:1",
+        "4:2",
+        "4:3",
+        "4:5",
+        "4:6",
+        "4:8",
+        "4:9",
+        "4:13",
+        "4:15",
+        "4:16"
+      ],
+      "resumo": "Primogênito de Adão e Eva; foi lavrador, enquanto o irmão Abel levava vida de pastor.",
+      "original": "The first-born son of Adam and Eve (Gen. 4). He became a tiller of the ground, as his brother Abel followed the pursuits of pastoral life",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cain 1"
+    },
+    {
+      "nome": "Abel",
+      "versos": [
+        "4:2",
+        "4:4",
+        "4:8",
+        "4:9"
+      ],
+      "resumo": "Em hebraico Hebhel, \"sopro\" ou \"vaidade\"; segundo filho de Adão e Eva.",
+      "original": "(Heb. Hebhel), a breath, or vanity, the second son of Adam and Eve",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os nomes segundo Josefo",
+      "texto": "Josefo interpreta Caim como \"posse\" e Abel como \"tristeza\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.2.1",
+      "original": "the elder of them was named Cain; which name, when it is interpreted, signifies a possession: the younger was Abel, which signifies sorrow"
+    },
+    {
+      "titulo": "A terra de Nod",
+      "texto": "Nod quer dizer \"exílio\", \"vida errante\", \"inquietação\"; é o nome da terra para onde Caim fugiu, a oriente do Éden.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nod",
+      "original": "Exile; wandering; unrest, a name given to the country to which Cain fled (Gen. 4:16). It lay on the east of Eden."
+    },
+    {
+      "titulo": "Abel, o justo",
+      "texto": "No Evangelho, Nosso Senhor chama Abel de \"justo\" (Mt 23,35).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abel",
+      "original": "Our Saviour speaks of him as “righteous” (Matt. 23:35)."
+    }
+  ],
+  "revisado": false
+}

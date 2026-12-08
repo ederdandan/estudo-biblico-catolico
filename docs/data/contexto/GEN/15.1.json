@@ -1,0 +1,45 @@
+{
+  "id": "GEN.15.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Damasco",
+      "versos": [
+        "15:2"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eliezer",
+      "versos": [
+        "15:2"
+      ],
+      "resumo": "\"De Damasco\", mordomo da casa de Abrão. Provavelmente foi ele quem chefiou a embaixada enviada a buscar mulher para Isaac (Gn 24).",
+      "original": "It was probably he who headed the embassy sent by Abraham to the old home of his family in Padan-aram to seek a wife for his son Isaac.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliezer 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Damasco",
+      "texto": "Damasco é a mais antiga das cidades do Oriente.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Damascus",
+      "original": "the most ancient of Oriental cities"
+    },
+    {
+      "titulo": "A \"morada de Abrão\"",
+      "texto": "Josefo cita Nicolau de Damasco: o nome de Abrão ainda era famoso na região de Damasco, onde se mostrava uma aldeia com o nome dele, \"a morada de Abrão\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.7.2",
+      "original": "Now the name of Abram is even still famous in the country of Damascus; and there is shown a village named from him, The Habitation of Abram."
+    }
+  ],
+  "revisado": false
+}

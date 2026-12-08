@@ -1,0 +1,28 @@
+{
+  "id": "GEN.7.1",
+  "quando": {
+    "ano": -2347,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se a 7,11.",
+    "fonte": "theographic:event/The Great Flood begins"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O segundo mês",
+      "texto": "Josefo diz que o segundo mês, em que começou o dilúvio, é o que os macedônios chamam Dius e os hebreus Marchesuan.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.3.3",
+      "original": "in the second month, 14 called by the Macedonians Dius, but by the Hebrews Marchesuan"
+    },
+    {
+      "titulo": "Um ano inteiro",
+      "texto": "O dilúvio durou doze meses lunares e dez dias, isto é, exatamente um ano solar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Deluge",
+      "original": "continued twelve lunar months and ten days, or exactly one solar year"
+    }
+  ],
+  "revisado": false
+}

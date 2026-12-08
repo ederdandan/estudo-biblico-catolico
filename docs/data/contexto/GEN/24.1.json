@@ -1,0 +1,73 @@
+{
+  "id": "GEN.24.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Mesopotâmia",
+      "versos": [
+        "24:10"
+      ],
+      "ident": "Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Mesopotamia"
+    },
+    {
+      "nome": "cidade de Nacor",
+      "versos": [
+        "24:10"
+      ],
+      "ident": "another name for Nahuru",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Nahor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Rebeca",
+      "versos": [
+        "24:15"
+      ],
+      "resumo": "O nome quer dizer \"laço\"; filha de Batuel e mulher de Isaac.",
+      "original": "A noose, the daughter of Bethuel, and the wife of Isaac",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rebekah"
+    },
+    {
+      "nome": "Batuel",
+      "versos": [
+        "24:15",
+        "24:24"
+      ],
+      "resumo": "Filho de Nacor e Melca, sobrinho de Abraão e pai de Rebeca. Só aparece em pessoa uma vez (24,50).",
+      "original": "The son of Nahor by Milcah; nephew of Abraham, and father of Rebekah (Gen. 22:22, 23; 24:15, 24, 47). He appears in person only once (24:50).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bethuel 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mesopotâmia",
+      "texto": "Em hebraico Aram-naharaim, \"Síria dos dois rios\": a região entre o Eufrates e o Tigre.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mesopotamia",
+      "original": "The country between the two rivers (Heb. Aram-naharaim; i.e., “Syria of the two rivers”), the name given by the Greeks and Romans to the region between the Euphrates and the Tigris"
+    },
+    {
+      "titulo": "A cidade de Nacor",
+      "texto": "A \"cidade de Nacor\" (24,10) é Haran.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Haran 2",
+      "original": "It is called the “city of Nahor” (Gen. 24:10)"
+    },
+    {
+      "titulo": "O servo",
+      "texto": "O servo enviado provavelmente era Eliezer de Damasco, o mordomo de Abraão (15,2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliezer 1",
+      "original": "It was probably he who headed the embassy sent by Abraham to the old home of his family in Padan-aram to seek a wife for his son Isaac."
+    }
+  ],
+  "revisado": false
+}

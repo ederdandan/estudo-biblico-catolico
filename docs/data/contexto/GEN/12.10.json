@@ -1,0 +1,67 @@
+{
+  "id": "GEN.12.10",
+  "quando": {
+    "ano": -1920,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Abraham goes to Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egito",
+      "versos": [
+        "12:10",
+        "12:11",
+        "12:12",
+        "12:14"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Faraó",
+      "versos": [
+        "12:15",
+        "12:17",
+        "12:18",
+        "12:20"
+      ],
+      "resumo": "O Faraó do tempo em que Abrão desceu ao Egito era provavelmente um dos hicsos, os \"reis pastores\".",
+      "original": "The Pharaoh who was on the throne when Abram went down into Egypt (Gen. 12:10-20) was probably one of the Hyksos, or “shepherd kings.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh 1"
+    },
+    {
+      "nome": "Sarai",
+      "versos": [
+        "12:11",
+        "12:17"
+      ],
+      "resumo": "Mulher de Abrão e, ao mesmo tempo, sua meia-irmã (20,12).",
+      "original": "the wife and at the same time the half-sister of Abraham (Gen. 11:29; 20:12)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Abrão ensina os egípcios",
+      "texto": "Segundo Josefo, Abrão ensinou aos egípcios a aritmética e a astronomia, que eles não conheciam: essa ciência passou dos caldeus para o Egito e dali para os gregos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.8.2",
+      "original": "He communicated to them arithmetic, and delivered to them the science of astronomy; for before Abram came into Egypt they were unacquainted with those parts of learning; for that science came from the Chaldeans into Egypt, and from thence to the Greeks also."
+    },
+    {
+      "titulo": "O Egito",
+      "texto": "A terra do Nilo e das pirâmides é o reino mais antigo de que há registro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Egypt",
+      "original": "The land of the Nile and the pyramids, the oldest kingdom of which we have any record"
+    }
+  ],
+  "revisado": false
+}

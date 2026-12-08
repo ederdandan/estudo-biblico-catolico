@@ -1,0 +1,28 @@
+{
+  "id": "GEN.9.1",
+  "quando": {
+    "ano": -2346,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/God makes a covenant with Noah"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O arco-íris",
+      "texto": "O arco-íris nasce da reflexão e da refração dos raios do sol na chuva que cai; foi posto como testemunho da fidelidade de Deus (9,12-17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rainbow",
+      "original": "Caused by the reflection and refraction of the rays of the sun shining on falling rain. It was appointed as a witness of the divine faithfulness (Gen. 9:12-17)."
+    },
+    {
+      "titulo": "O arco na Escritura",
+      "texto": "O arco-íris aparece mais três vezes na Escritura: Ez 1,27-28; Ap 4,1-3 e 10,1.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rainbow",
+      "original": "It is referred to three other times in Scripture (Ezek. 1:27, 28; Rev. 4:1-3; 10:1)."
+    }
+  ],
+  "revisado": false
+}

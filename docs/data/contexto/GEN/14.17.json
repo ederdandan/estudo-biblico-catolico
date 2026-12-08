@@ -1,0 +1,62 @@
+{
+  "id": "GEN.14.17",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "vale de Save",
+      "versos": [
+        "14:17"
+      ],
+      "ident": "another name for the King’s Valley",
+      "lat": 31.767198,
+      "lon": 35.235985,
+      "fonte": "openbible:Valley of Shaveh"
+    },
+    {
+      "nome": "Salém",
+      "versos": [
+        "14:18"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Salem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Melquisedech",
+      "versos": [
+        "14:18"
+      ],
+      "resumo": "O nome quer dizer \"rei de justiça\"; rei de Salém. Tudo o que se sabe dele está em Gn 14,18-20.",
+      "original": "King of righteousness, the king of Salem (q.v.). All we know of him is recorded in Gen. 14:18-20.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melchizedek"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Josefo e Melquisedech",
+      "texto": "Josefo também explica que o nome quer dizer \"rei justo\", que por isso ele foi feito sacerdote de Deus, e que Salém foi depois chamada Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.10.2",
+      "original": "That name signifies, the righteous king: and such he was, without dispute, insomuch that, on this account, he was made the priest of God: however, they afterward called Salem Jerusalem."
+    },
+    {
+      "titulo": "Um salmo",
+      "texto": "No Antigo Testamento, Melquisedech só volta a ser mencionado uma vez, no Sl 109,4 do Matos Soares (110,4 na numeração hebraica).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melchizedek",
+      "original": "He is subsequently mentioned only once in the Old Testament, in Ps. 110:4."
+    },
+    {
+      "titulo": "Uma tradição judaica",
+      "texto": "É antiga tradição entre os judeus que Melquisedech seria Sem, filho de Noé, que ainda poderia estar vivo naquela época.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melchizedek",
+      "original": "It is an old tradition among the Jews that he was Shem, the son of Noah, who may have survived to this time."
+    }
+  ],
+  "revisado": false
+}

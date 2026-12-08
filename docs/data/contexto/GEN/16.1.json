@@ -1,0 +1,94 @@
+{
+  "id": "GEN.16.1",
+  "quando": {
+    "ano": -1909,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se a 16,15.",
+    "fonte": "theographic:event/Birth of Ishmael"
+  },
+  "lugares": [
+    {
+      "nome": "Sur",
+      "versos": [
+        "16:7"
+      ],
+      "ident": "region around Ar Ruwaysat",
+      "lat": 30.493333,
+      "lon": 32.956667,
+      "fonte": "openbible:Shur"
+    },
+    {
+      "nome": "Poço Lachai-Roi",
+      "versos": [
+        "16:14"
+      ],
+      "ident": "Ain Muweileh",
+      "lat": 30.6875,
+      "lon": 34.333333,
+      "fonte": "openbible:Beer-lahai-roi"
+    },
+    {
+      "nome": "Cades",
+      "versos": [
+        "16:14"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Agar",
+      "versos": [
+        "16:1",
+        "16:3",
+        "16:4",
+        "16:8",
+        "16:15",
+        "16:16"
+      ],
+      "resumo": "O nome quer dizer \"fuga\" ou, segundo outros, \"estrangeira\". Egípcia, escrava de Sarai.",
+      "original": "Flight, or, according to others, stranger, an Egyptian, Sarah’s handmaid",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hagar"
+    },
+    {
+      "nome": "Ismael",
+      "versos": [
+        "16:11",
+        "16:15",
+        "16:16"
+      ],
+      "resumo": "Filho mais velho de Abraão; nasceu em Mambré, quando Abraão tinha oitenta e seis anos, onze anos depois de chegar a Canaan.",
+      "original": "He was born at Mamre, when Abraham was eighty-six years of age, eleven years after his arrival in Canaan",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ishmael 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "\"Ouvido por Deus\"",
+      "texto": "Josefo explica o nome Ismael como \"ouvido por Deus\", porque Deus ouvira a oração da mãe.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.10.4",
+      "original": "A little while afterwards, she bare Ismael; which may be interpreted Heard of God, because God had heard his mother's prayer."
+    },
+    {
+      "titulo": "O deserto de Sur",
+      "texto": "Sur quer dizer \"muro\"; o nome vem provavelmente da muralha que os egípcios ergueram para defender a fronteira nordeste contra as tribos do deserto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shur",
+      "original": "The name was probably given to it from the wall (or shur) which the Egyptians built to defend their frontier on the north-east from the desert tribes."
+    },
+    {
+      "titulo": "O poço Lachai-Roi",
+      "texto": "O poço foi identificado com Ain Muweileh, a sudoeste de Bersabeia, cerca de 12 milhas a oeste de Cades.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beer-lahai-roi",
+      "original": "It has been identified with ‘Ain Muweileh, or Moilahhi, south-west of Beersheba, and about 12 miles W. from Kadesh-barnea."
+    }
+  ],
+  "revisado": false
+}

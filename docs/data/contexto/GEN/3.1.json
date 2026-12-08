@@ -1,0 +1,40 @@
+{
+  "id": "GEN.3.1",
+  "quando": {
+    "ano": -4003,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/The Fall"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Adão",
+      "versos": [
+        "3:8",
+        "3:9"
+      ],
+      "resumo": "Posto no jardim do Éden depois de criado, para o cultivar e gozar dos seus frutos, com uma só proibição.",
+      "original": "He was placed after his creation in the Garden of Eden, to cultivate it, and to enjoy its fruits under this one prohibition",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adam"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Serpente",
+      "texto": "Em hebraico nahash, em grego ophis. Na Síria e na Arábia há mais de quarenta espécies.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Serpent",
+      "original": "(Heb. nahash; Gr. ophis), frequently noticed in Scripture. More than forty species are found in Syria and Arabia."
+    },
+    {
+      "titulo": "Josefo e a serpente",
+      "texto": "Josefo conta que, naquele tempo, todos os animais tinham uma só língua, e que a serpente vivia junto com Adão e a mulher.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.1.4",
+      "original": "But while all the living creatures had one language, 5 at that time the serpent, which then lived together with Adam and his wife"
+    }
+  ],
+  "revisado": false
+}

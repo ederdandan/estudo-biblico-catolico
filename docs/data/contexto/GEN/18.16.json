@@ -1,0 +1,52 @@
+{
+  "id": "GEN.18.16",
+  "quando": {
+    "ano": -1896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Sodom Destroyed"
+  },
+  "lugares": [
+    {
+      "nome": "Sodoma",
+      "versos": [
+        "18:16",
+        "18:20",
+        "18:22",
+        "18:26"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Sodom"
+    },
+    {
+      "nome": "Gomorra",
+      "versos": [
+        "18:20"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Gomorrah"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Sodoma",
+      "texto": "O nome quer dizer \"abrasamento\" ou \"a murada\"; ficava no vale de Sidim.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sodom",
+      "original": "Burning; the walled, a city in the vale of Siddim"
+    },
+    {
+      "titulo": "Nenhum vestígio",
+      "texto": "Em 1897 não se tinha encontrado vestígio de Sodoma nem das outras cidades da planície, tão completa foi a destruição.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sodom",
+      "original": "No trace of it or of the other cities of the plain has been discovered, so complete was their destruction."
+    }
+  ],
+  "revisado": false
+}

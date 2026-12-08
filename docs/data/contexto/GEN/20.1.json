@@ -1,0 +1,78 @@
+{
+  "id": "GEN.20.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gerara",
+      "versos": [
+        "20:1",
+        "20:2"
+      ],
+      "ident": "Tel Haror",
+      "lat": 31.3821,
+      "lon": 34.6065,
+      "fonte": "openbible:Gerar"
+    },
+    {
+      "nome": "Cades",
+      "versos": [
+        "20:1"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "Sur",
+      "versos": [
+        "20:1"
+      ],
+      "ident": "region around Ar Ruwaysat",
+      "lat": 30.493333,
+      "lon": 32.956667,
+      "fonte": "openbible:Shur"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abimelech",
+      "versos": [
+        "20:2",
+        "20:3",
+        "20:4",
+        "20:8",
+        "20:9",
+        "20:10",
+        "20:14",
+        "20:15",
+        "20:17",
+        "20:18"
+      ],
+      "resumo": "O rei filisteu de Gerara no tempo de Abraão.",
+      "original": "The Philistine king of Gerar in the time of Abraham (Gen. 20:1-18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abimelech 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gerara",
+      "texto": "Gerara quer dizer \"região\" ou \"pousada\"; cidade e distrito muito antigos na fronteira sul da Palestina. Talvez Isaac tenha nascido ali.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gerar",
+      "original": "A region; lodging-place, a very ancient town and district in the south border of Palestine, which was ruled over by a king named Abimelech (Gen. 10:19; 20:1, 2). Abraham sojourned here, and perhaps Isaac was born in this place."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Gerara fica a 27,0 km de Bersabeia.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gerar",
+        "openbible:Beersheba 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

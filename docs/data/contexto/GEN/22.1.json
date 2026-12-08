@@ -1,0 +1,78 @@
+{
+  "id": "GEN.22.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Moriá",
+      "versos": [
+        "22:2"
+      ],
+      "ident": "about 2 km around Mount Moriah",
+      "lat": 31.777778,
+      "lon": 35.235556,
+      "fonte": "openbible:Moriah"
+    },
+    {
+      "nome": "Bersabeia",
+      "versos": [
+        "22:19"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "22:1",
+        "22:3",
+        "22:4",
+        "22:5",
+        "22:6",
+        "22:7",
+        "22:8",
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:13",
+        "22:14",
+        "22:15",
+        "22:19"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O monte do Templo",
+      "texto": "No monte Moriá foi edificado o Templo de Salomão, no lugar que tinha sido a eira de Ornã, o jebuseu.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moriah",
+      "original": "Here Solomon’s temple was built, on the spot that had been the threshing-floor of Ornan the Jebusite"
+    },
+    {
+      "titulo": "A idade de Isaac",
+      "texto": "Josefo diz que Isaac tinha então vinte e cinco anos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.13.2",
+      "original": "Now Isaac was twenty-five years old."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Bersabeia fica a 70,1 km de Moriá.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Beersheba 1",
+        "openbible:Moriah"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

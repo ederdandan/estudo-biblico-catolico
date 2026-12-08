@@ -6,7 +6,10 @@
     "Abiathar": "Abiatar",
     "Abijah": "Abias",
     "Abiud": "Abiud",
-    "Abraham": "Abraão",
+    "Abraham": [
+      "Abraão",
+      "Abrão"
+    ],
     "Achim": "Aquim",
     "Adam": "Adão",
     "Addi": "Adi",
@@ -20,7 +23,10 @@
     "Anna": "Ana",
     "Annas": "Anás",
     "Archelaus": "Arquelau",
-    "Arphaxad": "Arfasad",
+    "Arphaxad": [
+      "Arfasad",
+      "Arfaxad"
+    ],
     "Asa": "Asa",
     "Asher": "Aser",
     "Augustus": "César Augusto",
@@ -32,7 +38,10 @@
     "Caiaphas": "Caifás",
     "Cainan (antediluvian patriarch)": "Cainan",
     "Cainan (son of Arphaxad)": "Cainan",
-    "Canaan": "Canaã",
+    "Canaan": [
+      "Canaã",
+      "Canaan"
+    ],
     "Chuza": "Cusa",
     "Cleophas": "Cléofas",
     "Cosam": "Cosam",
@@ -52,7 +61,10 @@
     "Elisha": "Eliseu",
     "Eliud": "Eliud",
     "Elmodam": "Elmadam",
-    "Enoch (father of Methuselah)": "Henoc",
+    "Enoch (father of Methuselah)": [
+      "Henoc",
+      "Henoch"
+    ],
     "Enos": "Henós",
     "Ephraim": "Efraim",
     "Er": "Her",
@@ -113,7 +125,10 @@
     "Lazarus": "Lázaro",
     "Lebbaeus Thaddaeus": "Tadeu",
     "Levi": "Levi",
-    "Lot": "Lot",
+    "Lot": [
+      "Lot",
+      "Loth"
+    ],
     "Lysanias": "Lisânias",
     "Maath": "Maat",
     "Mahalaleel (line of Seth)": "Malaleel",
@@ -132,7 +147,10 @@
     "Melchi": "Melqui",
     "Melea": "Meléa",
     "Menan": "Mena",
-    "Methuselah": "Matusalem",
+    "Methuselah": [
+      "Matusalem",
+      "Matusalém"
+    ],
     "Moses": "Moisés",
     "Mother of Zebedees children": "mãe dos filhos de Zebedeu",
     "Mother of the Wife of Simon": "sogra de Simão",
@@ -158,7 +176,10 @@
     "Rachel": "Raquel",
     "Ram": "Arão",
     "Rehoboam": "Roboão",
-    "Reu": "Ragau",
+    "Reu": [
+      "Ragau",
+      "Reu"
+    ],
     "Rhesa": "Resa",
     "Rufus": "Rufo",
     "Ruth": "Rut",
@@ -170,7 +191,10 @@
     "Satan": "Satanás",
     "Semei": "Semei",
     "Serug": "Sarag",
-    "Seth": "Set",
+    "Seth": [
+      "Set",
+      "Seth"
+    ],
     "Shealtiel": "Salatiel",
     "Shem": "Sem",
     "Simeon": "Simeão",
@@ -385,7 +409,10 @@
     "Luke": "Lucas",
     "Magog": "Magog",
     "Manasseh (son of Joseph)": "Manassés",
-    "Melchisedec": "Melquisedec",
+    "Melchisedec": [
+      "Melquisedec",
+      "Melquisedech"
+    ],
     "Michael": "Miguel",
     "Narcissus": "Narciso",
     "Nereus": "Nereu",
@@ -407,7 +434,10 @@
     "Rahab": "Raab",
     "Reuben": "Rúben",
     "Samson": "Sansão",
-    "Sarah": "Sara",
+    "Sarah": [
+      "Sara",
+      "Sarai"
+    ],
     "Stachys": [
       "Estáquis",
       "Staquis"
@@ -424,7 +454,36 @@
     "Baal": "Baal",
     "Phebe": "Febe",
     "Epaenetus": "Epeneto",
-    "Mary (of Rome)": "Maria"
+    "Mary (of Rome)": "Maria",
+    "Enoch (son of Cain)": "Henoch",
+    "Lamech (descendant of Cain)": "Lamech",
+    "Jabal": "Jabel",
+    "Jubal": "Jubal",
+    "Tubal-cain": "Tubalcain",
+    "Ham": "Cam",
+    "Japheth": "Jafeth",
+    "Javan": "Javan",
+    "Madai": "Madai",
+    "Nimrod": "Nemrod",
+    "Nahor (brother of Abraham)": "Nacor",
+    "Haran (brother of Abraham)": "Aran",
+    "Pharaoh (during Abraham's Journey)": "Faraó",
+    "Chedorlaomer": "Codorlaomor",
+    "Mamre": "Mambré",
+    "Eliezer (Abraham's Steward)": "Eliezer",
+    "Ishmael (Son of Hagar)": "Ismael",
+    "Moab": "Moab",
+    "Ben-ammi": "Amon",
+    "Abimelech (King of Gerar)": "Abimelech",
+    "Phichol": "Ficol",
+    "Bethuel": "Batuel",
+    "Rebekah": "Rebeca",
+    "Laban": "Labão",
+    "Ephron": "Efron",
+    "Keturah": "Cetura",
+    "Midian": "Madian",
+    "Kedar": "Cedar",
+    "Nebajoth": "Nabajoth"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -446,7 +505,10 @@
     "Brook Kidron": "Cedron",
     "Caesarea Philippi": "Cesareia de Filipe",
     "Cana": "Caná",
-    "Canaan": "Canaã",
+    "Canaan": [
+      "Canaã",
+      "Canaan"
+    ],
     "Capernaum": "Cafarnaum",
     "Chorazin": "Corozain",
     "Country of the Gerasenes": "terra dos gerasenos",
@@ -560,7 +622,10 @@
       "Mar Vermelho",
       "Vermelho"
     ],
-    "Haran": "Caran",
+    "Haran": [
+      "Caran",
+      "Haran"
+    ],
     "Chaldea": [
       "Caldeia",
       "Caldeus"
@@ -722,6 +787,61 @@
       "Smirna"
     ],
     "Illyricum": "Ilíria",
-    "Spain": "Espanha"
+    "Spain": "Espanha",
+    "Hiddekel": "Tigre",
+    "Assyria": [
+      "Assíria",
+      "Assírios"
+    ],
+    "Ararat": "Ararat",
+    "Babel": [
+      "Babel",
+      "Babilônia"
+    ],
+    "Shinar": "Senaar",
+    "Erech": "Arach",
+    "Accad": "Acad",
+    "Calah": "Calé",
+    "Ur of the Chaldees": [
+      "Ur dos Caldeus",
+      "Ur"
+    ],
+    "Moreh (Shechem)": "Moré",
+    "Bethel (of Palestine)": "Betel",
+    "Ai": "Hai",
+    "Zoar": "Segor",
+    "Bela": "Bala",
+    "Hebron": "Hebron",
+    "Vale of Siddim": [
+      "vale de Sidim",
+      "Sidim"
+    ],
+    "Salt Sea": "mar salgado",
+    "Dan": "Dan",
+    "Hobah": "Hoba",
+    "Valley of Shaveh": [
+      "vale de Save",
+      "Save"
+    ],
+    "Shur": "Sur",
+    "Kadesh": "Cades",
+    "Gerar": "Gerara",
+    "Beersheba": "Bersabeia",
+    "Paran": "Faran",
+    "Moriah": [
+      "Moriá",
+      "Moriab"
+    ],
+    "Machpelah": [
+      "dupla caverna",
+      "caverna"
+    ],
+    "Mamre": "Mambré",
+    "Beer-lahai-roi": [
+      "poço Lachai-Roi",
+      "Lachai-Roi",
+      "do que vive e do que vê"
+    ],
+    "Havilah (of Arabia)": "Hevila"
   }
 }

@@ -1,0 +1,92 @@
+{
+  "id": "GEN.19.1",
+  "quando": {
+    "ano": -1896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Sodom Destroyed"
+  },
+  "lugares": [
+    {
+      "nome": "Sodoma",
+      "versos": [
+        "19:1",
+        "19:4",
+        "19:24",
+        "19:28"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Sodom"
+    },
+    {
+      "nome": "Segor",
+      "versos": [
+        "19:22",
+        "19:23"
+      ],
+      "ident": "Al Safi",
+      "lat": 31.036904,
+      "lon": 35.487657,
+      "fonte": "openbible:Zoar"
+    },
+    {
+      "nome": "Gomorra",
+      "versos": [
+        "19:24",
+        "19:28"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Gomorrah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Loth",
+      "versos": [
+        "19:1",
+        "19:5",
+        "19:6",
+        "19:9",
+        "19:10",
+        "19:12",
+        "19:14",
+        "19:15",
+        "19:18",
+        "19:23",
+        "19:29"
+      ],
+      "resumo": "São Pedro diz que a sua alma justa se afligia dia após dia em Sodoma (2Pd 2,7).",
+      "original": "There his righteous soul was “vexed” from day to day (2 Pet. 2:7)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lot"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A estátua de sal",
+      "texto": "Josefo afirma ter visto a estátua de sal em que a mulher de Loth foi mudada, e que ela ainda existia no seu tempo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.11.4",
+      "original": "was changed into a pillar of salt;23 for I have seen it, and it remains at this day"
+    },
+    {
+      "titulo": "Segor, \"pequena\"",
+      "texto": "Josefo explica que Segor é a palavra que os hebreus usam para uma coisa pequena.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.11.4",
+      "original": "it is to this day called Zoar, for that is the word which the Hebrews use for a small thing"
+    },
+    {
+      "titulo": "A fumaça vista de Mambré",
+      "texto": "A fumaça da destruição subiu \"como o fumo de uma fornalha\" e era visível de Mambré, onde Abraão vivia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Siddim, Vale of",
+      "original": "and the smoke of their destruction “went up as the smoke of a furnace” (19:24-28), and was visible from Mamre, where Abraham dwelt."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,117 @@
+{
+  "id": "GEN.11.10",
+  "quando": {
+    "ano": -1995,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao nascimento de Abrão (11,26).",
+    "fonte": "theographic:event/Birth of Abraham"
+  },
+  "lugares": [
+    {
+      "nome": "Ur dos Caldeus",
+      "versos": [
+        "11:28",
+        "11:31"
+      ],
+      "ident": "another name for Ur 2",
+      "lat": 30.962222,
+      "lon": 46.104444,
+      "fonte": "openbible:Ur 1"
+    },
+    {
+      "nome": "Haran",
+      "versos": [
+        "11:31",
+        "11:32"
+      ],
+      "ident": "Harran",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Haran"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Taré",
+      "versos": [
+        "11:24",
+        "11:25",
+        "11:26",
+        "11:27",
+        "11:28",
+        "11:31",
+        "11:32"
+      ],
+      "resumo": "O nome quer dizer \"o errante\", \"o que se demora\".",
+      "original": "The wanderer; loiterer",
+      "origem": "ia+fonte",
+      "fonte": "easton:Terah"
+    },
+    {
+      "nome": "Aran",
+      "versos": [
+        "11:26",
+        "11:27",
+        "11:28",
+        "11:29",
+        "11:31"
+      ],
+      "resumo": "O nome quer dizer \"montanhês\". Filho mais velho de Taré, irmão de Abraão e de Nacor, pai de Loth, Melca e Jesca.",
+      "original": "Heb. haran; i.e., “mountaineer.” The eldest son of Terah, brother of Abraham and Nahor, and father of Lot, Milcah, and Iscah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Haran 1"
+    },
+    {
+      "nome": "Nacor",
+      "versos": [
+        "11:26",
+        "11:27",
+        "11:29"
+      ],
+      "resumo": "Casou com Melca, filha do irmão Aran, e ficou na terra natal, a leste do Eufrates, em Haran.",
+      "original": "He married Milcah, the daughter of his brother Haran, and remained in the land of his nativity on the east of the river Euphrates at Haran",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nahor 2"
+    },
+    {
+      "nome": "Abrão",
+      "versos": [
+        "11:26",
+        "11:27",
+        "11:29",
+        "11:31"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ur, a cidade da lua",
+      "texto": "Ur quer dizer \"luz\" ou \"cidade da lua\". Era a maior cidade de Senaar e o principal centro comercial e político do país.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ur",
+      "original": "Light, or the moon city, a city “of the Chaldees,” the birthplace of Haran (Gen. 11:28, 31), the largest city of Shinar or northern Chaldea, and the principal commercial centre of the country as well as the centre of political power."
+    },
+    {
+      "titulo": "Haran, Carras",
+      "texto": "Haran era conhecida pelos gregos e romanos com o nome de Carras.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Haran 2",
+      "original": "It was known to the Greeks and Romans under the name Carrhae."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Ur dos Caldeus fica a 924,9 km de Haran.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ur 1",
+        "openbible:Haran"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

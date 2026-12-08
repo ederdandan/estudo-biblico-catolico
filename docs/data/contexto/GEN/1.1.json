@@ -1,0 +1,28 @@
+{
+  "id": "GEN.1.1",
+  "quando": {
+    "ano": -4003,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Creation of all things"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O sábado",
+      "texto": "Josefo lembra que o sétimo dia foi de descanso, e que por isso os judeus repousam nesse dia e o chamam sábado, palavra que em hebraico quer dizer descanso.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.1.1",
+      "original": "And that the seventh day was a rest, and a release from the labor of such operations; whence it is that we Celebrate a rest from our labors on that day, and call it the Sabbath, which word denotes rest in the Hebrew tongue."
+    },
+    {
+      "titulo": "Firmamento",
+      "texto": "A palavra vem da Vulgata (firmamentum), que traduz o hebraico raki’a; este quer dizer simplesmente \"expansão\": o espaço, como um arco, que se vê logo acima de nós.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Firmament",
+      "original": "From the Vulgate firmamentum, which is used as the translation of the Hebrew raki’a. This word means simply “expansion.” It denotes the space or expanse like an arch appearing immediately above us."
+    }
+  ],
+  "revisado": false
+}

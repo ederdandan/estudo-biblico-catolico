@@ -1,0 +1,74 @@
+{
+  "id": "GEN.4.17",
+  "quando": {
+    "ano": -3873,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao nascimento de Seth (4,25).",
+    "fonte": "theographic:event/Birth of Seth"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Henoch",
+      "versos": [
+        "4:17",
+        "4:18"
+      ],
+      "resumo": "Filho mais velho de Caim, que deu o nome à cidade edificada pelo pai a oriente do Éden, na terra de Nod; é a primeira \"cidade\" mencionada na Escritura.",
+      "original": "The eldest son of Cain (Gen. 4:17), who built a city east of Eden in the land of Nod, and called it “after the name of his son Enoch.” This is the first “city” mentioned in Scripture.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Enoch 1"
+    },
+    {
+      "nome": "Lamech",
+      "versos": [
+        "4:18",
+        "4:19",
+        "4:23",
+        "4:24"
+      ],
+      "resumo": "As suas palavras às duas mulheres, Ada e Sela (4,23-24), são o único exemplo conservado de poesia de antes do dilúvio, chamado \"o canto da espada de Lamech\".",
+      "original": "His address to his two wives, Adah and Zillah (4:23, 24), is the only extant example of antediluvian poetry. It has been called “Lamech’s sword-song.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lamech 1"
+    },
+    {
+      "nome": "Jubal",
+      "versos": [
+        "4:21"
+      ],
+      "resumo": "O nome quer dizer \"júbilo, música\". Inventor da \"harpa\" (em hebraico kinnor, propriamente \"lira\") e do \"órgão\" (ugab, propriamente uma flauta de Pã).",
+      "original": "He was the inventor of “the harp” (Heb. kinnor, properly “lyre”) and “the organ” (Heb. ‘ugab, properly “mouth-organ” or Pan’s pipe)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jubal"
+    },
+    {
+      "nome": "Seth",
+      "versos": [
+        "4:25",
+        "4:26"
+      ],
+      "resumo": "O nome quer dizer \"designado\", \"substituto\"; terceiro filho de Adão e Eva.",
+      "original": "Appointed; a substitute, the third son of Adam and Eve",
+      "origem": "ia+fonte",
+      "fonte": "easton:Seth"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Caim segundo Josefo",
+      "texto": "Segundo Josefo, Caim mudou a simplicidade em que os homens viviam antes e foi o inventor das medidas e dos pesos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.2.2",
+      "original": "He also introduced a change in that way of simplicity wherein men lived before; and was the author of measures and weights."
+    },
+    {
+      "titulo": "Os filhos de Lamech",
+      "texto": "Josefo diz que Lamech teve setenta e sete filhos das duas mulheres, Sela e Ada.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.2.2",
+      "original": "who had seventy-seven children by two wives, Silla and Ada"
+    }
+  ],
+  "revisado": false
+}

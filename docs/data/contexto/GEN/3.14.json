@@ -1,0 +1,39 @@
+{
+  "id": "GEN.3.14",
+  "quando": {
+    "ano": -4003,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/The Fall"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Eva",
+      "versos": [
+        "3:20"
+      ],
+      "resumo": "O nome quer dizer \"vida, vivente\"; foi o nome que Adão deu à sua mulher.",
+      "original": "Life; living, the name given by Adam to his wife",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eve"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os querubins",
+      "texto": "Os querubins aparecem pela primeira vez na expulsão dos primeiros pais do Éden (3,24); nada se diz da sua forma ou figura.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cherub",
+      "original": "They are first mentioned in connection with the expulsion of our first parents from Eden (Gen. 3:24). There is no intimation given of their shape or form."
+    },
+    {
+      "titulo": "A árvore da vida",
+      "texto": "A árvore da vida volta no Apocalipse (2,7; 22,2.14), como imagem das alegrias do paraíso celeste.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tree of life",
+      "original": "The “tree of life” spoken of in the Book of Revelation (Rev. 2:7; 22:2, 14) is an emblem of the joys of the celestial paradise."
+    }
+  ],
+  "revisado": false
+}

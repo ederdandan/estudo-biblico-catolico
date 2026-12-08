@@ -1,0 +1,109 @@
+{
+  "id": "GEN.13.1",
+  "quando": {
+    "ano": -1919,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Abraham and Lot Separate"
+  },
+  "lugares": [
+    {
+      "nome": "Betel",
+      "versos": [
+        "13:3"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Hai",
+      "versos": [
+        "13:3"
+      ],
+      "ident": "Et Tell",
+      "lat": 31.916944,
+      "lon": 35.261111,
+      "fonte": "openbible:Ai 1"
+    },
+    {
+      "nome": "Sodoma",
+      "versos": [
+        "13:10",
+        "13:12",
+        "13:13"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Sodom"
+    },
+    {
+      "nome": "Segor",
+      "versos": [
+        "13:10"
+      ],
+      "ident": "Al Safi",
+      "lat": 31.036904,
+      "lon": 35.487657,
+      "fonte": "openbible:Zoar"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "13:18"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Loth",
+      "versos": [
+        "13:1",
+        "13:5",
+        "13:7",
+        "13:8",
+        "13:10",
+        "13:11",
+        "13:12",
+        "13:14"
+      ],
+      "resumo": "O nome quer dizer \"cobertura, véu\"; filho de Aran e sobrinho de Abraão.",
+      "original": "Lot, (Heb. lot), a covering; veil, the son of Haran, and nephew of Abraham",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lot"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Hebron",
+      "texto": "Hebron foi edificada \"sete anos antes de Tânis, no Egito\"; ainda existe com o mesmo nome e é uma das cidades mais antigas do mundo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hebron 1",
+      "original": "It was built “seven years before Zoan in Egypt” (Gen. 13:18; Num. 13:22). It still exists under the same name, and is one of the most ancient cities in the world."
+    },
+    {
+      "titulo": "O carvalho de Mambré",
+      "texto": "Abrão fixou-se debaixo de um famoso carvalho, ou terebinto, chamado \"o carvalho de Mambré\"; foi a sua terceira parada na terra.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham",
+      "original": "He finally settled here, pitching his tent under a famous oak or terebinth tree, called “the oak of Mamre” (Gen. 13:18). This was his third resting-place in the land."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Betel fica a 46,1 km de Hebron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethel 1",
+        "openbible:Hebron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

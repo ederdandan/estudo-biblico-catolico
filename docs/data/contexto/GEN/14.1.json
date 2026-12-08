@@ -1,0 +1,109 @@
+{
+  "id": "GEN.14.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "vale de Sidim",
+      "versos": [
+        "14:3",
+        "14:8",
+        "14:10"
+      ],
+      "ident": "south of the Lisan",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Valley of Siddim"
+    },
+    {
+      "nome": "mar salgado",
+      "versos": [
+        "14:3",
+        "14:8",
+        "14:10"
+      ],
+      "ident": "Dead Sea",
+      "lat": 31.5,
+      "lon": 35.5,
+      "fonte": "openbible:Salt Sea"
+    },
+    {
+      "versos": [
+        "14:7"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea",
+      "nome": "Cades"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "14:15"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Hoba",
+      "versos": [
+        "14:15"
+      ],
+      "ident": "Hoba",
+      "lat": 34.25,
+      "lon": 37.066667,
+      "fonte": "openbible:Hobah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Codorlaomor",
+      "versos": [
+        "14:1",
+        "14:4",
+        "14:5",
+        "14:9"
+      ],
+      "resumo": "Rei de Elam; nas inscrições, Khudur-Lagamar.",
+      "original": "(= Khudur-Lagamar of the inscriptions), king of Elam.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chedorlaomer"
+    },
+    {
+      "nome": "Mambré",
+      "versos": [
+        "14:13"
+      ],
+      "resumo": "Chefe amorreu aliado de Abraão (14,13.24).",
+      "original": "An Amoritish chief in alliance with Abraham (Gen. 14:13, 24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mamre 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O mar de Loth",
+      "texto": "O \"mar salgado\" é o que os gregos chamaram mar Morto; os árabes chamam-lhe Bahr Lut, \"o mar de Loth\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dead Sea",
+      "original": "The Arabs call it Bahr Lut, i.e., the Sea of Lot."
+    },
+    {
+      "titulo": "Abaixo do nível do mar",
+      "texto": "A superfície do mar Morto fica 1.292 pés abaixo da do Mediterrâneo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dead Sea",
+      "original": "Its surface is 1,292 feet below the surface of the Mediterranean Sea."
+    },
+    {
+      "titulo": "Hoba",
+      "texto": "Hoba quer dizer \"esconderijo\"; é um lugar ao norte de Damasco.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hobah",
+      "original": "Hiding-place, a place to the north of Damascus"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,54 @@
+{
+  "id": "GEN.15.7",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ur dos Caldeus",
+      "versos": [
+        "15:7"
+      ],
+      "ident": "another name for Ur 2",
+      "lat": 30.962222,
+      "lon": 46.104444,
+      "fonte": "openbible:Ur 1"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "15:18"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "15:18"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O nome do Eufrates",
+      "texto": "Em hebraico Perath, em assírio Purat, em persa Ufratush, donde o grego Euphrates, que quer dizer \"água doce\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euphrates",
+      "original": "Hebrew, Perath; Assyrian, Purat; Persian cuneiform, Ufratush, whence Greek Euphrates, meaning “sweet water.”"
+    },
+    {
+      "titulo": "Até o Eufrates",
+      "texto": "A promessa da terra até o rio Eufrates cumpriu-se mais tarde nas grandes conquistas de David.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euphrates",
+      "original": "a covenant promise afterwards fulfilled in the extended conquests of David"
+    }
+  ],
+  "revisado": false
+}

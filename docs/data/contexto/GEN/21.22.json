@@ -1,0 +1,70 @@
+{
+  "id": "GEN.21.22",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Bersabeia",
+      "versos": [
+        "21:31",
+        "21:32",
+        "21:33"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abimelech",
+      "versos": [
+        "21:22",
+        "21:25",
+        "21:26",
+        "21:27",
+        "21:29",
+        "21:32"
+      ],
+      "resumo": "Rei filisteu de Gerara. A aliança de paz e amizade que fez com Abraão é a primeira de que há registro.",
+      "original": "entered into a league of peace and friendship with him. This league was the first of which we have any record.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abimelech 1"
+    },
+    {
+      "nome": "Ficol",
+      "versos": [
+        "21:22",
+        "21:32"
+      ],
+      "resumo": "O nome quer dizer \"grande\"; chefe do exército de Abimelech.",
+      "original": "Great, the chief captain of the army of Abimelech",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phicol"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Bir es-Seba",
+      "texto": "Os árabes ainda chamam o lugar Bir es-Seba, \"poço dos sete\"; ali há dois poços principais e cinco menores.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beersheba",
+      "original": "It is still called by the Arabs Bir es-Seba, i.e., “well of the seven”, where there are to the present day two principal wells and five smaller ones."
+    },
+    {
+      "titulo": "De Dan a Bersabeia",
+      "texto": "\"De Dan a Bersabeia\", uma distância de cerca de 144 milhas, tornou-se o modo comum de designar toda a Terra Prometida.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beersheba",
+      "original": "From Dan to Beersheba, a distance of about 144 miles (Judg. 20:1; 1 Chr. 21:2; 2 Sam. 24:2), became the usual way of designating the whole Promised Land"
+    },
+    {
+      "titulo": "A tamargueira",
+      "texto": "Em hebraico eshel; na Palestina há sete espécies desta árvore.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tamarisk",
+      "original": "Seven species of this tree are found in Palestine."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,65 @@
+{
+  "id": "GEN.24.28",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "poço \"do que vive e do que vê\"",
+      "versos": [
+        "24:62"
+      ],
+      "ident": "Ain Muweileh",
+      "lat": 30.6875,
+      "lon": 34.333333,
+      "fonte": "openbible:Beer-lahai-roi"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Labão",
+      "versos": [
+        "24:29",
+        "24:50"
+      ],
+      "resumo": "Filho de Batuel e irmão de Rebeca; vivia em Haran, na Mesopotâmia. Mais tarde Jacob, filho de Rebeca, fugiu para a casa dele e casou com as suas filhas Lia e Raquel.",
+      "original": "He lived at Haran in Mesopotamia. His sister Rebekah was Isaac’s wife (Gen. 24). Jacob, one of the sons of this marriage, fled to the house of Laban, whose daughters Leah and Rachel (ch. 29) he eventually married.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Laban 1"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "24:62",
+        "24:63",
+        "24:64",
+        "24:66",
+        "24:67"
+      ],
+      "resumo": "Tinha quarenta anos quando Rebeca foi escolhida para sua mulher.",
+      "original": "When he was forty years of age Rebekah was chosen for his wife (Gen. 24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    },
+    {
+      "nome": "Rebeca",
+      "versos": [
+        "24:29",
+        "24:30",
+        "24:45",
+        "24:51",
+        "24:53",
+        "24:58",
+        "24:59",
+        "24:60",
+        "24:61",
+        "24:64",
+        "24:67"
+      ],
+      "resumo": "Não se sabe quando nem como morreu; diz-se apenas que foi sepultada na caverna de Macpela (49,31).",
+      "original": "The time and circumstances of her death are not recorded, but it is said that she was buried in the cave of Machpelah (Gen. 49:31).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rebekah"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

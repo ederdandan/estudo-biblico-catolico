@@ -1,0 +1,52 @@
+{
+  "id": "GEN.6.9",
+  "quando": {
+    "ano": -2399,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/God instructs Noah to build the ark"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Sem",
+      "versos": [
+        "6:10"
+      ],
+      "resumo": "O nome quer dizer \"nome, renome\"; é o primeiro dos filhos de Noé na lista.",
+      "original": "A name; renown, the first mentioned of the sons of Noah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shem"
+    },
+    {
+      "nome": "Cam",
+      "versos": [
+        "6:10"
+      ],
+      "resumo": "O nome quer dizer \"quente\" e daí \"o sul\"; é também palavra egípcia que quer dizer \"negro\". Filho mais novo de Noé.",
+      "original": "Warm, hot, and hence the south; also an Egyptian word meaning “black”, the youngest son of Noah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ham"
+    },
+    {
+      "nome": "Jafeth",
+      "versos": [
+        "6:10"
+      ],
+      "resumo": "Ele e a mulher estavam entre os oito salvos na arca (1Pd 3,20).",
+      "original": "He and his wife were two of the eight saved in the ark (1 Pet. 3:20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Japheth"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tradições do dilúvio",
+      "texto": "Tradições do dilúvio, que varreu a raça humana da terra, e da arca de Noé foram encontradas entre todos os povos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ark",
+      "original": "Traditions of the Deluge, by which the race of man was swept from the earth, and of the ark of Noah have been found existing among all nations."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,39 @@
+{
+  "id": "GEN.6.1",
+  "quando": {
+    "ano": -2467,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/God decides to destroy every living thing"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Noé",
+      "versos": [
+        "6:8"
+      ],
+      "resumo": "É o elo entre o mundo antigo e o novo, o segundo grande progenitor da família humana.",
+      "original": "This patriarch is rightly regarded as the connecting link between the old and the new world. He is the second great progenitor of the human family.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Noah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os gigantes",
+      "texto": "Josefo diz que, segundo a tradição, esses homens faziam coisas semelhantes às daqueles que os gregos chamam gigantes.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.3.1",
+      "original": "for the tradition is, that these men did what resembled the acts of those whom the Grecians call giants"
+    },
+    {
+      "titulo": "Noé tenta convencê-los",
+      "texto": "Josefo conta que Noé, desgostoso com o que os homens faziam, tentou persuadi-los a mudar de disposição e de conduta.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.3.1",
+      "original": "But Noah was very uneasy at what they did; and being displeased at their conduct, persuaded them to change their dispositions and their acts for the better"
+    }
+  ],
+  "revisado": false
+}

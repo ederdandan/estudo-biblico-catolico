@@ -1,0 +1,44 @@
+{
+  "id": "GEN.19.30",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Segor",
+      "versos": [
+        "19:30"
+      ],
+      "ident": "Al Safi",
+      "lat": 31.036904,
+      "lon": 35.487657,
+      "fonte": "openbible:Zoar"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "19:38"
+      ],
+      "ident": "Ammon",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Ammon"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Pensavam que o mundo acabara",
+      "texto": "Josefo diz que as filhas de Loth julgavam que toda a humanidade tinha sido destruída.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.11.5",
+      "original": "But his daughters, thinking that all mankind were destroyed, approached to their father"
+    },
+    {
+      "titulo": "Moabitas e amonitas",
+      "texto": "Segundo Josefo, os moabitas ainda eram, no seu tempo, uma grande nação, e moabitas e amonitas habitavam a Celessíria.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.11.5",
+      "original": "The former of whom was the father of the Moabites, which is even still a great nation; the latter was the father of the Ammonites; and both of them are inhabitants of Celesyria."
+    }
+  ],
+  "revisado": false
+}

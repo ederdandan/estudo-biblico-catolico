@@ -1,0 +1,63 @@
+{
+  "id": "GEN.2.4",
+  "quando": {
+    "ano": -4003,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Creation of Adam and Eve"
+  },
+  "lugares": [
+    {
+      "nome": "Tigre",
+      "versos": [
+        "2:14"
+      ],
+      "ident": "Tigris River",
+      "lat": 31.0043,
+      "lon": 47.4421,
+      "fonte": "openbible:Tigris"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "2:14"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Paraíso",
+      "texto": "\"Paraíso\" vem de uma palavra persa (pardes) que quer dizer propriamente \"lugar de recreio\", \"parque\" ou \"jardim do rei\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paradise",
+      "original": "A Persian word (pardes), properly meaning a “pleasure-ground” or “park” or “king’s garden.”"
+    },
+    {
+      "titulo": "Onde ficava o Éden?",
+      "texto": "Nenhuma questão geográfica foi tão discutida. O Éden já foi situado na Armênia, a oeste do mar Cáspio, na Média, perto de Damasco, na Palestina, no sul da Arábia e na Babilônia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eden 1",
+      "original": "No geographical question has been so much discussed as that bearing on its site. It has been placed in Armenia, in the region west of the Caspian Sea, in Media, near Damascus, in Palestine, in Southern Arabia, and in Babylonia."
+    },
+    {
+      "titulo": "O Fison segundo Josefo",
+      "texto": "Josefo diz que o Fison corre para a Índia, desemboca no mar e é o rio que os gregos chamam Ganges.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.1.3",
+      "original": "And Phison, which denotes a multitude, running into India, makes its exit into the sea, and is by the Greeks called Ganges."
+    },
+    {
+      "titulo": "O Tigre",
+      "texto": "O Tigre nasce nas montanhas da Armênia, 15 milhas ao sul da nascente do Eufrates, e tem cerca de 1.150 milhas de comprimento.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiddekel",
+      "original": "The Tigris rises in the mountains of Armenia, 15 miles south of the source of the Euphrates, which, after pursuing a south-east course, it joins at Kurnah, about 50 miles above Bassorah. Its whole length is about 1,150 miles."
+    }
+  ],
+  "revisado": false
+}

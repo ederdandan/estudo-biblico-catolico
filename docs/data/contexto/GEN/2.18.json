@@ -1,0 +1,42 @@
+{
+  "id": "GEN.2.18",
+  "quando": {
+    "ano": -4003,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Creation of Adam and Eve"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Adão",
+      "versos": [
+        "2:19",
+        "2:20",
+        "2:21",
+        "2:23"
+      ],
+      "resumo": "O primeiro ato de Adão que a Escritura registra é dar nome aos animais do campo e às aves do céu, que Deus lhe trouxe para isso.",
+      "original": "The first recorded act of Adam was his giving names to the beasts of the field and the fowls of the air, which God brought to him for this end.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adam"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Adão, \"vermelho\"",
+      "texto": "Josefo explica que o nome Adão quer dizer, em hebraico, \"vermelho\", porque o homem foi formado de terra vermelha.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.1.2",
+      "original": "This man was called Adam, which in the Hebrew tongue signifies one that is red, because he was formed out of red earth"
+    },
+    {
+      "titulo": "Issa",
+      "texto": "Josefo lembra que \"mulher\", em hebraico, se diz Issa.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.1.2",
+      "original": "Now a woman is called in the Hebrew tongue Issa"
+    }
+  ],
+  "revisado": false
+}

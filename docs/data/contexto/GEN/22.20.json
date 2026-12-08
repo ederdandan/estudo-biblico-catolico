@@ -1,0 +1,103 @@
+{
+  "id": "GEN.22.20",
+  "quando": null,
+  "lugares": [
+    {
+      "versos": [
+        "23:2",
+        "23:19"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron",
+      "nome": "Hebron"
+    },
+    {
+      "nome": "dupla caverna (Macpela)",
+      "versos": [
+        "23:9",
+        "23:17",
+        "23:19"
+      ],
+      "ident": "Cave of the Patriarchs",
+      "lat": 31.524672,
+      "lon": 35.110758,
+      "fonte": "openbible:Machpelah"
+    },
+    {
+      "nome": "Mambré",
+      "versos": [
+        "23:17",
+        "23:19"
+      ],
+      "ident": "Ramat el Khalil",
+      "lat": 31.556536,
+      "lon": 35.105336,
+      "fonte": "openbible:Mamre"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sara",
+      "versos": [
+        "23:1",
+        "23:2",
+        "23:19"
+      ],
+      "resumo": "Morreu com cento e vinte e sete anos: é o único caso na Escritura em que se registra a idade de uma mulher.",
+      "original": "Her death, at the age of one hundred and twenty-seven years (the only instance in Scripture where the age of a woman is recorded)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sarah"
+    },
+    {
+      "nome": "Efron",
+      "versos": [
+        "23:8",
+        "23:10",
+        "23:13",
+        "23:14",
+        "23:16",
+        "23:17"
+      ],
+      "resumo": "Filho de Seor, heteu, dono do campo e da caverna de Macpela, que Abraão comprou por quatrocentos siclos de prata.",
+      "original": "The son of Zohar a Hittite, the owner of the field and cave of Machpelah (q.v.), which Abraham bought for 400 shekels of silver",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephron 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A \"dupla caverna\"",
+      "texto": "Macpela quer dizer \"porção\" ou \"caverna dupla\". Ali foram sepultados Abraão e Sara, Isaac e Rebeca, Jacob e Lia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Machpelah",
+      "original": "Here were laid the bodies of Abraham and Sarah, Isaac and Rebekah, Jacob and Leah"
+    },
+    {
+      "titulo": "Igreja e mesquita",
+      "texto": "Sobre a caverna foi construída uma antiga igreja cristã, provavelmente no tempo do imperador Justiniano, depois convertida em mesquita.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Machpelah",
+      "original": "Over the cave an ancient Christian church was erected, probably in the time of Justinian, the Roman emperor. This church has been converted into a Mohammedan mosque."
+    },
+    {
+      "titulo": "O siclo",
+      "texto": "O siclo era a medida comum de peso e de valor entre os hebreus: cerca de 220 grãos ingleses, pouco mais de meia onça.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shekel",
+      "original": "Weight, the common standard both of weight and value among the Hebrews. It is estimated at 220 English grains, or a little more than half an ounce avoirdupois."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, a dupla caverna (Macpela) fica a 3,6 km de Mambré.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Machpelah",
+        "openbible:Mamre"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

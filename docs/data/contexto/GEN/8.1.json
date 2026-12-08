@@ -1,0 +1,46 @@
+{
+  "id": "GEN.8.1",
+  "quando": {
+    "ano": -2346,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/The flood subsides"
+  },
+  "lugares": [
+    {
+      "nome": "Ararat",
+      "versos": [
+        "8:4"
+      ],
+      "ident": "Urartu",
+      "lat": 39.702761,
+      "lon": 44.300381,
+      "fonte": "openbible:Ararat"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os montes de Ararat",
+      "texto": "Os persas chamam ao monte Ararat Kuh-i-nuh, \"o monte de Noé\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ararat",
+      "original": "It is called Kuh-i-nuh, i.e., “Noah’s mountain”, by the Persians."
+    },
+    {
+      "titulo": "O lugar da descida",
+      "texto": "Josefo conta que os armênios chamam aquele lugar \"o lugar da descida\", porque ali se salvou a arca, e que os habitantes ainda mostravam os seus restos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.3.5",
+      "original": "However, the Armenians call this place, [GREEK] 16 The Place of Descent; for the ark being saved in that place, its remains are shown there by the inhabitants to this day."
+    },
+    {
+      "titulo": "Beroso, o caldeu",
+      "texto": "Josefo cita o historiador caldeu Beroso: dizia-se que ainda havia parte do navio na Armênia, no monte dos Cordieus, e que alguns levavam pedaços do betume para usar como amuletos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.3.6",
+      "original": "\"It is said there is still some part of this ship in Armenia, at the mountain of the Cordyaeans; and that some people carry off pieces of the bitumen, which they take away, and use chiefly as amulets for the averting of mischiefs.\""
+    }
+  ],
+  "revisado": false
+}

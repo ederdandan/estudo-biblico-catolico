@@ -1,0 +1,66 @@
+{
+  "id": "GEN.21.1",
+  "quando": {
+    "ano": -1895,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Birth of Isaac"
+  },
+  "lugares": [
+    {
+      "nome": "Bersabeia",
+      "versos": [
+        "21:14"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Faran",
+      "versos": [
+        "21:21"
+      ],
+      "ident": "Paran",
+      "lat": 30.303218,
+      "lon": 34.776667,
+      "fonte": "openbible:Paran"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "21:21"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Isaac, \"riso\"",
+      "texto": "Josefo explica que Isaac quer dizer \"riso\", e que o menino recebeu esse nome porque Sara rira quando Deus lhe anunciou um filho.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 1.12.2",
+      "original": "whom he named Isaac, which signifies Laughter. And indeed they so called him, because Sarah laughed when God 25 said that she should bear a son"
+    },
+    {
+      "titulo": "O banquete",
+      "texto": "O grande banquete do desmame se deu quando Isaac tinha provavelmente dois anos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1",
+      "original": "when he was probably two years old a great feast was held in connection with his being weaned"
+    },
+    {
+      "titulo": "O deserto de Faran",
+      "texto": "O deserto de Faran ocupa o nordeste da península do Sinai; hoje se chama Badiet et-Tih, \"o deserto das peregrinações\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paran",
+      "original": "a desert tract forming the north-eastern division of the peninsula of Sinai, lying between the ‘Arabah on the east and the wilderness of Shur on the west. It is intersected in a north-western direction by the Wady el-‘Arish. It bears the modern name of Badiet et-Tih, i.e., “the desert of the wanderings.”"
+    }
+  ],
+  "revisado": false
+}

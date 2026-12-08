@@ -1,0 +1,63 @@
+{
+  "id": "GEN.5.1",
+  "quando": {
+    "ano": -3016,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se a 5,24.",
+    "fonte": "theographic:event/Enoch taken up"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Henoch",
+      "versos": [
+        "5:18",
+        "5:19",
+        "5:21",
+        "5:22",
+        "5:23",
+        "5:24"
+      ],
+      "resumo": "É o \"sétimo depois de Adão\" (Jd 14), para o distinguir do Henoch filho de Caim, o terceiro.",
+      "original": "He was the “seventh from Adam” (Jude 1:14), as distinguished from the son of Cain, the third from Adam.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Enoch 2"
+    },
+    {
+      "nome": "Matusalém",
+      "versos": [
+        "5:21",
+        "5:22",
+        "5:25",
+        "5:26",
+        "5:27"
+      ],
+      "resumo": "O nome quer dizer \"homem do dardo\"; filho de Henoch e avô de Noé. É o homem mais velho de que há registro: morreu com 969 anos, no ano do dilúvio.",
+      "original": "Man of the dart, the son of Enoch, and grandfather of Noah. He was the oldest man of whom we have any record, dying at the age of nine hundred and sixty-nine years, in the year of the Flood",
+      "origem": "ia+fonte",
+      "fonte": "easton:Methuselah"
+    },
+    {
+      "nome": "Noé",
+      "versos": [
+        "5:29",
+        "5:30",
+        "5:31"
+      ],
+      "resumo": "O nome quer dizer \"descanso\"; neto de Matusalém.",
+      "original": "Rest, (Heb. Noah) the grandson of Methuselah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Noah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quando Henoch foi arrebatado",
+      "texto": "Quando Henoch foi arrebatado, só Adão, pelo que se registra, tinha morrido de morte natural, e Noé ainda não era nascido.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Enoch 2",
+      "original": "When he was translated, only Adam, so far as recorded, had as yet died a natural death, and Noah was not yet born."
+    }
+  ],
+  "revisado": false
+}
