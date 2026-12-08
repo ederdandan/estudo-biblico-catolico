@@ -1,0 +1,37 @@
+{
+  "id": "REV.22.6",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "João",
+      "versos": [
+        "22:8"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    },
+    {
+      "nome": "David",
+      "versos": [
+        "22:16"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O Amen",
+      "texto": "No fim das orações, o Amen confirma as palavras e pede o seu cumprimento; nas primeiras Igrejas, era costume a assembleia dizer \"Amen\" no fim da oração (1Cor 14,16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amen",
+      "original": "In the primitive churches it was common for the general audience to say “Amen” at the close of the prayer (1 Cor. 14:16)."
+    }
+  ],
+  "revisado": false
+}

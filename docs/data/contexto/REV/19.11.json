@@ -1,0 +1,42 @@
+{
+  "id": "REV.19.11",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Satanás",
+      "versos": [
+        "20:2",
+        "20:7"
+      ],
+      "resumo": "O nome quer dizer adversário, acusador.",
+      "original": "Adversary; accuser",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gog",
+      "texto": "Em Ezequiel 38–39, Gog é o chefe do exército inimigo que vem da \"terra do norte\" contra o povo de Israel; a visão de Gog e Magog no Apocalipse (20,8) retoma em substância essa profecia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gog 2",
+      "original": "The vision respecting Gog and Magog in the Apocalypse (Rev. 20:8) is in substance a reannouncement of this prophecy of Ezekiel."
+    },
+    {
+      "titulo": "Magog",
+      "texto": "Magog é o segundo dos \"filhos\" de Jafeth (Gn 10,2); em Ezequiel é o nome de um povo, provavelmente cita ou tártaro, de cavaleiros hábeis e bons arqueiros.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magog",
+      "original": "Region of Gog, the second of the “sons” of Japheth (Gen. 10:2; 1 Chr. 1:5)."
+    },
+    {
+      "titulo": "O que dizia São Jerônimo",
+      "texto": "Para São Jerônimo, a palavra designa \"nações citas, ferozes e inumeráveis\", que viviam além do Cáucaso e do lago Meótis, perto do mar Cáspio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magog",
+      "original": "Scythian nations, fierce and innumerable, who live beyond the Caucasus and the Lake Maeotis"
+    }
+  ],
+  "revisado": false
+}

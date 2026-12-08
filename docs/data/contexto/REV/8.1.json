@@ -1,0 +1,52 @@
+{
+  "id": "REV.8.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "9:14"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Apolion (Abadon)",
+      "versos": [
+        "9:11"
+      ],
+      "resumo": "Nome do rei das hostes representadas pelos gafanhotos; quer dizer \"destruidor\" e traduz para o grego o hebraico Abadon.",
+      "original": "Destroyer, the name given to the king of the hosts represented by the locusts",
+      "origem": "ia+fonte",
+      "fonte": "easton:Apollyon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Abadon",
+      "texto": "Abadon quer dizer \"destruição\"; é o nome hebraico, equivalente ao grego Apolion (\"destruidor\"), do anjo do abismo (9,11).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abaddon",
+      "original": "Destruction, the Hebrew name (equivalent to the Greek Apollyon, i.e., destroyer)"
+    },
+    {
+      "titulo": "Absinto",
+      "texto": "O absinto (Artemisia absinthium) é conhecido pelo amargor intenso. O nome grego, absinthion, quer dizer \"não potável\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Wormwood",
+      "original": "The name by which the Greeks designated it, absinthion, means “undrinkable.”"
+    },
+    {
+      "titulo": "O grande rio",
+      "texto": "Na Bíblia o Eufrates costuma ser chamado simplesmente \"o rio\" ou \"o grande rio\", como aqui (9,14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euphrates",
+      "original": "It is generally called in the Bible simply “the river” (Ex. 23:31), or “the great river” (Deut. 1:7)."
+    }
+  ],
+  "revisado": false
+}

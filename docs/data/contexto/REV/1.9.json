@@ -1,0 +1,132 @@
+{
+  "id": "REV.1.9",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Patmos",
+      "versos": [
+        "1:9"
+      ],
+      "ident": "Patmos",
+      "lat": 37.325,
+      "lon": 26.541667,
+      "fonte": "openbible:Patmos"
+    },
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    },
+    {
+      "nome": "Smirna",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Izmir",
+      "lat": 38.418889,
+      "lon": 27.137778,
+      "fonte": "openbible:Smyrna"
+    },
+    {
+      "nome": "Pérgamo",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Pergamon",
+      "lat": 39.13216,
+      "lon": 27.18421,
+      "fonte": "openbible:Pergamum"
+    },
+    {
+      "nome": "Tiatira",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Akhisar",
+      "lat": 38.92021,
+      "lon": 27.83655,
+      "fonte": "openbible:Thyatira"
+    },
+    {
+      "nome": "Sardes",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Sardis",
+      "lat": 38.488333,
+      "lon": 28.040278,
+      "fonte": "openbible:Sardis"
+    },
+    {
+      "nome": "Filadélfia",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Alaşehir",
+      "lat": 38.35,
+      "lon": 28.516667,
+      "fonte": "openbible:Philadelphia"
+    },
+    {
+      "nome": "Laodiceia",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Laodicea on the Lycus",
+      "lat": 37.835833,
+      "lon": 29.1075,
+      "fonte": "openbible:Laodicea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "João",
+      "versos": [
+        "1:9"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A ilha de Patmos",
+      "texto": "Pequena ilha rochosa e árida do grupo das Espórades, no mar Egeu. Na Bíblia só é mencionada aqui (1,9). Hoje se chama Patmo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Patmos",
+      "original": "A small rocky and barren island, one of the group called the “Sporades,” in the AEgean Sea. It is mentioned in Scripture only in Rev. 1:9."
+    },
+    {
+      "titulo": "Desterrado por Domiciano",
+      "texto": "Foi para Patmos que João foi desterrado pelo imperador Domiciano (c. 95), e lá recebeu a revelação contada no livro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Patmos",
+      "original": "to which John was banished by the emperor Domitian (A.D. 95)"
+    },
+    {
+      "titulo": "A volta a Éfeso",
+      "texto": "De Patmos João voltou a Éfeso, onde morreu, provavelmente por volta do ano 98.",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3",
+      "original": "whence he again returned to Ephesus, where he died, probably about A.D. 98"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Patmos fica a 98,1 km de Éfeso.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Patmos",
+        "openbible:Ephesus"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

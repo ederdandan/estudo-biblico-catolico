@@ -1,0 +1,72 @@
+{
+  "id": "REV.3.7",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Filadélfia",
+      "versos": [
+        "3:7"
+      ],
+      "ident": "Alaşehir",
+      "lat": 38.35,
+      "lon": 28.516667,
+      "fonte": "openbible:Philadelphia"
+    },
+    {
+      "nome": "Laodiceia",
+      "versos": [
+        "3:14"
+      ],
+      "ident": "Laodicea on the Lycus",
+      "lat": 37.835833,
+      "lon": 29.1075,
+      "fonte": "openbible:Laodicea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "David",
+      "versos": [
+        "3:7"
+      ],
+      "resumo": "O oitavo e mais novo filho de Jessé, natural de Belém.",
+      "original": "the eighth and youngest son of Jesse, a citizen of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Amor fraterno",
+      "texto": "Filadélfia quer dizer \"amor fraterno\". Era uma cidade da Lídia, cerca de 25 milhas (uns 40 km) a sudeste de Sardes, e foi várias vezes quase destruída por terremotos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Philadelphia",
+      "original": "Brotherly love, a city of Lydia in Asia Minor, about 25 miles south-east of Sardis."
+    },
+    {
+      "titulo": "Os nomes de Laodiceia",
+      "texto": "A cidade chamou-se primeiro Diospolis, depois Rhoas, e por fim Laodiceia, de Laodice, mulher de Antíoco II, rei da Síria, que a reconstruiu.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Laodicea",
+      "original": "It was originally called Diospolis and then Rhoas, but afterwards Laodicea, from Laodice, the wife of Antiochus II., king of Syria, who rebuilt it."
+    },
+    {
+      "titulo": "O Amen",
+      "texto": "A palavra hebraica Amen quer dizer \"firme\" e, daí, \"fiel\"; em 3,14 é usada como título do próprio Cristo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amen",
+      "original": "This Hebrew word means firm, and hence also faithful (Rev. 3:14)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Filadélfia fica a 77,1 km de Laodiceia.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Philadelphia",
+        "openbible:Laodicea"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

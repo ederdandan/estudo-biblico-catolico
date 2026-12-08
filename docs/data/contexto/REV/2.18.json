@@ -1,0 +1,74 @@
+{
+  "id": "REV.2.18",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tiatira",
+      "versos": [
+        "2:18",
+        "2:24"
+      ],
+      "ident": "Akhisar",
+      "lat": 38.92021,
+      "lon": 27.83655,
+      "fonte": "openbible:Thyatira"
+    },
+    {
+      "nome": "Sardes",
+      "versos": [
+        "3:1",
+        "3:4"
+      ],
+      "ident": "Sardis",
+      "lat": 38.488333,
+      "lon": 28.040278,
+      "fonte": "openbible:Sardis"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jezabel",
+      "versos": [
+        "2:20"
+      ],
+      "resumo": "Filha de Etbaal, rei dos sidónios, e mulher de Acab, rei de Israel; depois o nome passou a designar uma mulher perversa, como aqui.",
+      "original": "the daughter of Ethbaal, the king of the Zidonians, and the wife of Ahab, the king of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jezebel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A cidade dos tintureiros",
+      "texto": "Tiatira era, e ainda é, famosa pelas tinturarias; nas ruínas acharam-se inscrições da corporação dos tintureiros. Dela era Lídia, a vendedora de púrpura (At 16,14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thyatira",
+      "original": "It was and still is famous for its dyeing."
+    },
+    {
+      "titulo": "O nome de Jezabel",
+      "texto": "Depois da rainha do Antigo Testamento, o nome Jezabel passou a ser usado como sinônimo de mulher perversa (2,20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jezebel",
+      "original": "Her name afterwards came to be used as the synonym for a wicked woman"
+    },
+    {
+      "titulo": "Sardes",
+      "texto": "Metrópole da Lídia, ficava junto ao rio Pactolo, ao pé do monte Tmolo. Hoje é uma ruína chamada Sert-Kalessi.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sardis",
+      "original": "It stood on the river Pactolus, at the foot of mount Tmolus."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Tiatira fica a 51,2 km de Sardes.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Thyatira",
+        "openbible:Sardis"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

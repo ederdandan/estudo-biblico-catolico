@@ -1,0 +1,110 @@
+{
+  "id": "REV.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Éfeso",
+      "versos": [
+        "2:1"
+      ],
+      "ident": "Ephesus",
+      "lat": 37.939125,
+      "lon": 27.3407,
+      "fonte": "openbible:Ephesus"
+    },
+    {
+      "nome": "Smirna",
+      "versos": [
+        "2:8"
+      ],
+      "ident": "Izmir",
+      "lat": 38.418889,
+      "lon": 27.137778,
+      "fonte": "openbible:Smyrna"
+    },
+    {
+      "nome": "Pérgamo",
+      "versos": [
+        "2:12"
+      ],
+      "ident": "Pergamon",
+      "lat": 39.13216,
+      "lon": 27.18421,
+      "fonte": "openbible:Pergamum"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Antipas",
+      "versos": [
+        "2:13"
+      ],
+      "resumo": "Uma \"testemunha fiel\" (mártir) de Pérgamo, de quem nada mais se sabe com certeza.",
+      "original": "of whom nothing more is certainly known",
+      "origem": "ia+fonte",
+      "fonte": "easton:Antipas 2"
+    },
+    {
+      "nome": "Balaão",
+      "versos": [
+        "2:14"
+      ],
+      "resumo": "Filho de Beor, homem de certa posição entre os madianitas; morava em Petor, na Mesopotâmia.",
+      "original": "the son of Beor, was a man of some rank among the Midianites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    },
+    {
+      "nome": "Balac",
+      "versos": [
+        "2:14"
+      ],
+      "resumo": "Filho de Sefor e rei dos moabitas; com medo dos israelitas, chamou Balaão para amaldiçoá-los.",
+      "original": "a son of Zippor, and king of the Moabites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balak"
+    },
+    {
+      "nome": "Satanás",
+      "versos": [
+        "2:9",
+        "2:13"
+      ],
+      "resumo": "O nome quer dizer adversário, acusador.",
+      "original": "Adversary; accuser",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os nicolaítas",
+      "texto": "Parecem ter sido cristãos que queriam introduzir na Igreja uma falsa liberdade, a licenciosidade; provavelmente eram os mesmos que seguiam a \"doutrina de Balaão\" (2,14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nicolaitanes",
+      "original": "They were seemingly a class of professing Christians, who sought to introduce into the church a false freedom or licentiousness"
+    },
+    {
+      "titulo": "A doutrina de Balaão",
+      "texto": "A expressão alude ao fato de Balac ter aprendido com Balaão o modo de levar os israelitas ao pecado (Nm 25).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam",
+      "original": "in allusion to the fact that it was through the teaching of Balaam that Balak learned the way by which the Israelites might be led into sin"
+    },
+    {
+      "titulo": "Policarpo de Smirna",
+      "texto": "Policarpo, discípulo do apóstolo João, foi no século II um dos chefes da Igreja de Smirna, e ali morreu mártir no ano 155.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Smyrna",
+      "original": "The celebrated Polycarp, a pupil of the apostle John, was in the second century a prominent leader in the church of Smyrna. Here he suffered martyrdom, A.D. 155."
+    },
+    {
+      "titulo": "Pérgamo e o pergaminho",
+      "texto": "O pergaminho foi feito primeiro em Pérgamo, e por isso os gregos o chamavam pergamene, do nome da cidade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pergamos",
+      "original": "Parchment (q.v.) was first made here, and was called by the Greeks pergamene, from the name of the city."
+    }
+  ],
+  "revisado": false
+}

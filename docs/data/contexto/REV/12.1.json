@@ -1,0 +1,51 @@
+{
+  "id": "REV.12.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Miguel",
+      "versos": [
+        "12:7"
+      ],
+      "resumo": "Um dos principais anjos (Dn 10,13.21; 12,1), que tinha a seu cargo Israel como nação.",
+      "original": "The title given to one of the chief angels (Dan. 10:13, 21; 12:1). He had special charge of Israel as a nation.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michael 1"
+    },
+    {
+      "nome": "Satanás",
+      "versos": [
+        "12:9"
+      ],
+      "resumo": "O nome quer dizer adversário, acusador.",
+      "original": "Adversary; accuser",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "\"Quem é como Deus?\"",
+      "texto": "É o que quer dizer o nome Miguel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michael",
+      "original": "Who is like God?"
+    },
+    {
+      "titulo": "Miguel em Judas",
+      "texto": "Miguel aparece também na carta de Judas, disputando com Satanás o corpo de Moisés (Jd 9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michael 1",
+      "original": "He disputed with Satan (Jude 1:9) about the body of Moses."
+    },
+    {
+      "titulo": "O dragão, a antiga serpente",
+      "texto": "No Novo Testamento, Satanás é usado como equivalente de Diabolos, o diabo, mais de trinta vezes; ele também é chamado \"o dragão\" e \"a antiga serpente\" (12,9; 20,2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan",
+      "original": "He is also called “the dragon,” “the old serpent” (Rev. 12:9; 20:2)"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,62 @@
+{
+  "id": "REV.15.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "16:12"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    },
+    {
+      "nome": "Harmagedon",
+      "versos": [
+        "16:16"
+      ],
+      "ident": "another name for Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Armageddon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "15:3"
+      ],
+      "resumo": "O Easton explica o nome como \"tirado\" ou, pelo egípcio mesu, \"filho\".",
+      "original": "Drawn (or Egypt. mesu, “son;” hence Rameses, royal son)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Harmagedon",
+      "texto": "O nome só aparece aqui (16,16) e quer dizer \"monte de Megido\"; a imagem veio do grande campo de batalha do Antigo Testamento, a planície de Esdrelon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Armageddon",
+      "original": "The word properly means the “mount of Megiddo.”"
+    },
+    {
+      "titulo": "Magedo, campo de batalha",
+      "texto": "O vale de Magedo fazia parte da planície de Esdrelon, o grande campo de batalha da Palestina: ali Barac venceu Sisara, e ali o rei Josias foi derrotado pelo faraó Necao (c. 610 a.C.).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Megiddo",
+      "original": "The valley or plain of Megiddo was part of the plain of Esdraelon, the great battle-field of Palestine."
+    },
+    {
+      "titulo": "O maior rio da Ásia ocidental",
+      "texto": "O Eufrates é de longe o maior e mais importante rio da Ásia ocidental: das montanhas da Armênia ao golfo Pérsico, corre cerca de 1.700 milhas (uns 2.700 km).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euphrates",
+      "original": "It is by far the largest and most important of all the rivers of Western Asia."
+    }
+  ],
+  "revisado": false
+}

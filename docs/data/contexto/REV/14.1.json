@@ -1,0 +1,34 @@
+{
+  "id": "REV.14.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Monte de Sião",
+      "versos": [
+        "14:1"
+      ],
+      "ident": "Mount Zion",
+      "lat": 31.771667,
+      "lon": 35.228611,
+      "fonte": "openbible:Mount Zion"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O monte de Sião",
+      "texto": "Sião era uma das colinas em que Jerusalém foi construída, a do sudeste; Davi a tomou dos jebuseus e construiu ali uma cidadela e um palácio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zion",
+      "original": "It was the south-eastern hill of Jerusalem."
+    },
+    {
+      "titulo": "Sião no Novo Testamento",
+      "texto": "No Novo Testamento o nome designa às vezes a Igreja de Deus (Hb 12,22) e às vezes a cidade celeste, como aqui (14,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zion",
+      "original": "In the New Testament it is used sometimes to denote the Church of God (Heb. 12:22), and sometimes the heavenly city (Rev. 14:1)."
+    }
+  ],
+  "revisado": false
+}

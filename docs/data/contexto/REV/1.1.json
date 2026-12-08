@@ -1,0 +1,60 @@
+{
+  "id": "REV.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ásia",
+      "versos": [
+        "1:4"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "João",
+      "versos": [
+        "1:1",
+        "1:4"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O único livro profético do Novo Testamento",
+      "texto": "O Apocalipse é o último livro e o único livro profético do cânon do Novo Testamento.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Revelation, Book of",
+      "original": "the closing book and the only prophetical book of the New Testament canon"
+    },
+    {
+      "titulo": "Quem escreveu",
+      "texto": "O Easton tem por certo que o autor é o apóstolo João, cujo nome aparece quatro vezes no próprio livro (1,1.4.9; 22,8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Revelation, Book of",
+      "original": "The author of this book was undoubtedly John the apostle. His name occurs four times in the book itself"
+    },
+    {
+      "titulo": "Quando foi escrito",
+      "texto": "A data mais aceita é c. 96, no reinado de Domiciano; há quem defenda uma data anterior, 68 ou 69, no reinado de Nero.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Revelation, Book of",
+      "original": "The date of the writing of this book has generally been fixed at A.D. 96, in the reign of Domitian. There are some, however, who contend for an earlier date, A.D. 68 or 69, in the reign of Nero."
+    },
+    {
+      "titulo": "A Ásia das sete Igrejas",
+      "texto": "A \"Ásia\" é a Ásia Proconsular, província romana que abrangia o oeste da Ásia Menor e tinha Éfeso por capital; nela ficavam as sete Igrejas do Apocalipse.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asia",
+      "original": "Proconsular Asia contained the seven churches of the Apocalypse"
+    }
+  ],
+  "revisado": false
+}

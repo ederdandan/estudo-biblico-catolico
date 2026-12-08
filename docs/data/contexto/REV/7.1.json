@@ -1,0 +1,129 @@
+{
+  "id": "REV.7.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Judá",
+      "versos": [
+        "7:5"
+      ],
+      "resumo": "Quarto filho de Jacob e Lia; o nome quer dizer \"louvor\".",
+      "original": "Praise, the fourth son of Jacob by Leah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Judah"
+    },
+    {
+      "nome": "Ruben",
+      "versos": [
+        "7:5"
+      ],
+      "resumo": "O nome quer dizer \"eis um filho!\"; primogênito de Jacob e Lia.",
+      "original": "Behold a son!, the eldest son of Jacob and Leah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Reuben"
+    },
+    {
+      "nome": "Gad",
+      "versos": [
+        "7:5"
+      ],
+      "resumo": "Sétimo filho de Jacob, nascido de Zelfa, escrava de Lia.",
+      "original": "Jacob’s seventh son, by Zilpah, Leah’s handmaid",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gad 1"
+    },
+    {
+      "nome": "Aser",
+      "versos": [
+        "7:6"
+      ],
+      "resumo": "O nome quer dizer \"feliz\"; oitavo filho de Jacob, nascido de Zelfa, escrava de Lia.",
+      "original": "Happy, Jacob’s eigth son; his mother was Zilpah, Leah’s handmaid",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asher"
+    },
+    {
+      "nome": "Neftali",
+      "versos": [
+        "7:6"
+      ],
+      "resumo": "Filho de Jacob e de Bala, escrava de Raquel; pouco se sabe dele como pessoa.",
+      "original": "His mother was Bilhah, Rachel’s handmaid",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naphtali"
+    },
+    {
+      "nome": "Manassés",
+      "versos": [
+        "7:6"
+      ],
+      "resumo": "O mais velho dos dois filhos de José, adotado por Jacob como filho seu.",
+      "original": "The elder of the two sons of Joseph",
+      "origem": "ia+fonte",
+      "fonte": "easton:Manasseh 1"
+    },
+    {
+      "nome": "Simeão",
+      "versos": [
+        "7:7"
+      ],
+      "resumo": "Segundo filho de Jacob e Lia.",
+      "original": "The second son of Jacob by Leah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Simeon 1"
+    },
+    {
+      "nome": "Levi",
+      "versos": [
+        "7:7"
+      ],
+      "resumo": "Terceiro filho de Jacob e Lia.",
+      "original": "The third son of Jacob by Leah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levi 1"
+    },
+    {
+      "nome": "Issacar",
+      "versos": [
+        "7:7"
+      ],
+      "resumo": "Nono filho de Jacob, nascido em Padã-Arã.",
+      "original": "He was Jacob’s ninth son, and was born in Padan-aram",
+      "origem": "ia+fonte",
+      "fonte": "easton:Issachar"
+    },
+    {
+      "nome": "Zabulon",
+      "versos": [
+        "7:8"
+      ],
+      "resumo": "Sexto e último filho de Jacob e Lia.",
+      "original": "the sixth and youngest son of Jacob and Leah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebulun"
+    },
+    {
+      "nome": "José",
+      "versos": [
+        "7:8"
+      ],
+      "resumo": "O mais velho dos dois filhos de Jacob e Raquel.",
+      "original": "The elder of the two sons of Jacob by Rachel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    },
+    {
+      "nome": "Benjamim",
+      "versos": [
+        "7:8"
+      ],
+      "resumo": "O mais novo dos filhos de Jacob e Raquel; a mãe morreu ao dá-lo à luz.",
+      "original": "The younger son of Jacob by Rachel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benjamin 1"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}
