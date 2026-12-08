@@ -1,0 +1,26 @@
+{
+  "id": "GAL.3.15",
+  "quando": {
+    "ano": -1920,
+    "aprox": true,
+    "nota": "Data do Theographic para o início dos 430 anos de permanência em Canaã e no Egito, a que alude Gl 3,17.",
+    "fonte": "theographic:event/Sojourn in Canaan and Egypt"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "3:16",
+        "3:18",
+        "3:29"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

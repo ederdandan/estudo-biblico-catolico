@@ -1,0 +1,56 @@
+{
+  "id": "GAL.2.11",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Antioquia",
+      "versos": [
+        "2:11"
+      ],
+      "ident": "Antioch on the Orontes",
+      "lat": 36.226691,
+      "lon": 36.171743,
+      "fonte": "openbible:Antioch 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "2:11",
+        "2:14"
+      ],
+      "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.",
+      "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Antioquia, terceira cidade do Império",
+      "texto": "Na importância, Antioquia vinha em terceiro lugar entre as cidades do Império Romano, depois de Roma e Alexandria.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Antioch 1",
+      "original": "It ranked third, after Rome and Alexandria, in point of importance, of the cities of the Roman empire"
+    },
+    {
+      "titulo": "Onde nasceu o nome \"cristão\"",
+      "texto": "Foi em Antioquia que os seguidores de Cristo começaram a ser chamados \"cristãos\" (At 11,26).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Antioch 1",
+      "original": "the name “Christian” was first applied here to its professors (Acts 11:26)"
+    },
+    {
+      "titulo": "De Antioquia a Jerusalém",
+      "texto": "Pelas coordenadas do OpenBible, Antioquia fica a 502,3 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Antioch 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,41 @@
+{
+  "id": "GAL.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Galácia",
+      "versos": [
+        "1:2"
+      ],
+      "ident": "Galatia",
+      "lat": 39.266667,
+      "lon": 32.983333,
+      "fonte": "openbible:Galatia"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Igrejas fundadas por Paulo",
+      "texto": "As Igrejas da Galácia foram fundadas pelo próprio Paulo. Eram sobretudo de convertidos do paganismo, mas também de judeus que, sob a influência de mestres judaizantes, queriam juntar os ritos do judaísmo ao cristianismo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Galatians, Epistle to",
+      "original": "The churches of Galatia were founded by Paul himself"
+    },
+    {
+      "titulo": "Quando foi escrita",
+      "texto": "Pela semelhança com a Carta aos Romanos, o Easton julga que as duas foram escritas na mesma época, no inverno de 57-58, durante a estadia de Paulo em Corinto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Galatians, Epistle to",
+      "original": "they were both written at the same time, namely, in the winter of A.D. 57-8, during Paul’s stay in Corinth"
+    },
+    {
+      "titulo": "Os gálatas eram celtas",
+      "texto": "Os gálatas descendiam da grande migração celta que invadiu a Macedônia por volta de 280 a.C.; por isso a região foi chamada a \"Gália\" do Oriente.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Galatia",
+      "original": "The Galatians were in their origin a part of that great Celtic migration which invaded Macedonia about B.C. 280"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2CO.1.12",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "1:16"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Judeia",
+      "versos": [
+        "1:16"
+      ],
+      "ident": "Judea 1",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Judea 1"
+    },
+    {
+      "nome": "Corinto",
+      "versos": [
+        "1:23"
+      ],
+      "ident": "Corinth",
+      "lat": 37.905785,
+      "lon": 22.878741,
+      "fonte": "openbible:Corinth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Silvano (Silas)",
+      "versos": [
+        "1:19"
+      ],
+      "resumo": "Membro destacado da Igreja de Jerusalém, chamado também Silvano; companheiro de Paulo na segunda viagem missionária. Nas cartas aparece com o nome de Silvano.",
+      "original": "He is referred to in the epistles under the name of Silvanus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Silas"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

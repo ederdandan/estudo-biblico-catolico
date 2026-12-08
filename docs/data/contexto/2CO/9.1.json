@@ -1,0 +1,38 @@
+{
+  "id": "2CO.9.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "9:2",
+        "9:4"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Acaia",
+      "versos": [
+        "9:2"
+      ],
+      "ident": "Achaia",
+      "lat": 38.72,
+      "lon": 22.54,
+      "fonte": "openbible:Achaia"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Duas províncias",
+      "texto": "Quando os romanos dominaram a Grécia, dividiram-na em duas províncias: a Acaia e a Macedônia, as duas que Paulo põe lado a lado aqui.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achaia",
+      "original": "It was then one of the two provinces (Macedonia being the other) into which they divided the country"
+    }
+  ],
+  "revisado": false
+}

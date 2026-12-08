@@ -1,0 +1,55 @@
+{
+  "id": "2CO.2.5",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tróade",
+      "versos": [
+        "2:12"
+      ],
+      "ident": "Alexandria Troas",
+      "lat": 39.751944,
+      "lon": 26.158611,
+      "fonte": "openbible:Troas"
+    },
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "2:13"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tito",
+      "versos": [
+        "2:13"
+      ],
+      "resumo": "O nome quer dizer \"honrado\". Parece ter sido gentio e ter trabalhado sobretudo entre os gentios.",
+      "original": "He appears to have been a Gentile, and to have been chiefly engaged in ministering to Gentiles",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tito não estava em Tróade",
+      "texto": "Segundo o Easton, Paulo esperava encontrar em Tróade Tito, que mandara de Éfeso a Corinto, com notícias do efeito da primeira carta; mas se decepcionou.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinthians, Second Epistle to the",
+      "original": "Here he expected to meet with Titus, whom he had sent from Ephesus to Corinth, with tidings of the effects produced on the church there by the first epistle; but was disappointed"
+    },
+    {
+      "titulo": "Perto da antiga Troia",
+      "texto": "Tróade, na costa da Mísia, tinha o nome da antiga Troia, que ficava a pouca distância ao norte, cerca de 4 milhas (uns 6 km).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Troas",
+      "original": "named after ancient Troy, which was at some little distance from it (about 4 miles) to the north"
+    }
+  ],
+  "revisado": false
+}

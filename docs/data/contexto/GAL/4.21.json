@@ -1,0 +1,81 @@
+{
+  "id": "GAL.4.21",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Monte Sinai",
+      "versos": [
+        "4:24",
+        "4:25"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    },
+    {
+      "nome": "Arábia",
+      "versos": [
+        "4:25"
+      ],
+      "ident": "Arabia Petraea",
+      "lat": 30.07,
+      "lon": 35.35,
+      "fonte": "openbible:Arabia 2"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "4:25",
+        "4:26"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "4:22"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Agar",
+      "versos": [
+        "4:24",
+        "4:25"
+      ],
+      "resumo": "O nome quer dizer \"fuga\" ou, segundo outros, \"estrangeira\". Egípcia, escrava de Sara, que a deu a Abraão como mulher secundária.",
+      "original": "an Egyptian, Sarah’s handmaid (Gen. 16:1; 21:9, 10), whom she gave to Abraham (q.v.) as a secondary wife",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hagar"
+    },
+    {
+      "nome": "Isaac",
+      "versos": [
+        "4:28"
+      ],
+      "resumo": "Filho único de Abraão e Sara; o que mais viveu dos três patriarcas.",
+      "original": "The only son of Abraham by Sarah. He was the longest lived of the three patriarchs",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaac 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sinai, também chamado Horeb",
+      "texto": "O nome Sinai viria de Sin, o deus-lua; o monte é chamado também Horeb, e ali os hebreus ficaram acampados cerca de um ano.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sinai",
+      "original": "Of Sin (the moon god), called also Horeb"
+    }
+  ],
+  "revisado": false
+}

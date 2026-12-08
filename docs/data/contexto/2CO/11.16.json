@@ -1,0 +1,58 @@
+{
+  "id": "2CO.11.16",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Damasco",
+      "versos": [
+        "11:32"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abraão",
+      "versos": [
+        "11:22"
+      ],
+      "resumo": "O nome quer dizer \"pai de uma multidão\"; filho de Taré.",
+      "original": "Father of a multitude, son of Terah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abraham"
+    },
+    {
+      "nome": "Aretas",
+      "versos": [
+        "11:32"
+      ],
+      "resumo": "Sogro de Herodes Antipas e rei da Arábia Pétrea. A filha voltou para ele quando Herodes se uniu a Herodíades, o que levou a uma guerra em que o exército de Herodes foi destruído (ano 36).",
+      "original": "The father-in-law of Herod Antipas, and king of Arabia Petraea",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aretas"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Damasco nas mãos de Aretas",
+      "texto": "Segundo o Easton, aproveitando a confusão que se seguiu à morte do imperador Tibério (ano 37), Aretas tomou posse de Damasco; foi nessa época que Paulo voltou da Arábia para lá.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aretas",
+      "original": "Aretas, taking advantage of the complications of the times on account of the death of the Emperor Tiberius (A.D. 37), took possession of Damascus"
+    },
+    {
+      "titulo": "De Damasco a Jerusalém",
+      "texto": "Pelas coordenadas do OpenBible, Damasco fica a 217,4 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Damascus",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

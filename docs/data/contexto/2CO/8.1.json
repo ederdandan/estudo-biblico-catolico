@@ -1,0 +1,43 @@
+{
+  "id": "2CO.8.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "8:1"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "8:4",
+        "8:19"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tito",
+      "versos": [
+        "8:6",
+        "8:16",
+        "8:23"
+      ],
+      "resumo": "Foi mandado por Paulo, de Éfeso, a Corinto para fazer seguir a coleta daquela Igreja em favor dos santos pobres de Jerusalém.",
+      "original": "whence he was sent by Paul to Corinth for the purpose of getting the contributions of the church there in behalf of the poor saints at Jerusalem sent forward",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

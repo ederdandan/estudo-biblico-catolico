@@ -1,0 +1,29 @@
+{
+  "id": "2CO.11.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "11:9"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    },
+    {
+      "nome": "Acaia",
+      "versos": [
+        "11:10"
+      ],
+      "ident": "Achaia",
+      "lat": 38.72,
+      "lon": 22.54,
+      "fonte": "openbible:Achaia"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [],
+  "revisado": false
+}

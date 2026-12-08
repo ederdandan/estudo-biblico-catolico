@@ -1,0 +1,99 @@
+{
+  "id": "GAL.1.11",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Arábia",
+      "versos": [
+        "1:17"
+      ],
+      "ident": "Arabia Petraea",
+      "lat": 30.07,
+      "lon": 35.35,
+      "fonte": "openbible:Arabia 2"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "1:17"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "1:17",
+        "1:18"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Cilícia",
+      "versos": [
+        "1:21"
+      ],
+      "ident": "Cilicia",
+      "lat": 36.913028,
+      "lon": 34.892056,
+      "fonte": "openbible:Cilicia"
+    },
+    {
+      "nome": "Judeia",
+      "versos": [
+        "1:22"
+      ],
+      "ident": "Judea 1",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Judea 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Simão (Pedro)",
+      "versos": [
+        "1:18"
+      ],
+      "resumo": "Chamado originalmente Simão (forma de Simeão, \"que ouve\"), nome muito comum entre os judeus; era filho de Jona.",
+      "original": "Originally called Simon (=Simeon, i.e., “hearing”), a very common Jewish name in the New Testament. He was the son of Jona",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peter"
+    },
+    {
+      "nome": "Tiago, filho de Alfeu",
+      "versos": [
+        "1:19"
+      ],
+      "resumo": "Filho de Alfeu, ou Cléofas, \"irmão\" (parente próximo) do Senhor; chamado Tiago \"o Menor\", provavelmente por ser de baixa estatura.",
+      "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord (Gal. 1:18, 19), called James “the Less,” or “the Little,” probably because he was of low stature",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A Cilícia, terra de Paulo",
+      "texto": "Tarso, onde Paulo nasceu, era uma das principais cidades da Cilícia, e Paulo a visitou pouco depois da conversão (Gl 1,21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cilicia",
+      "original": "Tarsus, the birth-place of Paul, was one of its chief towns"
+    },
+    {
+      "titulo": "De Damasco a Jerusalém",
+      "texto": "Pelas coordenadas do OpenBible, Damasco fica a 217,4 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Damascus",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

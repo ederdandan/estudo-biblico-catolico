@@ -1,0 +1,65 @@
+{
+  "id": "2CO.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Corinto",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Corinth",
+      "lat": 37.905785,
+      "lon": 22.878741,
+      "fonte": "openbible:Corinth"
+    },
+    {
+      "nome": "Acaia",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Achaia",
+      "lat": 38.72,
+      "lon": 22.54,
+      "fonte": "openbible:Achaia"
+    },
+    {
+      "nome": "Ásia",
+      "versos": [
+        "1:8"
+      ],
+      "ident": "Asia",
+      "lat": 38.4,
+      "lon": 28.3,
+      "fonte": "openbible:Asia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Timóteo",
+      "versos": [
+        "1:1"
+      ],
+      "resumo": "Do pai nada se sabe, a não ser que era grego (At 16,1).",
+      "original": "We know nothing of his father but that he was a Greek (Acts 16:1)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timothy"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Escrita na Macedônia",
+      "texto": "Segundo o Easton, a carta foi escrita provavelmente em Filipos (ou, como pensam alguns, em Tessalônica), no começo do ano 58, e levada a Corinto por Tito.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinthians, Second Epistle to the",
+      "original": "It was probably written at Philippi, or, as some think, Thessalonica, early in the year A.D. 58, and was sent to Corinth by Titus"
+    },
+    {
+      "titulo": "Para toda a Acaia",
+      "texto": "A carta não se dirige só à Igreja de Corinto, mas aos santos de toda a Acaia, isto é, de Atenas, Cêncreas e outras cidades da Grécia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinthians, Second Epistle to the",
+      "original": "This letter he addresses not only to the church in Corinth, but also to the saints in all Achaia, i.e., in Athens, Cenchrea, and other cities in Greece"
+    }
+  ],
+  "revisado": false
+}

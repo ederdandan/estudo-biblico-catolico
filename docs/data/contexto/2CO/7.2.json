@@ -1,0 +1,40 @@
+{
+  "id": "2CO.7.2",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Macedônia",
+      "versos": [
+        "7:5"
+      ],
+      "ident": "Macedonia",
+      "lat": 41.6,
+      "lon": 22.54,
+      "fonte": "openbible:Macedonia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tito",
+      "versos": [
+        "7:6",
+        "7:13",
+        "7:14"
+      ],
+      "resumo": "Voltou a encontrar o Apóstolo na Macedônia e o animou com as notícias que trazia de Corinto.",
+      "original": "He rejoined the apostle when he was in Macedonia, and cheered him with the tidings he brought from Corinth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O encontro em Filipos",
+      "texto": "Segundo o Easton, foi em Filipos, onde Paulo se deteve, que Tito o encontrou com boas notícias de Corinto; Timóteo também chegou ali.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Corinthians, Second Epistle to the",
+      "original": "at Philippi, where he tarried, he was soon joined by Titus (2 Cor. 7:6, 7), who brought him good news from Corinth, and also by Timothy"
+    }
+  ],
+  "revisado": false
+}

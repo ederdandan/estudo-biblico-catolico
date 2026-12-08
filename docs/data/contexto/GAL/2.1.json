@@ -1,0 +1,77 @@
+{
+  "id": "GAL.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:1"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Barnabé",
+      "versos": [
+        "2:1",
+        "2:9"
+      ],
+      "resumo": "Levita natural de Chipre, onde tinha uma propriedade, que vendeu (At 4,36-37).",
+      "original": "He was a native of Cyprus, where he had a possession of land (Acts 4:36, 37), which he sold",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barnabas"
+    },
+    {
+      "nome": "Tito",
+      "versos": [
+        "2:1",
+        "2:3"
+      ],
+      "resumo": "Parece ter sido gentio; Paulo recusou-se firmemente a circuncidá-lo, porque no caso dele estava em jogo a liberdade do Evangelho.",
+      "original": "for Paul sternly refused to have him circumcised, inasmuch as in his case the cause of gospel liberty was at stake",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus"
+    },
+    {
+      "nome": "Tiago, filho de Alfeu",
+      "versos": [
+        "2:9"
+      ],
+      "resumo": "Filho de Alfeu, ou Cléofas, \"irmão\" (parente próximo) do Senhor; chamado Tiago \"o Menor\", provavelmente por ser de baixa estatura.",
+      "original": "The son of Alphaeus, or Cleopas, “the brother” or near kinsman or cousin of our Lord (Gal. 1:18, 19), called James “the Less,” or “the Little,” probably because he was of low stature",
+      "origem": "ia+fonte",
+      "fonte": "easton:James 2"
+    },
+    {
+      "nome": "João",
+      "versos": [
+        "2:9"
+      ],
+      "resumo": "Provavelmente o mais novo dos filhos de Zebedeu e Salomé; nasceu em Betsaida.",
+      "original": "He was one, probably the younger, of the sons of Zebedee (Matt. 4:21) and Salome (Matt. 27:56; comp. Mark 15:40), and was born at Bethsaida",
+      "origem": "ia+fonte",
+      "fonte": "easton:John 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A mesma viagem de Atos 15",
+      "texto": "O Easton identifica esta subida a Jerusalém (Gl 2,1-10) com a do concílio de Atos 15.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Galatians, Epistle to",
+      "original": "The visit to Jerusalem, mentioned in Gal. 2:1-10, was identical with that of Acts 15"
+    },
+    {
+      "titulo": "Tito fora de Atos",
+      "texto": "Tito acompanhou Paulo e Barnabé ao concílio de Jerusalém, mas o seu nome não aparece em nenhum lugar dos Atos dos Apóstolos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Titus",
+      "original": "although his name nowhere occurs in the Acts of the Apostles"
+    }
+  ],
+  "revisado": false
+}
