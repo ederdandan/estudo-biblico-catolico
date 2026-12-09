@@ -828,5 +828,11 @@ body[data-view='lectio'] { padding-top: 0 !important; padding-bottom: 0 !importa
 .ctx-dot { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
 .ctx-lbl { font: 700 12px var(--font-ui); fill: var(--text); }
 .ctx-sub { font: 11px var(--font-ui); fill: var(--muted); }
+.ctx-num { font: 700 11px var(--font-ui); fill: var(--accent); }
+.ctx-num-badge { display: inline-block; min-width: 1.4em; padding: 0 .3em; border-radius: 999px; background: var(--accent); color: var(--on-accent, #fff); font: 700 .75em/1.5 var(--font-ui); text-align: center; }
 .ctx-scale { stroke: var(--text); stroke-width: 2; }
 .ctx-credits { margin-top: 18px; line-height: 1.5; }
+.ctx-map-wrap { max-width: 640px; }
+.ctx-leaflet { height: 300px; border-radius: 12px; overflow: hidden; z-index: 0; }
+.ctx-leaflet .ctx-tip { font: 700 12px var(--font-ui); padding: 1px 5px; }
+.ctx-map-wrap:has(.ctx-leaflet) ~ .ctx-list .ctx-num-badge { display: none; }

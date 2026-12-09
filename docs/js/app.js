@@ -7,7 +7,7 @@ import * as ST from './study.js';
 import * as D from './daily.js';
 import { trackView, trackEvent } from './analytics.js';
 
-const APP_VERSION = '1.13.0';
+const APP_VERSION = '1.14.0';
 
 // ---------- Utilidades ----------
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -1318,21 +1318,102 @@ function ctxMapHtml(pts) {
   const nice = [0.5, 1, 2, 5, 10, 20, 50, 100, 200].find((n) => n * s >= 40) || 200;
   const fmtKm = (n) => String(n).replace('.', ',');
   const label = pts.map((p) => `${p.nome}${p.ident ? `, ${p.ident}` : ''}`).join('; ');
-  const dots = pts
-    .map((p, i) => {
-      const x = X(xs[i]), y = Y(ys[i]);
-      const right = x < W - 120;
-      const tx = right ? x + 11 : x - 11, anchor = right ? 'start' : 'end';
-      return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" class="ctx-dot"/>
-        <text x="${tx.toFixed(1)}" y="${(y - 2).toFixed(1)}" text-anchor="${anchor}" class="ctx-lbl">${esc(p.nome)}</text>
-        ${p.ident ? `<text x="${tx.toFixed(1)}" y="${(y + 12).toFixed(1)}" text-anchor="${anchor}" class="ctx-sub">${esc(p.ident)}</text>` : ''}`;
-    })
-    .join('');
+  // Rótulos sem sobreposição: cada nome tenta direita, esquerda, acima e abaixo do ponto, primeiro com a
+  // identificação moderna (2 linhas) e depois só com o nome; sem lugar livre, o ponto ganha um número,
+  // repetido na lista abaixo do mapa (nums: índice em pts → número).
+  const P = pts.map((p, i) => ({ x: X(xs[i]), y: Y(ys[i]) }));
+  const boxes = P.map(({ x, y }) => [x - 7, y - 7, x + 7, y + 7]);
+  const hit = (b) => b[0] < 0 || b[1] < 0 || b[2] > W || b[3] > H - 22 ||
+    boxes.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  const nums = new Map();
+  let n = 0;
+  const texts = pts.map((p, i) => {
+    const { x, y } = P[i];
+    const wN = p.nome.length * 7 + 4, wI = p.ident ? p.ident.length * 5.8 + 4 : 0;
+    for (const sub of p.ident ? [true, false] : [false]) {
+      const w = Math.max(wN, sub ? wI : 0), h = sub ? 28 : 15;
+      const tries = [
+        [x + 11, y - 13, 'start'], [x - 11 - w, y - 13, 'end'],
+        [x - w / 2, y - 12 - h, 'middle'], [x - w / 2, y + 10, 'middle'],
+      ];
+      for (const [bx, by, anchor] of tries) {
+        const b = [bx, by, bx + w, by + h];
+        if (hit(b)) continue;
+        boxes.push(b);
+        const tx = anchor === 'start' ? bx : anchor === 'end' ? bx + w : bx + w / 2;
+        return `<text x="${tx.toFixed(1)}" y="${(by + 11).toFixed(1)}" text-anchor="${anchor}" class="ctx-lbl">${esc(p.nome)}</text>${
+          sub ? `<text x="${tx.toFixed(1)}" y="${(by + 25).toFixed(1)}" text-anchor="${anchor}" class="ctx-sub">${esc(p.ident)}</text>` : ''}`;
+      }
+    }
+    nums.set(i, ++n);
+    return `<text x="${(x + 8).toFixed(1)}" y="${(y - 7).toFixed(1)}" class="ctx-num">${n}</text>`;
+  });
+  const dots = P.map(({ x, y }) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" class="ctx-dot"/>`).join('') + texts.join('');
+  ctxMapHtml.nums = nums;
   return `<svg class="ctx-map" viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa: ${esc(label)}">
     ${dots}
     <line x1="16" y1="${H - 14}" x2="${(16 + nice * s).toFixed(1)}" y2="${H - 14}" class="ctx-scale"/>
     <text x="${(22 + nice * s).toFixed(1)}" y="${H - 10}" class="ctx-sub">${fmtKm(nice)} km</text>
   </svg>`;
+}
+
+// Mapa real (Leaflet + OpenStreetMap), só com internet: substitui o SVG acima, que fica de reserva offline.
+// Leaflet 1.9.4 vem do unpkg com integridade (SRI); os blocos do mapa vêm de tile.openstreetmap.org.
+const LEAFLET = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet';
+let leafletLoading = null;
+function loadLeaflet() {
+  if (window.L) return Promise.resolve(window.L);
+  leafletLoading ||= new Promise((ok, fail) => {
+    const css = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: `${LEAFLET}.css`, integrity: 'sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=', crossOrigin: '' });
+    const js = Object.assign(document.createElement('script'), { src: `${LEAFLET}.js`, integrity: 'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=', crossOrigin: '' });
+    js.onload = () => (window.L ? ok(window.L) : fail(new Error('Leaflet')));
+    js.onerror = () => { leafletLoading = null; fail(new Error('Leaflet')); };
+    document.head.append(css, js);
+  });
+  return leafletLoading;
+}
+async function enhanceCtxMaps(tries = 0) {
+  // O HTML do contexto entra na página logo depois de montado; espera até ~1 s por ele.
+  const wraps = $$('.ctx-map-wrap:not([data-done])');
+  if (!wraps.length) { if (tries < 20) setTimeout(() => enhanceCtxMaps(tries + 1), 50); return; }
+  if (!navigator.onLine) return;
+  wraps.forEach((w) => (w.dataset.done = '1'));
+  let L;
+  try { L = await loadLeaflet(); } catch { return; } // sem Leaflet: fica o SVG
+  for (const w of wraps) {
+    if (!w.isConnected) continue;
+    const pts = JSON.parse(w.dataset.pts);
+    const box = Object.assign(document.createElement('div'), { className: 'ctx-leaflet' });
+    box.setAttribute('role', 'img');
+    box.setAttribute('aria-label', `Mapa: ${pts.map((p) => p.n).join('; ')}`);
+    w.prepend(box);
+    const map = L.map(box, { scrollWheelZoom: false, attributionControl: true });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+    }).addTo(map);
+    const ll = pts.map((p) => [p.la, p.lo]);
+    const marks = pts.map((p, i) =>
+      L.circleMarker(ll[i], { radius: 7, weight: 2, color: '#fff', fillColor: '#6b3fd4', fillOpacity: 1 })
+        .bindPopup(`<b>${esc(p.n)}</b>${p.i ? `<br>${esc(p.i)}` : ''}`)
+        .addTo(map));
+    // Nome fixo só onde cabe sem encostar em outro; os demais aparecem ao passar o dedo/mouse ou com zoom.
+    const relabel = () => {
+      const boxes = [];
+      marks.forEach((m, i) => {
+        const { x, y } = map.latLngToContainerPoint(ll[i]);
+        const b = [x + 10, y - 10, x + 22 + pts[i].n.length * 7, y + 10];
+        const fits = !boxes.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+        if (fits) boxes.push(b);
+        m.unbindTooltip().bindTooltip(pts[i].n, { permanent: fits, direction: 'right', offset: [8, 0], className: 'ctx-tip' });
+      });
+    };
+    map.on('zoomend', relabel);
+    if (ll.length === 1) map.setView(ll[0], 10);
+    else map.fitBounds(ll, { paddingTopLeft: [30, 30], paddingBottomRight: [100, 30], maxZoom: 11 });
+    relabel();
+    w.querySelector('svg.ctx-map')?.setAttribute('hidden', '');
+  }
 }
 
 function contextoHtml(id, ctx) {
@@ -1348,10 +1429,14 @@ function contextoHtml(id, ctx) {
   const lugares = ctx.lugares || [];
   if (lugares.length) {
     const pts = lugares.filter((l) => Number.isFinite(l.lat) && Number.isFinite(l.lon));
+    const map = pts.length ? ctxMapHtml(pts) : '';
+    const num = new Map(pts.length ? [...ctxMapHtml.nums].map(([i, k]) => [pts[i], k]) : []);
+    const ptsJson = esc(JSON.stringify(pts.map((p, i) => ({ n: p.nome, i: p.ident || '', la: p.lat, lo: p.lon, k: ctxMapHtml.nums.get(i) || 0 }))));
+    if (pts.length) setTimeout(enhanceCtxMaps, 0);
     parts.push(`<section class="card ctx-card"><h3 class="ctx-h">Onde</h3>
-      ${pts.length ? ctxMapHtml(pts) : ''}
+      ${map ? `<div class="ctx-map-wrap" data-pts="${ptsJson}">${map}</div>` : ''}
       <ul class="ctx-list">${lugares
-        .map((l) => `<li><b>${esc(l.nome)}</b> <span class="muted">· ${esc(fmtVersos(l.versos))}</span>${l.ident ? `<br>Identificação moderna: ${esc(l.ident)}` : ''}</li>`)
+        .map((l) => `<li>${num.has(l) ? `<span class="ctx-num-badge">${num.get(l)}</span> ` : ''}<b>${esc(l.nome)}</b> <span class="muted">· ${esc(fmtVersos(l.versos))}</span>${l.ident ? `<br>Identificação moderna: ${esc(l.ident)}` : ''}</li>`)
         .join('')}</ul>
       <p class="ctx-src">${lugares.map((l) => fontesHtml(l.fonte)).join(' · ')}</p></section>`);
   }
