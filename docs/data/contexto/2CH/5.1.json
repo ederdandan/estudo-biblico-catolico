@@ -1,0 +1,75 @@
+{
+  "id": "2CH.5.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "5:2"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    },
+    {
+      "nome": "Horeb",
+      "versos": [
+        "5:10"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Asaf",
+      "versos": [
+        "5:12"
+      ],
+      "resumo": "Levita, um dos chefes do coro de Davide (5,12). Os \"filhos de Asaf\" eram os seus descendentes, ou, mais provavelmente, uma classe de cantores que o tinham por mestre.",
+      "original": "A Levite; one of the leaders of David’s choir",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asaph 1"
+    },
+    {
+      "nome": "Heman",
+      "versos": [
+        "5:12"
+      ],
+      "resumo": "Neto de Samuel, contado entre os \"videntes\" de 2Cr 29; teve parte principal na direção dos serviços sagrados (5,12).",
+      "original": "took a leading part in the administration of the sacred services",
+      "origem": "ia+fonte",
+      "fonte": "easton:Heman 2"
+    },
+    {
+      "nome": "Iditun",
+      "versos": [
+        "5:12"
+      ],
+      "resumo": "Levita da família de Merari, um dos chefes da música do templo (5,12); provavelmente o mesmo que Etan (1Cr 15,17.19).",
+      "original": "A Levite of the family of Merari, one of the leaders of the temple music",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ethan 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O sétimo mês",
+      "texto": "Josefo diz que o povo só se juntou no sétimo mês (5,3), que os judeus chamam Tisri e os macedónios Hiperbereteu, e que nesse tempo caía a festa dos Tabernáculos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.1",
+      "original": "which month is by our countrymen called Thisri, but by the Macedonians Hyperberetoets"
+    },
+    {
+      "titulo": "Horeb",
+      "texto": "Horeb (5,10) era o nome geral da cordilheira de que o Sinai era um dos cumes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Horeb",
+      "original": "a general name for the whole mountain range of which Sinai was one of the summits"
+    }
+  ],
+  "revisado": false
+}

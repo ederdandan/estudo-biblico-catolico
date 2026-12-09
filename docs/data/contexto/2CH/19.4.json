@@ -1,0 +1,87 @@
+{
+  "id": "2CH.19.4",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "19:4",
+        "19:8"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "19:4"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josafat",
+      "versos": [
+        "19:4",
+        "19:8"
+      ],
+      "resumo": "Josefo diz que mandou aos juízes que não se deixassem mover por presentes nem pela dignidade dos ricos e dos nobres, mas fizessem justiça igual a todos (cf. 19,6-7).",
+      "original": "not to be moved by bribes, nor by the dignity of men eminent for either their riches or their high birth",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.1.1"
+    },
+    {
+      "nome": "Amarias",
+      "versos": [
+        "19:11"
+      ],
+      "resumo": "Sumo sacerdote que teve parte ativa na reforma de Josafat (19,11).",
+      "original": "A “chief priest” who took an active part in the reformation under Jehoshaphat",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amariah 3"
+    },
+    {
+      "nome": "Zabadias",
+      "versos": [
+        "19:11"
+      ],
+      "resumo": "Filho de Ismael, \"chefe da casa de Judá\" nos negócios do rei (19,11).",
+      "original": "The son of Ishmael, “the ruler of the house of Judah in all the king’s matters”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebadiah 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Bersabé",
+      "texto": "O nome quer dizer \"poço do juramento\" ou \"poço dos sete\". \"De Dan a Bersabé\", uma distância de umas 144 milhas (uns 232 km), tornou-se o modo proverbial de designar toda a Terra Prometida.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beersheba",
+      "original": "From Dan to Beersheba, a distance of about 144 miles"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Bersabé fica a 69,9 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Beersheba 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "O tribunal de Jerusalém",
+      "texto": "Josefo diz que as causas mais graves deviam vir das outras cidades aos juízes de Jerusalém, porque na cidade do templo e do rei as sentenças deviam ser dadas com o maior cuidado e justiça (cf. 19,8-10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.1.1",
+      "original": "because it is proper that the sentences which are given in that city wherein the temple of God is, and wherein the king dwells, be given with great care and the utmost justice"
+    }
+  ],
+  "revisado": false
+}

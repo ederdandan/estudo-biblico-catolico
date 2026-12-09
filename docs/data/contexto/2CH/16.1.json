@@ -1,0 +1,132 @@
+{
+  "id": "2CH.16.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Rama",
+      "versos": [
+        "16:1",
+        "16:5",
+        "16:6"
+      ],
+      "ident": "Al Ram",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 1"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "16:2"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Alon",
+      "versos": [
+        "16:4"
+      ],
+      "ident": "Tell Dibbine",
+      "lat": 33.345278,
+      "lon": 35.59,
+      "fonte": "openbible:Ijon"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "16:6"
+      ],
+      "ident": "Jaba",
+      "lat": 31.8575,
+      "lon": 35.261111,
+      "fonte": "openbible:Geba 1"
+    },
+    {
+      "nome": "Masfa",
+      "versos": [
+        "16:6"
+      ],
+      "ident": "Tell en Nasbeh",
+      "lat": 31.885136,
+      "lon": 35.216417,
+      "fonte": "openbible:Mizpah 3"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Baasa",
+      "versos": [
+        "16:1",
+        "16:3",
+        "16:5",
+        "16:6"
+      ],
+      "resumo": "Terceiro rei de Israel separado e fundador da sua segunda dinastia (16,1). Era filho de Aías, da tribo de Issacar, e fez de Tersa a capital do reino.",
+      "original": "He was the son of Ahijah of the tribe of Issachar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baasha"
+    },
+    {
+      "nome": "Benadad",
+      "versos": [
+        "16:2",
+        "16:4"
+      ],
+      "resumo": "Rei da Síria, que morava em Damasco (16,2), a quem Asa, rei de Judá, recorreu para invadir Israel.",
+      "original": "The king of Syria whom Asa, king of Judah, employed to invade Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ben-hadad 1"
+    },
+    {
+      "nome": "Hanani",
+      "versos": [
+        "16:7"
+      ],
+      "resumo": "Profeta mandado a repreender Asa por se ter aliado com Benadad (16,7). Era provavelmente pai do profeta Jeú (19,2).",
+      "original": "He was probably the father of the prophet Jehu",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hanani 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Rama",
+      "texto": "Josefo diz que Rama ficava a quarenta estádios de Jerusalém e que Baasa queria deixar ali uma guarnição para fazer incursões no reino de Asa (16,1).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.12.3",
+      "original": "a certain considerable city called Ramah, which was forty furlongs distant from Jerusalem"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Rama fica a 8,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ramah 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "De Gabaa a Bersabé",
+      "texto": "\"De Gabaa a Bersabé\" dizia toda a extensão do reino de Judá, como \"de Dan a Bersabé\" dizia todo o comprimento da Palestina (2Rs 23,8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Geba",
+      "original": "“From Geba to Beersheba” expressed the whole extent of the kingdom of Judah"
+    },
+    {
+      "titulo": "Gabaa e Masfa",
+      "texto": "Josefo diz que, com os materiais preparados para Rama, Asa construiu duas cidades fortes, Gabaa e Masfa (16,6). Pelas coordenadas do OpenBible, ficam a 5,2 km uma da outra.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 8.12.4",
+        "openbible:Geba 1",
+        "openbible:Mizpah 3"
+      ],
+      "original": "two strong cities, the one of which was called Geba, and the other Mizpah"
+    }
+  ],
+  "revisado": false
+}

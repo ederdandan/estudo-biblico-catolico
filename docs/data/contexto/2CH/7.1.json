@@ -1,0 +1,71 @@
+{
+  "id": "2CH.7.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "entrada de Emat",
+      "versos": [
+        "7:8"
+      ],
+      "ident": "Labweh",
+      "lat": 34.19491,
+      "lon": 36.34956,
+      "fonte": "openbible:Lebo-hamath"
+    },
+    {
+      "nome": "torrente do Egito",
+      "versos": [
+        "7:8"
+      ],
+      "ident": "Wadi al Arish",
+      "lat": 31.145708,
+      "lon": 33.80649,
+      "fonte": "openbible:Brook of Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salomão",
+      "versos": [
+        "7:1",
+        "7:5",
+        "7:7",
+        "7:8",
+        "7:10",
+        "7:11",
+        "7:12"
+      ],
+      "resumo": "Acabado o templo, não deixou de oferecer nele os sacrifícios costumados nas grandes festas (cf. 8,12-13).",
+      "original": "He did not cease to offer the usual sacrifices in the temple at the great feasts.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O fogo do céu",
+      "texto": "Josefo conta que um fogo veio \"correndo do ar\" e se lançou com violência sobre o altar, à vista de todos, consumindo os sacrifícios (7,1); o povo o tomou como sinal de que Deus habitava no templo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.4",
+      "original": "there came a fire running out of the air, and rushed with violence upon the altar, in the sight of all, and caught hold of and consumed the sacrifices"
+    },
+    {
+      "titulo": "Duas vezes sete dias",
+      "texto": "Josefo diz que o rei celebrou com esplendor, diante do templo, a festa dos Tabernáculos por duas vezes sete dias, banqueteando-se com todo o povo (7,8-9).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.5",
+      "original": "before the temple, for twice seven days; and he then feasted together with all the people"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, a entrada de Emat fica a 414,2 km de a torrente do Egito.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lebo-hamath",
+        "openbible:Brook of Egypt"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

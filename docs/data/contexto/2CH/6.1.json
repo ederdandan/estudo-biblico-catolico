@@ -1,0 +1,63 @@
+{
+  "id": "2CH.6.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "6:6"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "6:5"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Davide",
+      "versos": [
+        "6:4",
+        "6:6",
+        "6:7",
+        "6:8",
+        "6:10",
+        "6:15",
+        "6:16",
+        "6:17",
+        "6:42"
+      ],
+      "resumo": "Terminadas as suas guerras, concebeu a ideia de construir um templo para a arca de Deus (6,7-8); mas a obra ficou reservada ao filho, Salomão, que seria um homem de paz (6,9).",
+      "original": "After the successful termination of all his wars, David formed the idea of building a temple for the ark of God.",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O nome dado antes do nascimento",
+      "texto": "Josefo diz que Salomão lembrou ao povo como Deus tinha dito a Davide o nome do filho antes de ele nascer e predito que seria ele a construir o templo (cf. 6,8-10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.2",
+      "original": "and told to David what he should be called before he was born"
+    },
+    {
+      "titulo": "Deus não precisa de nada",
+      "texto": "Na oração que Josefo atribui a Salomão, o rei diz que os homens não podem retribuir dignamente os benefícios de Deus, \"porque a Divindade não precisa de nada\" (cf. 6,18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.3",
+      "original": "for the Deity stands in need of nothing"
+    }
+  ],
+  "revisado": false
+}

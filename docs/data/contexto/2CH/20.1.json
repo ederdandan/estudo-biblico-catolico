@@ -1,0 +1,132 @@
+{
+  "id": "2CH.20.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Engadi",
+      "versos": [
+        "20:2"
+      ],
+      "ident": "Ein Gedi",
+      "lat": 31.45,
+      "lon": 35.383333,
+      "fonte": "openbible:Engedi"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "20:4",
+        "20:5",
+        "20:15",
+        "20:17",
+        "20:18",
+        "20:20",
+        "20:27",
+        "20:28",
+        "20:31"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Tecue",
+      "versos": [
+        "20:20"
+      ],
+      "ident": "Khirbet Teku’a",
+      "lat": 31.63247,
+      "lon": 35.21048,
+      "fonte": "openbible:Tekoa"
+    },
+    {
+      "nome": "deserto de Jeruel",
+      "versos": [
+        "20:16"
+      ],
+      "ident": "Jeruel",
+      "lat": 31.579722,
+      "lon": 35.309167,
+      "fonte": "openbible:Jeruel"
+    },
+    {
+      "nome": "vale da Bênção",
+      "versos": [
+        "20:26"
+      ],
+      "ident": "Wadi el Arrub",
+      "lat": 31.60894,
+      "lon": 35.17164,
+      "fonte": "openbible:Valley of Beracah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jaaziel",
+      "versos": [
+        "20:14"
+      ],
+      "resumo": "Levita da família de Asaf, filho de Zacarias (20,14), que animou Josafat contra os moabitas e os amonitas.",
+      "original": "He encouraged Jehoshaphat against the Moabites and Ammonites.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jahaziel 4"
+    },
+    {
+      "nome": "Ocozias",
+      "versos": [
+        "20:35",
+        "20:37"
+      ],
+      "resumo": "Filho e sucessor de Acab, rei de Israel. Uniu-se a Josafat para reanimar o comércio marítimo pelo mar Vermelho, mas a tentativa falhou (20,35-37).",
+      "original": "He united with Jehoshaphat in an attempt to revive maritime trade by the Red Sea, which proved a failure (2 Chr. 20:35-37).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahaziah 1"
+    },
+    {
+      "nome": "Eliezer",
+      "versos": [
+        "20:37"
+      ],
+      "resumo": "Profeta do tempo de Josafat, filho de Dodau, de Maresa (20,37).",
+      "original": "A prophet in the time of Jehoshaphat (2 Chr. 20:37).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliezer 6"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Asasontamar",
+      "texto": "Asasontamar, \"poda da palmeira\", era o nome antigo de Engadi (20,2), a \"fonte do cabrito\", na margem ocidental do mar Morto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hazezon-tamar",
+      "original": "Pruning of the palm, the original name of the place afterwards called ENGEDI"
+    },
+    {
+      "titulo": "Engadi",
+      "texto": "Josefo diz que Engadi, junto do lago Asfaltite, ficava a trezentos estádios de Jerusalém, e que ali se davam a melhor espécie de palmeiras e o bálsamo. Pelas coordenadas do OpenBible, Engadi fica a 39,0 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 9.1.2",
+        "openbible:Engedi",
+        "openbible:Jerusalem"
+      ],
+      "original": "distant three hundred furlongs from Jerusalem"
+    },
+    {
+      "titulo": "O deserto de Jeruel",
+      "texto": "Jeruel, \"fundado por Deus\", era um deserto na subida do vale do mar Morto para Jerusalém, além do deserto de Tecue, na direção de Engadi (20,16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeruel",
+      "original": "a “desert” on the ascent from the valley of the Dead Sea towards Jerusalem"
+    },
+    {
+      "titulo": "O vale da Bênção",
+      "texto": "Josefo conta que, ao quarto dia, todo o povo se reuniu num vale e bendisse a Deus pelo seu poder e auxílio, e que daí veio ao lugar o nome de vale da Bênção (20,26).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.1.3",
+      "original": "on the fourth day, all the people were gathered together unto a certain hollow place or valley, and blessed God for his power and assistance"
+    }
+  ],
+  "revisado": false
+}

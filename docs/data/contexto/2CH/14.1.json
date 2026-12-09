@@ -1,0 +1,110 @@
+{
+  "id": "2CH.14.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Maresa",
+      "versos": [
+        "14:9",
+        "14:10"
+      ],
+      "ident": "Tel Maresha",
+      "lat": 31.592963,
+      "lon": 34.898241,
+      "fonte": "openbible:Mareshah"
+    },
+    {
+      "nome": "vale de Sefata",
+      "versos": [
+        "14:10"
+      ],
+      "ident": "Wadi Safiyeh",
+      "lat": 31.610556,
+      "lon": 34.953056,
+      "fonte": "openbible:Valley of Zephathah"
+    },
+    {
+      "nome": "Gerara",
+      "versos": [
+        "14:13",
+        "14:14"
+      ],
+      "ident": "Tel Haror",
+      "lat": 31.3821,
+      "lon": 34.6065,
+      "fonte": "openbible:Gerar"
+    },
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "14:1"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Asa",
+      "versos": [
+        "14:1",
+        "14:2",
+        "14:8",
+        "14:10",
+        "14:11",
+        "14:12",
+        "14:13"
+      ],
+      "resumo": "O nome quer dizer \"médico\". Filho de Abia e neto de Roboão, foi o terceiro rei de Judá; foi zeloso do culto do verdadeiro Deus e tirou do país a idolatria (14,2-5).",
+      "original": "Physician, son of Abijah and grandson of Rehoboam, was the third king of Judah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asa"
+    },
+    {
+      "nome": "Zara",
+      "versos": [
+        "14:9"
+      ],
+      "resumo": "Etíope que invadiu Judá nos dias de Asa com um exército enorme, o maior de que fala a Escritura (14,9). Foi o único caso, em toda a história de Judá, de uma vitória em campo aberto sobre uma grande potência pagã com todas as suas forças.",
+      "original": "With an enormous army, the largest we read of in Scripture, he invaded the kingdom of Judah in the days of Asa",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zerah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O vale de Sefata",
+      "texto": "Vale do oeste de Judá, perto de Maresa, onde Asa enfrentou Zara (14,10).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zephathah",
+      "original": "A valley in the west of Judah, near Mareshah"
+    },
+    {
+      "titulo": "Gerara",
+      "texto": "Cidade e região muito antigas na fronteira sul da Palestina, onde peregrinaram Abraão e Isaac (Gn 20; 26). Parece ter sido uma rica terra de pastagens (cf. 14,15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gerar",
+      "original": "It seems to have been a rich pastoral country (2 Chr. 14:12-18)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Maresa fica a 36,3 km de Gerara.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mareshah",
+        "openbible:Gerar"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "As ascheras",
+      "texto": "As ascheras que Asa cortou (14,3) eram símbolos de Astarte, deusa cananeia: um tronco de árvore sem ramos, toscamente lavrado em forma de imagem e fincado no chão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asherah",
+      "original": "Its symbol was the stem of a tree deprived of its boughs, and rudely shaped into an image, and planted in the ground."
+    }
+  ],
+  "revisado": false
+}

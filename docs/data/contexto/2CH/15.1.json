@@ -1,0 +1,72 @@
+{
+  "id": "2CH.15.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "15:10"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "vale de Cedron",
+      "versos": [
+        "15:16"
+      ],
+      "ident": "Kidron River",
+      "lat": 31.780278,
+      "lon": 35.24,
+      "fonte": "openbible:Kidron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Azarias",
+      "versos": [
+        "15:1"
+      ],
+      "resumo": "Filho de Obed, profeta notável dos dias de Asa (15,1). Moveu o rei e o povo a uma grande reforma nacional.",
+      "original": "He stirred up the king and the people to a great national reformation.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Azariah 8"
+    },
+    {
+      "nome": "Maaca",
+      "versos": [
+        "15:16"
+      ],
+      "resumo": "Filha de Absalão, terceira mulher de Roboão e mãe de Abia (11,20-22); aqui é chamada mãe de Asa, que lhe tirou o título de rainha (15,16).",
+      "original": "The daughter of Abishalom (called Absalom, 2 Chr. 11:20-22), the third wife of Rehoboam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Maachah 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Azarias no caminho",
+      "texto": "Josefo diz que o profeta Azarias saiu ao encontro do rei e do exército no caminho, quando voltavam vitoriosos para Jerusalém, e pediu-lhes que parassem um pouco.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.12.2",
+      "original": "a prophet, whose name was Azariah, met them on the road, and bade them stop their journey a little"
+    },
+    {
+      "titulo": "Astarte",
+      "texto": "A palavra hebraica asherah designava uma imagem de madeira ou coluna que representava Astarte. Os Setenta traduziram por \"Astarte\" a asherah de 15,16, e é o que se lê aqui.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Grove 1",
+      "original": "The LXX. have rendered asherah in 2 Chr. 15:16 by “Astarte.”"
+    },
+    {
+      "titulo": "O Cedron",
+      "texto": "O Cedron é a torrente de inverno que corre pelo vale de Josafat, a leste de Jerusalém, entre a cidade e o monte das Oliveiras (15,16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kidron",
+      "original": "the winter torrent which flows through the Valley of Jehoshaphat, on the eastern side of Jerusalem"
+    }
+  ],
+  "revisado": false
+}

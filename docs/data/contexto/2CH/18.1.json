@@ -1,0 +1,134 @@
+{
+  "id": "2CH.18.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ramot de Galaad",
+      "versos": [
+        "18:2",
+        "18:3",
+        "18:5",
+        "18:11",
+        "18:14",
+        "18:19",
+        "18:28"
+      ],
+      "ident": "Tall er Rumeith",
+      "lat": 32.499852,
+      "lon": 36.014988,
+      "fonte": "openbible:Ramoth-gilead"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "18:2",
+        "18:9"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "19:1"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Acab",
+      "versos": [
+        "18:1",
+        "18:2",
+        "18:3",
+        "18:19"
+      ],
+      "resumo": "Filho de Amri e sétimo rei de Israel. A mulher, Jezabel, teve sobre ele uma influência muito má; ao culto dos bezerros, introduzido por Jeroboão, juntou o de Baal.",
+      "original": "To the calf-worship introduced by Jeroboam he added the worship of Baal.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahab 1"
+    },
+    {
+      "nome": "Miqueias",
+      "versos": [
+        "18:7",
+        "18:8",
+        "18:12",
+        "18:13",
+        "18:14",
+        "18:23",
+        "18:24",
+        "18:25",
+        "18:27"
+      ],
+      "resumo": "O nome quer dizer \"quem é como Jeová?\". Filho de Jemla, profeta fiel de Samaria (18,7). Depois deste episódio não se ouve falar mais dele.",
+      "original": "We hear nothing further of this prophet.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Micaiah"
+    },
+    {
+      "nome": "Sedecias",
+      "versos": [
+        "18:10",
+        "18:23"
+      ],
+      "resumo": "Filho de Canaana, falso profeta nos dias de Acab (18,10.23).",
+      "original": "The son of Chenaanah, a false prophet in the days of Ahab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zedekiah 2"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "18:25"
+      ],
+      "resumo": "Governador de Samaria no tempo de Acab, a quem foi entregue o profeta Miqueias (18,25).",
+      "original": "The governor of Samaria in the time of Ahab.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amon 1"
+    },
+    {
+      "nome": "Jeú",
+      "versos": [
+        "19:2"
+      ],
+      "resumo": "Filho de Hanani, profeta de Judá (19,2), que pronunciou a sentença de Deus contra Baasa, rei de Israel (1Rs 16,1-7).",
+      "original": "who pronounced the sentence of God against Baasha, the king of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehu 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ramot de Galaad",
+      "texto": "O nome quer dizer \"alturas de Galaad\". Era cidade de refúgio a leste do Jordão; ali Acab, que se juntara a Josafat para a tirar ao rei da Síria, foi ferido de morte (18,33-34).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ramoth-gilead",
+      "original": "Here Ahab, who joined Jehoshaphat in an endeavour to rescue it from the hands of the king of Syria, was mortally wounded"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Ramot de Galaad fica a 80,9 km de Samaria.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ramoth-gilead",
+        "openbible:Samaria 1"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Ações de graças",
+      "texto": "Josefo diz que, censurado por Jeú por ter ajudado um homem ímpio, Josafat se entregou a ações de graças e sacrifícios a Deus (cf. 19,2-3).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.1.1",
+      "original": "Whereupon the king betook himself to thanksgivings and sacrifices to God"
+    }
+  ],
+  "revisado": false
+}

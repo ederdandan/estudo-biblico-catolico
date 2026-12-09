@@ -1,0 +1,128 @@
+{
+  "id": "2CH.9.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Sabá",
+      "versos": [
+        "9:1",
+        "9:3",
+        "9:9",
+        "9:12"
+      ],
+      "ident": "Sheba",
+      "lat": 15.348333,
+      "lon": 44.206389,
+      "fonte": "openbible:Sheba 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "9:1",
+        "9:25",
+        "9:27",
+        "9:30"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Ofir",
+      "versos": [
+        "9:10"
+      ],
+      "ident": "southwestern Arabia",
+      "lat": 18.216667,
+      "lon": 42.5,
+      "fonte": "openbible:Ophir"
+    },
+    {
+      "nome": "Tarsis",
+      "versos": [
+        "9:21"
+      ],
+      "ident": "another name for Tartessos",
+      "lat": 37.271944,
+      "lon": -6.944167,
+      "fonte": "openbible:Tarshish 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "rainha de Sabá",
+      "versos": [
+        "9:1",
+        "9:3",
+        "9:9",
+        "9:12"
+      ],
+      "resumo": "Josefo diz que ela quis certificar-se por experiência própria, e não por ouvir dizer, da sabedoria de Salomão (cf. 9,6).",
+      "original": "she being desirous to be satisfied by her own experience, and not by a bare hearing",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.6.5"
+    },
+    {
+      "nome": "Natan",
+      "versos": [
+        "9:29"
+      ],
+      "resumo": "Profeta dos reinados de Davide e de Salomão, cujos livros contavam as ações de Salomão (9,29). Foi encarregado da educação de Salomão (2Sm 12,25).",
+      "original": "He was charged with the education of Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nathan 1"
+    },
+    {
+      "nome": "Aias",
+      "versos": [
+        "9:29"
+      ],
+      "resumo": "Profeta de Silo, chamado \"o Silonita\" (9,29; 10,15). Anunciou a separação das dez tribos (1Rs 11,31-39).",
+      "original": "A prophet of Shiloh (1 Kings 11:29; 14:2), called the “Shilonite,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahijah 7"
+    },
+    {
+      "nome": "Ado",
+      "versos": [
+        "9:29"
+      ],
+      "resumo": "Profeta de Judá que escreveu a história de Roboão e de Abia (9,29; 12,15; 13,22).",
+      "original": "A prophet of Judah who wrote the history of Rehoboam and Abijah (2 Chr. 12:15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Iddo 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sabá",
+      "texto": "Sabá era o reino dos sabeus, no sul da Arábia, que faziam o comércio de especiarias com os outros povos do mundo antigo. Já era monarquia antes dos dias de Salomão. Pelas coordenadas do OpenBible, Sabá fica a 2.040,6 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Sheba 4",
+        "openbible:Sheba 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "Sheba had become a monarchy before the days of Solomon."
+    },
+    {
+      "titulo": "Bugios e pavões",
+      "texto": "O nome hebraico do bugio (9,21), qof, é o mesmo nome tâmil da Índia, kapi, e o do pavão parece também tirado do tâmil. Nenhuma espécie de macaco foi jamais encontrada na Palestina nem nas regiões vizinhas.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Ape",
+        "easton:Peacock"
+      ],
+      "original": "No species of ape has ever been found in Palestine or the adjacent regions."
+    },
+    {
+      "titulo": "A escada de sândalo",
+      "texto": "Do palácio de Salomão subia ao templo uma escada particular de sândalo vermelho e perfumado (cf. 9,11).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon",
+      "original": "From the palace there was a private staircase of red and scented sandal wood which led up to the temple."
+    }
+  ],
+  "revisado": false
+}

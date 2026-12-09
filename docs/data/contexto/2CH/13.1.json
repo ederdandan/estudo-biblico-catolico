@@ -1,0 +1,130 @@
+{
+  "id": "2CH.13.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte Semeron",
+      "versos": [
+        "13:4"
+      ],
+      "ident": "within 5 km of Zemaraim",
+      "lat": 31.90879,
+      "lon": 35.2117,
+      "fonte": "openbible:Mount Zemaraim"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "13:19"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Jesana",
+      "versos": [
+        "13:19"
+      ],
+      "ident": "Burj el Isaneh",
+      "lat": 31.99855,
+      "lon": 35.26029,
+      "fonte": "openbible:Jeshanah"
+    },
+    {
+      "nome": "Efron",
+      "versos": [
+        "13:19"
+      ],
+      "ident": "another name for Ophrah 1",
+      "lat": 31.954444,
+      "lon": 35.300278,
+      "fonte": "openbible:Ephron 2"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abia",
+      "versos": [
+        "13:1",
+        "13:2",
+        "13:3",
+        "13:4",
+        "13:15",
+        "13:17",
+        "13:19",
+        "13:20",
+        "13:21",
+        "13:22"
+      ],
+      "resumo": "Filho de Roboão; reinou três anos (13,2). A batalha contra Jeroboão foi muito sangrenta: caíram nada menos que quinhentos mil homens do exército de Israel (13,17).",
+      "original": "It was a very bloody battle, no fewer than 500,000 of the army of Israel having perished on the field.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abijah 5"
+    },
+    {
+      "nome": "Uriel",
+      "versos": [
+        "13:2"
+      ],
+      "resumo": "Pai de Micaia, mulher de Roboão e mãe de Abia (13,2).",
+      "original": "The father of Michaiah, one of Rehoboam’s wives, and mother of Abijah (2 Chr. 13:2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uriel 3"
+    },
+    {
+      "nome": "Jeroboão",
+      "versos": [
+        "13:1",
+        "13:2",
+        "13:3",
+        "13:4",
+        "13:6",
+        "13:8",
+        "13:13",
+        "13:15",
+        "13:19",
+        "13:20"
+      ],
+      "resumo": "Josefo diz que, depois desta derrota, Jeroboão não se recompôs enquanto Abia viveu (cf. 13,20).",
+      "original": "after this defeat Jeroboam never recovered himself during the life of Abijah",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.11.3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O monte Semeron",
+      "texto": "Monte da serra de Efraim, ao norte de Jerusalém (13,4), onde se travou a sangrenta batalha entre os exércitos de Abia e de Jeroboão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zemaraim 2",
+      "original": "Here the armies of Abijah and Jeroboam engaged in a bloody battle"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte Semeron fica a 3,2 km de Betel.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Zemaraim",
+        "openbible:Bethel 1"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Um rei jovem",
+      "texto": "Josefo diz que Jeroboão desprezou Abia por causa da idade, mas o jovem rei não se assustou e mostrou uma coragem maior que a sua juventude e que as esperanças do inimigo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.11.2",
+      "original": "he was not affrighted at it, but proved of a courageous temper of mind, superior both to his youth and to the hopes of his enemy"
+    },
+    {
+      "titulo": "Uma matança sem igual",
+      "texto": "Josefo diz que a matança do exército de Jeroboão (13,17) não teve igual em nenhuma guerra registrada, de gregos ou de bárbaros.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.11.3",
+      "original": "as is never recorded to have happened in any other war, whether it were of the Greeks or of the Barbarians"
+    }
+  ],
+  "revisado": false
+}

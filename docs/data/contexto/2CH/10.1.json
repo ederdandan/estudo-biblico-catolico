@@ -1,0 +1,111 @@
+{
+  "id": "2CH.10.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Siquém",
+      "versos": [
+        "10:1"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Egito",
+      "versos": [
+        "10:2"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "10:18"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Roboão",
+      "versos": [
+        "10:1",
+        "10:3",
+        "10:6",
+        "10:12",
+        "10:13",
+        "10:17",
+        "10:18"
+      ],
+      "resumo": "Sucessor de Salomão no trono e, ao que parece, o seu único filho. O peso dos tributos do reinado de Salomão tinha sido muito opressivo, e por isso o povo lhe pediu em Siquém que o aliviasse (10,4).",
+      "original": "the successor of Solomon on the throne, and apparently his only son",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rehoboam"
+    },
+    {
+      "nome": "Jeroboão",
+      "versos": [
+        "10:2",
+        "10:3",
+        "10:12",
+        "10:15"
+      ],
+      "resumo": "Filho de Nabat e de uma viúva de Sareda. Ainda jovem, Salomão fez dele chefe dos trabalhadores forçados; depois fugiu para o Egito (10,2).",
+      "original": "He was the son of a widow of Zereda",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeroboam 1"
+    },
+    {
+      "nome": "Adurão",
+      "versos": [
+        "10:18"
+      ],
+      "resumo": "Encarregado dos tributos (10,18), isto é, da leva de trabalhadores. Os israelitas apedrejaram-no depois de se revoltarem contra Roboão.",
+      "original": "He was stoned by the Israelites after they had revolted from Rehoboam (2 Chr. 10:18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadoram 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O dedo mínimo",
+      "texto": "Na resposta aconselhada pelos jovens, Josefo diz que o dedo mínimo de Roboão seria mais grosso que os lombos do pai (cf. 10,10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.2",
+      "original": "That his little finger should be thicker than his father's loins"
+    },
+    {
+      "titulo": "Só o templo",
+      "texto": "Josefo diz que o povo gritou que deixava a Roboão apenas o templo que o pai dele construíra (cf. 10,16).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.3",
+      "original": "We only leave to Rehoboam the temple which his father built"
+    },
+    {
+      "titulo": "Siquém",
+      "texto": "Siquém ficava no vale estreito entre o Hebal, ao norte, e o Garizim, ao sul; na base, os dois montes distam só umas 500 jardas (uns 460 m).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shechem 3",
+      "original": "these mountains at their base being only some 500 yards apart"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Siquém fica a 48,8 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Shechem",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

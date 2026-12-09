@@ -1,0 +1,139 @@
+{
+  "id": "2CH.11.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Etão",
+      "versos": [
+        "11:6"
+      ],
+      "ident": "Khirbet el Khokh",
+      "lat": 31.68478,
+      "lon": 35.17884,
+      "fonte": "openbible:Etam 3"
+    },
+    {
+      "nome": "Laquis",
+      "versos": [
+        "11:9"
+      ],
+      "ident": "Tell ed Duweir",
+      "lat": 31.565278,
+      "lon": 34.849167,
+      "fonte": "openbible:Lachish"
+    },
+    {
+      "nome": "Maresa",
+      "versos": [
+        "11:8"
+      ],
+      "ident": "Tel Maresha",
+      "lat": 31.592963,
+      "lon": 34.898241,
+      "fonte": "openbible:Mareshah"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "11:1",
+        "11:5",
+        "11:14",
+        "11:16",
+        "12:2",
+        "12:4",
+        "12:5",
+        "12:7",
+        "12:9",
+        "12:13"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Semeias",
+      "versos": [
+        "11:2",
+        "12:5",
+        "12:7",
+        "12:15"
+      ],
+      "resumo": "Profeta do reinado de Roboão (11,2; 12,5). Josefo diz que anunciou que Deus os abandonaria, como eles tinham abandonado o seu culto (cf. 12,5).",
+      "original": "Shemaiah the prophet told them, that God threatened to forsake them, as they had themselves forsaken his worship",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.10.3"
+    },
+    {
+      "nome": "Maaca",
+      "versos": [
+        "11:20",
+        "11:21",
+        "11:22"
+      ],
+      "resumo": "Filha de Absalão (11,20), terceira mulher de Roboão e mãe de Abia.",
+      "original": "the third wife of Rehoboam, and mother of Abijam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Maachah 3"
+    },
+    {
+      "nome": "Sesac",
+      "versos": [
+        "12:2",
+        "12:5",
+        "12:7",
+        "12:9"
+      ],
+      "resumo": "É Sheshonk I, rei do Egito. No quinto ano de Roboão subiu contra Judá com um exército poderoso, tomou as cidades fortificadas e chegou a Jerusalém (12,2-4). Os registros das suas conquistas, entre elas a da Judeia, estão no pórtico dos \"reis bubastitas\" em Karnak, a antiga Tebas.",
+      "original": "In the fifth year of Rehoboam’s reign Shishak came up against the kingdom of Judah with a powerful army.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shishak I"
+    },
+    {
+      "nome": "Naama",
+      "versos": [
+        "12:13"
+      ],
+      "resumo": "Mãe de Roboão (12,13), filha do rei dos amonitas e uma das mulheres de Salomão.",
+      "original": "The daughter of the king of Ammon, one of the wives of Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naamah 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Etão",
+      "texto": "Etão, perto de Belém e de Tecué (11,6), ficava na região das nascentes que davam água aos jardins e às piscinas de Salomão, a Belém e ao templo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Etam 2",
+      "original": "where were the sources of the water from which Solomon’s gardens and pleasure-grounds and pools, as well as Bethlehem and the temple, were supplied"
+    },
+    {
+      "titulo": "Os suquitas",
+      "texto": "O nome dos suquitas, que vinham com o exército de Sesac (12,3), quer dizer \"moradores de tendas\"; a Vulgata e os Setenta dizem \"trogloditas\", isto é, moradores de cavernas nos montes junto do mar Vermelho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sukkiims",
+      "original": "Dwellers in tents"
+    },
+    {
+      "titulo": "Sem combate",
+      "texto": "Josefo diz que Sesac tomou Jerusalém sem combate, porque Roboão teve medo e o recebeu na cidade; mas não cumpriu o combinado e despojou o templo e o palácio (cf. 12,9).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.10.3",
+      "original": "So when Shishak had taken the city without fighting, because Rehoboam was afraid, and received him into it"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Laquis fica a 43,4 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lachish",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

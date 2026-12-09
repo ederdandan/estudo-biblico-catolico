@@ -1,0 +1,121 @@
+{
+  "id": "2CH.8.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Palmira",
+      "versos": [
+        "8:4"
+      ],
+      "ident": "Palmyra",
+      "lat": 34.547,
+      "lon": 38.274,
+      "fonte": "openbible:Tadmor"
+    },
+    {
+      "nome": "Betoron, a alta",
+      "versos": [
+        "8:5"
+      ],
+      "ident": "Beit Ur al Fauqa",
+      "lat": 31.885833,
+      "lon": 35.114167,
+      "fonte": "openbible:Upper Beth-horon"
+    },
+    {
+      "nome": "Betoron, a baixa",
+      "versos": [
+        "8:5"
+      ],
+      "ident": "Beit Ur al Tahta",
+      "lat": 31.895,
+      "lon": 35.083611,
+      "fonte": "openbible:Lower Beth-horon"
+    },
+    {
+      "nome": "Asiongaber",
+      "versos": [
+        "8:17"
+      ],
+      "ident": "Jezirat Faraun",
+      "lat": 29.462839,
+      "lon": 34.86005,
+      "fonte": "openbible:Ezion-geber"
+    },
+    {
+      "nome": "Ailat",
+      "versos": [
+        "8:17"
+      ],
+      "ident": "Aqaba",
+      "lat": 29.530676,
+      "lon": 34.999999,
+      "fonte": "openbible:Elath"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hirão",
+      "versos": [
+        "8:2",
+        "8:18"
+      ],
+      "resumo": "Rei de Tiro. Tomou parte no comércio de Salomão com os mares do oriente, mandando-lhe naus e marinheiros (8,18; 9,10).",
+      "original": "He also took part in Solomon’s traffic to the Eastern Seas",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 2"
+    },
+    {
+      "nome": "filha de Faraó",
+      "versos": [
+        "8:11"
+      ],
+      "resumo": "Mulher de Salomão (8,11). É a primeira menção, desde o Êxodo, de alguma ligação de Israel com o Egito.",
+      "original": "This is the first reference since the Exodus to any connection of Israel with Egypt.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh’s daughters 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Palmira",
+      "texto": "O nome Tadmor quer dizer \"palmeira\"; gregos e romanos chamaram à cidade Palmira (8,4). Ficava no grande deserto da Síria e foi centro de um vasto comércio com a Ásia ocidental.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tadmor",
+      "original": "It is called Palmyra by the Greeks and Romans."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Palmira fica a 214,8 km de Damasco.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Tadmor",
+        "openbible:Damascus"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "As duas Betoron",
+      "texto": "Betoron, \"casa da cavidade\", eram duas povoações de Efraim no caminho de Jerusalém a Jope, a alta e a baixa (8,5), a umas 2 milhas (uns 3 km) uma da outra. Pelas coordenadas do OpenBible, ficam a 3,1 km.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Beth-horon",
+        "openbible:Upper Beth-horon",
+        "openbible:Lower Beth-horon"
+      ],
+      "original": "They are about 2 miles apart"
+    },
+    {
+      "titulo": "Berenice",
+      "texto": "Josefo diz que Asiongaber, onde Salomão construiu navios, se chamava no seu tempo Berenice e ficava perto da cidade de Ailat (8,17). Pelas coordenadas do OpenBible, as duas ficam a 15,5 km uma da outra.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 8.6.4",
+        "openbible:Ezion-geber",
+        "openbible:Elath"
+      ],
+      "original": "it is now called Berenice, and is not far from the city Eloth"
+    }
+  ],
+  "revisado": false
+}

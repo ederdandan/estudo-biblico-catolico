@@ -1,0 +1,81 @@
+{
+  "id": "2CH.17.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "17:13",
+        "17:19"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josafat",
+      "versos": [
+        "17:1",
+        "17:3",
+        "17:5",
+        "17:10",
+        "17:11",
+        "17:12"
+      ],
+      "resumo": "Filho e sucessor de Asa. Depois de fortificar o reino contra Israel (17,1-2), tratou de limpar o país da idolatria, e no terceiro ano do reinado mandou sacerdotes e levitas ensinar a lei ao povo (17,7-9).",
+      "original": "After fortifying his kingdom against Israel (2 Chr. 17:1, 2), he set himself to cleanse the land of idolatry",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoshaphat 5"
+    },
+    {
+      "nome": "Adna",
+      "versos": [
+        "17:14"
+      ],
+      "resumo": "Chefe militar de Josafat, à frente de trezentos mil homens (17,14).",
+      "original": "A general under Jehoshaphat, chief over 300,000 men (2 Chr. 17:14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adnah 2"
+    },
+    {
+      "nome": "Amasias",
+      "versos": [
+        "17:16"
+      ],
+      "resumo": "O nome quer dizer \"carga de Jeová\", isto é, \"sustentado por Jeová\". Filho de Zecri, chefe de milhares no exército de Josafat, \"consagrado ao Senhor\" (17,16).",
+      "original": "Burden of (i.e., “sustained by”) Jehovah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amasiah"
+    },
+    {
+      "nome": "Eliada",
+      "versos": [
+        "17:17"
+      ],
+      "resumo": "Homem valente na guerra, da tribo de Benjamim (17,17).",
+      "original": "A mighty man of war, a Benjamite (2 Chr. 17:17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliada 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O ensino da lei",
+      "texto": "Josefo diz que o povo ficou tão contente com o ensino das leis de Moisés, cidade por cidade, que nada o empenhava tanto como guardá-las (cf. 17,9).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.15.2",
+      "original": "With this the whole multitude was so pleased, that they were not so eagerly set upon or affected with any thing so much as the observation of the laws."
+    },
+    {
+      "titulo": "Tobadonias",
+      "texto": "O nome do levita Tobadonias (17,8) quer dizer \"bom é Jeová, meu Senhor\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tob-adonijah",
+      "original": "Good is Jehovah, my Lord"
+    }
+  ],
+  "revisado": false
+}

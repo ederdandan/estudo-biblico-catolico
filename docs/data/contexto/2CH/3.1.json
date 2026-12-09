@@ -1,0 +1,117 @@
+{
+  "id": "2CH.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "monte Moria",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Mount Moriah",
+      "lat": 31.777778,
+      "lon": 35.235556,
+      "fonte": "openbible:Mount Moriah"
+    },
+    {
+      "nome": "Santo dos Santos",
+      "versos": [
+        "3:8",
+        "3:10",
+        "3:14",
+        "4:20",
+        "4:22"
+      ],
+      "ident": "in the Holy Place 2",
+      "lat": 31.777778,
+      "lon": 35.235556,
+      "fonte": "openbible:Most Holy Place 2"
+    },
+    {
+      "nome": "Socot",
+      "versos": [
+        "4:17"
+      ],
+      "ident": "Tell Deir Alla",
+      "lat": 32.1966,
+      "lon": 35.62118,
+      "fonte": "openbible:Succoth 1"
+    },
+    {
+      "nome": "Saredata",
+      "versos": [
+        "4:17"
+      ],
+      "ident": "another name for Zarethan",
+      "lat": 32.26769,
+      "lon": 35.577241,
+      "fonte": "openbible:Zeredah 2"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ornan",
+      "versos": [
+        "3:1"
+      ],
+      "resumo": "Jebuseu que morava em Jerusalém antes de os israelitas tomarem a cidade. Na sua eira, no monte Moria, parou o anjo exterminador no tempo do recenseamento de Davide; ali se edificou o templo (3,1). Em 2Sm 24 chama-se Areuna.",
+      "original": "a Jebusite who dwelt in Jerusalem before it was taken by the Israelites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Araunah"
+    },
+    {
+      "nome": "mestre Hirão",
+      "versos": [
+        "4:11",
+        "4:16"
+      ],
+      "resumo": "Fundiu as grandes obras de bronze do templo em terrenos de argila no vale do Jordão, entre Socot e Saredata (4,17).",
+      "original": "He cast the magnificent brazen works for Solomon’s temple in clay-beds in the valley of Jordan, between Succoth and Zarthan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O monte Moria",
+      "texto": "Uma das colinas de Jerusalém, a nordeste de Sião, separada dela pelo vale do Tiropeon. É a \"terra de Moria\" aonde Abraão foi para oferecer o filho Isaac (Gn 22,2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moriah",
+      "original": "This was “the land of Moriah” to which Abraham went to offer up his son Isaac (Gen. 22:2)."
+    },
+    {
+      "titulo": "O começo da obra",
+      "texto": "Josefo dá a mesma data de 3,2, o segundo mês do quarto ano do reinado, e acrescenta que os hebreus chamavam a esse mês Jur, e os macedónios, Artemísio.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.3.1",
+      "original": "Solomon began to build the temple in the fourth year of his reign, on the second month, which the Macedonians call Artemisius, and the Hebrews Jur"
+    },
+    {
+      "titulo": "O mar de bronze",
+      "texto": "A grande bacia em que os sacerdotes se lavavam (4,6) ficava no canto sudeste do átrio interior, sobre doze bois. Mais tarde Acaz tirou-a de cima dos bois (2Rs 16,17), e os caldeus a destruíram (2Rs 25,13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sea, The molten",
+      "original": "It stood in the south-eastern corner of the inner court."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Socot fica a 8,9 km de Saredata.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Succoth 1",
+        "openbible:Zeredah 2"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

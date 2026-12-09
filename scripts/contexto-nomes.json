@@ -768,7 +768,8 @@
     ],
     "Hiram": [
       "Hiram",
-      "Hirão"
+      "Hirão",
+      "mestre Hirão"
     ],
     "Uzzah": "Oza",
     "Hadarezer": [
@@ -914,7 +915,10 @@
     ],
     "Ahaziah": "Ocozias",
     "Azubah": "Azuba",
-    "Shilhi": "Salai",
+    "Shilhi": [
+      "Salai",
+      "Selai"
+    ],
     "Baal-zebub": "Beelzebub",
     "Mesha": "Mesa",
     "Gehazi": "Giezi",
@@ -1045,7 +1049,17 @@
       "Conénias"
     ],
     "Amasai": "Amasai",
-    "Jabez": "Jabes"
+    "Jabez": "Jabes",
+    "Huram": "mestre Hirão",
+    "Iddo": "Ado",
+    "Azariah": "Azarias",
+    "Uriel": "Uriel",
+    "Adnah": "Adna",
+    "Amasiah": "Amasias",
+    "Eliada": "Eliada",
+    "Amariah": "Amarias",
+    "Zebadiah": "Zabadias",
+    "Jahaziel": "Jaaziel"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1555,7 +1569,10 @@
     "Bashan": "Basan",
     "Ashtaroth": "Astarot",
     "Lachish": "Laquis",
-    "Beth-horon": "Bet-horon",
+    "Beth-horon": [
+      "Bet-horon",
+      "Betoron"
+    ],
     "Azekah": "Azeca",
     "Makkedah": "Maceda",
     "Libnah": [
@@ -1798,7 +1815,11 @@
     "Rabbah": "Raba",
     "City of David": "cidade de Davide",
     "Baal-hazor": "Baalhasor",
-    "Tekoa": "Tecua",
+    "Tekoa": [
+      "Tecua",
+      "Tecué",
+      "Tecue"
+    ],
     "Giloh": "Gilo",
     "En-rogel": "fonte de Rogel",
     "Rogelim": "Rogelim",
@@ -1835,7 +1856,10 @@
     "Ophir": "Ofir",
     "Sheba": "Sabá",
     "Kue": "Coa",
-    "Zeredah": "Sareda",
+    "Zeredah": [
+      "Sareda",
+      "Saredata"
+    ],
     "Abel-beth-maacah": [
       "Abelcasa de Maaca",
       "Abel-Bet-Maca"
@@ -1948,7 +1972,8 @@
     "Laban": "Laban",
     "Mount Seir": [
       "monte Seir",
-      "monte de Seir"
+      "monte de Seir",
+      "montanha de Seir"
     ],
     "Meribah-kadesh": "águas da Contradição",
     "Meribah (of Horeb)": "águas da Contradição",
@@ -1956,6 +1981,20 @@
     "Pas-dammim": "Fesdomim",
     "Shihor": "rio Sior",
     "Perez-uzza": "Divisão de Oza",
-    "Cun": "Cun"
+    "Cun": "Cun",
+    "Mount Moriah": "monte Moria",
+    "Tadmor": "Palmira",
+    "Tarshish": "Tarsis",
+    "Mareshah": "Maresa",
+    "Mount Zemaraim": "monte Semeron",
+    "Jeshanah": "Jesana",
+    "Ephron": "Efron",
+    "Valley of Zephathah": "vale de Sefata",
+    "Jeruel": "deserto de Jeruel",
+    "Valley of Beracah": "vale da Bênção",
+    "Hazazon-tamar": "Asasontamar",
+    "Abel-maim": "Abelmain",
+    "Beth-zur": "Betsur",
+    "Soco": "Soco"
   }
 }

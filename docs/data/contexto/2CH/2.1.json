@@ -1,0 +1,108 @@
+{
+  "id": "2CH.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tiro",
+      "versos": [
+        "2:3",
+        "2:11",
+        "2:14"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Líbano",
+      "versos": [
+        "2:8",
+        "2:16"
+      ],
+      "ident": "Lebanon",
+      "lat": 33.54,
+      "lon": 35.583611,
+      "fonte": "openbible:Lebanon"
+    },
+    {
+      "nome": "Jope",
+      "versos": [
+        "2:16"
+      ],
+      "ident": "Jaffa",
+      "lat": 32.054481,
+      "lon": 34.753039,
+      "fonte": "openbible:Joppa"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:7",
+        "2:16"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hirão",
+      "versos": [
+        "2:3",
+        "2:11",
+        "2:12"
+      ],
+      "resumo": "Rei de Tiro. Tinha feito aliança com Davide e mandara-lhe cedros para o palácio (2,3); depois da morte de Davide fez aliança semelhante com Salomão e ajudou-o muito na construção do templo.",
+      "original": "After the death of David he entered into a similar alliance with Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 2"
+    },
+    {
+      "nome": "mestre Hirão",
+      "versos": [
+        "2:13"
+      ],
+      "resumo": "O \"mestre de obras\" que o rei de Tiro mandou a Salomão: filho de uma mulher da tribo de Dan, viúva segundo 1Rs 7,14, e de pai tírio (2,13-14).",
+      "original": "He was the son of a widow of Dan, and of a Tyrian father.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O porto de Jope",
+      "texto": "Jope era o principal porto da Judeia, a cerca de 30 milhas (uns 48 km) a noroeste de Jerusalém. Para lá iam em jangadas as madeiras cortadas no Líbano pelos homens de Hirão (2,16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joppa",
+      "original": "It was and still is the chief sea-port of Judea."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Jope fica a 54,9 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Joppa",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "O sândalo",
+      "texto": "A madeira que o MS chama \"sândalo\" (2,8) aparece no hebraico só no plural, almuggim, sinal de que vinha em pranchas. Alguns pensam que era o sândalo branco da Índia; outros, com alguma probabilidade, o sândalo vermelho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Almug",
+      "original": "in the Hebrew occurring only in the plural almuggim (indicating that the wood was brought in planks)"
+    },
+    {
+      "titulo": "O bato",
+      "texto": "Josefo, ao contar o trigo, o azeite e o vinho que Salomão mandava a Hirão (cf. 2,10), explica que o bato leva setenta e dois sextários.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.9",
+      "original": "now the bath is able to contain seventy-two sextaries"
+    }
+  ],
+  "revisado": false
+}
