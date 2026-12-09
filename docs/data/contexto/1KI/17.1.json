@@ -1,0 +1,118 @@
+{
+  "id": "1KI.17.1",
+  "quando": {
+    "ano": -909,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Elias.",
+    "fonte": "theographic:event/Prophecies of Elijah"
+  },
+  "lugares": [
+    {
+      "nome": "Galaad",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "torrente de Carit",
+      "versos": [
+        "17:3",
+        "17:5"
+      ],
+      "ident": "Wadi al Yabis",
+      "lat": 32.394722,
+      "lon": 35.591389,
+      "fonte": "openbible:Cherith"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "17:3",
+        "17:5"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Sarefta",
+      "versos": [
+        "17:9",
+        "17:10"
+      ],
+      "ident": "Sarepta",
+      "lat": 33.464227,
+      "lon": 35.295136,
+      "fonte": "openbible:Zarephath"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Elias",
+      "versos": [
+        "17:1",
+        "17:13",
+        "17:15",
+        "17:16",
+        "17:18",
+        "17:22",
+        "17:23",
+        "17:24"
+      ],
+      "resumo": "Chamado \"o Tesbita\", é o Elias do Novo Testamento. Aparece de repente em 17,1, levando a Acab uma mensagem do Senhor.",
+      "original": "is suddenly introduced to our notice in 1 Kings 17:1 as delivering a message from the Lord to Ahab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    },
+    {
+      "nome": "Acab",
+      "versos": [
+        "17:1"
+      ],
+      "resumo": "Foi repreendido severamente por Elias pela sua maldade; por isso irou-se contra o profeta e procurou matá-lo.",
+      "original": "His anger was on this account kindled against the prophet, and he sought to kill him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahab 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tesbita",
+      "texto": "Josefo diz que Elias era de Tesbon, uma terra de Galaad.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.2",
+      "original": "of Thesbon, a country in Gilead"
+    },
+    {
+      "titulo": "Carit",
+      "texto": "O nome quer dizer \"corte\" ou \"separação\": um desfiladeiro, leito de torrente que só corre no inverno.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cherith",
+      "original": "A cutting; separation; a gorge, a torrent-bed or winter-stream"
+    },
+    {
+      "titulo": "Sarefta",
+      "texto": "O nome quer dizer \"oficina de fundição\". Pequena cidade fenícia, a cerca de uma milha (uns 1,6 km) da costa, quase a meio caminho entre Tiro e Sidónia; no Novo Testamento chama-se Sarepta (Lc 4,26). Pelas coordenadas do OpenBible, Sarefta fica a 12,9 km de Sidónia.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Zarephath",
+        "openbible:Zarephath",
+        "openbible:Sidon"
+      ],
+      "original": "a small Phoenician town, now Surafend, about a mile from the coast, almost midway on the road between Tyre and Sidon"
+    },
+    {
+      "titulo": "A seca em Menandro",
+      "texto": "Josefo diz que o historiador Menandro, ao narrar os feitos de Etbaal, rei dos tírios, fala de uma falta de chuva que durou um ano inteiro.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.2",
+      "original": "Under him there was a want of rain from the month Hyperberetmus till the month Hyperberetmus of the year following"
+    }
+  ],
+  "revisado": false
+}

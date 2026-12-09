@@ -1,0 +1,122 @@
+{
+  "id": "1KI.20.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Síria",
+      "versos": [
+        "20:1",
+        "20:20",
+        "20:21",
+        "20:22",
+        "20:23",
+        "20:26",
+        "20:28"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "20:1",
+        "20:10",
+        "20:17",
+        "20:34",
+        "20:43"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Afec",
+      "versos": [
+        "20:26",
+        "20:30"
+      ],
+      "ident": "Tel Ein Gev",
+      "lat": 32.783679,
+      "lon": 35.63729,
+      "fonte": "openbible:Aphek 3"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "20:34"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Benadad",
+      "versos": [
+        "20:1",
+        "20:2",
+        "20:5",
+        "20:9",
+        "20:10",
+        "20:16",
+        "20:17",
+        "20:20",
+        "20:26",
+        "20:30",
+        "20:32",
+        "20:33",
+        "20:34"
+      ],
+      "resumo": "Josefo chama-o \"filho de Adad\", rei dos sírios e de Damasco, e diz que os trinta e dois reis seus aliados eram de além do Eufrates.",
+      "original": "procured thirty-two kings beyond Euphrates to be his auxiliaries",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.14.1"
+    },
+    {
+      "nome": "Acab",
+      "versos": [
+        "20:2",
+        "20:13",
+        "20:14",
+        "20:34"
+      ],
+      "resumo": "Fez três campanhas contra Benadad II, rei de Damasco. Nas duas primeiras, que foram defensivas, alcançou vitória completa, e Benadad caiu nas suas mãos.",
+      "original": "In the first two, which were defensive, he gained a complete victory over Ben-hadad, who fell into his hands",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahab 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Afec",
+      "texto": "Cidade no caminho de Damasco para a Palestina, na planície a leste do Jordão, perto da qual Benadad foi derrotado (20,26.30). Pelas coordenadas do OpenBible, Afec fica a 70,0 km de Samaria.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Aphik 3",
+        "openbible:Aphek 3",
+        "openbible:Samaria 1"
+      ],
+      "original": "A town on the road from Damascus to Palestine, in the level plain east of Jordan"
+    },
+    {
+      "titulo": "Deus dos montes",
+      "texto": "Josefo diz que os conselheiros de Benadad lhe recomendaram não combater nos montes, porque o Deus de Israel era poderoso nesses lugares, mas na planície (cf. 20,23).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.14.3",
+      "original": "their God was potent in such places"
+    },
+    {
+      "titulo": "Cordas na cabeça",
+      "texto": "Josefo explica que ir vestido de saco e com cordas à volta da cabeça era o antigo modo de súplica entre os sírios (cf. 20,32).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.14.4",
+      "original": "for this was the ancient manner of supplication among the Syrians"
+    }
+  ],
+  "revisado": false
+}

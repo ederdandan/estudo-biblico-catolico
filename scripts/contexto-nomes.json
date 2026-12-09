@@ -7,7 +7,11 @@
     ],
     "Abel": "Abel",
     "Abiathar": "Abiatar",
-    "Abijah": "Abias",
+    "Abijah": [
+      "Abias",
+      "Abião",
+      "Abia"
+    ],
     "Abiud": "Abiud",
     "Abraham": [
       "Abraão",
@@ -718,7 +722,10 @@
     "Abishai": "Abisai",
     "Zeruiah": "Sarvia",
     "Joab": "Joab",
-    "Maachah": "Maoque",
+    "Maachah": [
+      "Maoque",
+      "Maaca"
+    ],
     "Malchi-shua": "Melquisua",
     "Ish-bosheth": "Isboset",
     "Asahel": "Asael",
@@ -776,7 +783,8 @@
     "Bichri": "Bocri",
     "Adoniram": [
       "Aduram",
-      "Adonirão"
+      "Adonirão",
+      "Adurão"
     ],
     "Ahilud": "Ailud",
     "Ira": [
@@ -810,8 +818,45 @@
     "Hadad": "Adad",
     "Rezon": "Razon",
     "Jeroboam": "Jeroboão",
-    "Ahijah": "Aias",
-    "Shishak": "Sesac"
+    "Ahijah": [
+      "Aias",
+      "Aia"
+    ],
+    "Shishak": "Sesac",
+    "Nebat": "Nabat",
+    "Shemaiah": "Semeias",
+    "Naamah": "Naama",
+    "Baasha": "Baasa",
+    "Ben-hadad": "Benadad",
+    "Tabrimon": "Tabremon",
+    "Hezion": "Hezion",
+    "Jehu": "Jeú",
+    "Hanani": "Hanani",
+    "Elah": "Ela",
+    "Zimri": "Zambri",
+    "Arza": "Arsa",
+    "Omri": "Anri",
+    "Tibni": "Tebni",
+    "Ginath": "Ginet",
+    "Shemer": "Samer",
+    "Ahab": "Acab",
+    "Ethbaal": "Etbaal",
+    "Hiel": "Hiel",
+    "Abiram": "Abirão",
+    "Segub": "Segub",
+    "Obadiah": "Abdias",
+    "Hazael": "Hazael",
+    "Nimshi": "Namsi",
+    "Shaphat": "Safat",
+    "Naboth": "Nabot",
+    "Micaiah": "Miqueias",
+    "Imla": "Jemla",
+    "Zedekiah": "Sedecias",
+    "Chenaanah": "Canaana",
+    "Joash": "Joas",
+    "Ahaziah": "Ocozias",
+    "Azubah": "Azuba",
+    "Shilhi": "Salai"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -907,7 +952,10 @@
     "Tiberias": "Tiberíades",
     "Trachonitis": "Traconítida",
     "Tyre": "Tiro",
-    "Zarephath": "Sarepta",
+    "Zarephath": [
+      "Sarepta",
+      "Sarefta"
+    ],
     "Zebulun": "Zabulon",
     "Zion": "Sião",
     "Pontus": "Ponto",
@@ -1393,7 +1441,10 @@
     "Harod": "fonte Harad",
     "Moreh (little Hermon)": "colina de Moré",
     "Beth-shittah": "Betseta",
-    "Abel-meholah": "Abelmehula",
+    "Abel-meholah": [
+      "Abelmehula",
+      "Abelmeula"
+    ],
     "Tabbath": "Tebat",
     "Beth-barah": "Betbera",
     "Nobah": "Nobe",
@@ -1539,6 +1590,14 @@
     "Ophir": "Ofir",
     "Sheba": "Sabá",
     "Kue": "Coa",
-    "Zeredah": "Sareda"
+    "Zeredah": "Sareda",
+    "Abel-beth-maacah": "Abelcasa de Maaca",
+    "Chinneroth": "Cenerot",
+    "Chinnereth": "Cenerot",
+    "Ijon": "Alon",
+    "Gibbethon": "Gebeton",
+    "Tishbe": "Tesbita",
+    "Cherith": "Carit",
+    "Mount Carmel": "monte Carmelo"
   }
 }

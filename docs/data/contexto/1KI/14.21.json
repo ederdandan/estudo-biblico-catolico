@@ -1,0 +1,298 @@
+{
+  "id": "1KI.14.21",
+  "quando": {
+    "ano": -955,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo do reinado de Asa (15,9).",
+    "fonte": "theographic:event/Reign of Asa"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "14:21",
+        "14:25",
+        "15:2",
+        "15:4",
+        "15:10"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "14:25"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "14:31",
+        "15:8",
+        "15:24"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    },
+    {
+      "nome": "Cedron",
+      "versos": [
+        "15:13"
+      ],
+      "ident": "Kidron River",
+      "lat": 31.780278,
+      "lon": 35.24,
+      "fonte": "openbible:Kidron"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "15:17",
+        "15:21",
+        "15:22"
+      ],
+      "ident": "Al Ram",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 1"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "15:18"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "15:18"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Alon",
+      "versos": [
+        "15:20"
+      ],
+      "ident": "Tell Dibbine",
+      "lat": 33.345278,
+      "lon": 35.59,
+      "fonte": "openbible:Ijon"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "15:20"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Abelcasa de Maaca",
+      "versos": [
+        "15:20"
+      ],
+      "ident": "Tel Abel Beth Maacah",
+      "lat": 33.258051,
+      "lon": 35.581007,
+      "fonte": "openbible:Abel-beth-maacah"
+    },
+    {
+      "nome": "Cenerot",
+      "versos": [
+        "15:20"
+      ],
+      "ident": "Tel Kinrot",
+      "lat": 32.869444,
+      "lon": 35.538333,
+      "fonte": "openbible:Chinnereth"
+    },
+    {
+      "nome": "Tersa",
+      "versos": [
+        "15:21"
+      ],
+      "ident": "Tell el Farah",
+      "lat": 32.2874,
+      "lon": 35.3378,
+      "fonte": "openbible:Tirzah"
+    },
+    {
+      "nome": "Gabaa de Benjamim",
+      "versos": [
+        "15:22"
+      ],
+      "ident": "Jaba",
+      "lat": 31.8575,
+      "lon": 35.261111,
+      "fonte": "openbible:Geba 1"
+    },
+    {
+      "nome": "Masfa",
+      "versos": [
+        "15:22"
+      ],
+      "ident": "Tell en Nasbeh",
+      "lat": 31.885136,
+      "lon": 35.216417,
+      "fonte": "openbible:Mizpah 3"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Naama",
+      "versos": [
+        "14:21",
+        "14:31"
+      ],
+      "resumo": "Filha do rei de Amon e uma das mulheres de Salomão; parece ter sido a única que lhe deu um filho, Roboão (14,21.31).",
+      "original": "The daughter of the king of Ammon, one of the wives of Solomon, the only one who appears to have borne him a son",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naamah 2"
+    },
+    {
+      "nome": "Sesac",
+      "versos": [
+        "14:25"
+      ],
+      "resumo": "Josefo diz que Sesac veio com mil e duzentos carros, sessenta mil cavaleiros e quatrocentos mil soldados a pé, na maior parte líbios e etíopes.",
+      "original": "he had one thousand two hundred chariots in number that followed him, and threescore thousand horsemen, and four hundred thousand footmen",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.10.2"
+    },
+    {
+      "nome": "Abião",
+      "versos": [
+        "14:31",
+        "15:1",
+        "15:7",
+        "15:8"
+      ],
+      "resumo": "Filho de Roboão, a quem sucedeu no trono de Judá; em 1Cr 3,10 chama-se Abias, e aqui, Abião (14,31; 15,1-8).",
+      "original": "He is also called Abijam (1 Kings 14:31; 15:1-8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abijah 5"
+    },
+    {
+      "nome": "Maaca",
+      "versos": [
+        "15:2",
+        "15:10",
+        "15:13"
+      ],
+      "resumo": "Filha de Absalão, terceira mulher de Roboão e mãe de Abião (15,2).",
+      "original": "the third wife of Rehoboam, and mother of Abijam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Maachah 3"
+    },
+    {
+      "nome": "Asa",
+      "versos": [
+        "15:8",
+        "15:9",
+        "15:11",
+        "15:13",
+        "15:14",
+        "15:16",
+        "15:17",
+        "15:18",
+        "15:20",
+        "15:22",
+        "15:23",
+        "15:24"
+      ],
+      "resumo": "O nome quer dizer \"médico\". Filho de Abião e neto de Roboão, foi o terceiro rei de Judá. Foi zeloso do culto do verdadeiro Deus e tirou do país a idolatria (15,11-14).",
+      "original": "Physician, son of Abijah and grandson of Rehoboam, was the third king of Judah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asa"
+    },
+    {
+      "nome": "Benadad",
+      "versos": [
+        "15:18",
+        "15:20"
+      ],
+      "resumo": "Rei da Síria a quem Asa, rei de Judá, recorreu para invadir Israel (15,18).",
+      "original": "The king of Syria whom Asa, king of Judah, employed to invade Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ben-hadad 1"
+    },
+    {
+      "nome": "Tabremon",
+      "versos": [
+        "15:18"
+      ],
+      "resumo": "O nome quer dizer \"Remon é bom\". Pai de Benadad, rei da Síria.",
+      "original": "Good is Rimmon, the father of Benhadad, king of Syria",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabrimon"
+    },
+    {
+      "nome": "Hezion",
+      "versos": [
+        "15:18"
+      ],
+      "resumo": "O nome quer dizer \"visão\". Pai de Tabremon e avô de Benadad, rei da Síria.",
+      "original": "Vision, the father of Tabrimon, and grandfather of Ben-hadad, king of Syria",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hezion"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sesac e Heródoto",
+      "texto": "Josefo diz que Heródoto se enganou a respeito de Sesac e atribuiu os feitos dele a Sesóstris.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.10.2",
+      "original": "concerning whom Herodotus was mistaken, and applied his actions to Sesostris"
+    },
+    {
+      "titulo": "Rama",
+      "texto": "Josefo diz que Rama ficava a quarenta estádios de Jerusalém. Pelas coordenadas do OpenBible, Rama fica a 8,6 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 8.12.3",
+        "openbible:Ramah 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "which was forty furlongs distant from Jerusalem"
+    },
+    {
+      "titulo": "Abelcasa de Maaca",
+      "texto": "O nome quer dizer \"prado da casa de Maaca\". Cidade do norte, perto de Dan e de Alon, na tribo de Neftali; em outro lugar chama-se Abel-Maim, \"prado das águas\" (2Cr 16,4). Pelas coordenadas do OpenBible, fica a 6,7 km de Dan.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Abel-beth-maachah",
+        "openbible:Abel-beth-maacah",
+        "openbible:Dan"
+      ],
+      "original": "It is elsewhere called Abel-maim, meadow of the waters, (2 Chr. 16:4)."
+    },
+    {
+      "titulo": "Cenerot",
+      "texto": "Cidade fortificada perto da margem do lago da Galileia. Parece ter dado nome a uma região, como se vê em 15,20, onde o nome está no plural.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chinnereth",
+      "original": "The town seems to have given its name to a district, as appears from 1 Kings 15:20, where the plural form of the word is used."
+    }
+  ],
+  "revisado": false
+}

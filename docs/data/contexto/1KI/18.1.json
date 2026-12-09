@@ -1,0 +1,174 @@
+{
+  "id": "1KI.18.1",
+  "quando": {
+    "ano": -909,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Elias.",
+    "fonte": "theographic:event/Prophecies of Elijah"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "18:2"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "monte Carmelo",
+      "versos": [
+        "18:19",
+        "18:20",
+        "18:42"
+      ],
+      "ident": "Mount Carmel",
+      "lat": 32.6725,
+      "lon": 35.023333,
+      "fonte": "openbible:Mount Carmel"
+    },
+    {
+      "nome": "torrente de Cison",
+      "versos": [
+        "18:40"
+      ],
+      "ident": "Kishon River",
+      "lat": 32.816667,
+      "lon": 35.033333,
+      "fonte": "openbible:Kishon"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "18:45",
+        "18:46"
+      ],
+      "ident": "Tel Yizre’el",
+      "lat": 32.557853,
+      "lon": 35.327953,
+      "fonte": "openbible:Jezreel 2"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abdias",
+      "versos": [
+        "18:3",
+        "18:4",
+        "18:5",
+        "18:6",
+        "18:7",
+        "18:16"
+      ],
+      "resumo": "Chefe da casa do rei Acab (18,3). Num tempo de grande decadência religiosa, manteve-se fiel a Deus e protegeu os profetas do Senhor (18,4.13).",
+      "original": "Amid great spiritual degeneracy he maintained his fidelity to God, and interposed to protect The Lord’s prophets",
+      "origem": "ia+fonte",
+      "fonte": "easton:Obadiah 1"
+    },
+    {
+      "nome": "Acab",
+      "versos": [
+        "18:1",
+        "18:2",
+        "18:3",
+        "18:5",
+        "18:6",
+        "18:9",
+        "18:12",
+        "18:16",
+        "18:17",
+        "18:20",
+        "18:41",
+        "18:42",
+        "18:44",
+        "18:45",
+        "18:46"
+      ],
+      "resumo": "Josefo diz que Acab mandou procurar o profeta Elias por toda a terra habitada (cf. 18,10).",
+      "original": "when he had sent persons all over the habitable earth",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.4"
+    },
+    {
+      "nome": "Baal",
+      "versos": [
+        "18:19",
+        "18:21",
+        "18:22",
+        "18:25",
+        "18:26",
+        "18:40"
+      ],
+      "resumo": "Nome do principal deus masculino dos fenícios. O modo de oferecer sacrifícios dos seus sacerdotes está descrito em 18,25-29.",
+      "original": "Their mode of offering sacrifices is described in 1 Kings 18:25-29.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal 1"
+    },
+    {
+      "nome": "Elias",
+      "versos": [
+        "18:1",
+        "18:2",
+        "18:7",
+        "18:8",
+        "18:11",
+        "18:14",
+        "18:15",
+        "18:16",
+        "18:17",
+        "18:21",
+        "18:22",
+        "18:25",
+        "18:27",
+        "18:30",
+        "18:31",
+        "18:36",
+        "18:40",
+        "18:41",
+        "18:42",
+        "18:46"
+      ],
+      "resumo": "Josefo diz que o fogo veio do céu e consumiu o sacrifício até a própria água arder.",
+      "original": "till the very water was set on fire",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O Carmelo",
+      "texto": "Promontório do centro da Palestina, formado por várias colinas ligadas que vão da planície de Esdrelon até o mar, por umas 12 milhas (uns 19 km) ou mais. Pelas coordenadas do OpenBible, o monte Carmelo fica a 31,2 km de Jezrael.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Carmel 1",
+        "openbible:Mount Carmel",
+        "openbible:Jezreel 2"
+      ],
+      "original": "A prominent headland of Central Palestine, consisting of several connected hills extending from the plain of Esdraelon to the sea, a distance of some 12 miles or more."
+    },
+    {
+      "titulo": "O rio da matança",
+      "texto": "O Cison é uma torrente de inverno que deságua no Mediterrâneo ao pé do Carmelo. O seu nome moderno é Nahr el-Mokattah, \"o rio da matança\" (cf. 18,40).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kishon",
+      "original": "It bears the modern name of Nahr el-Mokattah, i.e., “the river of slaughter” (comp. 1 Kings 18:40)."
+    },
+    {
+      "titulo": "A nuvenzinha",
+      "texto": "Josefo diz que o servo viu no céu uma coisa pequena e negra, não maior que o pé de um homem (cf. 18,44).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.6",
+      "original": "he saw a small black thing in the sky, not larger than a man's foot"
+    },
+    {
+      "titulo": "Jezrael",
+      "texto": "Cidade de Issacar onde os reis de Israel residiam muitas vezes (18,45; 21,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jezreel 1",
+      "original": "A town of Issachar (Josh. 19:18), where the kings of Israel often resided"
+    }
+  ],
+  "revisado": false
+}

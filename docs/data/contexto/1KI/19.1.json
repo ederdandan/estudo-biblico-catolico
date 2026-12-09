@@ -1,0 +1,152 @@
+{
+  "id": "1KI.19.1",
+  "quando": {
+    "ano": -909,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Elias.",
+    "fonte": "theographic:event/Prophecies of Elijah"
+  },
+  "lugares": [
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "19:3"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Horeb",
+      "versos": [
+        "19:8"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "19:15"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "19:15"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Abelmeula",
+      "versos": [
+        "19:16"
+      ],
+      "ident": "Tell Abu Sus",
+      "lat": 32.3743,
+      "lon": 35.56089,
+      "fonte": "openbible:Abel-meholah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Elias",
+      "versos": [
+        "19:1",
+        "19:2",
+        "19:9",
+        "19:13",
+        "19:19",
+        "19:20",
+        "19:21"
+      ],
+      "resumo": "Fugiu para Bersabé e dali andou sozinho pelo deserto um dia de caminho, e sentou-se desanimado debaixo de um junípero (19,3-4).",
+      "original": "He therefore fled in alarm to Beersheba, and thence went alone a day’s journey into the wilderness, and sat down in despondency under a juniper tree.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    },
+    {
+      "nome": "Jezabel",
+      "versos": [
+        "19:1",
+        "19:2"
+      ],
+      "resumo": "Josefo diz que Jezabel mandou mensageiros a Elias e por eles o ameaçou de morte, porque ele tinha matado os profetas dela.",
+      "original": "sent messengers to him, and by them threatened to kill him, as he had destroyed her prophets",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.7"
+    },
+    {
+      "nome": "Hazael",
+      "versos": [
+        "19:15",
+        "19:17"
+      ],
+      "resumo": "Oficial de Benadad II, rei da Síria, que chegou ao trono, conforme a palavra do Senhor a Elias (19,15), depois de matar o rei (2Rs 8,15).",
+      "original": "an officer of Ben-hadad II., king of Syria, who ultimately came to the throne",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hazael"
+    },
+    {
+      "nome": "Jeú",
+      "versos": [
+        "19:16",
+        "19:17"
+      ],
+      "resumo": "Rei de Israel, filho de Josafat e neto de Namsi (2Rs 9,2).",
+      "original": "King of Israel, the son of Jehoshaphat (2 Kings 9:2), and grandson of Nimshi.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehu 4"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "19:16",
+        "19:17",
+        "19:19"
+      ],
+      "resumo": "O nome quer dizer \"Deus é a sua salvação\". Filho de Safat, de Abelmeula. No caminho do Sinai para Damasco, Elias encontrou-o na sua terra, a lavrar com doze juntas de bois (19,19).",
+      "original": "On his way from Sinai to Damascus he found Elisha at his native place engaged in the labours of the field, ploughing with twelve yoke of oxen.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Horeb",
+      "texto": "Nome geral da cordilheira de que o Sinai era um dos cumes. Pelas coordenadas do OpenBible, o Horeb fica a 312,2 km de Bersabé.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Horeb",
+        "openbible:Mount Horeb",
+        "openbible:Beersheba 1"
+      ],
+      "original": "a general name for the whole mountain range of which Sinai was one of the summits"
+    },
+    {
+      "titulo": "Abelmeula",
+      "texto": "O nome quer dizer \"prado da dança\". Terra natal e residência do profeta Eliseu, não longe de Betsan, na tribo de Issacar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abel-meholah",
+      "original": "Meadow of dancing, or the dancing-meadow, the birth-place and residence of the prophet Elisha"
+    },
+    {
+      "titulo": "Discípulo e servo",
+      "texto": "Josefo diz que Eliseu, depois de se despedir dos pais, seguiu Elias e foi seu discípulo e servo por toda a vida.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.7",
+      "original": "became the disciple and the servant of Elijah all the days of his life"
+    }
+  ],
+  "revisado": false
+}

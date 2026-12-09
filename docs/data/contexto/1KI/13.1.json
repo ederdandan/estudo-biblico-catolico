@@ -1,0 +1,85 @@
+{
+  "id": "1KI.13.1",
+  "quando": {
+    "ano": -974,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Jeroboão, a que o Theographic dá vinte e dois anos.",
+    "fonte": "theographic:event/Reign of Jeroboam I"
+  },
+  "lugares": [
+    {
+      "nome": "Betel",
+      "versos": [
+        "13:1",
+        "13:4",
+        "13:10",
+        "13:11",
+        "13:25",
+        "13:32"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "13:32"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jeroboão",
+      "versos": [
+        "13:1",
+        "13:4",
+        "13:33",
+        "13:34"
+      ],
+      "resumo": "Josefo diz que Jeroboão quis celebrar a festa em Betel e ser ele mesmo o sumo sacerdote, subindo ao altar com os seus sacerdotes.",
+      "original": "undertook to be high priest himself",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.5"
+    },
+    {
+      "nome": "Josias",
+      "versos": [
+        "13:2"
+      ],
+      "resumo": "Rei de Judá, filho de Amon, cuja história está em 2Rs 22–23. Destacou-se por começar uma guerra de extermínio contra a idolatria dominante.",
+      "original": "He distinguished himself by beginning a war of extermination against the prevailing idolatry",
+      "origem": "ia+fonte",
+      "fonte": "easton:Josiah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Jadon",
+      "texto": "Josefo chama Jadon ao homem de Deus e diz que ele veio de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.5",
+      "original": "a prophet, whose name was Jadon, was sent by God, and came to him from Jerusalem"
+    },
+    {
+      "titulo": "O ciúme do velho profeta",
+      "texto": "Josefo diz que o velho profeta de Betel foi atrás do homem de Deus por medo de que o forasteiro ficasse mais estimado pelo rei do que ele.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.9.1",
+      "original": "he was afraid that this stranger and prophet should be in better esteem with the king than himself"
+    },
+    {
+      "titulo": "Os ossos juntos",
+      "texto": "Josefo diz que o velho profeta quis ser sepultado com o homem de Deus para não ser maltratado depois da morte, porque então não se poderiam distinguir os ossos de um e de outro (cf. 13,31).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.9.1",
+      "original": "the bones not being then to be distinguished asunder"
+    }
+  ],
+  "revisado": false
+}

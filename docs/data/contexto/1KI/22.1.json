@@ -1,0 +1,141 @@
+{
+  "id": "1KI.22.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Síria",
+      "versos": [
+        "22:1",
+        "22:3",
+        "22:11",
+        "22:31",
+        "22:35"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Ramot de Galaad",
+      "versos": [
+        "22:3",
+        "22:4",
+        "22:6",
+        "22:12",
+        "22:15",
+        "22:20",
+        "22:29"
+      ],
+      "ident": "Tall er Rumeith",
+      "lat": 32.499852,
+      "lon": 36.014988,
+      "fonte": "openbible:Ramoth-gilead"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "22:10",
+        "22:37",
+        "22:38"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Miqueias",
+      "versos": [
+        "22:8",
+        "22:9",
+        "22:13",
+        "22:14",
+        "22:15",
+        "22:24",
+        "22:25",
+        "22:26",
+        "22:28"
+      ],
+      "resumo": "O nome quer dizer \"quem é como Jeová?\". Filho de Jemla, profeta fiel de Samaria (22,8-28). Foi tirado da prisão, onde estava provavelmente por alguma predição desagradável a Acab.",
+      "original": "He was sent for from prison, where he had been confined, probably on account of some prediction disagreeable to Ahab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Micaiah"
+    },
+    {
+      "nome": "Sedecias",
+      "versos": [
+        "22:11",
+        "22:24"
+      ],
+      "resumo": "Filho de Canaana, falso profeta nos dias de Acab (22,11.24).",
+      "original": "The son of Chenaanah, a false prophet in the days of Ahab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zedekiah 2"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "22:26"
+      ],
+      "resumo": "Governador de Samaria no tempo de Acab. O profeta Miqueias foi entregue à sua guarda (22,26).",
+      "original": "The governor of Samaria in the time of Ahab.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amon 1"
+    },
+    {
+      "nome": "Josafat",
+      "versos": [
+        "22:2",
+        "22:4",
+        "22:5",
+        "22:7",
+        "22:8",
+        "22:10",
+        "22:18",
+        "22:29",
+        "22:30",
+        "22:32"
+      ],
+      "resumo": "Josefo diz que Josafat percebeu, pelas palavras dos profetas de Acab, que eram falsos profetas, e por isso perguntou se não havia outro (cf. 22,7).",
+      "original": "understanding by their words that they were false prophets",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.15.4"
+    },
+    {
+      "nome": "Acab",
+      "versos": [
+        "22:20",
+        "22:39",
+        "22:40"
+      ],
+      "resumo": "Entrou na batalha disfarçado, para escapar aos inimigos, mas foi atravessado por uma flecha atirada \"à sorte\" (22,30-34).",
+      "original": "Ahab went into the battle disguised, that he might if possible escape the notice of his enemies",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahab 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ramot de Galaad",
+      "texto": "O nome quer dizer \"alturas de Galaad\". Cidade de refúgio a leste do Jordão (Dt 4,43; Js 20,8). Pelas coordenadas do OpenBible, Ramot de Galaad fica a 80,9 km de Samaria.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Ramoth-gilead",
+        "openbible:Ramoth-gilead",
+        "openbible:Samaria 1"
+      ],
+      "original": "Heights of Gilead, a city of refuge on the east of Jordan"
+    },
+    {
+      "titulo": "Três anos de paz",
+      "texto": "Josefo diz que a paz entre Acab e o rei da Síria tinha durado três anos, desde que o capturara (cf. 22,1).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.15.3",
+      "original": "which had lasted three years, from the time he had taken him captive till that day"
+    }
+  ],
+  "revisado": false
+}

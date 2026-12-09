@@ -1,0 +1,119 @@
+{
+  "id": "1KI.21.1",
+  "quando": {
+    "ano": -909,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Elias. O evento cobre 21,17-29.",
+    "fonte": "theographic:event/Prophecies of Elijah"
+  },
+  "lugares": [
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "21:1",
+        "21:18",
+        "21:23"
+      ],
+      "ident": "Tel Yizre’el",
+      "lat": 32.557853,
+      "lon": 35.327953,
+      "fonte": "openbible:Jezreel 2"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "21:1",
+        "21:18"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Nabot",
+      "versos": [
+        "21:1",
+        "21:2",
+        "21:3",
+        "21:4",
+        "21:6",
+        "21:7",
+        "21:8",
+        "21:9",
+        "21:12",
+        "21:13",
+        "21:14",
+        "21:15",
+        "21:16",
+        "21:18",
+        "21:19"
+      ],
+      "resumo": "O nome quer dizer \"frutos\". A vinha ficava junto do palácio de Acab (21,1-2). Nabot herdara-a dos pais, e nenhum israelita podia vender legalmente a sua propriedade (Lv 25,23).",
+      "original": "He had inherited it from his fathers, and no Israelite could lawfully sell his property",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naboth"
+    },
+    {
+      "nome": "Jezabel",
+      "versos": [
+        "21:5",
+        "21:7",
+        "21:11",
+        "21:14",
+        "21:15",
+        "21:23",
+        "21:25"
+      ],
+      "resumo": "Josefo diz que Jezabel mandou pôr Nabot à frente da assembleia por ele ser de família ilustre.",
+      "original": "because he was of an illustrious family",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.8"
+    },
+    {
+      "nome": "Acab",
+      "versos": [
+        "21:1",
+        "21:2",
+        "21:3",
+        "21:4",
+        "21:8",
+        "21:15",
+        "21:16",
+        "21:18",
+        "21:20",
+        "21:21",
+        "21:24",
+        "21:25",
+        "21:27",
+        "21:29"
+      ],
+      "resumo": "Josefo diz que Acab, arrependido, vestiu saco, andou descalço e não quis tocar em comida (cf. 21,27).",
+      "original": "he put on sackcloth, and went barefoot",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.8"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Outro campo em troca",
+      "texto": "Josefo diz que Acab deixou Nabot escolher qualquer outro dos seus campos em troca, se não quisesse aceitar dinheiro.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.13.8",
+      "original": "he gave him leave to choose any of his other fields in its stead"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Jezrael fica a 33,7 km de Samaria.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jezreel 2",
+        "openbible:Samaria 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

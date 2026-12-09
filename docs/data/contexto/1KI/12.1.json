@@ -1,0 +1,141 @@
+{
+  "id": "1KI.12.1",
+  "quando": {
+    "ano": -974,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo do reinado de Roboão, a que o Theographic dá dezessete anos.",
+    "fonte": "theographic:event/Reign of Rehoboam"
+  },
+  "lugares": [
+    {
+      "nome": "Siquém",
+      "versos": [
+        "12:1"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "12:2",
+        "12:20"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "12:15"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "12:18",
+        "12:21"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Roboão",
+      "versos": [
+        "12:1",
+        "12:3",
+        "12:6",
+        "12:12",
+        "12:17",
+        "12:18",
+        "12:21",
+        "12:23"
+      ],
+      "resumo": "Filho de Salomão e de Naama, a Amonita (14,21). O peso dos tributos no reinado de Salomão tinha sido muito opressivo, e por isso o povo se reuniu em Siquém e pediu ao rei que o aliviasse (12,4).",
+      "original": "The burden of taxation to which they had been subjected during Solomon’s reign was very oppressive, and therefore the people assembled at Shechem and demanded from the king an alleviation of their burdens.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rehoboam"
+    },
+    {
+      "nome": "Jeroboão",
+      "versos": [
+        "12:2",
+        "12:3",
+        "12:12",
+        "12:15",
+        "12:20"
+      ],
+      "resumo": "Josefo diz que, morto Salomão, os chefes do povo mandaram logo chamar Jeroboão do Egipto.",
+      "original": "the rulers of the multitude sent immediately into Egypt, and called back Jeroboam",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.1"
+    },
+    {
+      "nome": "Nabat",
+      "versos": [
+        "12:2",
+        "12:15"
+      ],
+      "resumo": "O nome quer dizer \"vista\" ou \"aspecto\". Pai de Jeroboão, rei de Israel.",
+      "original": "Sight; aspect, the father of Jeroboam, the king of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nebat"
+    },
+    {
+      "nome": "Adurão",
+      "versos": [
+        "12:18"
+      ],
+      "resumo": "Era o encarregado dos tributos. Foi apedrejado pelos israelitas depois que se revoltaram contra Roboão (12,18). Também se chama Adonirão (4,6).",
+      "original": "He was stoned by the Israelites after they had revolted from Rehoboam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadoram 3"
+    },
+    {
+      "nome": "Semeias",
+      "versos": [
+        "12:22"
+      ],
+      "resumo": "Profeta do reinado de Roboão (12,22-24).",
+      "original": "A prophet in the reign of Rehoboam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shemaiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O dedo mínimo",
+      "texto": "Josefo põe na resposta aconselhada pelos jovens que o dedo mínimo de Roboão seria mais grosso que os lombos do pai (cf. 12,10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.2",
+      "original": "That his little finger should be thicker than his father's loins"
+    },
+    {
+      "titulo": "Só o Templo",
+      "texto": "Josefo diz que o povo gritou que deixava a Roboão apenas o Templo que o pai dele construíra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.3",
+      "original": "We only leave to Rehoboam the temple which his father built"
+    },
+    {
+      "titulo": "Siquém",
+      "texto": "Ficava no vale estreito e abrigado entre o monte Hebal, ao norte, e o monte Garizim, ao sul.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shechem 3",
+      "original": "It stood in the narrow sheltered valley between Ebal on the north and Gerizim on the south"
+    }
+  ],
+  "revisado": false
+}

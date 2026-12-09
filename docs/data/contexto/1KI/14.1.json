@@ -1,0 +1,96 @@
+{
+  "id": "1KI.14.1",
+  "quando": {
+    "ano": -974,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Jeroboão, a que o Theographic dá vinte e dois anos.",
+    "fonte": "theographic:event/Reign of Jeroboam I"
+  },
+  "lugares": [
+    {
+      "nome": "Silo",
+      "versos": [
+        "14:2",
+        "14:4"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Tersa",
+      "versos": [
+        "14:17"
+      ],
+      "ident": "Tell el Farah",
+      "lat": 32.2874,
+      "lon": 35.3378,
+      "fonte": "openbible:Tirzah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abia",
+      "versos": [
+        "14:1"
+      ],
+      "resumo": "Filho de Jeroboão. Só nele, de toda a casa de Jeroboão, se achou alguma coisa boa para com o Senhor, e por isso só ele iria em paz para a sepultura (14,13).",
+      "original": "he only would come to his grave in peace",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abijah 6"
+    },
+    {
+      "nome": "Aias",
+      "versos": [
+        "14:2",
+        "14:4",
+        "14:5",
+        "14:6",
+        "14:18"
+      ],
+      "resumo": "Josefo diz que Aias tinha os olhos enfraquecidos pela velhice quando a mulher de Jeroboão chegou à sua casa, em Silo (cf. 14,4).",
+      "original": "his eyes being then dim with age",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.11.1"
+    },
+    {
+      "nome": "Nadab",
+      "versos": [
+        "14:20"
+      ],
+      "resumo": "Filho e sucessor de Jeroboão, rei de Israel (14,20).",
+      "original": "The son and successor of Jeroboam, the king of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nadab 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O disfarce",
+      "texto": "Josefo diz que Jeroboão mandou a mulher tirar as suas vestes e pôr as de uma pessoa comum.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.11.1",
+      "original": "he enjoined his wife to lay aside her robes, and to take the garments belonging to a private person"
+    },
+    {
+      "titulo": "Além do Eufrates",
+      "texto": "Onde o MS diz que o povo seria disperso \"para além do rio\" (14,15), Josefo diz que seria espalhado pelas terras além do Eufrates.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.11.1",
+      "original": "shall be scattered into the places beyond Euphrates"
+    },
+    {
+      "titulo": "Tersa",
+      "texto": "Antiga cidade real dos cananeus. Jeroboão escolheu-a para residência, mudando-se de Siquém, e foi a principal residência dos reis de Israel até Anri tomar Samaria. Pelas coordenadas do OpenBible, Tersa fica a 26,2 km de Silo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Tirza 1",
+        "openbible:Tirzah",
+        "openbible:Shiloh"
+      ],
+      "original": "Jeroboam chose it for his residence, and he removed to it from Shechem"
+    }
+  ],
+  "revisado": false
+}

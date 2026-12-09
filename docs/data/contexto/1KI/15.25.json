@@ -1,0 +1,273 @@
+{
+  "id": "1KI.15.25",
+  "quando": {
+    "ano": -953,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo do reinado de Nadab (15,25).",
+    "fonte": "theographic:event/Reign of Nadab"
+  },
+  "lugares": [
+    {
+      "nome": "Gebeton",
+      "versos": [
+        "15:27",
+        "16:15",
+        "16:17"
+      ],
+      "ident": "Tell Melat",
+      "lat": 31.856389,
+      "lon": 34.865556,
+      "fonte": "openbible:Gibbethon"
+    },
+    {
+      "nome": "Tersa",
+      "versos": [
+        "15:33",
+        "16:6",
+        "16:8",
+        "16:9",
+        "16:15",
+        "16:17",
+        "16:23"
+      ],
+      "ident": "Tell el Farah",
+      "lat": 32.2874,
+      "lon": 35.3378,
+      "fonte": "openbible:Tirzah"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "16:24",
+        "16:28",
+        "16:29",
+        "16:32"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "16:34"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "16:34"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Nadab",
+      "versos": [
+        "15:25",
+        "15:27",
+        "15:31"
+      ],
+      "resumo": "Estava com todo o Israel cercando Gebeton, cidade do sul de Dan (Js 19,44), quando estalou uma conspiração no exército, e Baasa o matou (15,27).",
+      "original": "While engaged with all Israel in laying siege to Gibbethon, a town of southern Dan (Josh. 19:44), a conspiracy broke out in his army",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nadab 2"
+    },
+    {
+      "nome": "Baasa",
+      "versos": [
+        "15:27",
+        "15:28",
+        "15:32",
+        "15:33",
+        "16:1",
+        "16:3",
+        "16:4",
+        "16:5",
+        "16:6",
+        "16:7",
+        "16:8",
+        "16:11",
+        "16:12",
+        "16:13"
+      ],
+      "resumo": "Terceiro rei de Israel separado e fundador da sua segunda dinastia. Por causa das suas idolatrias, a família foi exterminada, conforme a palavra do profeta Jeú (16,3-4.10-13).",
+      "original": "On account of his idolatries his family was exterminated, according to the word of the prophet Jehu",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baasha"
+    },
+    {
+      "nome": "Jeú",
+      "versos": [
+        "16:1",
+        "16:7",
+        "16:12"
+      ],
+      "resumo": "Filho de Hanani, profeta de Judá, que pronunciou a sentença de Deus contra Baasa, rei de Israel (16,1-7).",
+      "original": "The son of Hanani, a prophet of Judah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehu 3"
+    },
+    {
+      "nome": "Hanani",
+      "versos": [
+        "16:1",
+        "16:7"
+      ],
+      "resumo": "Profeta enviado a repreender o rei Asa por se aliar a Benadad (2Cr 16,1-10). Provavelmente era o pai do profeta Jeú (16,7).",
+      "original": "He was probably the father of the prophet Jehu",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hanani 2"
+    },
+    {
+      "nome": "Ela",
+      "versos": [
+        "16:6",
+        "16:8",
+        "16:13",
+        "16:14"
+      ],
+      "resumo": "Filho e sucessor de Baasa. Foi morto, embriagado, por Zambri, um dos comandantes dos seus carros, e foi o último rei da linhagem de Baasa.",
+      "original": "He was killed while drunk by Zimri, one of the captains of his chariots, and was the last king of the line of Baasha.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elah 4"
+    },
+    {
+      "nome": "Zambri",
+      "versos": [
+        "16:9",
+        "16:10",
+        "16:12",
+        "16:15",
+        "16:16",
+        "16:18",
+        "16:20"
+      ],
+      "resumo": "Reinou só sete dias: Anri, eleito rei pelo exército, cercou Tersa, e Zambri pôs fogo no palácio e morreu entre as ruínas (16,15-18).",
+      "original": "He reigned only seven days, for Omri, whom the army elected as king, laid siege to Tirzah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zimri 2"
+    },
+    {
+      "nome": "Tebni",
+      "versos": [
+        "16:21",
+        "16:22"
+      ],
+      "resumo": "Filho de Ginet, homem de certa posição, escolhido rei por boa parte do povo. Disputou o trono com Anri durante quatro anos.",
+      "original": "For the period of four years he contended for the throne with Omri",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tibni"
+    },
+    {
+      "nome": "Anri",
+      "versos": [
+        "16:16",
+        "16:17",
+        "16:21",
+        "16:22",
+        "16:23",
+        "16:25",
+        "16:27",
+        "16:28",
+        "16:29",
+        "16:30"
+      ],
+      "resumo": "Firmou a sua dinastia no trono de tal modo que ela durou mais quatro reinados.",
+      "original": "He fixed his dynasty on the throne so firmly that it continued during four succeeding reigns.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Omri"
+    },
+    {
+      "nome": "Acab",
+      "versos": [
+        "16:28",
+        "16:29",
+        "16:30",
+        "16:33"
+      ],
+      "resumo": "Filho de Anri, a quem sucedeu como sétimo rei de Israel. Ao culto dos bezerros introduzido por Jeroboão acrescentou o de Baal.",
+      "original": "To the calf-worship introduced by Jeroboam he added the worship of Baal.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahab 1"
+    },
+    {
+      "nome": "Jezabel",
+      "versos": [
+        "16:31"
+      ],
+      "resumo": "Filha de Etbaal, rei dos Sidónios. Foi a primeira vez que um rei de Israel se aliou por casamento a uma princesa pagã.",
+      "original": "This was the “first time that a king of Israel had allied himself by marriage with a heathen princess",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jezebel"
+    },
+    {
+      "nome": "Etbaal",
+      "versos": [
+        "16:31"
+      ],
+      "resumo": "Rei de Sidónia e pai de Jezabel. Diz-se que foi também sacerdote de Astarte. Dido, a fundadora de Cartago, era sua neta.",
+      "original": "Dido, the founder of Carthage, was his granddaughter.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eth-baal"
+    },
+    {
+      "nome": "Hiel",
+      "versos": [
+        "16:34"
+      ],
+      "resumo": "Natural de Betel, reedificou (isto é, fortificou) Jericó uns setecentos anos depois da sua destruição pelos israelitas, e caiu sobre ele a maldição de Josué (Js 6,26).",
+      "original": "There fell on him for such an act the imprecation of Joshua",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Samaria",
+      "texto": "Anri comprou o monte a Samer por dois talentos de prata e construiu no seu cimo plano a cidade a que chamou Samaria, nova capital do reino em lugar de Tersa (16,24). Pelas coordenadas do OpenBible, Samaria fica a 13,5 km de Tersa.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Samaria",
+        "openbible:Samaria 1",
+        "openbible:Tirzah"
+      ],
+      "original": "Omri, the king of Israel, purchased this hill from Shemer its owner for two talents of silver"
+    },
+    {
+      "titulo": "Semereon",
+      "texto": "Josefo diz que Anri chamou a cidade Semereon, do nome de Semer, que lhe vendeu o monte, e que os gregos a chamam Samaria.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.12.5",
+      "original": "but he himself called it Semareon, from Semer, who sold him the mountain whereon he built it"
+    },
+    {
+      "titulo": "A casa de Anri",
+      "texto": "Nas inscrições assírias, Samaria costuma aparecer como Bet-Omri, \"a casa\" ou \"a cidade de Anri\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Omri",
+      "original": "“the house” or “city of Omri,” is the name usually found on Assyrian inscriptions"
+    },
+    {
+      "titulo": "Gebeton",
+      "texto": "O nome quer dizer \"altura\". Cidade dos filisteus no território de Dan, dada aos caatitas (Js 19,44; 21,23). Pelas coordenadas do OpenBible, Gebeton fica a 65,4 km de Tersa.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gibbethon",
+        "openbible:Gibbethon",
+        "openbible:Tirzah"
+      ],
+      "original": "A height, a city of the Philistines in the territory of Dan, given to the Kohathites"
+    }
+  ],
+  "revisado": false
+}

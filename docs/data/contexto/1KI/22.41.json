@@ -1,0 +1,131 @@
+{
+  "id": "1KI.22.41",
+  "quando": {
+    "ano": -913,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Josafat (22,41-51).",
+    "fonte": "theographic:event/Reign of Jehoshaphat"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "22:42"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "22:48"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Ofir",
+      "versos": [
+        "22:49"
+      ],
+      "ident": "southwestern Arabia",
+      "lat": 18.216667,
+      "lon": 42.5,
+      "fonte": "openbible:Ophir"
+    },
+    {
+      "nome": "Asiongaber",
+      "versos": [
+        "22:49"
+      ],
+      "ident": "Jezirat Faraun",
+      "lat": 29.462839,
+      "lon": 34.86005,
+      "fonte": "openbible:Ezion-geber"
+    },
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "22:51"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "22:52"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josafat",
+      "versos": [
+        "22:41",
+        "22:42",
+        "22:45",
+        "22:46",
+        "22:49",
+        "22:50",
+        "22:51",
+        "22:52"
+      ],
+      "resumo": "Filho e sucessor de Asa, rei de Judá. No terceiro ano do seu reinado, mandou sacerdotes e levitas pelo país para ensinar a lei ao povo (2Cr 17,7-9).",
+      "original": "In the third year of his reign he sent out priests and Levites over the land to instruct the people in the law",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoshaphat 5"
+    },
+    {
+      "nome": "Azuba",
+      "versos": [
+        "22:42"
+      ],
+      "resumo": "Filha de Salai e mãe do rei Josafat (22,42).",
+      "original": "The daughter of Shilhi, and mother of king Jehoshaphat",
+      "origem": "ia+fonte",
+      "fonte": "easton:Azubah 2"
+    },
+    {
+      "nome": "Ocozias",
+      "versos": [
+        "22:50",
+        "22:52"
+      ],
+      "resumo": "Filho e sucessor de Acab. Seguiu os conselhos da mãe, Jezabel, e imitou a maldade do pai (22,53).",
+      "original": "He followed the counsels of his mother Jezebel, and imitated in wickedness the ways of his father.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahaziah 1"
+    },
+    {
+      "nome": "Jorão",
+      "versos": [
+        "22:51"
+      ],
+      "resumo": "Filho mais velho e sucessor de Josafat, rei de Judá (22,51).",
+      "original": "The eldest son and successor of Jehoshaphat, king of Judah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoram 5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Asiongaber",
+      "texto": "Cidade e porto antigos no extremo nordeste do golfo de Ácaba, no mar Vermelho, perto de Ailat. Ali Salomão construiu navios (9,26), e ali naufragou a frota de Josafat (22,49).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ezion-geber",
+      "original": "here also Jehoshaphat’s fleet was shipwrecked"
+    }
+  ],
+  "revisado": false
+}

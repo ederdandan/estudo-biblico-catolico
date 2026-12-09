@@ -1,0 +1,133 @@
+{
+  "id": "1KI.12.25",
+  "quando": {
+    "ano": -974,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Jeroboão, a que o Theographic dá vinte e dois anos.",
+    "fonte": "theographic:event/Reign of Jeroboam I"
+  },
+  "lugares": [
+    {
+      "nome": "Siquém",
+      "versos": [
+        "12:25"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Fanuel",
+      "versos": [
+        "12:25"
+      ],
+      "ident": "Tell edh Dhahab esh Sherqiyeh",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Penuel"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "12:27",
+        "12:28"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "12:28"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "12:29",
+        "12:30",
+        "12:32",
+        "12:33"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "12:29",
+        "12:30"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jeroboão",
+      "versos": [
+        "12:25",
+        "12:26",
+        "12:32"
+      ],
+      "resumo": "Pôs bezerros de ouro em Dan e em Betel, os dois extremos do seu reino, e mandou que o povo não subisse mais a Jerusalém para adorar. Por isso ficou conhecido como aquele \"que fez pecar Israel\".",
+      "original": "erected at Dan and Bethel, the two extremities of his kingdom, “golden calves,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeroboam 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O medo de Jeroboão",
+      "texto": "Josefo diz que Jeroboão temia que o povo, indo a Jerusalém para a festa dos Tabernáculos, se arrependesse, fosse atraído pelo Templo e voltasse aos primeiros reis (cf. 12,26-27).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.8.4",
+      "original": "they would probably repent of what they had done, and be enticed by the temple"
+    },
+    {
+      "titulo": "Dan",
+      "texto": "Josefo diz que Dan ficava junto das nascentes do Jordão Menor. Pelas coordenadas do OpenBible, Dan fica a 152,4 km de Betel.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 8.8.4",
+        "openbible:Dan",
+        "openbible:Bethel 1"
+      ],
+      "original": "which last was at the fountains of the Lesser Jordan"
+    },
+    {
+      "titulo": "Fanuel",
+      "texto": "O nome quer dizer \"face de Deus\". Ficava a leste do Jordão, ao norte do rio Jaboc, não longe de Socot. Pelas coordenadas do OpenBible, Fanuel fica a 38,7 km de Siquém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Penuel",
+        "openbible:Penuel",
+        "openbible:Shechem"
+      ],
+      "original": "Face of God, a place not far from Succoth, on the east of the Jordan and north of the river Jabbok."
+    },
+    {
+      "titulo": "Betel",
+      "texto": "Ficava no centro da Palestina, a cerca de 10 milhas (uns 16 km) ao norte de Jerusalém. Pelas coordenadas do OpenBible, Betel fica a 16,3 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Bethel 1",
+        "openbible:Bethel 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "A place in Central Palestine, about 10 miles north of Jerusalem"
+    }
+  ],
+  "revisado": false
+}
