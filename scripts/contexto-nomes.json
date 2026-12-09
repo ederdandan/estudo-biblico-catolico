@@ -116,7 +116,10 @@
     "Janna": "Jane",
     "Jared": "Jared",
     "Jehoiachin": "Jeconias",
-    "Jehoiada": "Joiada",
+    "Jehoiada": [
+      "Joiada",
+      "Jojada"
+    ],
     "Jehoram": "Jorão",
     "Jehoshaphat": "Josafat",
     "Jeremiah": "Jeremias",
@@ -612,7 +615,10 @@
     "Achsah": "Axa",
     "Othniel": "Otoniel",
     "Ahiman": "Aiman",
-    "Talmai": "Tolmaí",
+    "Talmai": [
+      "Tolmaí",
+      "Tolomai"
+    ],
     "Zelophehad": "Salfaad",
     "Mahlah": "Maala",
     "Gershon": "Gerson",
@@ -729,14 +735,62 @@
     "Toi": "Tou",
     "Joram": "Jorão",
     "Zadok": "Sadoc",
-    "Benaiah": "Banaias",
-    "Shavsha": "Saraias",
+    "Benaiah": [
+      "Banaias",
+      "Banaia"
+    ],
+    "Shavsha": [
+      "Saraias",
+      "Siva"
+    ],
     "Ziba": "Siba",
     "Hanun": "Hanon",
     "Shobach": "Sobac",
     "Bathsheba": "Betsabé",
     "Eliam": "Elião",
-    "Jerubbesheth": "Jerobaal"
+    "Jerubbesheth": "Jerobaal",
+    "Jonadab": "Jonadab",
+    "Shammah": [
+      "Semaa",
+      "Sema"
+    ],
+    "Ammihud": "Amiud",
+    "Ahithophel": "Aquitofel",
+    "Ittai": [
+      "Etai",
+      "Itai"
+    ],
+    "Hushai": "Chusai",
+    "Shimei": "Semei",
+    "Gera": "Gera",
+    "Amasa": "Amasa",
+    "Shobi": "Sobi",
+    "Ammiel": "Amiel",
+    "Barzillai": "Berzelai",
+    "Cushi": "Cusi",
+    "Chimham": "Camaam",
+    "Sheba": "Seba",
+    "Bichri": "Bocri",
+    "Adoniram": "Aduram",
+    "Ahilud": "Ailud",
+    "Ira": [
+      "Ira",
+      "Hira"
+    ],
+    "Aiah": "Aia",
+    "Armoni": "Armoni",
+    "Ishbi-benob": "Jesbilbenob",
+    "Sibbechai": [
+      "Sobocai",
+      "Mobonai"
+    ],
+    "Sippai": "Saf",
+    "Elhanan": [
+      "Adeodato",
+      "Eleanan"
+    ],
+    "Ornan": "Areuna",
+    "Dodo": "Dodo"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1088,7 +1142,8 @@
     "Hobah": "Hoba",
     "Valley of Shaveh": [
       "vale de Save",
-      "Save"
+      "Save",
+      "vale do Rei"
     ],
     "Shur": "Sur",
     "Kadesh": "Cades",
@@ -1417,7 +1472,10 @@
     "Sirah": "cisterna de Sira",
     "Gittaim": "Getaim",
     "Millo": "Melo",
-    "Valley of Rephaim": "vale dos Refains",
+    "Valley of Rephaim": [
+      "vale dos Refains",
+      "vale dos Gigantes"
+    ],
     "Baal-perazim": "Baal Farasim",
     "Betah": "Bete",
     "Tibhath": "Bete",
@@ -1427,6 +1485,18 @@
     "Maacah": "Maaca",
     "Helam": "Helam",
     "Rabbah": "Raba",
-    "City of David": "cidade de Davide"
+    "City of David": "cidade de Davide",
+    "Baal-hazor": "Baalhasor",
+    "Tekoa": "Tecua",
+    "Giloh": "Gilo",
+    "En-rogel": "fonte de Rogel",
+    "Rogelim": "Rogelim",
+    "Forest of Ephraim": "bosque de Efraim",
+    "Beth-maacah": "Abel-Bet-Maca",
+    "Abel": "Abel-Bet-Maca",
+    "Kabzeel": "Cabseel",
+    "Netophah": "Netofat",
+    "Jazer": "Jazer",
+    "Gob": "Gob"
   }
 }

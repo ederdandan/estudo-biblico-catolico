@@ -1,0 +1,152 @@
+{
+  "id": "2SA.20.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "20:2"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "20:2",
+        "20:3",
+        "20:7",
+        "20:22"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "20:8"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    },
+    {
+      "nome": "Abel-Bet-Maca",
+      "versos": [
+        "20:14",
+        "20:15",
+        "20:18"
+      ],
+      "ident": "Tel Abel Beth Maacah",
+      "lat": 33.258051,
+      "lon": 35.581007,
+      "fonte": "openbible:Abel-beth-maacah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Seba",
+      "versos": [
+        "20:1",
+        "20:2",
+        "20:6",
+        "20:7",
+        "20:10",
+        "20:13",
+        "20:21",
+        "20:22"
+      ],
+      "resumo": "Filho de Bocri, da família de Becher, filho de Benjamim, e portanto do tronco de onde descendia Saul. Aproveitou a contenda entre as dez tribos e a de Judá para levantar a revolta.",
+      "original": "of the family of Becher, the son of Benjamin, and thus of the stem from which Saul was descended",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sheba 6"
+    },
+    {
+      "nome": "Amasa",
+      "versos": [
+        "20:4",
+        "20:5",
+        "20:8",
+        "20:9",
+        "20:10",
+        "20:12"
+      ],
+      "resumo": "Josefo diz que Joab o matou por ciúme, com medo de que ele alcançasse o comando do exército e ficasse com dignidade igual à sua junto do rei, e que pela mesma causa matara Abner.",
+      "original": "and this out of jealousy that he would obtain the chief command of the army, and be in equal dignity with himself about the king; and for the same cause it was that he killed Abner",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.11.7"
+    },
+    {
+      "nome": "Aduram",
+      "versos": [
+        "20:24"
+      ],
+      "resumo": "Estava \"sobre os tributos\". Mais tarde foi apedrejado pelos israelitas quando se revoltaram contra Roboão.",
+      "original": "He was stoned by the Israelites after they had revolted from Rehoboam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadoram 3"
+    },
+    {
+      "nome": "Josafat",
+      "versos": [
+        "20:24"
+      ],
+      "resumo": "Filho de Ailud, cronista sob Davide e sob Salomão, alto funcionário do Estado.",
+      "original": "“recorder” or annalist under David and Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoshaphat 3"
+    },
+    {
+      "nome": "Ira",
+      "versos": [
+        "20:26"
+      ],
+      "resumo": "O MS diz \"Ira de Jair\" (20,26). O Easton chama-lhe jairita e sacerdote, capelão real ou conselheiro de confiança.",
+      "original": "A Jairite and priest, a royal chaplain",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ira 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma mãe em Israel",
+      "texto": "Abel-Bet-Maca era uma cidade do norte, perto de Dan, na tribo de Neftali, praça forte e importante. \"Mãe em Israel\" (20,19) quer dizer metrópole. Pelas coordenadas do OpenBible, fica a 6,7 km de Dan.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Abel-beth-maachah",
+        "openbible:Abel-beth-maacah",
+        "openbible:Dan"
+      ],
+      "original": "It is called a “mother in Israel”, i.e., a metropolis"
+    },
+    {
+      "titulo": "Gabaon",
+      "texto": "Josefo diz que Gabaon era uma aldeia a quarenta estádios de Jerusalém. Pelas coordenadas do OpenBible, fica a 9,2 km.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 7.11.7",
+        "openbible:Gibeon",
+        "openbible:Jerusalem"
+      ],
+      "original": "when he was come to Gibeon, which is a village forty furlongs distant from Jerusalem"
+    },
+    {
+      "titulo": "A mulher sábia",
+      "texto": "Josefo diz que era uma mulher de pouca importância, mas sábia e inteligente, que, vendo a cidade natal em último perigo, subiu à muralha e chamou Joab (20,16).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.11.8",
+      "original": "Now there was a woman of small account, and yet both wise and intelligent"
+    }
+  ],
+  "revisado": false
+}

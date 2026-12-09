@@ -1,0 +1,191 @@
+{
+  "id": "2SA.24.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Dan",
+      "versos": [
+        "24:2",
+        "24:6",
+        "24:15"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "24:2",
+        "24:7",
+        "24:15"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Aroer",
+      "versos": [
+        "24:5"
+      ],
+      "ident": "Arair",
+      "lat": 31.4708,
+      "lon": 35.819389,
+      "fonte": "openbible:Aroer 1"
+    },
+    {
+      "nome": "Jazer",
+      "versos": [
+        "24:5"
+      ],
+      "ident": "Khirbet Sara",
+      "lat": 31.944471,
+      "lon": 35.830077,
+      "fonte": "openbible:Jazer"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "24:6"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "24:6"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    },
+    {
+      "nome": "Tiro",
+      "versos": [
+        "24:7"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "24:8",
+        "24:16"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joab",
+      "versos": [
+        "24:2",
+        "24:3",
+        "24:4",
+        "24:9"
+      ],
+      "resumo": "Josefo diz que Joab respondeu que não havia necessidade de tal contagem, mas o rei não se deixou persuadir (24,3-4).",
+      "original": "but when he said there was no necessity for such a numeration",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.13.1"
+    },
+    {
+      "nome": "Gad",
+      "versos": [
+        "24:11",
+        "24:13",
+        "24:14",
+        "24:18",
+        "24:19"
+      ],
+      "resumo": "Profeta que se juntou a Davide no tempo da fuga (1Sm 22,5). Tinha o título de \"vidente do rei\" (24,11) e escreveu um livro dos \"Atos de Davide\" (1Cr 29,29).",
+      "original": "He bore the title of “the king’s seer”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gad 2"
+    },
+    {
+      "nome": "Areuna",
+      "versos": [
+        "24:16",
+        "24:18",
+        "24:20",
+        "24:21",
+        "24:22",
+        "24:23",
+        "24:24"
+      ],
+      "resumo": "Chamado também Ornan (1Cr 21,15). Jebuseu que morava em Jerusalém antes de os israelitas a tomarem. No mesmo lugar Salomão construiu depois o templo.",
+      "original": "On the same place Solomon afterwards erected the temple",
+      "origem": "ia+fonte",
+      "fonte": "easton:Araunah"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "24:1",
+        "24:10",
+        "24:11",
+        "24:12",
+        "24:13",
+        "24:14",
+        "24:17",
+        "24:18",
+        "24:19",
+        "24:21",
+        "24:22",
+        "24:24",
+        "24:25"
+      ],
+      "resumo": "Josefo diz que Davide pediu a Deus que castigasse a ele, o pastor, e poupasse as ovelhas, que não tinham pecado (24,17).",
+      "original": "he might justly be punished, who was their shepherd, but that the sheep ought to be preserved",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.13.3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Meio siclo por cabeça",
+      "texto": "Josefo diz que Davide se esqueceu do mandamento de Moisés: quando se contasse o povo, cada um devia pagar a Deus meio siclo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.13.1",
+      "original": "if the multitude were numbered, they should pay half a shekel to God for every head"
+    },
+    {
+      "titulo": "O lugar de Isaac",
+      "texto": "Josefo diz que foi naquele mesmo lugar que Abraão oferecera o filho Isaac em holocausto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.13.4",
+      "original": "offered his son Isaac for a burnt- offering at that very place"
+    },
+    {
+      "titulo": "Tiro e Sidónia",
+      "texto": "Sidónia era a cidade fenícia mais antiga, mas Tiro teve uma história mais longa e mais ilustre. Pelas coordenadas do OpenBible, Tiro fica a 36,2 km de Sidónia.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Tyre",
+        "openbible:Tyre",
+        "openbible:Sidon"
+      ],
+      "original": "Sidon was the oldest Phoenician city, but Tyre had a longer and more illustrious history."
+    }
+  ],
+  "revisado": false
+}

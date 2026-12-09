@@ -1,0 +1,138 @@
+{
+  "id": "2SA.15.13",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "15:13",
+        "15:14",
+        "15:29",
+        "15:34",
+        "15:37"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "15:18",
+        "15:19",
+        "15:22"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "Cedron",
+      "versos": [
+        "15:22",
+        "15:23"
+      ],
+      "ident": "Kidron River",
+      "lat": 31.780278,
+      "lon": 35.24,
+      "fonte": "openbible:Kidron"
+    },
+    {
+      "nome": "monte das Oliveiras",
+      "versos": [
+        "15:30",
+        "15:32"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Etai",
+      "versos": [
+        "15:19",
+        "15:21",
+        "15:22"
+      ],
+      "resumo": "Natural de Get, filisteu. Parece que comandava os seiscentos valentes que formavam o bando de Davide nas suas andanças. Depois aparece em Maanaim com posto igual ao de Joab e de Abisai (18,2).",
+      "original": "who had apparently the command of the six hundred heroes who formed David’s band during his wanderings",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ittai 2"
+    },
+    {
+      "nome": "Sadoc",
+      "versos": [
+        "15:24",
+        "15:25",
+        "15:27",
+        "15:29",
+        "15:35",
+        "15:36"
+      ],
+      "resumo": "Josefo diz que Sadoc e Abiatar, os sumos sacerdotes, tinham resolvido partir com Davide, mas o rei os persuadiu a ficar, esperando que Deus o livrasse sem que se tirasse a arca do lugar (15,25-29).",
+      "original": "But he persuaded Abiathar and Zadok, the high priests, who had determined to go away with him",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.2"
+    },
+    {
+      "nome": "Aquimaas",
+      "versos": [
+        "15:27",
+        "15:36"
+      ],
+      "resumo": "Filho e sucessor de Sadoc no sumo sacerdócio. Na revolta de Absalão ficou fiel a Davide e serviu-o levando-lhe notícias do que Absalão fazia em Jerusalém (17,15-21).",
+      "original": "On the occasion of the revolt of Absalom he remained faithful to David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahimaaz 2"
+    },
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "15:27",
+        "15:36"
+      ],
+      "resumo": "Filho do sumo sacerdote Abiatar, fiel a Davide na revolta de Absalão. É o último descendente de Heli de que há registro.",
+      "original": "He is the last descendant of Eli of whom there is any record.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 3"
+    },
+    {
+      "nome": "Chusai",
+      "versos": [
+        "15:32",
+        "15:37"
+      ],
+      "resumo": "Chamado \"o Araquita\" e \"o amigo do rei\". Davide encontrou-o no cume do monte das Oliveiras e mandou-o de volta a Jerusalém para contrariar a influência de Aquitofel.",
+      "original": "whom he sent back to Jerusalem for the purpose of counteracting the influence of Ahithophel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hushai"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A torrente do Cedron",
+      "texto": "Torrente de inverno a leste de Jerusalém, entre a cidade e o monte das Oliveiras. No seu leito só corre água depois de chuvas fortes nos montes à volta de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kidron",
+      "original": "Through this mountain ravine no water runs, except after heavy rains in the mountains round about Jerusalem."
+    },
+    {
+      "titulo": "O monte das Oliveiras",
+      "texto": "Deve o nome às oliveiras que lhe cobrem as encostas. A primeira menção dele na Escritura é esta, a da fuga de Davide (15,30).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Olives, Mount of",
+      "original": "It is first mentioned in connection with David’s flight from Jerusalem through the rebellion of Absalom"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,177 @@
+{
+  "id": "2SA.19.9",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Galgala",
+      "versos": [
+        "19:15",
+        "19:40"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "19:15",
+        "19:17",
+        "19:18",
+        "19:31",
+        "19:36",
+        "19:39",
+        "19:41"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Baurim",
+      "versos": [
+        "19:16"
+      ],
+      "ident": "Ras Tumeim",
+      "lat": 31.7912,
+      "lon": 35.25694,
+      "fonte": "openbible:Bahurim"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "19:15",
+        "19:19",
+        "19:24",
+        "19:25",
+        "19:33",
+        "19:34"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Rogelim",
+      "versos": [
+        "19:31"
+      ],
+      "ident": "Zaharet",
+      "lat": 32.527889,
+      "lon": 35.780628,
+      "fonte": "openbible:Rogelim"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "19:31"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Maanaim",
+      "versos": [
+        "19:32"
+      ],
+      "ident": "Tell edh Dhahab el Gharbi",
+      "lat": 32.18575,
+      "lon": 35.68667,
+      "fonte": "openbible:Mahanaim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Amasa",
+      "versos": [
+        "19:13"
+      ],
+      "resumo": "Josefo diz que Davide lhe mandou dizer que, sendo filho de sua irmã, podia esperar não só o perdão, mas também o comando supremo do exército que Absalão lhe dera (19,13).",
+      "original": "but that supreme command of the army also which Absalom had bestowed upon him",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.11.1"
+    },
+    {
+      "nome": "Semei",
+      "versos": [
+        "19:16",
+        "19:18",
+        "19:21",
+        "19:23"
+      ],
+      "resumo": "Josefo diz que Semei pediu ao rei que não fizesse dele o primeiro exemplo de severidade no seu novo governo, e que Davide jurou perdoar a todos os culpados (19,19-23).",
+      "original": "nor to think fit to make him the first example of severity under his new authority",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.11.2"
+    },
+    {
+      "nome": "Mifiboset",
+      "versos": [
+        "19:24",
+        "19:25",
+        "19:30"
+      ],
+      "resumo": "Segundo a história de Siba (16,1-4), fora infiel a Davide e por isso perdeu metade dos seus bens; segundo a sua própria história, ficara leal ao amigo (19,24-30).",
+      "original": "but according to his own story, however (19:24-30), he had remained loyal to his friend",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mephibosheth 2"
+    },
+    {
+      "nome": "Berzelai",
+      "versos": [
+        "19:31",
+        "19:32",
+        "19:33",
+        "19:34",
+        "19:39"
+      ],
+      "resumo": "Josefo diz que tinha oitenta anos e que, por causa da idade, já não sentia o gosto da comida e da bebida, nem tinha ouvidos para o som das flautas e dos outros instrumentos (19,35).",
+      "original": "since he was fourscore years old",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.11.4"
+    },
+    {
+      "nome": "Camaam",
+      "versos": [
+        "19:37",
+        "19:38",
+        "19:40"
+      ],
+      "resumo": "Provavelmente o filho mais novo de Berzelai Galaadita (19,37-40).",
+      "original": "probably the youngest son of Barzillai the Gileadite",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chimham"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Rogelim",
+      "texto": "O nome quer dizer \"pisoadores\". Era uma cidade de Galaad, onde morava Berzelai. Pelas coordenadas do OpenBible, Rogelim fica a 39,1 km de Maanaim.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Rogelim",
+        "openbible:Rogelim",
+        "openbible:Mahanaim"
+      ],
+      "original": "Fullers, a town of Gilead, the residence of Barzillai the Gileadite"
+    },
+    {
+      "titulo": "O liberto de Saul",
+      "texto": "Josefo chama a Siba \"o liberto de Saul\". Veio ao encontro do rei com os seus quinze filhos e vinte servos (19,17).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.11.2",
+      "original": "and Ziba, the freed-man of Saul, with his sons, fifteen in number, and with his twenty servants"
+    }
+  ],
+  "revisado": false
+}

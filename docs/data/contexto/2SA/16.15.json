@@ -1,0 +1,154 @@
+{
+  "id": "2SA.16.15",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "16:15",
+        "17:20"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Bersabéa",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "fonte de Rogel",
+      "versos": [
+        "17:17",
+        "17:18"
+      ],
+      "ident": "Bir Ayub",
+      "lat": 31.767198,
+      "lon": 35.235985,
+      "fonte": "openbible:En-rogel"
+    },
+    {
+      "nome": "Baurim",
+      "versos": [
+        "17:18"
+      ],
+      "ident": "Ras Tumeim",
+      "lat": 31.7912,
+      "lon": 35.25694,
+      "fonte": "openbible:Bahurim"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "17:16",
+        "17:21",
+        "17:22"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Chusai",
+      "versos": [
+        "16:16",
+        "16:17",
+        "16:18",
+        "17:5",
+        "17:6",
+        "17:7",
+        "17:8",
+        "17:14",
+        "17:15"
+      ],
+      "resumo": "Josefo diz que, perguntado por Absalão por que deixara o amigo, respondeu que se devia seguir a Deus e a multidão do povo, e que o reino não passava para outro, mas ficava na mesma família (16,17-19).",
+      "original": "for the kingdom is not transferred into another, but remains still in the same family",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.5"
+    },
+    {
+      "nome": "Aquitofel",
+      "versos": [
+        "16:15",
+        "16:20",
+        "16:21",
+        "16:23",
+        "17:1",
+        "17:6",
+        "17:7",
+        "17:14",
+        "17:15",
+        "17:21",
+        "17:23"
+      ],
+      "resumo": "Vendo que já não tinha influência, deixou o acampamento de Absalão e voltou a Gilo, sua terra, onde pôs em ordem os seus negócios e se enforcou; foi sepultado no sepulcro de seus pais (17,23).",
+      "original": "he at once left the camp of Absalom and returned to Giloh, his native place",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahithophel"
+    },
+    {
+      "nome": "Aquimaas",
+      "versos": [
+        "17:17",
+        "17:20"
+      ],
+      "resumo": "Josefo diz que a mulher de Baurim desceu os filhos dos sumos sacerdotes com uma corda a um poço, e que, passado o perigo, os puxou para cima e os mandou seguir caminho (17,18-21).",
+      "original": "Accordingly she let the young men down by a rope into a well",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.7"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A fonte de Rogel",
+      "texto": "O nome quer dizer \"fonte dos pisoadores\", porque ali os pisoeiros pisavam a roupa na água. Foi também ali que Adonias deu o banquete quando aspirou ao trono do pai (1Rs 1,9). Pelas coordenadas do OpenBible, fica a 1,1 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:En-rogel",
+        "openbible:En-rogel",
+        "openbible:Jerusalem"
+      ],
+      "original": "also called the “fullers’ fountain,” because fullers here trod the clothes in water"
+    },
+    {
+      "titulo": "Tempo ganho",
+      "texto": "Foi por conselho de Chusai que Absalão não perseguiu logo Davide. A demora arruinou a causa de Absalão, porque deu ao rei tempo de reunir as suas forças.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hushai",
+      "original": "By this delay the cause of Absalom was ruined, for it gave David time to muster his forces."
+    },
+    {
+      "titulo": "A predição de Natan",
+      "texto": "Josefo diz que o que Absalão fez com as concubinas do pai aconteceu conforme a predição de Natan (12,11).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.5",
+      "original": "Now this came to pass according to the prediction of Nathan"
+    }
+  ],
+  "revisado": false
+}

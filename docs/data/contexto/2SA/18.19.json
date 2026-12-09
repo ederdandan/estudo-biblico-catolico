@@ -1,0 +1,83 @@
+{
+  "id": "2SA.18.19",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Aquimaas",
+      "versos": [
+        "18:19",
+        "18:22",
+        "18:23",
+        "18:27",
+        "18:28",
+        "18:29"
+      ],
+      "resumo": "Era ligeiro de pés e foi o primeiro a levar a Davide a notícia da derrota de Absalão, mas, por delicadeza, não lhe contou a morte dele (18,29).",
+      "original": "He was swift of foot, and was the first to carry to David tidings of the defeat of Absalom",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahimaaz 2"
+    },
+    {
+      "nome": "Cusi",
+      "versos": [
+        "18:21",
+        "18:22",
+        "18:23",
+        "18:31",
+        "18:32"
+      ],
+      "resumo": "O MS chama-o \"um cusita\" (18,21) e, depois, \"Cusi\" (18,32). Josefo diz que Joab o chamou e o encarregou de contar ao rei o que tinha visto.",
+      "original": "He then called Cushi, and committed the business to him, that he should tell the king what he had seen.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.10.4"
+    },
+    {
+      "nome": "Joab",
+      "versos": [
+        "18:20",
+        "18:21",
+        "18:22",
+        "18:29",
+        "19:1",
+        "19:5"
+      ],
+      "resumo": "Josefo diz que Joab ameaçou persuadir o povo a abandonar o rei e a dar o reino a outro, se ele continuasse a chorar o filho (19,7).",
+      "original": "for I myself will this day persuade the people to leave thee, and to give the kingdom to another, if thou continuest to do thus",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.10.5"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "18:24"
+      ],
+      "resumo": "Josefo diz que Davide era de afeto natural terno e tinha uma compaixão extraordinária por este filho em particular.",
+      "original": "for he was of a tender natural affection, and had extraordinary compassion for this son in particular",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.10.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um atalho",
+      "texto": "Josefo diz que Aquimaas tomou um caminho mais curto, que só ele conhecia, e por isso chegou antes do cusita (18,23).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.10.4",
+      "original": "Now he took a nearer road than the former did, for nobody knew it but himself, and he came before Cushi."
+    },
+    {
+      "titulo": "Vencedores envergonhados",
+      "texto": "Josefo diz que o exército, ao saber do luto do rei, teve vergonha de entrar na cidade como vencedor e entrou abatido e em lágrimas, como se tivesse sido derrotado (19,3).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.10.5",
+      "original": "they were ashamed to enter the city in the habit of conquerors"
+    }
+  ],
+  "revisado": false
+}

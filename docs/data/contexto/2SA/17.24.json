@@ -1,0 +1,193 @@
+{
+  "id": "2SA.17.24",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "acampamento (Maanaim)",
+      "versos": [
+        "17:24",
+        "17:27"
+      ],
+      "ident": "Tell edh Dhahab el Gharbi",
+      "lat": 32.18575,
+      "lon": 35.68667,
+      "fonte": "openbible:Mahanaim"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "17:24"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "17:26",
+        "17:27"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Raba",
+      "versos": [
+        "17:27"
+      ],
+      "ident": "Amman",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Rabbah 1"
+    },
+    {
+      "nome": "Lodabar",
+      "versos": [
+        "17:27"
+      ],
+      "ident": "Tel Dover",
+      "lat": 32.683927,
+      "lon": 35.629916,
+      "fonte": "openbible:Lo-debar"
+    },
+    {
+      "nome": "Rogelim",
+      "versos": [
+        "17:27"
+      ],
+      "ident": "Zaharet",
+      "lat": 32.527889,
+      "lon": 35.780628,
+      "fonte": "openbible:Rogelim"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "18:2"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "bosque de Efraim",
+      "versos": [
+        "18:6",
+        "18:8"
+      ],
+      "ident": "Ephraim 3",
+      "lat": 32.381111,
+      "lon": 35.764722,
+      "fonte": "openbible:Ephraim 3"
+    },
+    {
+      "nome": "vale do Rei",
+      "versos": [
+        "18:18"
+      ],
+      "ident": "intersection of Kidron Valley and Valley of Hinnom",
+      "lat": 31.767198,
+      "lon": 35.235985,
+      "fonte": "openbible:King’s Valley"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Amasa",
+      "versos": [
+        "17:25"
+      ],
+      "resumo": "Filho de Abigail, irmã do rei Davide. Mais tarde Davide nomeou-o chefe do exército em lugar de Joab (19,13), que o matou à traição como rival perigoso (20,4-12).",
+      "original": "He was appointed by David to command the army in room of his cousin Joab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amasa 1"
+    },
+    {
+      "nome": "Sobi",
+      "versos": [
+        "17:27"
+      ],
+      "resumo": "Filho de Naás, de Raba dos amonitas. Mostrou-se bondoso com Davide quando ele fugiu de Jerusalém para Maanaim.",
+      "original": "He showed kindness to David when he fled from Jerusalem to Mahanaim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shobi"
+    },
+    {
+      "nome": "Berzelai",
+      "versos": [
+        "17:27"
+      ],
+      "resumo": "Galaadita de Rogelim, distinto pela lealdade a Davide. No leito de morte, Davide, lembrado da sua bondade, recomendou os filhos dele a Salomão (1Rs 2,7).",
+      "original": "David on his death-bed, remembering his kindness, commended Barzillai’s children to the care of Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barzillai 2"
+    },
+    {
+      "nome": "Etai",
+      "versos": [
+        "18:2",
+        "18:5",
+        "18:12"
+      ],
+      "resumo": "Josefo diz que Davide contou os seus homens, uns quatro mil, e os dividiu em três partes: uma para Joab, outra para Abisai e a terceira para Etai, seu companheiro e amigo, vindo da cidade de Get (18,2).",
+      "original": "and the third to Ittai, David's companion and friend, but one that came from the city Gath",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.10.1"
+    },
+    {
+      "nome": "Absalão",
+      "versos": [
+        "17:24",
+        "17:25",
+        "17:26",
+        "18:5",
+        "18:9",
+        "18:10",
+        "18:12",
+        "18:14",
+        "18:15",
+        "18:17",
+        "18:18"
+      ],
+      "resumo": "Fugiu montado num macho veloz, mas ficou preso pelos ramos de um carvalho e ali ficou suspenso até que Joab chegou e o traspassou com três dardos (18,9-14).",
+      "original": "there he was left suspended till Joab came up and pierced him through with three darts",
+      "origem": "ia+fonte",
+      "fonte": "easton:Absalom"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O bosque de Efraim",
+      "texto": "Ficava a leste do Jordão, não longe de Maanaim, e era parte da grande floresta de Galaad. Pelas coordenadas do OpenBible, fica a 22,9 km de Maanaim.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Ephraim, Wood of",
+        "openbible:Ephraim 3",
+        "openbible:Mahanaim"
+      ],
+      "original": "It lay on the east of Jordan, not far from Mahanaim, and was some part of the great forest of Gilead."
+    },
+    {
+      "titulo": "A Mão de Absalão",
+      "texto": "Josefo diz que o monumento era uma coluna de mármore no vale do Rei, a dois estádios de Jerusalém (18,18). Pelas coordenadas do OpenBible, o vale do Rei fica a 1,1 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 7.10.3",
+        "openbible:King’s Valley",
+        "openbible:Jerusalem"
+      ],
+      "original": "Now Absalom had erected for himself a marble pillar in the king's dale, two furlongs distant from Jerusalem"
+    }
+  ],
+  "revisado": false
+}

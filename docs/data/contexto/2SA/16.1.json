@@ -1,0 +1,100 @@
+{
+  "id": "2SA.16.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "monte (das Oliveiras)",
+      "versos": [
+        "16:1"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "16:3"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Baurim",
+      "versos": [
+        "16:5"
+      ],
+      "ident": "Ras Tumeim",
+      "lat": 31.7912,
+      "lon": 35.25694,
+      "fonte": "openbible:Bahurim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Siba",
+      "versos": [
+        "16:1",
+        "16:2",
+        "16:3",
+        "16:4"
+      ],
+      "resumo": "Josefo diz que Siba contou ao rei que Mifiboset ficara em Jerusalém à espera de ser escolhido rei, e que Davide, indignado, deu a Siba tudo o que antes dera a Mifiboset (16,3-4).",
+      "original": "At this the king had great indignation, and gave to Ziba all that he had formerly bestowed on Mephibosheth",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.3"
+    },
+    {
+      "nome": "Semei",
+      "versos": [
+        "16:5",
+        "16:7",
+        "16:13"
+      ],
+      "resumo": "Benjamita da casa de Saul. Apedrejou e amaldiçoou Davide em Baurim; depois da derrota de Absalão veio pedir perdão (19,16-23), e Davide perdoou-lhe.",
+      "original": "who stoned and cursed David when he reached Bahurim in his flight from Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shimei 2"
+    },
+    {
+      "nome": "Abisai",
+      "versos": [
+        "16:9",
+        "16:11"
+      ],
+      "resumo": "Josefo diz que Abisai queria matar Semei e que Davide lhe conteve a ira (16,9-11).",
+      "original": "particularly Abishai, who had a mind to kill Shimei, David restrained his anger",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Baurim",
+      "texto": "Lugar a leste de Jerusalém, no caminho do vale do Jordão. Semei atirou pó e pedras a Davide quando ele descia pelas encostas orientais do monte das Oliveiras. Pelas coordenadas do OpenBible, Baurim fica a 2,7 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Bahurim",
+        "openbible:Bahurim",
+        "openbible:Jerusalem"
+      ],
+      "original": "when they were making their way down the eastern slopes of Olivet toward Jordan"
+    },
+    {
+      "titulo": "Pelo outro lado do monte",
+      "texto": "Josefo diz que Semei corria pelo outro lado do monte, lançando insultos à vontade (16,13).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.4",
+      "original": "who ran along the other side of the mountain, and threw out his abusive language plentifully"
+    }
+  ],
+  "revisado": false
+}

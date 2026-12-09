@@ -1,0 +1,87 @@
+{
+  "id": "2SA.13.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Tamar",
+      "versos": [
+        "13:1",
+        "13:2",
+        "13:4",
+        "13:5",
+        "13:6",
+        "13:7",
+        "13:8",
+        "13:10",
+        "13:19",
+        "13:20",
+        "13:22"
+      ],
+      "resumo": "Filha de Davide. Josefo diz que era virgem e tão formosa que superava as mais belas mulheres, e que era filha da mesma mãe que Absalão.",
+      "original": "very handsome, insomuch that she surpassed all the most beautiful women",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.1"
+    },
+    {
+      "nome": "Amnon",
+      "versos": [
+        "13:1",
+        "13:2",
+        "13:3",
+        "13:4",
+        "13:6",
+        "13:7",
+        "13:8",
+        "13:9",
+        "13:10",
+        "13:15",
+        "13:20",
+        "13:22"
+      ],
+      "resumo": "O primogênito de Davide. Josefo diz que a paixão o consumia tanto que emagreceu e mudou de cor (13,2.4).",
+      "original": "his grief so eat up his body, that he grew lean, and his color was changed",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.1"
+    },
+    {
+      "nome": "Jonadab",
+      "versos": [
+        "13:3",
+        "13:5"
+      ],
+      "resumo": "Parente e amigo de Amnon. Josefo diz que era homem extraordinariamente sábio e de grande sagacidade (13,3).",
+      "original": "for he was an extraordinary wise man, and of great sagacity of mind",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.1"
+    },
+    {
+      "nome": "Absalão",
+      "versos": [
+        "13:1",
+        "13:4",
+        "13:20",
+        "13:22"
+      ],
+      "resumo": "Josefo diz que Absalão consolou a irmã e lhe pediu que suportasse tudo com paciência, e que Tamar ficou muito tempo como viúva em casa dele (13,20).",
+      "original": "and she continued as a widow with her brother Absalom a long time",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O primogênito",
+      "texto": "Josefo diz que Davide se afligiu com o que Amnon fizera, mas não quis magoá-lo, porque lhe tinha um afeto extraordinário por ser o filho mais velho (13,21).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.2",
+      "original": "but because he had an extraordinary affection for him, for he was his eldest son, he was compelled not to afflict him"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,121 @@
+{
+  "id": "2SA.14.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Tecua",
+      "versos": [
+        "14:2",
+        "14:4",
+        "14:9"
+      ],
+      "ident": "Khirbet Teku’a",
+      "lat": 31.63247,
+      "lon": 35.21048,
+      "fonte": "openbible:Tekoa"
+    },
+    {
+      "nome": "Gessur",
+      "versos": [
+        "14:23",
+        "14:32"
+      ],
+      "ident": "Geshur",
+      "lat": 32.766667,
+      "lon": 35.7,
+      "fonte": "openbible:Geshur"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "14:23",
+        "14:28"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joab",
+      "versos": [
+        "14:1",
+        "14:2",
+        "14:3",
+        "14:19",
+        "14:20",
+        "14:21",
+        "14:22",
+        "14:23",
+        "14:29",
+        "14:30",
+        "14:31",
+        "14:32",
+        "14:33"
+      ],
+      "resumo": "Josefo diz que foi sobretudo Joab, chefe do exército, quem persuadiu Davide a mandar chamar Absalão.",
+      "original": "It was Joab, the captain of his host, that chiefly persuaded him so to do",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.4"
+    },
+    {
+      "nome": "Absalão",
+      "versos": [
+        "14:1",
+        "14:21",
+        "14:23",
+        "14:24",
+        "14:25",
+        "14:27",
+        "14:28",
+        "14:29",
+        "14:30",
+        "14:31",
+        "14:32",
+        "14:33"
+      ],
+      "resumo": "Voltou a Jerusalém, mas passaram dois anos antes que o pai o admitisse à sua presença (14,28).",
+      "original": "He returned accordingly, but two years elapsed before his father admitted him into his presence",
+      "origem": "ia+fonte",
+      "fonte": "easton:Absalom"
+    },
+    {
+      "nome": "Tamar",
+      "versos": [
+        "14:27"
+      ],
+      "resumo": "Filha de Absalão. Josefo diz que era de grande beleza e que mais tarde Roboão, filho de Salomão, a tomou por mulher e teve dela um filho chamado Abias.",
+      "original": "which daughter was of very great beauty, and which Rehoboam, the son of Solomon, took to wife afterward, and had by her a son named Abijah",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tecua",
+      "texto": "Cidade de Judá, visível de Jerusalém, terra natal do profeta Amós. A mulher que Joab mandou vir dali expôs o caso ao rei em forma de apólogo, semelhante ao de Natan (12,1-6). Pelas coordenadas do OpenBible, Tecua fica a 16,2 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Tekoa, Tekoah",
+        "openbible:Tekoa",
+        "openbible:Jerusalem"
+      ],
+      "original": "Her address to the king was in the form of an apologue, similar to that of Nathan"
+    },
+    {
+      "titulo": "O campo de Joab",
+      "texto": "Josefo diz que Absalão explicou a Joab que mandou pôr fogo ao campo como estratagema para o fazer vir, porque ele não cuidara de o reconciliar com o pai (14,30-32).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.5",
+      "original": "I have found out this stratagem that might bring thee to us"
+    }
+  ],
+  "revisado": false
+}

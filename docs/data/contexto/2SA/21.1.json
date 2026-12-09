@@ -1,0 +1,162 @@
+{
+  "id": "2SA.21.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Jabes de Galaad",
+      "versos": [
+        "21:12"
+      ],
+      "ident": "Tell el Maqlub",
+      "lat": 32.40237,
+      "lon": 35.6823,
+      "fonte": "openbible:Jabesh-gilead"
+    },
+    {
+      "nome": "Betsan",
+      "versos": [
+        "21:12"
+      ],
+      "ident": "Tel Bet Shean",
+      "lat": 32.503611,
+      "lon": 35.503056,
+      "fonte": "openbible:Beth-shan"
+    },
+    {
+      "nome": "Gelboé",
+      "versos": [
+        "21:12"
+      ],
+      "ident": "Mount Gilboa",
+      "lat": 32.433889,
+      "lon": 35.414444,
+      "fonte": "openbible:Mount Gilboa"
+    },
+    {
+      "nome": "Gob",
+      "versos": [
+        "21:18",
+        "21:19"
+      ],
+      "ident": "another name for Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gob"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "21:19"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "21:19",
+        "21:20",
+        "21:22"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Resfa",
+      "versos": [
+        "21:8",
+        "21:10",
+        "21:11"
+      ],
+      "resumo": "Filha de Aia e concubina de Saul. Era mãe de Armoni e de Mifiboset (21,8).",
+      "original": "She was the mother of Armoni and Mephibosheth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rizpah"
+    },
+    {
+      "nome": "Armoni",
+      "versos": [
+        "21:8"
+      ],
+      "resumo": "O primeiro dos dois filhos de Saul e de Resfa. Davide entregou-o aos gabaonitas, que o mataram (21,8-9).",
+      "original": "the first-named of the two sons of Saul and Rizpah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Armoni"
+    },
+    {
+      "nome": "Mifiboset",
+      "versos": [
+        "21:7"
+      ],
+      "resumo": "O filho de Jónatas. Depois da volta de Davide, só é mencionado aqui: o rei protegeu-o da vingança dos gabaonitas contra a casa de Saul (21,7).",
+      "original": "he is only mentioned as having been protected by David against the vengeance",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mephibosheth 2"
+    },
+    {
+      "nome": "Abisai",
+      "versos": [
+        "21:17"
+      ],
+      "resumo": "Josefo diz que Abisai apareceu de repente, protegeu com o escudo o rei, que estava exausto, e matou o inimigo (21,16-17).",
+      "original": "but Abishai, Joab's brother, appeared on the sudden, and protected the king with his shield",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.12.1"
+    },
+    {
+      "nome": "Sobocai",
+      "versos": [
+        "21:18"
+      ],
+      "resumo": "Um dos valentes de Davide e general da oitava divisão do exército (1Cr 27,11). Matou o gigante Saf na batalha de Gob (21,18).",
+      "original": "general of the eighth division of the army",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sibbecai"
+    },
+    {
+      "nome": "Jonatan",
+      "versos": [
+        "21:21"
+      ],
+      "resumo": "Filho de Semaa, sobrinho de Davide e um dos seus principais guerreiros. Matou um gigante em Get (21,20-21).",
+      "original": "Son of Shammah, and David’s nephew, and also one of his chief warriors",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gob",
+      "texto": "O nome quer dizer \"cova\". Em 1Cr 20,4 o lugar chama-se Gezer.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gob",
+      "original": "A pit, a place mentioned in 2 Sam. 21:18, 19; called also Gezer, in 1 Chr. 20:4."
+    },
+    {
+      "titulo": "A chuva",
+      "texto": "Josefo diz que, feita a vontade dos gabaonitas, Deus começou a mandar chuva e a terra voltou a dar os seus frutos (21,10.14).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.12.1",
+      "original": "upon which God began to send rain"
+    },
+    {
+      "titulo": "Fora das batalhas",
+      "texto": "Josefo diz que, depois do perigo que o rei correu, os chefes o fizeram jurar que não sairia mais com eles à batalha (21,17).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.12.1",
+      "original": "and the rulers made him swear that he would no more go out with them to battle"
+    }
+  ],
+  "revisado": false
+}

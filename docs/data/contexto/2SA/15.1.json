@@ -1,0 +1,115 @@
+{
+  "id": "2SA.15.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "15:7",
+        "15:9",
+        "15:10"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Gessur",
+      "versos": [
+        "15:8"
+      ],
+      "ident": "Geshur",
+      "lat": 32.766667,
+      "lon": 35.7,
+      "fonte": "openbible:Geshur"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "15:8",
+        "15:11"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gilo",
+      "versos": [
+        "15:12"
+      ],
+      "ident": "within 6 km of Khirbet Rabud",
+      "lat": 31.43209,
+      "lon": 35.01485,
+      "fonte": "openbible:Giloh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Absalão",
+      "versos": [
+        "15:1",
+        "15:2",
+        "15:3",
+        "15:4",
+        "15:6",
+        "15:7",
+        "15:10",
+        "15:11",
+        "15:12"
+      ],
+      "resumo": "Josefo diz que ia cedo todos os dias ao palácio do rei e dizia aos que perdiam as causas o que eles gostavam de ouvir, como se isso acontecesse por falta de bons conselheiros junto do rei (15,2-6).",
+      "original": "he came early every day to the king's palace, and spake what was agreeable to such as came for justice and lost their causes",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.1"
+    },
+    {
+      "nome": "Aquitofel",
+      "versos": [
+        "15:12"
+      ],
+      "resumo": "Homem muito afamado entre os judeus pela sua sagacidade. Na revolta de Absalão abandonou Davide e passou para o lado do filho (15,12).",
+      "original": "a man greatly renowned for his sagacity among the Jews",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahithophel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os duzentos de Jerusalém",
+      "texto": "Josefo diz que, com Aquitofel, foram a Hebron duzentos homens de Jerusalém que não sabiam das intenções de Absalão e tinham sido chamados como para um sacrifício (15,11-12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.9.2",
+      "original": "two hundred men out of Jerusalem itself, who knew not his intentions, but were sent for as to a sacrifice"
+    },
+    {
+      "titulo": "Gilo",
+      "texto": "Cidade da parte sudoeste da serra de Judá, terra de Aquitofel, o Gilonita. Pelas coordenadas do OpenBible, Gilo fica a 43,6 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Giloh",
+        "openbible:Giloh",
+        "openbible:Jerusalem"
+      ],
+      "original": "a city in the south-west part of the hill-country of Judah"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Hebron fica a 30,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Hebron",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

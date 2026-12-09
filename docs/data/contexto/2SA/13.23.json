@@ -1,0 +1,126 @@
+{
+  "id": "2SA.13.23",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Baalhasor",
+      "versos": [
+        "13:23"
+      ],
+      "ident": "Jebel Asur",
+      "lat": 31.978611,
+      "lon": 35.286111,
+      "fonte": "openbible:Baal-hazor"
+    },
+    {
+      "nome": "Efraim",
+      "versos": [
+        "13:23"
+      ],
+      "ident": "Taybeh",
+      "lat": 31.954444,
+      "lon": 35.300278,
+      "fonte": "openbible:Ephraim 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "13:30",
+        "13:34"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gessur",
+      "versos": [
+        "13:37",
+        "13:38"
+      ],
+      "ident": "Geshur",
+      "lat": 32.766667,
+      "lon": 35.7,
+      "fonte": "openbible:Geshur"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Absalão",
+      "versos": [
+        "13:23",
+        "13:24",
+        "13:25",
+        "13:26",
+        "13:27",
+        "13:28",
+        "13:29",
+        "13:30",
+        "13:32",
+        "13:34",
+        "13:37",
+        "13:38",
+        "13:39"
+      ],
+      "resumo": "A primeira ação pública da sua vida foi a vingança de sangue contra Amnon, que ofendera gravemente Tamar, irmã de Absalão. Executou-a durante as festas de uma grande tosquia em Baalhasor.",
+      "original": "The first public act of his life was the blood-revenge he executed against Amnon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Absalom"
+    },
+    {
+      "nome": "Jonadab",
+      "versos": [
+        "13:32",
+        "13:35"
+      ],
+      "resumo": "Filho de Semaa, irmão de Davide. Josefo diz que pediu ao rei que não se entregasse tanto à dor, porque não acreditava que todos os filhos tivessem sido mortos (13,32-33).",
+      "original": "But Jonadab, the son of his brother Shemeah, entreated him not to indulge his sorrow so far",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.3"
+    },
+    {
+      "nome": "Tolomai",
+      "versos": [
+        "13:37"
+      ],
+      "resumo": "Rei de Gessur, filho de Amiud. Foi para junto dele que Absalão fugiu depois da morte de Amnon (13,37).",
+      "original": "The father of Talmai, king of Geshur, to whom Absalom fled after the murder of Amnon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ammihud 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Baalhasor",
+      "texto": "O nome quer dizer \"que tem um átrio\" ou \"aldeia de Baal\". Ficava na fronteira de Efraim e Benjamim. Pelas coordenadas do OpenBible, Baalhasor fica a 23,0 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Baal-hazor",
+        "openbible:Baal-hazor",
+        "openbible:Jerusalem"
+      ],
+      "original": "Having a courtyard, or Baal’s village, the place on the borders of Ephraim and Benjamin"
+    },
+    {
+      "titulo": "A falsa notícia",
+      "texto": "Josefo diz que alguém se adiantou aos filhos do rei e contou a Davide que todos tinham sido mortos por Absalão, e que o rei, sem indagar a causa, rasgou as vestes e se lançou por terra (13,30-31).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.3",
+      "original": "told their father they were all slain by Absalom"
+    },
+    {
+      "titulo": "Refúgio junto do avô",
+      "texto": "Josefo diz que Absalão fugiu para Gessur, para junto do avô materno, que era rei daquela terra, e ficou com ele três anos inteiros (13,38).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.8.3",
+      "original": "but Absalom fled to Geshur, to his grandfather by his mother's side, who was king of that country, and he remained with him three whole years"
+    }
+  ],
+  "revisado": false
+}

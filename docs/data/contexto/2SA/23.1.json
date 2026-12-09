@@ -1,0 +1,190 @@
+{
+  "id": "2SA.23.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Efes-Dammin",
+      "versos": [
+        "23:9"
+      ],
+      "ident": "Khirbet Damun",
+      "lat": 31.684489,
+      "lon": 35.052238,
+      "fonte": "openbible:Ephes-dammim"
+    },
+    {
+      "nome": "cova de Odolão",
+      "versos": [
+        "23:13"
+      ],
+      "ident": "Khirbet esh Sheikh Madhkur",
+      "lat": 31.651667,
+      "lon": 35.001667,
+      "fonte": "openbible:Adullam"
+    },
+    {
+      "nome": "vale dos Gigantes",
+      "versos": [
+        "23:13"
+      ],
+      "ident": "Valley of Rephaim",
+      "lat": 31.763203,
+      "lon": 35.219122,
+      "fonte": "openbible:Valley of Rephaim"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "23:14",
+        "23:15",
+        "23:16",
+        "23:24"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Cabseel",
+      "versos": [
+        "23:20"
+      ],
+      "ident": "Khirbet Hora",
+      "lat": 31.28619,
+      "lon": 34.93235,
+      "fonte": "openbible:Kabzeel"
+    },
+    {
+      "nome": "Tecua",
+      "versos": [
+        "23:26"
+      ],
+      "ident": "Khirbet Teku’a",
+      "lat": 31.63247,
+      "lon": 35.21048,
+      "fonte": "openbible:Tekoa"
+    },
+    {
+      "nome": "Anatot",
+      "versos": [
+        "23:27"
+      ],
+      "ident": "Ras el Kharruba",
+      "lat": 31.80752,
+      "lon": 35.25758,
+      "fonte": "openbible:Anathoth"
+    },
+    {
+      "nome": "Netofat",
+      "versos": [
+        "23:28",
+        "23:29"
+      ],
+      "ident": "Khirbet Badd Faluh",
+      "lat": 31.66765,
+      "lon": 35.22103,
+      "fonte": "openbible:Netophah"
+    },
+    {
+      "nome": "Faraton",
+      "versos": [
+        "23:30"
+      ],
+      "ident": "Farata",
+      "lat": 32.190556,
+      "lon": 35.165833,
+      "fonte": "openbible:Pirathon"
+    },
+    {
+      "nome": "Carmelo",
+      "versos": [
+        "23:35"
+      ],
+      "ident": "Khirbet el Kirmil",
+      "lat": 31.422876,
+      "lon": 35.132952,
+      "fonte": "openbible:Carmel 1"
+    },
+    {
+      "nome": "Berot",
+      "versos": [
+        "23:37"
+      ],
+      "ident": "Khirbet el Burj",
+      "lat": 31.82383,
+      "lon": 35.1872,
+      "fonte": "openbible:Beeroth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eliazar",
+      "versos": [
+        "23:9"
+      ],
+      "resumo": "Filho de Dodo, o Aoíta, um dos três mais eminentes dos valentes de Davide, que romperam pelo acampamento filisteu e lhe trouxeram água da cisterna de Belém (23,16).",
+      "original": "who broke through the Philistine host and brought him water from the well of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 3"
+    },
+    {
+      "nome": "Banaias",
+      "versos": [
+        "23:20",
+        "23:22"
+      ],
+      "resumo": "Filho de Joiada. Ficou fiel a Salomão, que o elevou a general do exército (1Rs 2,35).",
+      "original": "He remained faithful to Solomon (1 Kings 1:8, 10, 26), by whom he was raised to the rank of commander-in-chief",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benaiah 1"
+    },
+    {
+      "nome": "Urias",
+      "versos": [
+        "23:39"
+      ],
+      "resumo": "Heteu, marido de Betsabé. Era um dos \"valentes\" de Davide (23,39).",
+      "original": "He was one of the band of David’s “mighty men.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uriah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Água de Belém",
+      "texto": "Josefo diz que o arraial dos filisteus estava no vale que se estende até Belém, cidade a vinte estádios de Jerusalém. Pelas coordenadas do OpenBible, Belém fica a 8,4 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 7.12.4",
+        "openbible:Bethlehem 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "while the enemy's camp lay in the valley that extends to the city Bethlehem, which is twenty furlongs distant from Jerusalem"
+    },
+    {
+      "titulo": "O leão na neve",
+      "texto": "Josefo conta que o leão escorregara numa cisterna de boca estreita e que Banaias desceu e o matou com uma estaca que ali estava (23,20).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.12.4",
+      "original": "he went down into the mouth of the pit and smote him, as he struggled, with a stake that lay there"
+    },
+    {
+      "titulo": "Cabseel",
+      "texto": "Cidade do extremo sul de Judá, perto da Idumeia, terra natal de Banaias; depois do Cativeiro chamou-se Jecabseel. Pelas coordenadas do OpenBible, fica a 61,6 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Kabzeel",
+        "openbible:Kabzeel",
+        "openbible:Jerusalem"
+      ],
+      "original": "a city in the extreme south of Judah, near to Idumaea"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2SA.22.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Davide",
+      "versos": [
+        "22:1",
+        "22:51"
+      ],
+      "resumo": "Josefo diz que Davide, livre de guerras e de perigos, compôs cânticos e hinos a Deus de vários metros, uns em trímetros e outros em pentâmetros.",
+      "original": "composed songs and hymns to God of several sorts of metre; some of those which he made were trimeters, and some were pentameters",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.12.3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O rochedo",
+      "texto": "A palavra hebraica tsur, \"rochedo\" (22,2-3), é empregada no Antigo Testamento como símbolo de Deus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rock",
+      "original": "(Heb. tsur), employed as a symbol of God in the Old Testament"
+    },
+    {
+      "titulo": "Pés de veado",
+      "texto": "A palavra hebraica do v. 34, ‘ayalah, designa a fêmea do veado.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hind",
+      "original": "the female of the hart or stag"
+    },
+    {
+      "titulo": "Armar o arco",
+      "texto": "A palavra hebraica mais usada para \"arco\" (22,35) quer dizer propriamente \"pisar\", e daí se conclui que se usava o pé para curvar o arco.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bow",
+      "original": "The Hebrew word commonly used for bow means properly to tread"
+    }
+  ],
+  "revisado": false
+}
