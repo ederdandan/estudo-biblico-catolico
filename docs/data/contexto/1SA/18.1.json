@@ -1,0 +1,74 @@
+{
+  "id": "1SA.18.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "18:1",
+        "18:3",
+        "18:4"
+      ],
+      "resumo": "O filho mais velho do rei Saul e amigo íntimo de Davide. Distinguia-se no tiro com arco e com a funda.",
+      "original": "excelled in archery and slinging",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 2"
+    },
+    {
+      "nome": "Merob",
+      "versos": [
+        "18:17",
+        "18:19"
+      ],
+      "resumo": "A mais velha das duas filhas de Saul. Foi prometida a Davide depois da vitória sobre Golias, mas acabou dada por mulher a Hadriel (18,19).",
+      "original": "She was betrothed to David after his victory over Goliath",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merab"
+    },
+    {
+      "nome": "Hadriel",
+      "versos": [
+        "18:19"
+      ],
+      "resumo": "Filho de Berzelai, de Molati (2Sm 21,8); Saul deu-lhe por mulher a sua filha Merob.",
+      "original": "the son of Barzillai, the Meholathite, to whom Saul gave in marriage his daughter Merab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adriel"
+    },
+    {
+      "nome": "Micol",
+      "versos": [
+        "18:20",
+        "18:27",
+        "18:28"
+      ],
+      "resumo": "Filha de Saul. Josefo diz que o seu amor por Davide era tão grande que não se pôde esconder, e o pai veio a sabê-lo.",
+      "original": "her affection so far prevailed over her, that it could not be concealed, and her father became acquainted with it",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.10.2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O canto das mulheres",
+      "texto": "Josefo diz que o canto era a dois coros: as mulheres casadas cantavam que Saul tinha matado os seus milhares, e as virgens respondiam que Davide tinha matado os seus dez milhares.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.10.1",
+      "original": "The virgins replied, that \"David had slain his ten thousands.\""
+    },
+    {
+      "titulo": "Longe do rei",
+      "texto": "Josefo diz que Davide era escudeiro de Saul; por medo, o rei achou esse posto demasiado perto de si e fê-lo chefe de mil, para o mandar aos combates.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.10.1",
+      "original": "he removed him from the station he was in before, for he was his armor- bearer, which, out of fear, seemed to him much too near a station for him"
+    }
+  ],
+  "revisado": false
+}

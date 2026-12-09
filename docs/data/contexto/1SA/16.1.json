@@ -1,0 +1,107 @@
+{
+  "id": "1SA.16.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Belém",
+      "versos": [
+        "16:1",
+        "16:4"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "16:13"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Isaí",
+      "versos": [
+        "16:1",
+        "16:3",
+        "16:5",
+        "16:8",
+        "16:9",
+        "16:10",
+        "16:11"
+      ],
+      "resumo": "Filho de Obed, que era filho de Booz e de Rute. Teve oito filhos, dos quais o mais novo era Davide (17,12).",
+      "original": "a son of Obed, the son of Boaz and Ruth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jesse"
+    },
+    {
+      "nome": "Eliab",
+      "versos": [
+        "16:6"
+      ],
+      "resumo": "O filho mais velho de Isaí. Josefo diz que era alto e belo, e que Samuel, pela boa aparência, julgou que era ele o futuro rei.",
+      "original": "when he saw his eldest son to be a tall and handsome man, he guessed by his comeliness that he was the person who was to be their future king",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.8.1"
+    },
+    {
+      "nome": "Abinadab",
+      "versos": [
+        "16:8"
+      ],
+      "resumo": "O segundo dos oito filhos de Isaí. Esteve com Saul na campanha contra os filisteus em que Golias foi morto (17,13).",
+      "original": "The second of the eight sons of Jesse (1 Sam. 16:8). He was with Saul in the campaign against the Philistines in which Goliath was slain",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abinadab 2"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "16:13"
+      ],
+      "resumo": "O oitavo e mais novo filho de Isaí, natural de Belém. Guardava as ovelhas do pai nos planaltos de Judá.",
+      "original": "His early occupation was that of tending his father’s sheep on the uplands of Judah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A beleza da alma",
+      "texto": "Josefo põe na boca de Deus que o reino era prémio, não da beleza do corpo, mas da virtude da alma: piedade, justiça, fortaleza e obediência.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.8.1",
+      "original": "I propose the kingdom as a reward, not of the beauty of bodies, but of the virtue of souls"
+    },
+    {
+      "titulo": "Ao ouvido",
+      "texto": "Josefo conta que Samuel, depois de ungir Davide, lhe disse ao ouvido que Deus o tinha escolhido para rei.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.8.1",
+      "original": "anointed him, and whispered him in the ear, and acquainted him that God chose him to be their king"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Belém fica a 16,8 km de Rama.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethlehem 1",
+        "openbible:Ramah 4"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

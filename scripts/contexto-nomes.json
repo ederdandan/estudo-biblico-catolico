@@ -57,7 +57,10 @@
     "Cyrenius": "Quirino",
     "Daniel": "Daniel",
     "Daughter of Herodias": "filha de Herodíades",
-    "David": "David",
+    "David": [
+      "David",
+      "Davide"
+    ],
     "Eber (Heber)": "Heber",
     "Eleazar": [
       "Eleazar",
@@ -119,7 +122,8 @@
     "Jeremiah": "Jeremias",
     "Jesse": [
       "Jessé",
-      "Isai"
+      "Isai",
+      "Isaí"
     ],
     "Jesus Christ": "Jesus",
     "Joanna": "Joana",
@@ -676,11 +680,31 @@
     "Ichabod": "Icabod",
     "Merab": "Merob",
     "Michal": "Micol",
-    "Ahinoam": "Aquinoam",
+    "Ahinoam": [
+      "Aquinoam",
+      "Aquinoão"
+    ],
     "Ahimaaz": "Aquimaas",
     "Abner": "Abner",
     "Ner": "Ner",
-    "Agag": "Agag"
+    "Agag": "Agag",
+    "Eliab": "Eliab",
+    "Goliath": "Golias",
+    "Adriel": "Hadriel",
+    "Ahimelech": [
+      "Aquimelec",
+      "Aquias"
+    ],
+    "Doeg": "Doeg",
+    "Achish": "Aquis",
+    "Nabal": "Nabal",
+    "Abigail": "Abigail",
+    "Phaltiel": "Falti",
+    "Abishai": "Abisai",
+    "Zeruiah": "Sarvia",
+    "Joab": "Joab",
+    "Maachah": "Maoque",
+    "Malchi-shua": "Melquisua"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1218,7 +1242,10 @@
     "Shiloh": "Silo",
     "Jebus": "Jebus",
     "Tabor (Mountain)": "Tabor",
-    "Shunem": "Suném",
+    "Shunem": [
+      "Suném",
+      "Sunam"
+    ],
     "Kedesh": "Cedes",
     "Leshem": "Lesem",
     "Timnath-serah": "Tamnat Saraa",
@@ -1322,6 +1349,31 @@
     "Zobah": "Soba",
     "Amalek": "Amalec",
     "Carmel": "Carmelo",
-    "Havilah": "Hevila"
+    "Havilah": "Hevila",
+    "Ephes-dammim": "Efes-Dammin",
+    "Valley of Elah": "vale do Terebinto",
+    "Shaaraim": "Saraim",
+    "Socoh": "Soco",
+    "Secu": "Soco",
+    "Naioth": "Naiot",
+    "Nob": "Nobe",
+    "Adullam": "Odolão",
+    "Mizpeh": "Masfa",
+    "Hereth": "Haret",
+    "Keilah": "Ceila",
+    "Ziph": "Zif",
+    "Hachilah": "Aquila",
+    "Jeshimon": "Jesimon",
+    "Maon": "Maon",
+    "Rock of Escape": "Rochedo da Separação",
+    "Jezreel": "Jezrael",
+    "Gallim": "Galim",
+    "Gilboa": "Gelboé",
+    "Mount Gilboa": "monte de Gelboé",
+    "Besor": "Besor",
+    "Jattir": "Jeter",
+    "Eshtemoa": "Estamo",
+    "Beth-shan": "Betsan",
+    "Bethel (of Judah)": "Betel"
   }
 }

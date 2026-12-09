@@ -1,0 +1,104 @@
+{
+  "id": "1SA.26.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Aquila",
+      "versos": [
+        "26:1",
+        "26:3"
+      ],
+      "ident": "Zahrat al Kula",
+      "lat": 31.4703,
+      "lon": 35.2228,
+      "fonte": "openbible:Hachilah"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "26:1"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Zif",
+      "versos": [
+        "26:2"
+      ],
+      "ident": "Tell Zif",
+      "lat": 31.47475,
+      "lon": 35.13514,
+      "fonte": "openbible:Ziph 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abisai",
+      "versos": [
+        "26:6",
+        "26:7",
+        "26:8",
+        "26:9"
+      ],
+      "resumo": "O filho mais velho de Sarvia, irmã de Davide; irmão de Joab e de Asael. Foi o único que acompanhou Davide ao acampamento de Saul.",
+      "original": "the eldest son of Zeruiah, David’s sister. He was the brother of Joab and Asahel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abishai"
+    },
+    {
+      "nome": "Sarvia",
+      "versos": [
+        "26:6"
+      ],
+      "resumo": "Irmã de Davide e mãe de Abisai, Joab e Asael. Por serem seus sobrinhos, estes foram os companheiros mais chegados de Davide.",
+      "original": "being his nephews, they were admitted to the closest companionship with him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zeruiah"
+    },
+    {
+      "nome": "Joab",
+      "versos": [
+        "26:6"
+      ],
+      "resumo": "Um dos três filhos de Sarvia. Foi chefe do exército durante todo o reinado de Davide.",
+      "original": "One of the three sons of Zeruiah, David’s sister, and “captain of the host” during the whole of David’s reign",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joab 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Aquila",
+      "texto": "O nome quer dizer \"o outeiro escuro\": era um dos picos da longa crista de el-Kolah, que sai do planalto de Zif.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hachilah",
+      "original": "The darksome hill, one of the peaks of the long ridge of el-Kolah, running out of the Ziph plateau"
+    },
+    {
+      "titulo": "A última vez",
+      "texto": "Depois deste encontro, Davide e Saul nunca mais se viram.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hachilah",
+      "original": "David and Saul never afterwards met."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Aquila fica a 8,3 km de Zif.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Hachilah",
+        "openbible:Ziph 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,71 @@
+{
+  "id": "1SA.16.14",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Belém",
+      "versos": [
+        "16:18"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saul",
+      "versos": [
+        "16:14",
+        "16:15",
+        "16:17",
+        "16:19",
+        "16:20",
+        "16:21",
+        "16:22",
+        "16:23"
+      ],
+      "resumo": "Josefo diz que lhe vieram perturbações estranhas, com sufocações que quase o afogavam.",
+      "original": "some strange and demoniacal disorders came upon him, and brought upon him such suffocations as were ready to choke him",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.8.2"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "16:19",
+        "16:20",
+        "16:21",
+        "16:22",
+        "16:23"
+      ],
+      "resumo": "Foi chamado para acalmar com a harpa o espírito perturbado de Saul. Tocava tão bem que o rei se alegrava, e começou a ter-lhe grande afeição.",
+      "original": "He played before the king so skilfully that Saul was greatly cheered, and began to entertain great affection for the young shepherd.",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A harpa",
+      "texto": "Em hebraico kinnor, a harpa era o instrumento nacional dos hebreus. Acompanhava cantos de alegria e também de louvor a Deus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Harp",
+      "original": "(Heb. kinnor), the national instrument of the Hebrews"
+    },
+    {
+      "titulo": "Remédio dos médicos",
+      "texto": "Josefo diz que os médicos não acharam outro remédio senão procurar quem acalmasse aquelas paixões cantando e tocando harpa.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.8.2",
+      "original": "for which the physicians could find no other remedy but this, That if any person could charm those passions by singing, and playing upon the harp"
+    }
+  ],
+  "revisado": false
+}

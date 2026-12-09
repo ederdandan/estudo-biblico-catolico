@@ -1,0 +1,176 @@
+{
+  "id": "1SA.30.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Siceleg",
+      "versos": [
+        "30:1",
+        "30:3",
+        "30:14",
+        "30:26"
+      ],
+      "ident": "Tell esh Sharia",
+      "lat": 31.3912,
+      "lon": 34.6816,
+      "fonte": "openbible:Ziklag"
+    },
+    {
+      "nome": "Carmelo",
+      "versos": [
+        "30:5"
+      ],
+      "ident": "Khirbet el Kirmil",
+      "lat": 31.422876,
+      "lon": 35.132952,
+      "fonte": "openbible:Carmel 1"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "30:5"
+      ],
+      "ident": "within 7 km of Juttah",
+      "lat": 31.447778,
+      "lon": 35.09,
+      "fonte": "openbible:Jezreel 1"
+    },
+    {
+      "nome": "Besor",
+      "versos": [
+        "30:9",
+        "30:10",
+        "30:21"
+      ],
+      "ident": "Nahal HaBesor",
+      "lat": 31.46423,
+      "lon": 34.37568,
+      "fonte": "openbible:Besor"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "30:13"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Ramot",
+      "versos": [
+        "30:27"
+      ],
+      "ident": "another name for Ramah 6",
+      "lat": 31.209188,
+      "lon": 35.165672,
+      "fonte": "openbible:Ramoth 2"
+    },
+    {
+      "nome": "Jeter",
+      "versos": [
+        "30:27"
+      ],
+      "ident": "Khirbet Attir",
+      "lat": 31.3525,
+      "lon": 35.016111,
+      "fonte": "openbible:Jattir"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "30:27"
+      ],
+      "ident": "Khirbet el Qaryatein",
+      "lat": 31.344952,
+      "lon": 35.124376,
+      "fonte": "openbible:Bethel 2"
+    },
+    {
+      "nome": "Aroer",
+      "versos": [
+        "30:28"
+      ],
+      "ident": "Khirbet Aro’er",
+      "lat": 31.15214,
+      "lon": 34.97907,
+      "fonte": "openbible:Aroer 3"
+    },
+    {
+      "nome": "Estamo",
+      "versos": [
+        "30:28"
+      ],
+      "ident": "As Samu",
+      "lat": 31.400792,
+      "lon": 35.067075,
+      "fonte": "openbible:Eshtemoa"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "30:31"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abiatar",
+      "versos": [
+        "30:7"
+      ],
+      "resumo": "Ficou com Davide e foi o sacerdote do grupo de que Davide era chefe (30,7).",
+      "original": "He remained with David, and became priest of the party of which he was the leader (1 Sam. 30:7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abiathar"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sem lágrimas",
+      "texto": "Josefo diz que Davide ficou tão abatido com aquela desgraça que por fim até as lágrimas lhe faltaram.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.6",
+      "original": "he was so cast down with these misfortunes, that at length tears themselves failed him"
+    },
+    {
+      "titulo": "A torrente de Besor",
+      "texto": "O nome quer dizer \"frio\": era uma ravina ou torrente no extremo sudoeste de Judá. Pelas coordenadas do OpenBible, Besor fica a 30,1 km de Siceleg.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Besor",
+        "openbible:Besor",
+        "openbible:Ziklag"
+      ],
+      "original": "Cold, a ravine or brook in the extreme south-west of Judah"
+    },
+    {
+      "titulo": "Estamo",
+      "texto": "Era uma cidade dos montes de Judá dada aos sacerdotes (Js 21,14). Davide e os seus homens andaram por lá durante as suas andanças, e por isso mandou presentes do despojo aos amigos dali.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eshtemoa",
+      "original": "It was frequented by David and his followers during their wanderings; and he sent presents of the spoil of the Amalekites to his friends there (1 Sam. 30:28)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Siceleg fica a 42,6 km de Hebron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ziklag",
+        "openbible:Hebron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

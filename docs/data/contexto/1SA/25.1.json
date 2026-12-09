@@ -1,0 +1,181 @@
+{
+  "id": "1SA.25.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Rama",
+      "versos": [
+        "25:1"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    },
+    {
+      "nome": "Faran",
+      "versos": [
+        "25:1"
+      ],
+      "ident": "Paran",
+      "lat": 30.303218,
+      "lon": 34.776667,
+      "fonte": "openbible:Paran"
+    },
+    {
+      "nome": "Maon",
+      "versos": [
+        "25:2"
+      ],
+      "ident": "Tel Main",
+      "lat": 31.409448,
+      "lon": 35.133839,
+      "fonte": "openbible:Maon"
+    },
+    {
+      "nome": "Carmelo",
+      "versos": [
+        "25:2",
+        "25:5",
+        "25:7",
+        "25:40"
+      ],
+      "ident": "Khirbet el Kirmil",
+      "lat": 31.422876,
+      "lon": 35.132952,
+      "fonte": "openbible:Carmel 1"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "25:43"
+      ],
+      "ident": "within 7 km of Juttah",
+      "lat": 31.447778,
+      "lon": 35.09,
+      "fonte": "openbible:Jezreel 1"
+    },
+    {
+      "nome": "Galim",
+      "versos": [
+        "25:44"
+      ],
+      "ident": "Khirbet Kakul",
+      "lat": 31.81544,
+      "lon": 35.25078,
+      "fonte": "openbible:Gallim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Samuel",
+      "versos": [
+        "25:1"
+      ],
+      "resumo": "Josefo diz que governou sozinho o povo doze anos, depois da morte do sumo sacerdote Heli, e dezoito anos juntamente com o rei Saul.",
+      "original": "he governed and presided over the people alone, after the death of Eli the high priest, twelve years, and eighteen years together with Saul the king",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.13.5"
+    },
+    {
+      "nome": "Nabal",
+      "versos": [
+        "25:3",
+        "25:4",
+        "25:5",
+        "25:9",
+        "25:10",
+        "25:14",
+        "25:19",
+        "25:25",
+        "25:26",
+        "25:34",
+        "25:36",
+        "25:37",
+        "25:38",
+        "25:39"
+      ],
+      "resumo": "Descendente de Caleb (25,3), que morava em Maon.",
+      "original": "a descendant of Caleb who dwelt at Maon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nabal"
+    },
+    {
+      "nome": "Abigail",
+      "versos": [
+        "25:3",
+        "25:14",
+        "25:18",
+        "25:23",
+        "25:32",
+        "25:36",
+        "25:39",
+        "25:40",
+        "25:42"
+      ],
+      "resumo": "Depois da morte de Nabal foi mulher de Davide e companheira de todas as suas fortunas. Dela teve Davide um filho, Queleab (2Sm 3,3).",
+      "original": "After Nabal’s death she became the wife of David (1 Sam. 25:14-42), and was his companion in all his future fortunes",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abigail 2"
+    },
+    {
+      "nome": "Aquinoão",
+      "versos": [
+        "25:43"
+      ],
+      "resumo": "De Jezrael, mulher de Davide; foi mãe de Amnon (2Sm 3,2).",
+      "original": "She was the mother of Amnon (2 Sam. 3:2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahinoam 2"
+    },
+    {
+      "nome": "Falti",
+      "versos": [
+        "25:44"
+      ],
+      "resumo": "Filho de Lais, de Galim; a ele foi dada Micol, mulher de Davide. Em 2Sm 3,15 é chamado Faltiel.",
+      "original": "the son of Laish of Gallim (1 Sam. 25:44)= Phaltiel (2 Sam. 3:15)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phalti"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O nome Nabal",
+      "texto": "Josefo explica que Nabal, na língua hebraica, quer dizer \"loucura\"; é o que Abigail diz em 25,25.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.13.7",
+      "original": "Now Nabal, in the Hebrew tongue, signifies folly."
+    },
+    {
+      "titulo": "Maon",
+      "texto": "O nome quer dizer \"habitação\". A cidade ficava num outeiro cónico e deu o nome ao deserto à volta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Maon",
+      "original": "which gave its name to the wilderness, the district round the conical hill on which the town stood"
+    },
+    {
+      "titulo": "Faran",
+      "texto": "Faran era um deserto na parte nordeste da península do Sinai, entre o Arabá, a leste, e o deserto de Sur, a oeste.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paran",
+      "original": "a desert tract forming the north-eastern division of the peninsula of Sinai, lying between the ‘Arabah on the east and the wilderness of Shur on the west"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Carmelo fica a 1,5 km de Maon.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Carmel 1",
+        "openbible:Maon"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,104 @@
+{
+  "id": "1SA.19.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Rama",
+      "versos": [
+        "19:18",
+        "19:19",
+        "19:22",
+        "19:23"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    },
+    {
+      "nome": "Naiot",
+      "versos": [
+        "19:18",
+        "19:19",
+        "19:22",
+        "19:23"
+      ],
+      "ident": "within 2 km of Ramah 4",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Naioth"
+    },
+    {
+      "nome": "Soco",
+      "versos": [
+        "19:22"
+      ],
+      "ident": "between Gibeah and Ramah",
+      "lat": 31.937378,
+      "lon": 35.144736,
+      "fonte": "openbible:Secu"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "19:1",
+        "19:2",
+        "19:4",
+        "19:6",
+        "19:7"
+      ],
+      "resumo": "Josefo diz que amava o jovem Davide e o respeitava pela sua virtude, e por isso lhe contou a ordem secreta do pai.",
+      "original": "because he loved the young man, and reverenced him for his virtue, he informed him of the secret charge his father had given",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.11.1"
+    },
+    {
+      "nome": "Micol",
+      "versos": [
+        "19:11",
+        "19:12",
+        "19:13",
+        "19:17"
+      ],
+      "resumo": "Mostrou o seu amor a Davide ajudando-o a fugir quando Saul lhe procurava a vida.",
+      "original": "She showed her affection for him by promoting his escape to Naioth when Saul sought his life",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michal"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Naiot",
+      "texto": "O nome quer dizer \"habitações\". Era a escola de profetas fundada por Samuel junto de Rama: um conjunto de casas separadas, donde o nome.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naioth",
+      "original": "It consisted of a cluster of separate dwellings, and hence its name."
+    },
+    {
+      "titulo": "A grande cisterna",
+      "texto": "Soco era um lugar entre Gabaa e Rama, conhecido pela sua \"grande cisterna\" (19,22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sechu",
+      "original": "a place between Gibeah and Ramah noted for its “great well”"
+    },
+    {
+      "titulo": "Perto de Saul",
+      "texto": "Rama ficava só a cerca de 3 milhas (uns 5 km) da residência de Saul. Pelas coordenadas do OpenBible, Rama fica a 3,5 km de Gabaa.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:David",
+        "openbible:Ramah 4",
+        "openbible:Gibeah 1"
+      ],
+      "original": "This place was only 3 miles from the residence of Saul"
+    }
+  ],
+  "revisado": false
+}

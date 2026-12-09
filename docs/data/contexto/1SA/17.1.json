@@ -1,0 +1,129 @@
+{
+  "id": "1SA.17.1",
+  "quando": {
+    "ano": -1066,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/David Kills Goliath"
+  },
+  "lugares": [
+    {
+      "nome": "Soco",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "Tel Socho",
+      "lat": 31.6822,
+      "lon": 34.9749,
+      "fonte": "openbible:Socoh 1"
+    },
+    {
+      "nome": "Azeca",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "Tel Azekah",
+      "lat": 31.700226,
+      "lon": 34.935696,
+      "fonte": "openbible:Azekah"
+    },
+    {
+      "nome": "Efes-Dammin",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "Khirbet Damun",
+      "lat": 31.684489,
+      "lon": 35.052238,
+      "fonte": "openbible:Ephes-dammim"
+    },
+    {
+      "nome": "vale do Terebinto",
+      "versos": [
+        "17:2",
+        "17:19"
+      ],
+      "ident": "Valley of Elah",
+      "lat": 31.67542,
+      "lon": 34.99802,
+      "fonte": "openbible:Valley of Elah"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "17:4",
+        "17:23"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "17:12",
+        "17:15"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Golias",
+      "versos": [
+        "17:4",
+        "17:23"
+      ],
+      "resumo": "Gigante famoso de Get, que durante quarenta dias desafiou abertamente os exércitos de Israel (17,16).",
+      "original": "A famous giant of Gath, who for forty days openly defied the armies of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goliath 1"
+    },
+    {
+      "nome": "Eliab",
+      "versos": [
+        "17:13",
+        "17:28"
+      ],
+      "resumo": "Josefo diz que, como irmão mais velho, repreendeu Davide por falar com demasiado atrevimento para a sua idade e o mandou voltar para o rebanho e para o pai.",
+      "original": "Eliab, his eldest brother, reproved him, and said that he spoke too rashly and improperly for one of his age, and bid him go to his flocks, and to his father",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.9.2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Seis côvados e um palmo",
+      "texto": "Tomando o côvado por 21 polegadas, a altura de Golias daria 10 pés e meio (uns 3,2 m).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goliath 1",
+      "original": "His height was “six cubits and a span,” which, taking the cubit at 21 inches, is equal to 10 1/2 feet."
+    },
+    {
+      "titulo": "Efes-Dammin",
+      "texto": "O nome quer dizer \"limite de sangue\"; o lugar talvez se chamasse assim por ter sido palco de frequentes combates sangrentos entre Israel e os filisteus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephes-dammim",
+      "original": "It was probably so called as having been the scene of frequent sanguinary conflicts between Israel and the Philistines."
+    },
+    {
+      "titulo": "Dois acampamentos",
+      "texto": "Os filisteus acamparam na encosta sul do vale do Terebinto e Saul na encosta norte, ficando o vale entre os dois exércitos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2",
+      "original": "encamped on the northern slope of the same valley which lay between the two armies"
+    },
+    {
+      "titulo": "O vale do Terebinto",
+      "texto": "Em hebraico, vale de Ela (terebinto ou carvalho). No séc. XIX ainda lá cresciam terebintos; perto de Soco havia um muito antigo, com 55 pés (uns 17 m) de altura.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elah 1",
+      "original": "On the west side of the valley, near Shochoh, there is a very large and ancient tree of this kind"
+    }
+  ],
+  "revisado": false
+}

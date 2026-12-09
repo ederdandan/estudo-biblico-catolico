@@ -1,0 +1,132 @@
+{
+  "id": "1SA.28.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Rama",
+      "versos": [
+        "28:3"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    },
+    {
+      "nome": "Sunam",
+      "versos": [
+        "28:4"
+      ],
+      "ident": "Sulam",
+      "lat": 32.605633,
+      "lon": 35.334306,
+      "fonte": "openbible:Shunem"
+    },
+    {
+      "nome": "Gelboé",
+      "versos": [
+        "28:4"
+      ],
+      "ident": "Mount Gilboa",
+      "lat": 32.433889,
+      "lon": 35.414444,
+      "fonte": "openbible:Mount Gilboa"
+    },
+    {
+      "nome": "Endor",
+      "versos": [
+        "28:7"
+      ],
+      "ident": "Khirbet es Safsafa",
+      "lat": 32.643614,
+      "lon": 35.390222,
+      "fonte": "openbible:En-dor"
+    },
+    {
+      "nome": "Amalec",
+      "versos": [
+        "28:18"
+      ],
+      "ident": "Amalek",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Amalek"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aquis",
+      "versos": [
+        "28:1",
+        "28:2"
+      ],
+      "resumo": "Tinha grande confiança no valor e na fidelidade de Davide (28,1-2).",
+      "original": "Achish had great confidence in the valour and fidelity of David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achish 1"
+    },
+    {
+      "nome": "Saul",
+      "versos": [
+        "28:3",
+        "28:4",
+        "28:5",
+        "28:6",
+        "28:7",
+        "28:8",
+        "28:9",
+        "28:10",
+        "28:12",
+        "28:13",
+        "28:14",
+        "28:15",
+        "28:20",
+        "28:21",
+        "28:25"
+      ],
+      "resumo": "Josefo diz que tirou as vestes reais e levou consigo dois servos, os que sabia serem-lhe mais fiéis.",
+      "original": "Saul put off his royal apparel, and took two of those his servants with him, whom he knew to be most faithful to him",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Espírito de Piton",
+      "texto": "Os hebreus chamavam ob a quem dizia evocar os mortos; a palavra correspondia ao \"pitão\" dos gregos. O MS diz \"espírito de Piton\" (28,7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Familiar spirit",
+      "original": "This Hebrew word was equivalent to the pytho of the Greeks"
+    },
+    {
+      "titulo": "O único bezerro",
+      "texto": "Josefo diz que a mulher vivia do trabalho das suas mãos e não tinha outro bem além do bezerro que matou para Saul.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.3",
+      "original": "for she was a woman that got her living by the labor of her own hands, and had no other possession but that one calf"
+    },
+    {
+      "titulo": "Sunam",
+      "texto": "Sunam era uma pequena aldeia da tribo de Issacar. Mais tarde Eliseu foi lá recebido em casa de uma mulher rica (2Rs 4,8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shunem",
+      "original": "where Elisha was hospitably entertained by a rich woman of the place"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Endor fica a 6,7 km de Sunam.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:En-dor",
+        "openbible:Shunem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

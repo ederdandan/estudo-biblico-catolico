@@ -1,0 +1,77 @@
+{
+  "id": "1SA.24.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Engadi",
+      "versos": [
+        "24:1",
+        "24:2"
+      ],
+      "ident": "Ein Gedi",
+      "lat": 31.45,
+      "lon": 35.383333,
+      "fonte": "openbible:Engedi"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saul",
+      "versos": [
+        "24:2",
+        "24:3",
+        "24:4",
+        "24:5",
+        "24:6",
+        "24:8",
+        "24:9",
+        "24:10",
+        "24:17",
+        "24:23"
+      ],
+      "resumo": "Escapou por pouco, graças à generosa paciência de Davide, e ficou muito comovido com o que Davide fizera por ele.",
+      "original": "was greatly affected by what David had done for him",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Engadi",
+      "texto": "O nome quer dizer \"fonte do cabrito\". Ficava na margem ocidental do mar Morto, quase a igual distância das duas pontas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Engedi",
+      "original": "on the western shore of the Dead Sea (Ezek. 47:10), and nearly equidistant from both extremities"
+    },
+    {
+      "titulo": "A fonte",
+      "texto": "A fonte que dá o nome a Engadi nasce na encosta a uns 600 pés (uns 180 m) acima do mar e, descendo depressa, espalha verdura à volta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Engedi",
+      "original": "rises on the mountain side about 600 feet above the sea, and in its rapid descent spreads luxuriance all around it"
+    },
+    {
+      "titulo": "A caverna",
+      "texto": "Josefo descreve a caverna como funda e oca, aberta em grande comprimento e largura, junto do caminho.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.13.4",
+      "original": "he saw a deep and hollow cave by the way-side; it was open to a great length and breadth"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Engadi fica a 23,7 km de Zif.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Engedi",
+        "openbible:Ziph 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

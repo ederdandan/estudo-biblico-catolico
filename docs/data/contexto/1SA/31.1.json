@@ -1,0 +1,146 @@
+{
+  "id": "1SA.31.1",
+  "quando": {
+    "ano": -1055,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Saul (31,3-13).",
+    "fonte": "theographic:event/Death of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Gelboé",
+      "versos": [
+        "31:1",
+        "31:8"
+      ],
+      "ident": "Mount Gilboa",
+      "lat": 32.433889,
+      "lon": 35.414444,
+      "fonte": "openbible:Mount Gilboa"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "31:7"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Betsan",
+      "versos": [
+        "31:10",
+        "31:12"
+      ],
+      "ident": "Tel Bet Shean",
+      "lat": 32.503611,
+      "lon": 35.503056,
+      "fonte": "openbible:Beth-shan"
+    },
+    {
+      "nome": "Jabes de Galaad",
+      "versos": [
+        "31:11",
+        "31:12",
+        "31:13"
+      ],
+      "ident": "Tell el Maqlub",
+      "lat": 32.40237,
+      "lon": 35.6823,
+      "fonte": "openbible:Jabesh-gilead"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saul",
+      "versos": [
+        "31:2",
+        "31:3",
+        "31:4",
+        "31:5",
+        "31:6",
+        "31:7",
+        "31:8",
+        "31:11",
+        "31:12"
+      ],
+      "resumo": "Josefo diz que combateu com grande bravura até que, coberto de feridas, já não se podia aguentar nem resistir.",
+      "original": "As for himself, he fought with great bravery; and when he had received so many wounds, that he was not able to bear up nor to oppose any longer",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.7"
+    },
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "31:2"
+      ],
+      "resumo": "Foi sepultado primeiro em Jabes de Galaad; mais tarde os seus restos foram levados, com os do pai, para a terra de Benjamim (2Sm 21,12-14).",
+      "original": "He was first buried at Jabesh-gilead, but his remains were afterwards removed with those of his father",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 2"
+    },
+    {
+      "nome": "Abinadab",
+      "versos": [
+        "31:2"
+      ],
+      "resumo": "Um dos filhos de Saul, que morreu com o pai na batalha de Gelboé.",
+      "original": "One of Saul’s sons, who peristed with his father in the battle of Gilboa",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abinadab 3"
+    },
+    {
+      "nome": "Melquisua",
+      "versos": [
+        "31:2"
+      ],
+      "resumo": "O nome quer dizer \"rei de socorro\". Era um dos quatro filhos de Saul (1Cr 8,33) e morreu com o pai na batalha de Gelboé.",
+      "original": "King of help, one of the four sons of Saul (1 Chr. 8:33). He perished along with his father in the battle of Gilboa",
+      "origem": "ia+fonte",
+      "fonte": "easton:Malchi-shua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gelboé",
+      "texto": "Era uma cadeia de montes baixos e áridos que limitava a leste o vale de Esdrelon (Jezrael), entre ele e o vale do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gilboa",
+      "original": "It was a low barren range of mountains bounding the valley of Esdraelon (Jezreel) on the east, between it and the Jordan valley."
+    },
+    {
+      "titulo": "Citópolis",
+      "texto": "Depois do cativeiro, Betsan passou a chamar-se Citópolis; Josefo também lhe dá esse nome.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Beth-shean",
+        "josefo:Ant 6.14.8"
+      ],
+      "original": "After the Captivity it was called Scythopolis"
+    },
+    {
+      "titulo": "À vista de Betsan",
+      "texto": "Jabes de Galaad ficava num dos verdes outeiros de Galaad, a leste do Jordão, à vista de Betsan. Pelas coordenadas do OpenBible, Jabes de Galaad fica a 20,2 km de Betsan.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Jabesh-Gilead",
+        "openbible:Jabesh-gilead",
+        "openbible:Beth-shan"
+      ],
+      "original": "on the top of one of the green hills of Gilead, within the limits of the half tribe of Manasseh, and in full view of Beth-shan"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Gelboé fica a 11,4 km de Betsan.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Gilboa",
+        "openbible:Beth-shan"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

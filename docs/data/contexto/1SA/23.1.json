@@ -1,0 +1,143 @@
+{
+  "id": "1SA.23.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Ceila",
+      "versos": [
+        "23:1",
+        "23:2",
+        "23:3",
+        "23:4",
+        "23:5",
+        "23:6",
+        "23:7",
+        "23:8",
+        "23:10",
+        "23:11",
+        "23:12",
+        "23:13"
+      ],
+      "ident": "Khirbet Qila",
+      "lat": 31.6137,
+      "lon": 35.0036,
+      "fonte": "openbible:Keilah"
+    },
+    {
+      "nome": "Zif",
+      "versos": [
+        "23:14",
+        "23:15",
+        "23:19",
+        "23:24"
+      ],
+      "ident": "Tell Zif",
+      "lat": 31.47475,
+      "lon": 35.13514,
+      "fonte": "openbible:Ziph 1"
+    },
+    {
+      "nome": "Aquila",
+      "versos": [
+        "23:19"
+      ],
+      "ident": "Zahrat al Kula",
+      "lat": 31.4703,
+      "lon": 35.2228,
+      "fonte": "openbible:Hachilah"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "23:19"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Jesimon",
+      "versos": [
+        "23:24"
+      ],
+      "ident": "Jeshimon",
+      "lat": 31.4703,
+      "lon": 35.2228,
+      "fonte": "openbible:Jeshimon"
+    },
+    {
+      "nome": "Maon",
+      "versos": [
+        "23:24",
+        "23:25"
+      ],
+      "ident": "Tel Main",
+      "lat": 31.409448,
+      "lon": 35.133839,
+      "fonte": "openbible:Maon"
+    },
+    {
+      "nome": "Rochedo da Separação",
+      "versos": [
+        "23:28"
+      ],
+      "ident": "along Wadi Malaqi",
+      "lat": 31.451513,
+      "lon": 35.232889,
+      "fonte": "openbible:Rock of Escape"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "23:16",
+        "23:18"
+      ],
+      "resumo": "Foi ter com Davide no deserto de Zif e animou-o. Os dois separaram-se ali para nunca mais se tornarem a ver.",
+      "original": "The two now parted never to meet again.",
+      "origem": "ia+fonte",
+      "fonte": "easton:David"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ceila",
+      "texto": "O nome quer dizer \"cidadela\": era uma cidade da planície baixa de Judá (Js 15,44).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Keilah",
+      "original": "Citadel, a city in the lowlands of Judah (Josh. 15:44)."
+    },
+    {
+      "titulo": "Jesimon",
+      "texto": "Quer dizer \"o ermo\". Talvez nem seja nome próprio, mas só \"o deserto\" que se avista do planalto de Zif.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeshimon",
+      "original": "or rather not a proper name at all, but simply “the waste” or “wilderness,” the district on which the plateau of Ziph (q.v.) looks down"
+    },
+    {
+      "titulo": "O Lugar Novo",
+      "texto": "Josefo chama ao sítio de Zif onde Jónatas foi ter com Davide \"o Lugar Novo\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.13.2",
+      "original": "came to a certain place called the New Place, belonging to Ziph"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Ceila fica a 19,9 km de Zif.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Keilah",
+        "openbible:Ziph 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,126 @@
+{
+  "id": "1SA.17.31",
+  "quando": {
+    "ano": -1066,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/David Kills Goliath"
+  },
+  "lugares": [
+    {
+      "nome": "Get",
+      "versos": [
+        "17:52"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "Acaron",
+      "versos": [
+        "17:52"
+      ],
+      "ident": "Tel Miqne",
+      "lat": 31.7775,
+      "lon": 34.851944,
+      "fonte": "openbible:Ekron"
+    },
+    {
+      "nome": "Saraim",
+      "versos": [
+        "17:52"
+      ],
+      "ident": "Khirbet es Sira",
+      "lat": 31.7355,
+      "lon": 35.02757,
+      "fonte": "openbible:Shaaraim 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "17:54"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "17:58"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Davide",
+      "versos": [
+        "17:31",
+        "17:32",
+        "17:33",
+        "17:34",
+        "17:37",
+        "17:38",
+        "17:39",
+        "17:41",
+        "17:42",
+        "17:43",
+        "17:44",
+        "17:45",
+        "17:48",
+        "17:49",
+        "17:50",
+        "17:51",
+        "17:54",
+        "17:55",
+        "17:57",
+        "17:58"
+      ],
+      "resumo": "A vitória sobre Golias foi a viragem da sua vida: tornou-se conhecido como libertador de Israel e o principal dos homens de guerra de Saul (18,5), e amigo dedicado de Jónatas.",
+      "original": "David’s victory over Goliath was the turning point in his life.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goliath 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A funda",
+      "texto": "Juízes 20,16 fala de setecentos benjamitas tão destros com a funda que acertavam num cabelo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sling",
+      "original": "There were 700 Benjamites who were so skilled in its use"
+    },
+    {
+      "titulo": "Pior que um cão",
+      "texto": "Josefo acrescenta a resposta de Davide a Golias, que lhe perguntou se o tomava por cão: \"Não por cão, mas por uma criatura pior que um cão.\"",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.9.4",
+      "original": "No, not for a dog, but for a creature worse than a dog."
+    },
+    {
+      "titulo": "Trinta mil",
+      "texto": "Josefo diz que morreram trinta mil filisteus e que o dobro ficou ferido.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.9.5",
+      "original": "there were slain of the Philistines thirty thousand, and twice as many wounded"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Get fica a 8,7 km de Acaron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gath 1",
+        "openbible:Ekron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

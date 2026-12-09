@@ -1,0 +1,68 @@
+{
+  "id": "1SA.29.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Afec",
+      "versos": [
+        "29:1"
+      ],
+      "ident": "Tell Ras el Ain",
+      "lat": 32.105,
+      "lon": 34.930417,
+      "fonte": "openbible:Aphek 2"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "29:1",
+        "29:11"
+      ],
+      "ident": "Tel Yizre’el",
+      "lat": 32.557853,
+      "lon": 35.327953,
+      "fonte": "openbible:Jezreel 2"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aquis",
+      "versos": [
+        "29:2",
+        "29:3",
+        "29:6",
+        "29:8",
+        "29:9"
+      ],
+      "resumo": "Josefo diz que, ao reunirem-se os filisteus, Aquis veio por último com o seu exército, e depois dele Davide com os seus seiscentos homens armados.",
+      "original": "king Achish came last of all with his own army; after whom came David with his six hundred armed men",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "As virgens dos hinos",
+      "texto": "Josefo diz que os chefes filisteus lembraram que aquele era o Davide que as virgens celebravam nos seus hinos, por ter destruído muitos dez milhares de filisteus (29,5).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.5",
+      "original": "this was that David whom the virgins celebrated in their hymns, as having destroyed many ten thousands of the Philistines"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Afec fica a 82,8 km de Siceleg.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Aphek 2",
+        "openbible:Ziklag"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

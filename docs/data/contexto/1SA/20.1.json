@@ -1,0 +1,96 @@
+{
+  "id": "1SA.20.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Rama",
+      "versos": [
+        "20:1"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    },
+    {
+      "nome": "Naiot",
+      "versos": [
+        "20:1",
+        "20:43"
+      ],
+      "ident": "within 2 km of Ramah 4",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Naioth"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "20:6",
+        "20:28"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "20:1",
+        "20:3",
+        "20:4",
+        "20:5",
+        "20:9",
+        "20:10",
+        "20:11",
+        "20:12",
+        "20:13",
+        "20:16",
+        "20:17",
+        "20:18",
+        "20:25",
+        "20:27",
+        "20:28",
+        "20:30",
+        "20:32",
+        "20:33",
+        "20:34",
+        "20:35",
+        "20:37",
+        "20:38",
+        "20:39",
+        "20:40",
+        "20:43"
+      ],
+      "resumo": "Por fim, encolerizado, deixou a presença do pai (20,34) e tomou o partido de Davide.",
+      "original": "At length, “in fierce anger,” he left his father’s presence and cast in his lot with the cause of David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A pedra Ezel",
+      "texto": "Ezel quer dizer \"separação\": uma pedra ou montão de pedras perto da residência de Saul, onde Davide e Jónatas se despediram.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ezel",
+      "original": "a stone, or heap of stones, in the neighbourhood of Saul’s residence, the scene of the parting of David and Jonathan"
+    },
+    {
+      "titulo": "Pior que a morte",
+      "texto": "Josefo diz que, ao despedir-se, os dois choraram a separação que os esperava, que lhes parecia nada melhor que a própria morte.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.11.10",
+      "original": "that separation which must now be expected, which seemed to them no better than death itself"
+    }
+  ],
+  "revisado": false
+}

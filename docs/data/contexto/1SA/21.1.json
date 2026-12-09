@@ -1,0 +1,106 @@
+{
+  "id": "1SA.21.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Nobe",
+      "versos": [
+        "21:1"
+      ],
+      "ident": "Ras el Mesharif",
+      "lat": 31.7925,
+      "lon": 35.244167,
+      "fonte": "openbible:Nob"
+    },
+    {
+      "nome": "vale do Terebinto",
+      "versos": [
+        "21:9"
+      ],
+      "ident": "Valley of Elah",
+      "lat": 31.67542,
+      "lon": 34.99802,
+      "fonte": "openbible:Valley of Elah"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "21:10",
+        "21:12"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aquimelec",
+      "versos": [
+        "21:1",
+        "21:2",
+        "21:8"
+      ],
+      "resumo": "Filho de Aquitob e pai de Abiatar (22,20). Descendia de Heli pela linha de Itamar, e exercia o sacerdócio em Nobe.",
+      "original": "the son of Ahitub and father of Abiathar (1 Sam. 22:20-23). He descended from Eli in the line of Ithamar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahimelech"
+    },
+    {
+      "nome": "Doeg",
+      "versos": [
+        "21:7"
+      ],
+      "resumo": "Idumeu, chefe dos pastores de Saul (21,7).",
+      "original": "an Edomite, the chief overseer of Saul’s flocks (1 Sam. 21:7)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Doeg"
+    },
+    {
+      "nome": "Aquis",
+      "versos": [
+        "21:10",
+        "21:11",
+        "21:12",
+        "21:14"
+      ],
+      "resumo": "Rei de Get, junto de quem Davide se refugiou quando fugiu de Saul. No título do Salmo 33 é chamado Abimeleque.",
+      "original": "He is called Abimelech in the superscription of Ps. 34.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achish 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nobe",
+      "texto": "Era uma cidade de sacerdotes. Ali estava então o tabernáculo e ali morava o sacerdote Aquimelec.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nob",
+      "original": "Here the tabernacle was then standing, and here Ahimelech the priest resided."
+    },
+    {
+      "titulo": "A espada de Golias",
+      "texto": "Davide tinha deixado a espada de Golias em Nobe, guardada como troféu religioso (21,9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goliath 1",
+      "original": "His sword was preserved at Nob as a religious trophy (21:9)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Nobe fica a 39,0 km de Get.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Nob",
+        "openbible:Gath 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

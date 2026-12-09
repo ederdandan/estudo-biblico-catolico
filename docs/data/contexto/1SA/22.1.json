@@ -1,0 +1,168 @@
+{
+  "id": "1SA.22.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Odolão",
+      "versos": [
+        "22:1"
+      ],
+      "ident": "Khirbet esh Sheikh Madhkur",
+      "lat": 31.651667,
+      "lon": 35.001667,
+      "fonte": "openbible:Adullam"
+    },
+    {
+      "nome": "Masfa",
+      "versos": [
+        "22:3"
+      ],
+      "ident": "another name for Kir-hareseth",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Mizpeh 3"
+    },
+    {
+      "nome": "Moab",
+      "versos": [
+        "22:3",
+        "22:4"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    },
+    {
+      "nome": "Haret",
+      "versos": [
+        "22:5"
+      ],
+      "ident": "Kharas",
+      "lat": 31.614106,
+      "lon": 35.043133,
+      "fonte": "openbible:Hereth"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "22:6"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "22:6"
+      ],
+      "ident": "within 1 km of Gibeah 1",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Ramah 8"
+    },
+    {
+      "nome": "Nobe",
+      "versos": [
+        "22:9",
+        "22:11",
+        "22:19"
+      ],
+      "ident": "Ras el Mesharif",
+      "lat": 31.7925,
+      "lon": 35.244167,
+      "fonte": "openbible:Nob"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gad",
+      "versos": [
+        "22:5"
+      ],
+      "resumo": "Profeta que se juntou a Davide na fortaleza e por cujo conselho ele a deixou e foi para o bosque de Haret.",
+      "original": "A prophet who joined David in the “hold,” and at whose advice he quitted it for the forest of Hareth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gad 2"
+    },
+    {
+      "nome": "Doeg",
+      "versos": [
+        "22:9",
+        "22:18",
+        "22:22"
+      ],
+      "resumo": "Por ordem de Saul matou em Nobe o sumo sacerdote Aquimelec e os outros sacerdotes, oitenta e cinco ao todo.",
+      "original": "At the command of Saul he slew the high priest Ahimelech (q.v.) at Nob, together with all the priests to the number of eighty-five persons.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Doeg"
+    },
+    {
+      "nome": "Aquimelec",
+      "versos": [
+        "22:9",
+        "22:11",
+        "22:14",
+        "22:16",
+        "22:20"
+      ],
+      "resumo": "Josefo diz que não negou o que tinha feito, mas confessou abertamente que dera aquilo a Davide, não para agradar a Davide, mas ao próprio Saul.",
+      "original": "confessed boldly that he had supplied him with these things, not to gratify David, but Saul himself",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.12.5"
+    },
+    {
+      "nome": "Abiatar",
+      "versos": [
+        "22:20",
+        "22:21",
+        "22:22"
+      ],
+      "resumo": "Filho do sumo sacerdote Aquimelec. Quando o pai foi morto com os sacerdotes de Nobe, escapou e juntou-se a Davide, levando consigo o éfode (23,6).",
+      "original": "When his father was slain with the priests of Nob, he escaped, and bearing with him the ephod, he joined David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abiathar"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A cova de Odolão",
+      "texto": "No sítio identificado no séc. XIX como a cova de Odolão há um outeiro de uns 500 pés (uns 150 m) furado de muitas cavernas; algumas são tão grandes que cabem 200 ou 300 homens.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adullam",
+      "original": "Some of these caverns are large enough to hold 200 or 300 men."
+    },
+    {
+      "titulo": "Masfa de Moab",
+      "texto": "Era provavelmente a cidadela chamada Kir-Moab, hoje Kerak.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mizpah 4",
+      "original": "This was probably the citadel known as Kir-Moab, now Kerak."
+    },
+    {
+      "titulo": "Haret",
+      "texto": "O nome quer dizer \"mata\": era um bosque nos montes de Judá onde Davide se escondeu de Saul.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hareth",
+      "original": "Thicket, a wood in the mountains of Judah where David hid when pursued by Saul"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Odolão fica a 20,4 km de Belém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Adullam",
+        "openbible:Bethlehem 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}
