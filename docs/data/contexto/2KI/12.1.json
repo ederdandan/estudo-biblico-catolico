@@ -1,0 +1,176 @@
+{
+  "id": "2KI.12.1",
+  "quando": {
+    "ano": -878,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Joás, rei de Judá, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Joash"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "12:1",
+        "12:17",
+        "12:18"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "12:1"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "12:17",
+        "12:18"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "12:17"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "casa de Melo",
+      "versos": [
+        "12:20"
+      ],
+      "ident": "in Shechem",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Beth-millo"
+    },
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "12:21"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joás",
+      "versos": [
+        "12:1",
+        "12:2",
+        "12:4",
+        "12:6",
+        "12:7",
+        "12:18",
+        "12:19",
+        "12:20"
+      ],
+      "resumo": "Enquanto viveu o sumo sacerdote, favoreceu o culto de Deus e observou a lei (12,2).",
+      "original": "While the high priest lived, Jehoash favoured the worship of God and observed the law",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoash 1"
+    },
+    {
+      "nome": "Sebia",
+      "versos": [
+        "12:1"
+      ],
+      "resumo": "Mãe do rei Joás (12,1).",
+      "original": "The mother of King Joash",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zibiah"
+    },
+    {
+      "nome": "Jojada",
+      "versos": [
+        "12:2",
+        "12:7",
+        "12:9"
+      ],
+      "resumo": "Josefo diz que Jojada fez um cofre de madeira, fechado de todos os lados, com um só buraco, e o pôs no Templo junto do altar (cf. 12,9).",
+      "original": "He made a wooden chest, and closed it up fast on all sides, but opened one hole in it",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.8.2"
+    },
+    {
+      "nome": "Hazael",
+      "versos": [
+        "12:17",
+        "12:18"
+      ],
+      "resumo": "Quis subjugar também o reino de Judá, e Joás comprou a paz dando-lhe o ouro dos tesouros da casa do Senhor (12,17-18).",
+      "original": "He aimed at the subjugation also of the kingdom of Judah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hazael"
+    },
+    {
+      "nome": "Josacar",
+      "versos": [
+        "12:21"
+      ],
+      "resumo": "Filho de Semaat. Conspirou contra Joás, rei de Judá, e matou-o (12,21).",
+      "original": "He conspired against Joash, king of Judah, and slew him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zabad 3"
+    },
+    {
+      "nome": "Jozabad",
+      "versos": [
+        "12:21"
+      ],
+      "resumo": "Filho de Somer, um dos dois conspiradores que mataram o rei Joás em Melo, em Jerusalém (12,20-21).",
+      "original": "one of the two conspirators who put king Jehoash to death in Millo in Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehozabad 2"
+    },
+    {
+      "nome": "Amasias",
+      "versos": [
+        "12:21"
+      ],
+      "resumo": "Filho e sucessor de Joás. Começou o reinado castigando os assassinos do pai (14,5).",
+      "original": "He began his reign by punishing the murderers of his father",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amaziah 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A soma de Joás",
+      "texto": "Josefo diz que foi a grandeza da soma que levou Hazael a não trazer o exército contra Jerusalém (cf. 12,18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.8.4",
+      "original": "Hazael was induced by the greatness of the sum of money not to bring his army against Jerusalem"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Get fica a 37,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gath 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

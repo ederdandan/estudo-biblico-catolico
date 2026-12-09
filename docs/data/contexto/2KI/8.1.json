@@ -1,0 +1,105 @@
+{
+  "id": "2KI.8.1",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Eliseu.",
+    "fonte": "theographic:event/Prophecies of Elisha"
+  },
+  "lugares": [
+    {
+      "nome": "Síria",
+      "versos": [
+        "8:7",
+        "8:9",
+        "8:13"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "8:7",
+        "8:9"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Giezi",
+      "versos": [
+        "8:4",
+        "8:5"
+      ],
+      "resumo": "Contou ao rei Jorão os grandes feitos do seu amo (8,1-6).",
+      "original": "He afterwards appeared before king Joram, to whom he recounted the great deeds of his master",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gehazi"
+    },
+    {
+      "nome": "Benadad",
+      "versos": [
+        "8:7",
+        "8:9"
+      ],
+      "resumo": "Foi assassinado, provavelmente por Hazael, que lhe sucedeu (8,7-15), depois de um reinado de uns trinta anos.",
+      "original": "He was murdered probably by Hazael, by whom he was succeeded (2 Kings 8:7-15), after a reign of some thirty years.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ben-hadad 2"
+    },
+    {
+      "nome": "Hazael",
+      "versos": [
+        "8:8",
+        "8:9",
+        "8:12",
+        "8:13",
+        "8:15"
+      ],
+      "resumo": "O nome quer dizer \"aquele que Deus vê\". Oficial de Benadad, rei da Síria; chegou ao trono, conforme a palavra do Senhor a Elias (1Rs 19,15), depois de matar o rei (8,15).",
+      "original": "Whom God beholds, an officer of Ben-hadad II., king of Syria",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hazael"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "8:1",
+        "8:4",
+        "8:5",
+        "8:7",
+        "8:10",
+        "8:13",
+        "8:14"
+      ],
+      "resumo": "Foi a Damasco para cumprir a ordem dada a Elias, o seu mestre, de ungir Hazael rei da Síria (8,7-15).",
+      "original": "We then find Elisha at Damascus, to carry out the command given to his master to anoint Hazael king over Syria",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Honrados como deuses",
+      "texto": "Josefo diz que Benadad e Hazael eram ainda no seu tempo honrados como deuses pelos sírios de Damasco, pelos benefícios que fizeram e pelos templos com que adornaram a cidade.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.4.6",
+      "original": "are honored to this day as gods, by reason of their benefactions"
+    },
+    {
+      "titulo": "A coberta",
+      "texto": "Josefo diz que Hazael estendeu sobre o rei um pano molhado, à maneira de rede, e o sufocou (cf. 8,15).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.4.6",
+      "original": "he spread a wet cloth, in the nature of a net, over him, and strangled him"
+    }
+  ],
+  "revisado": false
+}

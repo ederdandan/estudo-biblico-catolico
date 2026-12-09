@@ -1,0 +1,143 @@
+{
+  "id": "2KI.5.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Síria",
+      "versos": [
+        "5:1",
+        "5:2",
+        "5:5"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "5:3"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "5:10",
+        "5:14"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "5:12"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Abana",
+      "versos": [
+        "5:12"
+      ],
+      "ident": "Barada River",
+      "lat": 33.513542,
+      "lon": 36.305,
+      "fonte": "openbible:Abana"
+    },
+    {
+      "nome": "Farfar",
+      "versos": [
+        "5:12"
+      ],
+      "ident": "Awaj River",
+      "lat": 33.31362,
+      "lon": 36.055535,
+      "fonte": "openbible:Pharpar"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Naaman",
+      "versos": [
+        "5:1",
+        "5:2",
+        "5:6",
+        "5:9",
+        "5:11",
+        "5:17",
+        "5:20",
+        "5:21",
+        "5:23",
+        "5:27"
+      ],
+      "resumo": "Sírio, comandante dos exércitos do rei da Síria no tempo de Jorão, rei de Israel. A sua cura é lembrada por Nosso Senhor (Lc 4,27).",
+      "original": "His cure is alluded to by our Lord (Luke 4:27).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naaman"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "5:8",
+        "5:9",
+        "5:10",
+        "5:20",
+        "5:25"
+      ],
+      "resumo": "Curou da lepra Naaman, o sírio (5,1-27), e castigou Giezi pela sua mentira e cobiça.",
+      "original": "of the punishment of Gehazi for his falsehood and his covetousness",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    },
+    {
+      "nome": "Giezi",
+      "versos": [
+        "5:20",
+        "5:21",
+        "5:25"
+      ],
+      "resumo": "No caso de Naaman foi culpado de duplicidade e desonestidade, e Eliseu condenou-o a que a lepra de Naaman se lhe pegasse a ele e aos seus para sempre (5,20-27).",
+      "original": "On this latter occasion he was guilty of duplicity and dishonesty of conduct",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gehazi"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Abana",
+      "texto": "Principal rio de Damasco (5,12). O nome moderno é Barada; os gregos chamavam-lhe Crisorroas, \"rio de ouro\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abana",
+      "original": "Its modern name is Barada, the Chrysorrhoas, or “golden stream,” of the Greeks."
+    },
+    {
+      "titulo": "Remon",
+      "texto": "Ídolo sírio, mencionado só em 5,18.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rimmon 2",
+      "original": "A Syrian idol, mentioned only in 2 Kings 5:18."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Damasco fica a 172,1 km de Samaria.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Damascus",
+        "openbible:Samaria 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

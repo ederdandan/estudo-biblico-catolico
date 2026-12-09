@@ -1,0 +1,99 @@
+{
+  "id": "2KI.11.1",
+  "quando": {
+    "ano": -885,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Atalia (11,1-3).",
+    "fonte": "theographic:event/Reign of Athaliah"
+  },
+  "lugares": [
+    {
+      "nome": "porta do Sur",
+      "versos": [
+        "11:6"
+      ],
+      "ident": "another name for the Gate of the Foundation",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Sur"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Atalia",
+      "versos": [
+        "11:1",
+        "11:2",
+        "11:3",
+        "11:13",
+        "11:14",
+        "11:20"
+      ],
+      "resumo": "Morto o filho Ocozias, decidiu ocupar o trono vago. Depois de reinar seis anos, foi morta numa insurreição (11,20).",
+      "original": "After a reign of six years she was put to death in an insurrection",
+      "origem": "ia+fonte",
+      "fonte": "easton:Athaliah 1"
+    },
+    {
+      "nome": "Josabá",
+      "versos": [
+        "11:2"
+      ],
+      "resumo": "Foi a única princesa da casa real casada com um sumo sacerdote, Jojada (2Cr 22,11).",
+      "original": "She was the only princess of the royal house who was married to a high priest, Jehoiada",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehosheba"
+    },
+    {
+      "nome": "Joás",
+      "versos": [
+        "11:2",
+        "11:21"
+      ],
+      "resumo": "Filho do rei Ocozias. Ainda criança, foi salvo do massacre geral da família pela tia Josabá (11,2).",
+      "original": "While yet an infant, he was saved from the general massacre of the family by his aunt Jehosheba",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoash 1"
+    },
+    {
+      "nome": "Jojada",
+      "versos": [
+        "11:4",
+        "11:9",
+        "11:15",
+        "11:17"
+      ],
+      "resumo": "Sumo sacerdote no tempo em que Atalia usurpou o trono de Judá.",
+      "original": "The high priest at the time of Athaliah’s usurpation of the throne of Judah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoiada 2"
+    },
+    {
+      "nome": "Matan",
+      "versos": [
+        "11:18"
+      ],
+      "resumo": "Sacerdote de Baal, morto diante do seu altar na reforma feita sob Jojada (11,18).",
+      "original": "A priest of Baal, slain before his altar during the reformation under Jehoiada",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mattan 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Menino de um ano",
+      "texto": "Josefo diz que Joás não tinha mais de um ano quando foi escondido.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.7.1",
+      "original": "who was not above a year old"
+    },
+    {
+      "titulo": "Fora do Templo",
+      "texto": "Josefo diz que Jojada não quis que o Templo ficasse manchado com o castigo daquela mulher perniciosa (cf. 11,15).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.7.3",
+      "original": "for he would not have the temple defiled with the punishments of this pernicious woman"
+    }
+  ],
+  "revisado": false
+}

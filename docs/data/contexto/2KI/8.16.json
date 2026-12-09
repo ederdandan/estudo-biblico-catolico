@@ -1,0 +1,183 @@
+{
+  "id": "2KI.8.16",
+  "quando": {
+    "ano": -892,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Jorão, filho de Josafat, rei de Judá (8,16-24).",
+    "fonte": "theographic:event/Reign of Jehoram"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "8:17",
+        "8:26"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "8:20",
+        "8:21",
+        "8:22"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Seira",
+      "versos": [
+        "8:21"
+      ],
+      "ident": "another name for Zoar",
+      "lat": 31.036904,
+      "lon": 35.487657,
+      "fonte": "openbible:Zair"
+    },
+    {
+      "nome": "Lobna",
+      "versos": [
+        "8:22"
+      ],
+      "ident": "Tell Bornat",
+      "lat": 31.629897,
+      "lon": 34.873472,
+      "fonte": "openbible:Libnah 1"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "8:28",
+        "8:29"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Ramot de Galaad",
+      "versos": [
+        "8:28"
+      ],
+      "ident": "Tall er Rumeith",
+      "lat": 32.499852,
+      "lon": 36.014988,
+      "fonte": "openbible:Ramoth-gilead"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "8:29"
+      ],
+      "ident": "Tel Yizre’el",
+      "lat": 32.557853,
+      "lon": 35.327953,
+      "fonte": "openbible:Jezreel 2"
+    },
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "8:24"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jorão",
+      "versos": [
+        "8:21",
+        "8:23",
+        "8:24"
+      ],
+      "resumo": "Filho mais velho e sucessor de Josafat, rei de Judá. A sua mulher era Atalia, filha de Acab e de Jezabel.",
+      "original": "His wife was Athaliah, the daughter of Ahab and Jezebel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoram 5"
+    },
+    {
+      "nome": "Ocozias",
+      "versos": [
+        "8:24",
+        "8:25",
+        "8:26",
+        "8:29"
+      ],
+      "resumo": "Filho de Jorão, rei de Judá. Guiado pela mãe idólatra, Atalia, teve um reinado desastroso.",
+      "original": "Guided by his idolatrous mother Athaliah, his reign was disastrous",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahaziah 2"
+    },
+    {
+      "nome": "Atalia",
+      "versos": [
+        "8:26"
+      ],
+      "resumo": "Filha de Acab e de Jezabel e mulher de Jorão, rei de Judá (8,18); em 8,26 é chamada \"filha\" de Anri.",
+      "original": "called “daughter” of Omri",
+      "origem": "ia+fonte",
+      "fonte": "easton:Athaliah 1"
+    },
+    {
+      "nome": "Jorão",
+      "versos": [
+        "8:16",
+        "8:25",
+        "8:28",
+        "8:29"
+      ],
+      "resumo": "Jorão, filho de Acab, rei de Israel. Josefo diz que ele esperava, morto Benadad, tomar aos sírios Ramot, cidade de Galaad.",
+      "original": "hoped that he might now take Ramoth, a city of Gilead, from the Syrians",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.6.1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Seira",
+      "texto": "Lugar provavelmente a leste do mar Morto, onde Jorão derrotou o exército de Edom, que se revoltara (8,21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zair",
+      "original": "a place probably east of the Dead Sea"
+    },
+    {
+      "titulo": "O rei de Edom",
+      "texto": "Josefo diz que os idumeus, ao revoltar-se, mataram o rei que tinham, sujeito ao pai de Jorão, e escolheram outro (cf. 8,20).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.5.1",
+      "original": "slain their former king, who was in subjection to his father, and had set up one of their own choosing"
+    },
+    {
+      "titulo": "Lobna",
+      "texto": "Cidade real dos cananeus tomada por Josué (Js 10,29-32), que ficava perto de Laquis. Pelas coordenadas do OpenBible, Lobna fica a 37,8 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Libnah 2",
+        "openbible:Libnah 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "It stood near Lachish"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Ramot de Galaad fica a 64,7 km de Jezrael.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ramoth-gilead",
+        "openbible:Jezreel 2"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

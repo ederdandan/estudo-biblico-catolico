@@ -1,0 +1,124 @@
+{
+  "id": "2KI.6.24",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Eliseu.",
+    "fonte": "theographic:event/Prophecies of Elisha"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "6:24",
+        "6:25",
+        "7:1",
+        "7:16",
+        "7:18"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "6:24",
+        "7:5"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "7:6"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "7:15"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Benadad",
+      "versos": [
+        "6:24"
+      ],
+      "resumo": "Rei da Síria. Esteve muito tempo em guerra com Israel.",
+      "original": "He was long engaged in war against Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ben-hadad 2"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "6:31",
+        "6:32",
+        "7:1"
+      ],
+      "resumo": "Predisse o alívio que viria a Samaria, cercada pelo rei da Síria, onde o povo padecia terrivelmente (6,24–7,2).",
+      "original": "of the siege of Samaria by the king of Syria, and of the terrible sufferings of the people in connection with it, and Elisha’s prophecy as to the relief that would come",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    },
+    {
+      "nome": "Safat",
+      "versos": [
+        "6:31"
+      ],
+      "resumo": "Pai de Eliseu (1Rs 19,16-19).",
+      "original": "The father of Elisha",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shaphat 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Cab",
+      "texto": "Medida de secos, a sexta parte do seah e a décima oitava parte do efá; só aparece em 6,25.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cab",
+      "original": "a dry measure, the sixth part of a seah, and the eighteenth part of an ephah"
+    },
+    {
+      "titulo": "Esterco de pombas",
+      "texto": "Em geral entende-se ao pé da letra: há casos na história de esterco de pombas usado como alimento na fome. Josefo diz que os hebreus o compravam em vez de sal.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Dove’s dung",
+        "josefo:Ant 9.4.4"
+      ],
+      "original": "There are instances in history of the dung of pigeons being actually used as food during a famine."
+    },
+    {
+      "titulo": "Os leprosos fora da cidade",
+      "texto": "Josefo diz que havia em Samaria uma lei que mandava ficar fora da cidade os leprosos que não estavam purificados (cf. 7,3).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.4.5",
+      "original": "that those that had the leprosy, and whose bodies were not cleansed from it, should abide without the city"
+    },
+    {
+      "titulo": "O seah",
+      "texto": "Onde o MS diz \"medida\" de farinha e de cevada (7,1.16), Josefo fala de seahs e diz que um seah equivale a um módio itálico e meio.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.4.5",
+      "original": "Now a seah is equal to an Italian modius and a half."
+    }
+  ],
+  "revisado": false
+}

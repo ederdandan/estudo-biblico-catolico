@@ -1,0 +1,33 @@
+{
+  "id": "2KI.4.1",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Eliseu.",
+    "fonte": "theographic:event/Prophecies of Elisha"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "4:1",
+        "4:2"
+      ],
+      "resumo": "Entre os seus milagres está a multiplicação do azeite da vasilha da pobre viúva (4,1-7).",
+      "original": "the multiplying of the poor widow’s cruse of oil",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A viúva de Abdias",
+      "texto": "Josefo diz que a mulher era a viúva de Abdias, o mordomo de Acab, e que o marido tinha escondido cem profetas e pedido dinheiro emprestado para os sustentar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.4.2",
+      "original": "he hid a hundred of them, and had borrowed money for their maintenance"
+    }
+  ],
+  "revisado": false
+}

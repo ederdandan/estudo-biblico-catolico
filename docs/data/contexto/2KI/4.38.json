@@ -1,0 +1,64 @@
+{
+  "id": "2KI.4.38",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Eliseu.",
+    "fonte": "theographic:event/Prophecies of Elisha"
+  },
+  "lugares": [
+    {
+      "nome": "Galgala",
+      "versos": [
+        "4:38"
+      ],
+      "ident": "Jiljilyya",
+      "lat": 32.030556,
+      "lon": 35.225,
+      "fonte": "openbible:Gilgal 2"
+    },
+    {
+      "nome": "Baalsalisa",
+      "versos": [
+        "4:42"
+      ],
+      "ident": "Khirbet Sirisye",
+      "lat": 32.11031,
+      "lon": 35.01182,
+      "fonte": "openbible:Baal-shalishah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "4:38"
+      ],
+      "resumo": "Multiplicou os vinte pães de cevada nova até bastarem para cem homens (4,42-44).",
+      "original": "the multiplication of the twenty loaves of new barley into a sufficient supply for an hundred men",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Coloquíntidas",
+      "texto": "As coloquíntidas silvestres (4,39) pertencem à família das plantas parecidas com o pepino, algumas das quais são venenosas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gourd 2",
+      "original": "belong to the family of the cucumber-like plants, some of which are poisonous"
+    },
+    {
+      "titulo": "Baalsalisa",
+      "texto": "Lugar de onde veio um homem com mantimentos para Eliseu, ao que parece não longe de Galgala. Pelas coordenadas do OpenBible, Baalsalisa fica a 22,0 km de Galgala.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Baal-shalisha",
+        "openbible:Baal-shalishah",
+        "openbible:Gilgal 2"
+      ],
+      "original": "a place from which a man came with provisions for Elisha, apparently not far from Gilgal"
+    }
+  ],
+  "revisado": false
+}

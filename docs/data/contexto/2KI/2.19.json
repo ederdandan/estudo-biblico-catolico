@@ -1,0 +1,92 @@
+{
+  "id": "2KI.2.19",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Eliseu.",
+    "fonte": "theographic:event/Prophecies of Elisha"
+  },
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "2:19",
+        "2:23"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "2:23"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "monte Carmelo",
+      "versos": [
+        "2:25"
+      ],
+      "ident": "Mount Carmel",
+      "lat": 32.6725,
+      "lon": 35.023333,
+      "fonte": "openbible:Mount Carmel"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "2:25"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "2:19",
+        "2:22"
+      ],
+      "resumo": "Depois da partida de Elias, voltou a Jericó e sarou a fonte deitando-lhe sal (2,21).",
+      "original": "After Elijah’s departure, Elisha returned to Jericho, and there healed the spring of water by casting salt into it",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A fonte de Eliseu",
+      "texto": "Jericó ficava perto da ‘Ain es-Sultan, a \"fonte de Eliseu\" (2,19-22), a cerca de 5 milhas (uns 8 km) a oeste do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jericho",
+      "original": "Its site was near the ‘Ain es-Sultan, Elisha’s Fountain (2 Kings 2:19-22), about 5 miles west of Jordan."
+    },
+    {
+      "titulo": "Calvo",
+      "texto": "A calvície por causas naturais era rara entre os judeus (cf. 2,23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baldness",
+      "original": "From natural causes was uncommon"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte Carmelo fica a 46,9 km de Samaria.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Carmel",
+        "openbible:Samaria 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

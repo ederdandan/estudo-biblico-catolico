@@ -1,0 +1,133 @@
+{
+  "id": "2KI.2.1",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao arrebatamento de Elias. O evento cobre 2,1-14.",
+    "fonte": "theographic:event/Elijah Translated"
+  },
+  "lugares": [
+    {
+      "nome": "Galgala",
+      "versos": [
+        "2:1"
+      ],
+      "ident": "Jiljilyya",
+      "lat": 32.030556,
+      "lon": 35.225,
+      "fonte": "openbible:Gilgal 2"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "2:2",
+        "2:3"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "2:4",
+        "2:5",
+        "2:15",
+        "2:18"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "2:6",
+        "2:7",
+        "2:13"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Elias",
+      "versos": [
+        "2:1",
+        "2:2",
+        "2:4",
+        "2:6",
+        "2:8",
+        "2:9",
+        "2:11",
+        "2:13",
+        "2:14",
+        "2:15"
+      ],
+      "resumo": "Foi a Galgala, onde havia uma escola de profetas e onde vivia Eliseu, o seu sucessor (2,1).",
+      "original": "He went down to Gilgal, where was a school of the prophets, and where his successor Elisha, whom he had anointed some years before, resided.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elijah 1"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "2:1",
+        "2:2",
+        "2:3",
+        "2:4",
+        "2:5",
+        "2:9",
+        "2:12",
+        "2:14",
+        "2:15"
+      ],
+      "resumo": "Depois de Elias, foi aceito como chefe dos filhos dos profetas. Recebeu, conforme o seu próprio pedido, \"uma porção dobrada\" do espírito de Elias (2,9).",
+      "original": "After Elijah, Elisha was accepted as the leader of the sons of the prophets, and became noted in Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ninguém sabe da sua morte",
+      "texto": "Josefo diz que Elias desapareceu do meio dos homens e que ninguém sabe da sua morte até hoje; e que dos livros sagrados se diz o mesmo de Henoc, que viveu antes do dilúvio.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.2.2",
+      "original": "Elijah disappeared from among men, and no one knows of his death to this very day"
+    },
+    {
+      "titulo": "Filhos dos profetas",
+      "texto": "As escolas dos profetas (2,3.5.7.15) foram instituídas para formar jovens para os ofícios de profeta e de sacerdote.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Schools of the Prophets",
+      "original": "were instituted for the purpose of training young men for the prophetical and priestly offices"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Galgala fica a 12,1 km de Betel.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gilgal 2",
+        "openbible:Bethel 1"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Betel fica a 20,0 km de Jericó.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethel 1",
+        "openbible:Jericho 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

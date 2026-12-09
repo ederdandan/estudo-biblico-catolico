@@ -1,0 +1,143 @@
+{
+  "id": "2KI.3.1",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Jorão, filho de Acab, a que o Theographic dá doze anos. O evento cobre 3,1-6.",
+    "fonte": "theographic:event/Reign of Joram"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "3:1",
+        "3:6"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Moab",
+      "versos": [
+        "3:4",
+        "3:5",
+        "3:7",
+        "3:10",
+        "3:13",
+        "3:18",
+        "3:21",
+        "3:22",
+        "3:23",
+        "3:24",
+        "3:26",
+        "3:27"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "3:8",
+        "3:9",
+        "3:12",
+        "3:20",
+        "3:26"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Quir-Caroseth",
+      "versos": [
+        "3:25"
+      ],
+      "ident": "Kerak",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Kir-hareseth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jorão",
+      "versos": [
+        "3:1",
+        "3:6"
+      ],
+      "resumo": "A sua primeira obra foi submeter de novo os moabitas, que se tinham tornado independentes no reinado do irmão.",
+      "original": "His first work was to reduce to subjection the Moabites, who had asserted their independence in the reign of his brother.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoram 4"
+    },
+    {
+      "nome": "Josafat",
+      "versos": [
+        "3:1",
+        "3:7",
+        "3:11",
+        "3:12",
+        "3:14"
+      ],
+      "resumo": "Josefo diz que Josafat prometeu não só ajudar Jorão, mas também obrigar o rei de Edom, que estava sob a sua autoridade, a entrar na expedição.",
+      "original": "would also oblige the king of Edom, who was under his authority, to make the same expedition also",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.3.1"
+    },
+    {
+      "nome": "Mesa",
+      "versos": [
+        "3:4"
+      ],
+      "resumo": "Rei de Moab, homem de grande riqueza em rebanhos e manadas (3,4). Depois da morte de Acab em Ramot de Galaad, sacudiu o jugo de Israel.",
+      "original": "After the death of Ahab at Ramoth-Gilead, Mesha shook off the yoke of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mesha 3"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "3:11",
+        "3:13",
+        "3:14"
+      ],
+      "resumo": "Josefo diz que a tenda do profeta estava armada fora do acampamento.",
+      "original": "which tent was pitched out of the camp",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.3.1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A pedra de Mesa",
+      "texto": "Pedra de basalto com uma inscrição do rei Mesa, descoberta em Dibon em 1868. Foi erguida por Mesa como registro e memória das suas vitórias, e completa e confirma a história contada em 3,4-27.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moabite Stone",
+      "original": "This inscription in a remarkable degree supplements and corroborates the history of King Mesha recorded in 2 Kings 3:4-27."
+    },
+    {
+      "titulo": "Água vermelha",
+      "texto": "Josefo explica que a água parecia vermelha porque, àquela hora, o sol que brilha sobre ela a faz parecer assim (cf. 3,22).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.3.2",
+      "original": "for at such a time the water especially looks red, by the shining of the sun upon it"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Quir-Caroseth fica a 130,9 km de Samaria.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Kir-hareseth",
+        "openbible:Samaria 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

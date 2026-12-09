@@ -846,17 +846,36 @@
     "Segub": "Segub",
     "Obadiah": "Abdias",
     "Hazael": "Hazael",
-    "Nimshi": "Namsi",
+    "Nimshi": [
+      "Namsi",
+      "Nansi"
+    ],
     "Shaphat": "Safat",
     "Naboth": "Nabot",
     "Micaiah": "Miqueias",
     "Imla": "Jemla",
     "Zedekiah": "Sedecias",
     "Chenaanah": "Canaana",
-    "Joash": "Joas",
+    "Joash": [
+      "Joas",
+      "Joás"
+    ],
     "Ahaziah": "Ocozias",
     "Azubah": "Azuba",
-    "Shilhi": "Salai"
+    "Shilhi": "Salai",
+    "Baal-zebub": "Beelzebub",
+    "Mesha": "Mesa",
+    "Gehazi": "Giezi",
+    "Athaliah": "Atalia",
+    "Jehoahaz": "Joacaz",
+    "Jehoshabeath": "Josabá",
+    "Mattan": "Matan",
+    "Zibiah": "Sebia",
+    "Zabad": "Josacar",
+    "Shimeath": "Semaat",
+    "Jehozabad": "Jozabad",
+    "Shimrith": "Somer",
+    "Amaziah": "Amasias"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1290,7 +1309,10 @@
     "Allon-bacuth": "Carvalho do pranto",
     "Avith": "Avith",
     "Pau": "Fau",
-    "Dothan": "Dotain",
+    "Dothan": [
+      "Dotain",
+      "Dotan"
+    ],
     "Vale of Hebron": "vale de Hebron",
     "Timnah": [
       "Tamnas",
@@ -1352,7 +1374,10 @@
     "Beth-horon": "Bet-horon",
     "Azekah": "Azeca",
     "Makkedah": "Maceda",
-    "Libnah": "Lebna",
+    "Libnah": [
+      "Lebna",
+      "Lobna"
+    ],
     "Gezer": [
       "Gazer",
       "Gezer"
@@ -1598,6 +1623,17 @@
     "Gibbethon": "Gebeton",
     "Tishbe": "Tesbita",
     "Cherith": "Carit",
-    "Mount Carmel": "monte Carmelo"
+    "Mount Carmel": "monte Carmelo",
+    "Kir-hareseth": "Quir-Caroseth",
+    "Baal-shalishah": "Baalsalisa",
+    "Pharpar": "Farfar",
+    "Abana": "Abana",
+    "Zair": "Seira",
+    "Beth-haggan": "casa do Jardim",
+    "Gur": "Gaver",
+    "Ibleam": "Jeblaam",
+    "Beth-eked": "cabana de pastores",
+    "Sur": "Sur",
+    "Silla": "Sela"
   }
 }

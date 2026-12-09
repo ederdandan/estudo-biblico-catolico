@@ -1,0 +1,96 @@
+{
+  "id": "2KI.6.1",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Eliseu.",
+    "fonte": "theographic:event/Prophecies of Elisha"
+  },
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "6:2",
+        "6:4"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "6:8",
+        "6:9",
+        "6:11",
+        "6:23"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Dotan",
+      "versos": [
+        "6:13"
+      ],
+      "ident": "Tel Dotan",
+      "lat": 32.413528,
+      "lon": 35.239861,
+      "fonte": "openbible:Dothan"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "6:19",
+        "6:20"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "6:1",
+        "6:12",
+        "6:17",
+        "6:18",
+        "6:19",
+        "6:20",
+        "6:21"
+      ],
+      "resumo": "Recuperou o machado perdido nas águas do Jordão (6,1-7). O milagre de Dotan deu-se a meio caminho entre Samaria e Jezrael.",
+      "original": "of the miracle at Dothan, half-way on the road between Samaria and Jezreel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dotan",
+      "texto": "O nome quer dizer \"dois poços\". Famosa pastagem onde José encontrou os irmãos (Gn 37,17). Era a residência de Eliseu (6,13). Pelas coordenadas do OpenBible, Dotan fica a 15,9 km de Samaria e a 18,1 km de Jezrael.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Dothan",
+        "openbible:Dothan",
+        "openbible:Samaria 1",
+        "openbible:Jezreel 2"
+      ],
+      "original": "It was the residence of Elisha (2 Kings 6:13)"
+    },
+    {
+      "titulo": "Sem saber",
+      "texto": "Josefo põe na boca de Eliseu que é justo matar os que são tomados em batalha, mas que aqueles homens não tinham feito mal ao país e tinham vindo ali sem saber, pelo poder divino (cf. 6,22).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.4.3",
+      "original": "it is just to kill those that are taken in battle, but that these men had done the country no harm"
+    }
+  ],
+  "revisado": false
+}

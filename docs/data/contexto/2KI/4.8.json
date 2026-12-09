@@ -1,0 +1,78 @@
+{
+  "id": "2KI.4.8",
+  "quando": {
+    "ano": -896,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se às profecias de Eliseu.",
+    "fonte": "theographic:event/Prophecies of Elisha"
+  },
+  "lugares": [
+    {
+      "nome": "Sunam",
+      "versos": [
+        "4:8",
+        "4:11",
+        "4:12",
+        "4:25"
+      ],
+      "ident": "Sulam",
+      "lat": 32.605633,
+      "lon": 35.334306,
+      "fonte": "openbible:Shunem"
+    },
+    {
+      "nome": "monte Carmelo",
+      "versos": [
+        "4:25"
+      ],
+      "ident": "Mount Carmel",
+      "lat": 32.6725,
+      "lon": 35.023333,
+      "fonte": "openbible:Mount Carmel"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "4:8",
+        "4:17",
+        "4:32"
+      ],
+      "resumo": "Restituiu a vida ao filho da mulher de Sunam (4,18-37).",
+      "original": "the miracle of restoring to life the son of the woman of Shunem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisha"
+    },
+    {
+      "nome": "Giezi",
+      "versos": [
+        "4:12",
+        "4:14",
+        "4:25",
+        "4:27",
+        "4:29",
+        "4:31",
+        "4:36"
+      ],
+      "resumo": "O nome quer dizer \"vale da visão\". Criado de confiança de Eliseu.",
+      "original": "Valley of vision, Elisha’s trusted servant",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gehazi"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sunam",
+      "texto": "Pequena aldeia da tribo de Issacar, ao norte de Jezrael e ao sul do monte Gelboé. Na morte repentina do filho, a mulher foi às pressas ao Carmelo, a 20 milhas (uns 32 km) de distância, atravessando a planície. Pelas coordenadas do OpenBible, Sunam fica a 30,1 km do monte Carmelo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Shunem",
+        "openbible:Shunem",
+        "openbible:Mount Carmel"
+      ],
+      "original": "On the sudden death of this woman’s son she hastened to Carmel, 20 miles distant across the plain"
+    }
+  ],
+  "revisado": false
+}

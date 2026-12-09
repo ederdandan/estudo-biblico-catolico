@@ -1,0 +1,144 @@
+{
+  "id": "2KI.13.1",
+  "quando": {
+    "ano": -856,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Joacaz, a que o Theographic dá dezessete anos. O evento cobre 13,1-9.",
+    "fonte": "theographic:event/Reign of Jehoahaz"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "13:1",
+        "13:6",
+        "13:9",
+        "13:10",
+        "13:13"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "13:3",
+        "13:4",
+        "13:5",
+        "13:7",
+        "13:17",
+        "13:19",
+        "13:22",
+        "13:24"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Afec",
+      "versos": [
+        "13:17"
+      ],
+      "ident": "Tel Ein Gev",
+      "lat": 32.783679,
+      "lon": 35.63729,
+      "fonte": "openbible:Aphek 3"
+    },
+    {
+      "nome": "Moab",
+      "versos": [
+        "13:20"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joacaz",
+      "versos": [
+        "13:1",
+        "13:4",
+        "13:7",
+        "13:8",
+        "13:9",
+        "13:10",
+        "13:22",
+        "13:25"
+      ],
+      "resumo": "Os sírios, sob Hazael e Benadad, prevaleceram contra ele, mas foram afinal expulsos do país pelo filho dele, Joás (13,1-9.25).",
+      "original": "The Syrians, under Hazael and Benhadad, prevailed over him, but were at length driven out of the land by his son Jehoash",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoahaz 2"
+    },
+    {
+      "nome": "Joás",
+      "versos": [
+        "13:9",
+        "13:10",
+        "13:12",
+        "13:13",
+        "13:14",
+        "13:25"
+      ],
+      "resumo": "Filho e sucessor de Joacaz, rei de Israel. Honrava o profeta Eliseu e chorou junto do seu leito quando ele morria (13,14).",
+      "original": "He held the prophet Elisha in honour, and wept by his bedside when he was dying",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoash 2"
+    },
+    {
+      "nome": "Benadad",
+      "versos": [
+        "13:3",
+        "13:24",
+        "13:25"
+      ],
+      "resumo": "Rei de Damasco, sucessor do pai, Hazael, no trono da Síria (13,3.24). Os seus reveses na guerra são lembrados por Amós (Am 1,4).",
+      "original": "His misfortunes in war are noticed by Amos",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ben-hadad 3"
+    },
+    {
+      "nome": "Eliseu",
+      "versos": [
+        "13:14",
+        "13:15",
+        "13:16",
+        "13:17",
+        "13:20",
+        "13:21"
+      ],
+      "resumo": "Josefo diz que Eliseu teve um funeral magnífico, como convinha a quem era tão amado de Deus.",
+      "original": "He also obtained a magnificent funeral",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.8.6"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "\"Meu pai\"",
+      "texto": "Josefo diz que o rei chamava Eliseu \"pai\" e \"suas armas\", porque, graças a ele, nunca precisara usar as armas contra os inimigos, vencendo-os pelas suas profecias.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.8.6",
+      "original": "because it was by his means that he never made use of his weapons against his enemies"
+    },
+    {
+      "titulo": "Afec",
+      "texto": "Cidade no caminho de Damasco para a Palestina, na planície a leste do Jordão (13,17). Pelas coordenadas do OpenBible, Afec fica a 70,0 km de Samaria.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Aphik 3",
+        "openbible:Aphek 3",
+        "openbible:Samaria 1"
+      ],
+      "original": "A town on the road from Damascus to Palestine, in the level plain east of Jordan"
+    }
+  ],
+  "revisado": false
+}

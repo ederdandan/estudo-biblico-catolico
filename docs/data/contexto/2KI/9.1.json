@@ -1,0 +1,223 @@
+{
+  "id": "2KI.9.1",
+  "quando": {
+    "ano": -885,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Jeú, a que o Theographic dá vinte e oito anos. O evento cobre 9,2-37.",
+    "fonte": "theographic:event/Reign of Jehu"
+  },
+  "lugares": [
+    {
+      "nome": "Ramot de Galaad",
+      "versos": [
+        "9:1",
+        "9:4",
+        "9:14"
+      ],
+      "ident": "Tall er Rumeith",
+      "lat": 32.499852,
+      "lon": 36.014988,
+      "fonte": "openbible:Ramoth-gilead"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "9:10",
+        "9:15",
+        "9:16",
+        "9:17",
+        "9:21",
+        "9:25",
+        "9:30",
+        "9:36",
+        "9:37"
+      ],
+      "ident": "Tel Yizre’el",
+      "lat": 32.557853,
+      "lon": 35.327953,
+      "fonte": "openbible:Jezreel 2"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "9:14",
+        "9:15"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Magedo",
+      "versos": [
+        "9:27"
+      ],
+      "ident": "Tel Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Megiddo"
+    },
+    {
+      "nome": "casa do Jardim",
+      "versos": [
+        "9:27"
+      ],
+      "ident": "Tell Jenin",
+      "lat": 32.46079,
+      "lon": 35.29875,
+      "fonte": "openbible:Beth-haggan"
+    },
+    {
+      "nome": "Gaver",
+      "versos": [
+        "9:27"
+      ],
+      "ident": "Khirbet en Najjar",
+      "lat": 32.44411,
+      "lon": 35.2966,
+      "fonte": "openbible:Gur"
+    },
+    {
+      "nome": "Jeblaam",
+      "versos": [
+        "9:27"
+      ],
+      "ident": "Khirbet Belameh",
+      "lat": 32.4462,
+      "lon": 35.292,
+      "fonte": "openbible:Ibleam"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "9:28"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jeú",
+      "versos": [
+        "9:2",
+        "9:5",
+        "9:11",
+        "9:13",
+        "9:14",
+        "9:15",
+        "9:16",
+        "9:17",
+        "9:18",
+        "9:19",
+        "9:20",
+        "9:21",
+        "9:22",
+        "9:24",
+        "9:25",
+        "9:27",
+        "9:30",
+        "9:31"
+      ],
+      "resumo": "Rei de Israel, filho de Josafat e neto de Nansi (9,2). Matou Jorão com a própria mão, atravessando-lhe o coração com uma flecha (9,24).",
+      "original": "with his own hand, he slew Jehoram, shooting him through the heart",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehu 4"
+    },
+    {
+      "nome": "Josafat",
+      "versos": [
+        "9:2",
+        "9:14"
+      ],
+      "resumo": "Filho de Nansi e pai de Jeú, rei de Israel (9,2.14).",
+      "original": "The son of Nimshi, and father of Jehu, king of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoshaphat 6"
+    },
+    {
+      "nome": "Jorão",
+      "versos": [
+        "9:14",
+        "9:15",
+        "9:16",
+        "9:17",
+        "9:21",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:29"
+      ],
+      "resumo": "Josefo diz que Jorão, ao voltar ferido para Jezrael, deixou todo o exército em Ramot com Jeú por general, e que já tinha tomado a cidade à força.",
+      "original": "for he had already taken the city by force",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.6.1"
+    },
+    {
+      "nome": "Ocozias",
+      "versos": [
+        "9:16",
+        "9:21",
+        "9:23",
+        "9:27",
+        "9:29"
+      ],
+      "resumo": "Ferido na subida de Gaver quando tentava fugir, só teve forças para chegar a Magedo, onde morreu (9,27). Reinou só um ano.",
+      "original": "was wounded at the pass of Gur when attempting to escape, and had strength only to reach Megiddo, where he died",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahaziah 2"
+    },
+    {
+      "nome": "Jezabel",
+      "versos": [
+        "9:7",
+        "9:10",
+        "9:22",
+        "9:30",
+        "9:36",
+        "9:37"
+      ],
+      "resumo": "Josefo diz que Jeú mandou sepultá-la por causa da nobreza do seu sangue, pois descendia de reis (cf. 9,34).",
+      "original": "because of the nobility of her blood, for she was descended from kings",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.6.4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Palavras de louco",
+      "texto": "Josefo diz que Jeú respondeu aos oficiais que as palavras do jovem eram palavras de louco (cf. 9,11).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.6.2",
+      "original": "the words he spake were the words of a madman"
+    },
+    {
+      "titulo": "Gaver",
+      "texto": "Lugar perto de Jeblaam, uma subida desde a planície de Jezrael.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gur",
+      "original": "an ascent from the plain of Jezreel"
+    },
+    {
+      "titulo": "Jeblaam",
+      "texto": "Cidade dada a Manassés (Js 17,11). Provavelmente a moderna Jelamah, aldeia a 2 milhas e meia (uns 4 km) ao norte de Jenin.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ibleam",
+      "original": "It was probably the modern Jelamah, a village 2 1/2 miles north of Jenin."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Magedo fica a 13,8 km de Jezrael.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Megiddo",
+        "openbible:Jezreel 2"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

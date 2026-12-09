@@ -1,0 +1,205 @@
+{
+  "id": "2KI.10.1",
+  "quando": {
+    "ano": -885,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Jeú, a que o Theographic dá vinte e oito anos.",
+    "fonte": "theographic:event/Reign of Jehu"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "10:1",
+        "10:6",
+        "10:12",
+        "10:17",
+        "10:35",
+        "10:36"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "10:1",
+        "10:6",
+        "10:7",
+        "10:11"
+      ],
+      "ident": "Tel Yizre’el",
+      "lat": 32.557853,
+      "lon": 35.327953,
+      "fonte": "openbible:Jezreel 2"
+    },
+    {
+      "nome": "cabana de pastores",
+      "versos": [
+        "10:12",
+        "10:14"
+      ],
+      "ident": "Beit Qad",
+      "lat": 32.4697,
+      "lon": 35.3563,
+      "fonte": "openbible:Beth-eked"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "10:29"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "10:29"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "10:33"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Aroer",
+      "versos": [
+        "10:33"
+      ],
+      "ident": "Arair",
+      "lat": 31.4708,
+      "lon": 35.819389,
+      "fonte": "openbible:Aroer 1"
+    },
+    {
+      "nome": "torrente de Arnon",
+      "versos": [
+        "10:33"
+      ],
+      "ident": "another name for the Arnon",
+      "lat": 31.465833,
+      "lon": 35.573333,
+      "fonte": "openbible:Valley of the Arnon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jeú",
+      "versos": [
+        "10:1",
+        "10:5",
+        "10:11",
+        "10:13",
+        "10:18",
+        "10:19",
+        "10:20",
+        "10:21",
+        "10:23",
+        "10:24",
+        "10:25",
+        "10:28",
+        "10:29",
+        "10:30",
+        "10:31",
+        "10:34",
+        "10:35",
+        "10:36"
+      ],
+      "resumo": "Com uma astúcia, exterminou todos os adoradores de Baal que havia em Samaria e destruiu o templo do ídolo (10,19-27); mas tolerou o culto dos bezerros de ouro em Dan e em Betel (10,29).",
+      "original": "Jehu yet tolerated the worship of the golden calves at Dan and Bethel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehu 4"
+    },
+    {
+      "nome": "Jonadab",
+      "versos": [
+        "10:15",
+        "10:23"
+      ],
+      "resumo": "Filho de Recab, fundador de uma tribo que se obrigou por voto a não beber vinho (Jr 35,6-19). Foi com Jeú no seu carro até Samaria.",
+      "original": "He went with Jehu in his chariot to Samaria.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehonadab 2"
+    },
+    {
+      "nome": "Recab",
+      "versos": [
+        "10:15",
+        "10:23"
+      ],
+      "resumo": "Pai de Jonadab, de quem descendem os recabitas (10,15.23).",
+      "original": "The father of Jehonadab, who was the father of the Rechabites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rechab 2"
+    },
+    {
+      "nome": "Hazael",
+      "versos": [
+        "10:32"
+      ],
+      "resumo": "Voltou as armas contra Israel e devastou \"toda a terra de Galaad\" (10,33).",
+      "original": "He then turned his arms against Israel, and ravaged “all the land of Gilead,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hazael"
+    },
+    {
+      "nome": "Joacaz",
+      "versos": [
+        "10:35"
+      ],
+      "resumo": "Filho e sucessor de Jeú, rei de Israel (10,35).",
+      "original": "The son and successor of Jehu, king of Israel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoahaz 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A cabana de pastores",
+      "texto": "Lugar entre Samaria e Jezrael onde Jeú matou quarenta e dois homens da família real de Judá (10,12-14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shearing-house",
+      "original": "some place between Samaria and Jezreel"
+    },
+    {
+      "titulo": "O deus dos tírios",
+      "texto": "Josefo diz que Baal era o deus dos tírios, e que Acab, para agradar ao sogro Etbaal, rei de Tiro e Sidónia, lhe construiu um templo em Samaria.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.6.6",
+      "original": "Now this Baal was the god of the Tyrians"
+    },
+    {
+      "titulo": "Arnon",
+      "texto": "Rio que nasce nos montes de Galaad e, depois de correr cerca de 80 milhas (uns 129 km) por um desfiladeiro profundo, deságua no mar Morto quase em frente de Engadi. Quase seca no verão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Arnon",
+      "original": "after a circuitous course of about 80 miles through a deep ravine it falls into the Dead Sea nearly opposite Engedi"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Jezrael fica a 33,7 km de Samaria.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jezreel 2",
+        "openbible:Samaria 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}
