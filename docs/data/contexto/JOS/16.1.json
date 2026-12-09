@@ -1,0 +1,149 @@
+{
+  "id": "JOS.16.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betel",
+      "versos": [
+        "16:1",
+        "16:2"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Gazer",
+      "versos": [
+        "16:3",
+        "16:10"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "17:7"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Betsan",
+      "versos": [
+        "17:11",
+        "17:16"
+      ],
+      "ident": "Tel Bet Shean",
+      "lat": 32.503611,
+      "lon": 35.503056,
+      "fonte": "openbible:Beth-shan"
+    },
+    {
+      "nome": "Tenac",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Tell Ta’anakh",
+      "lat": 32.521526,
+      "lon": 35.219122,
+      "fonte": "openbible:Taanach"
+    },
+    {
+      "nome": "Magedo",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Tel Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Megiddo"
+    },
+    {
+      "nome": "Endor",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Khirbet es Safsafa",
+      "lat": 32.643614,
+      "lon": 35.390222,
+      "fonte": "openbible:En-dor"
+    },
+    {
+      "nome": "Dor",
+      "versos": [
+        "17:11"
+      ],
+      "ident": "Tel Dor",
+      "lat": 32.617428,
+      "lon": 34.916364,
+      "fonte": "openbible:Dor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salfaad",
+      "versos": [
+        "17:3"
+      ],
+      "resumo": "Da tribo de Manassés, da família de Galaad; morreu no deserto sem filhos. Por causa das suas filhas, Moisés estabeleceu que as filhas herdariam a parte do pai quando não houvesse filhos (Nm 27,1-11).",
+      "original": "made an appeal to Moses, who, by divine direction, appointed it as “a statute of judgment” in Israel that daughters should inherit their father’s portion when no sons were left (Num. 27:1-11).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zelophehad"
+    },
+    {
+      "nome": "Maala",
+      "versos": [
+        "17:3"
+      ],
+      "resumo": "Uma das cinco filhas de Salfaad, que receberam a herança do pai.",
+      "original": "one of the five daughters of Zelophehad (Num. 27:1-11) who had their father’s inheritance",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mahlah"
+    },
+    {
+      "nome": "Maquir",
+      "versos": [
+        "17:1",
+        "17:3"
+      ],
+      "resumo": "O filho mais velho de Manassés, ou talvez o único; os seus descendentes ficaram com terras tomadas aos amorreus.",
+      "original": "Manasseh’s oldest son (Josh. 17:1), or probably his only son",
+      "origem": "ia+fonte",
+      "fonte": "easton:Machir 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gazer tributária",
+      "texto": "Os cananeus mantiveram Gazer em seu poder até ao tempo de Salomão (cf. 16,10).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gezer",
+      "original": "The Canaanites retained possession of it till the time of Solomon"
+    },
+    {
+      "titulo": "Citópolis",
+      "texto": "Betsan, cidade de Manassés a oeste do Jordão, chamou-se Citópolis depois do cativeiro; Josefo também diz que, no seu tempo, se chamava Citópolis.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Beth-shean",
+        "josefo:Ant 5.1.22"
+      ],
+      "original": "After the Captivity it was called Scythopolis"
+    },
+    {
+      "titulo": "As fronteiras em Josefo",
+      "texto": "Segundo Josefo, Efraim recebeu a terra que ia do Jordão até Gazer, e a meia tribo de Manassés a que ia do Jordão até à cidade de Dor.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.22",
+      "original": "The tribe of Ephraim had by lot the land that extended in length from the river Jordan to Gezer"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,131 @@
+{
+  "id": "JOS.19.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tabor",
+      "versos": [
+        "19:22"
+      ],
+      "ident": "Jebel et Tur",
+      "lat": 32.68625,
+      "lon": 35.392917,
+      "fonte": "openbible:Mount Tabor"
+    },
+    {
+      "nome": "Suném",
+      "versos": [
+        "19:18"
+      ],
+      "ident": "Sulam",
+      "lat": 32.605633,
+      "lon": 35.334306,
+      "fonte": "openbible:Shunem"
+    },
+    {
+      "nome": "Tiro",
+      "versos": [
+        "19:29"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Cedes",
+      "versos": [
+        "19:37"
+      ],
+      "ident": "Tel Kedesh",
+      "lat": 33.111638,
+      "lon": 35.529517,
+      "fonte": "openbible:Kedesh 1"
+    },
+    {
+      "nome": "Jope",
+      "versos": [
+        "19:46"
+      ],
+      "ident": "Jaffa",
+      "lat": 32.054481,
+      "lon": 34.753039,
+      "fonte": "openbible:Joppa"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "19:47"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Tamnat Saraa",
+      "versos": [
+        "19:50"
+      ],
+      "ident": "Khirbet Tibnah",
+      "lat": 32.00806,
+      "lon": 35.10729,
+      "fonte": "openbible:Timnath-heres"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "19:51"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Dan",
+      "versos": [
+        "19:40",
+        "19:47",
+        "19:48"
+      ],
+      "resumo": "Quinto filho de Jacob. A sua tribo foi a última a receber parte na terra prometida: um território pequeno mas muito fértil, a oeste de Efraim e de Benjamim até ao mar.",
+      "original": "It was the last of the tribes to receive a portion in the Land of Promise.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dan 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A parte de Simeão",
+      "texto": "Josefo diz que a Simeão coube a parte da Idumeia que confinava com o Egipto e a Arábia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.22",
+      "original": "The lot of Simeon, which was the second, included that part of Idumea which bordered upon Egypt and Arabia."
+    },
+    {
+      "titulo": "O Tabor",
+      "texto": "O Tabor é um monte em forma de cone, a 11 milhas (uns 18 km) a oeste do mar da Galileia, com cerca de 1.843 pés (uns 560 m) de altura; ali acampou Barac antes da batalha contra Sísara.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabor 1",
+      "original": "a cone-like prominent mountain, 11 miles west of the Sea of Galilee. It is about 1,843 feet high."
+    },
+    {
+      "titulo": "Jope",
+      "texto": "Jope, na parte de Dan, foi e continuou a ser o principal porto da Judeia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joppa",
+      "original": "It was and still is the chief sea-port of Judea."
+    },
+    {
+      "titulo": "Tamnat Saraa",
+      "texto": "O nome quer dizer \"a parte que resta\". Era a cidade de Josué, na montanha de Efraim.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timnath-serah",
+      "original": "Remaining portion, the city of Joshua in the hill country of Ephraim"
+    }
+  ],
+  "revisado": false
+}

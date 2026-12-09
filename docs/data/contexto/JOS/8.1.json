@@ -1,0 +1,98 @@
+{
+  "id": "JOS.8.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Hai",
+      "versos": [
+        "8:1",
+        "8:2",
+        "8:3",
+        "8:5",
+        "8:9",
+        "8:10",
+        "8:11",
+        "8:12",
+        "8:14",
+        "8:16",
+        "8:17",
+        "8:18",
+        "8:20",
+        "8:21",
+        "8:22",
+        "8:23",
+        "8:24",
+        "8:25",
+        "8:26",
+        "8:28",
+        "8:29"
+      ],
+      "ident": "Et Tell",
+      "lat": 31.916944,
+      "lon": 35.261111,
+      "fonte": "openbible:Ai 1"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "8:2"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "8:9",
+        "8:12",
+        "8:17"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A segunda cidade",
+      "texto": "Hai, uma das cidades reais dos cananeus, foi a segunda cidade cananeia tomada por Israel: primeiro viu a derrota de Josué, depois a sua vitória.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ai 1",
+      "original": "It was the scene of Joshua’s defeat, and afterwards of his victory. It was the second Canaanite city taken by Israel"
+    },
+    {
+      "titulo": "A fuga fingida",
+      "texto": "Josefo conta que Josué armou de noite a emboscada, atacou ao romper do dia e fingiu retirar-se; os de Hai, confiados na primeira vitória, saíram em perseguição para longe da cidade, e então os emboscados, a um sinal combinado, entraram nela.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.15",
+      "original": "he made them believe he retired, and by that means drew them a great way from the city"
+    },
+    {
+      "titulo": "Uma terra rica",
+      "texto": "Segundo Josefo, os hebreus tomaram gado e muito dinheiro, \"porque era uma terra rica\", e Josué repartiu os despojos pelos soldados em Galgala.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.15",
+      "original": "The Hebrews also took herds of cattle, and a great deal of money, for this was a rich country."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Betel fica a 2,0 km de Hai.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethel 1",
+        "openbible:Ai 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

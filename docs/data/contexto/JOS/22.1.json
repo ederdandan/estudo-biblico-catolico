@@ -1,0 +1,126 @@
+{
+  "id": "JOS.22.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "22:4",
+        "22:7",
+        "22:10",
+        "22:11",
+        "22:25"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Basan",
+      "versos": [
+        "22:7"
+      ],
+      "ident": "Bashan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Bashan"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "22:9",
+        "22:12"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:32"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "22:9",
+        "22:13",
+        "22:15",
+        "22:32"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Beelfegor",
+      "versos": [
+        "22:17"
+      ],
+      "ident": "within 1 km of Beth-peor",
+      "lat": 31.777021,
+      "lon": 35.738498,
+      "fonte": "openbible:Peor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Finéas",
+      "versos": [
+        "22:13",
+        "22:30",
+        "22:31",
+        "22:32"
+      ],
+      "resumo": "Filho do sumo sacerdote Eleázaro. Ainda jovem distinguiu-se em Setim pelo zelo contra a imoralidade a que os moabitas tinham levado o povo. Chefiou a embaixada enviada às duas tribos e meia por causa do altar.",
+      "original": "When representatives of the people were sent to expostulate with the two and a half tribes",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 1"
+    },
+    {
+      "nome": "Acan",
+      "versos": [
+        "22:20"
+      ],
+      "resumo": "Apedrejado no vale de Achor por ter tomado o que era anátema em Jericó.",
+      "original": "he was stoned to death in the valley of Achor",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A despedida",
+      "texto": "Josefo diz que cinquenta mil homens das tribos de além do Jordão tinham ido à guerra, e que o povo os acompanhou no caminho de volta com lágrimas nos olhos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.25",
+      "original": "but the people conducted those tribes on their journey, and that not without tears in their eyes"
+    },
+    {
+      "titulo": "O altar de bronze",
+      "texto": "Na resposta que Josefo lhes atribui, as tribos dizem que adoram o mesmo Deus e que oferecerão os sacrifícios no altar de bronze diante do tabernáculo; o altar novo seria só sinal e memória do parentesco.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.27",
+      "original": "that brazen altar which was before the tabernacle, on which they would offer their sacrifices"
+    },
+    {
+      "titulo": "Beelfegor",
+      "texto": "O pecado de Beelfegor (22,17) foi o de Setim, onde Finéas, com o seu zelo, fez parar a praga em que morreram vinte e quatro mil (Nm 25).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 1",
+      "original": "and thus “stayed the plague” that had broken out among the people, and by which twenty-four thousand of them perished"
+    }
+  ],
+  "revisado": false
+}

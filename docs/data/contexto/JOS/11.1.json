@@ -1,0 +1,149 @@
+{
+  "id": "JOS.11.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Asor",
+      "versos": [
+        "11:1",
+        "11:10",
+        "11:11",
+        "11:13"
+      ],
+      "ident": "Tel Hazor",
+      "lat": 33.018333,
+      "lon": 35.569167,
+      "fonte": "openbible:Hazor 1"
+    },
+    {
+      "nome": "Madon",
+      "versos": [
+        "11:1"
+      ],
+      "ident": "another name for Merom",
+      "lat": 33.076777,
+      "lon": 35.432354,
+      "fonte": "openbible:Madon"
+    },
+    {
+      "nome": "Acsaf",
+      "versos": [
+        "11:1"
+      ],
+      "ident": "Tel Regev",
+      "lat": 32.75885,
+      "lon": 35.09027,
+      "fonte": "openbible:Achshaph"
+    },
+    {
+      "nome": "Hermon",
+      "versos": [
+        "11:3",
+        "11:17"
+      ],
+      "ident": "Mount Hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Mount Hermon"
+    },
+    {
+      "nome": "águas de Merom",
+      "versos": [
+        "11:5",
+        "11:7"
+      ],
+      "ident": "Tell el Khirbeh",
+      "lat": 33.076777,
+      "lon": 35.432354,
+      "fonte": "openbible:Merom"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "11:8"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    },
+    {
+      "nome": "águas de Maserefot",
+      "versos": [
+        "11:8"
+      ],
+      "ident": "Litani River",
+      "lat": 33.338397,
+      "lon": 35.245005,
+      "fonte": "openbible:Misrephoth-maim"
+    },
+    {
+      "nome": "Baalgad",
+      "versos": [
+        "11:17"
+      ],
+      "ident": "another name for Baal-hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Baal-gad"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jabin",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "Rei de Asor. A sua derrota, com a dos chefes do norte aliados a ele, coroou a conquista da terra; foi a última batalha de Josué de que há registro.",
+      "original": "This great battle, fought at Lake Merom, was the last of Joshua’s battles of which we have any record.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jabin 1"
+    },
+    {
+      "nome": "Jobab",
+      "versos": [
+        "11:1"
+      ],
+      "resumo": "Rei cananeu que entrou na liga contra Josué.",
+      "original": "A Canaanitish king (Josh. 11:1) who joined the confederacy against Joshua.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jobab 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Carros de ferro",
+      "texto": "Aqui, pela primeira vez, os israelitas enfrentaram os carros de ferro e os cavalos dos cananeus (11,6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jabin 1",
+      "original": "Here for the first time the Israelites encountered the iron chariots and horses of the Canaanites."
+    },
+    {
+      "titulo": "Trezentos mil",
+      "texto": "Josefo dá ao exército inimigo trezentos mil soldados de infantaria, dez mil cavaleiros e vinte mil carros.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.18",
+      "original": "Now the number of the whole army was three hundred thousand armed footmen, and ten thousand horsemen, and twenty thousand chariots"
+    },
+    {
+      "titulo": "Asor reconstruída",
+      "texto": "Asor foi mais tarde reconstruída pelos cananeus e governada por outro rei Jabin, cujo general Sísara foi vencido por Barac e Débora (Jz 4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hazor 1",
+      "original": "This city was, however, afterwards rebuilt by the Canaanites, and was ruled by a king with the same hereditary name of Jabin."
+    },
+    {
+      "titulo": "Os enacins que ficaram",
+      "texto": "Os enacins que escaparam refugiaram-se em Gaza, Get e Azoto (11,22); os gigantes filisteus que Davi enfrentou descendiam deles.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Anakim",
+      "original": "The Philistine giants whom David encountered (2 Sam. 21:15-22) were descendants of the Anakim."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,121 @@
+{
+  "id": "JOS.20.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cedes",
+      "versos": [
+        "20:7"
+      ],
+      "ident": "Tel Kedesh",
+      "lat": 33.111638,
+      "lon": 35.529517,
+      "fonte": "openbible:Kedesh 1"
+    },
+    {
+      "nome": "Galileia",
+      "versos": [
+        "20:7"
+      ],
+      "ident": "Galilee",
+      "lat": 32.76,
+      "lon": 35.527,
+      "fonte": "openbible:Galilee 1"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "20:7"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "20:7"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Bosor",
+      "versos": [
+        "20:8"
+      ],
+      "ident": "Umm el Amad",
+      "lat": 31.78603,
+      "lon": 35.90168,
+      "fonte": "openbible:Bezer"
+    },
+    {
+      "nome": "Ramot",
+      "versos": [
+        "20:8"
+      ],
+      "ident": "another name for Ramoth-gilead",
+      "lat": 32.499852,
+      "lon": 36.014988,
+      "fonte": "openbible:Ramoth 3"
+    },
+    {
+      "nome": "Gaulon",
+      "versos": [
+        "20:8"
+      ],
+      "ident": "Saham al Jawlan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Golan"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "20:8"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Seis cidades",
+      "texto": "As cidades de refúgio eram seis (Nm 35): a oeste do Jordão, Cedes em Neftali, Siquem na montanha de Efraim e Hebron em Judá; a leste, Gaulon em Basan, Ramot de Galaad em Gad e Bosor em Ruben.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Refuge, Cities of",
+      "original": "Were six in number (Num. 35)."
+    },
+    {
+      "titulo": "A cidade do meio",
+      "texto": "Siquem era a cidade de refúgio central da Palestina ocidental.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shechem 3",
+      "original": "Shechem became one of the cities of refuge, the central city of refuge for Western Palestine (Josh. 20:7)"
+    },
+    {
+      "titulo": "Gaulon",
+      "texto": "Gaulon quer dizer \"exílio\". Ficava em Basan, umas 12 milhas (uns 19 km) a nordeste do mar da Galileia, e deu nome mais tarde à província da Gaulanítide.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Golan",
+      "original": "Exile, a city of Bashan (Deut. 4:43), one of the three cities of refuge east of Jordan, about 12 miles north-east of the Sea of Galilee (Josh. 20:8)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Cedes fica a 180,9 km de Hebron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Kedesh 1",
+        "openbible:Hebron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

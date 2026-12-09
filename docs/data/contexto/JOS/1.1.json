@@ -1,0 +1,100 @@
+{
+  "id": "JOS.1.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Crossing the Jordan into Canaan"
+  },
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "1:2",
+        "1:11",
+        "1:14",
+        "1:15"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Líbano",
+      "versos": [
+        "1:4"
+      ],
+      "ident": "Lebanon",
+      "lat": 33.54,
+      "lon": 35.583611,
+      "fonte": "openbible:Lebanon"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "1:4"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    },
+    {
+      "nome": "mar grande",
+      "versos": [
+        "1:4"
+      ],
+      "ident": "Mediterranean Sea",
+      "lat": 31.804819,
+      "lon": 34.17035,
+      "fonte": "openbible:Great Sea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josué",
+      "versos": [
+        "1:1",
+        "1:10",
+        "1:12",
+        "1:16"
+      ],
+      "resumo": "Filho de Nun, da tribo de Efraim, sucessor de Moisés à frente de Israel. Nascido no Egipto, comandou a batalha contra os amalecitas em Rafidim e foi, com Caleb, o único dos doze exploradores de Canaan a dar parecer animador.",
+      "original": "The son of Nun, of the tribe of Ephraim, the successor of Moses as the leader of Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O nome",
+      "texto": "Josué quer dizer \"o Senhor é o seu auxílio\" ou \"o Senhor é o salvador\". Antes chamava-se Oseias, \"auxílio\", e o nome foi mudado para Josué (Nm 13,16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua",
+      "original": "It was no doubt on that occasion that his name was changed from Oshea, ‘help,’ to Jehoshua, ‘Jehovah is help’ (Num. 13:16)."
+    },
+    {
+      "titulo": "O grande rio",
+      "texto": "Na Bíblia o Eufrates é chamado muitas vezes só \"o rio\" ou \"o grande rio\", como aqui (1,4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euphrates",
+      "original": "It is generally called in the Bible simply “the river” (Ex. 23:31), or “the great river” (Deut. 1:7)."
+    },
+    {
+      "titulo": "O mar grande",
+      "texto": "O \"mar grande\" do ocidente é o Mediterrâneo, que ficava a oeste da Terra Santa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:East sea",
+      "original": "The Mediterranean, which lay on the west, was hence called the “great sea for the west border” (Num. 34:6)."
+    },
+    {
+      "titulo": "Cinquenta mil",
+      "texto": "Josefo diz que Josué levou consigo cinquenta mil homens das tribos de Ruben, de Gad e da meia tribo de Manassés, e marchou de Abila até ao Jordão, sessenta estádios (uns 11 km).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.1",
+      "original": "so he took fifty thousand of them who followed him, and he marched from Abila to Jordan, sixty furlongs."
+    }
+  ],
+  "revisado": false
+}

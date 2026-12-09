@@ -1,0 +1,130 @@
+{
+  "id": "JOS.10.28",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Maceda",
+      "versos": [
+        "10:28",
+        "10:29"
+      ],
+      "ident": "Khirbet el Qom",
+      "lat": 31.534716,
+      "lon": 34.966564,
+      "fonte": "openbible:Makkedah"
+    },
+    {
+      "nome": "Lebna",
+      "versos": [
+        "10:29",
+        "10:30",
+        "10:31",
+        "10:32",
+        "10:39"
+      ],
+      "ident": "Tell Bornat",
+      "lat": 31.629897,
+      "lon": 34.873472,
+      "fonte": "openbible:Libnah 1"
+    },
+    {
+      "nome": "Laquis",
+      "versos": [
+        "10:31",
+        "10:32",
+        "10:33",
+        "10:34",
+        "10:35"
+      ],
+      "ident": "Tell ed Duweir",
+      "lat": 31.565278,
+      "lon": 34.849167,
+      "fonte": "openbible:Lachish"
+    },
+    {
+      "nome": "Gazer",
+      "versos": [
+        "10:33"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    },
+    {
+      "nome": "Eglon",
+      "versos": [
+        "10:34",
+        "10:36",
+        "10:37"
+      ],
+      "ident": "Tell Eton",
+      "lat": 31.491813,
+      "lon": 34.928055,
+      "fonte": "openbible:Eglon"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "10:36",
+        "10:37",
+        "10:39"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Dabir",
+      "versos": [
+        "10:38",
+        "10:39"
+      ],
+      "ident": "Khirbet Rabud",
+      "lat": 31.43209,
+      "lon": 35.01485,
+      "fonte": "openbible:Debir 1"
+    },
+    {
+      "nome": "Cadesbarne",
+      "versos": [
+        "10:41"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Laquis",
+      "texto": "Laquis, cidade real cananeia na Sefelá, foi mais tarde, sob Roboão, uma das fortalezas mais fortes de Judá; foi atacada por Senaquerib, e o cerco ficou gravado em lajes de um palácio assírio, hoje no Museu Britânico.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lachish",
+      "original": "It afterwards became, under Rehoboam, one of the strongest fortresses of Judah (2 Chr. 10:9)."
+    },
+    {
+      "titulo": "Gazer",
+      "texto": "Gazer ficava entre Bet-horon de baixo e o mar. Os cananeus mantiveram-na até ao tempo de Salomão, quando o rei do Egipto a tomou e a deu em dote com a filha que casou com Salomão (1 Rs 9,15-17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gezer",
+      "original": "The Canaanites retained possession of it till the time of Solomon, when the king of Egypt took it and gave it to Solomon as a part of the dowry of the Egyptian princess whom he married (1 Kings 9:15-17)."
+    },
+    {
+      "titulo": "Lebna",
+      "texto": "Lebna tornou-se depois uma das cidades dos levitas na tribo de Judá (21,13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Libnah 2",
+      "original": "It became one of the Levitical towns in the tribe of Judah (21:13)"
+    }
+  ],
+  "revisado": false
+}

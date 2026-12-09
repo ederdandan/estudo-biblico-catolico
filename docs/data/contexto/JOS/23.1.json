@@ -1,0 +1,44 @@
+{
+  "id": "JOS.23.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "23:4"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "mar grande",
+      "versos": [
+        "23:4"
+      ],
+      "ident": "Mediterranean Sea",
+      "lat": 31.804819,
+      "lon": 34.17035,
+      "fonte": "openbible:Great Sea"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Velho e cansado",
+      "texto": "Josefo diz que Josué, impedido pela idade de fazer o que planeava, encarregou cada tribo de não deixar resto dos cananeus na terra que lhe coubera.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.24",
+      "original": "so he gave it in charge to every tribe to leave no remainder of the race of the Canaanites in the land that had been divided to them by lot"
+    },
+    {
+      "titulo": "Vinte anos depois",
+      "texto": "Segundo Josefo, no vigésimo ano depois da partilha, já muito velho, Josué chamou os principais das cidades, os magistrados e o senado, lembrou-lhes os benefícios de Deus e exortou-os à piedade antes de partir desta vida.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.28",
+      "original": "But in the twentieth year after this, when he was very old, he sent for those of the greatest dignity in the several cities"
+    }
+  ],
+  "revisado": false
+}

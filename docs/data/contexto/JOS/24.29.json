@@ -1,0 +1,128 @@
+{
+  "id": "JOS.24.29",
+  "quando": {
+    "ano": -1423,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Josué (24,29-30).",
+    "fonte": "theographic:event/Death of Joshua"
+  },
+  "lugares": [
+    {
+      "nome": "Tamnat Saraa",
+      "versos": [
+        "24:30"
+      ],
+      "ident": "Khirbet Tibnah",
+      "lat": 32.00806,
+      "lon": 35.10729,
+      "fonte": "openbible:Timnath-heres"
+    },
+    {
+      "nome": "monte Gaas",
+      "versos": [
+        "24:30"
+      ],
+      "ident": "within 10 km of Timnath-heres",
+      "lat": 32.00806,
+      "lon": 35.10729,
+      "fonte": "openbible:Gaash"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "24:32"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "24:32"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Gabaat",
+      "versos": [
+        "24:33"
+      ],
+      "ident": "Burj el Bardawil",
+      "lat": 31.98545,
+      "lon": 35.24395,
+      "fonte": "openbible:Gibeah 3"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josué",
+      "versos": [
+        "24:29",
+        "24:31"
+      ],
+      "resumo": "Morreu com cento e dez anos, vinte e cinco depois de atravessar o Jordão, e foi sepultado na sua cidade de Tamnat Saraa.",
+      "original": "he died, at the age of one hundred and ten years, twenty-five years after having crossed the Jordan",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    },
+    {
+      "nome": "Eleázaro",
+      "versos": [
+        "24:33"
+      ],
+      "resumo": "Filho de Aarão e sumo sacerdote por mais de vinte anos; foi sepultado numa colina que pertencia ao filho Finéas.",
+      "original": "as successor to his father in the high priest’s office, which he held for more than twenty years",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 1"
+    },
+    {
+      "nome": "Finéas",
+      "versos": [
+        "24:33"
+      ],
+      "resumo": "Filho de Eleázaro, a quem o pai deixou o sumo sacerdócio.",
+      "original": "About the same time died Eleazar the high priest, leaving the high priesthood to his son Phineas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.29"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quarenta anos com Moisés",
+      "texto": "Josefo diz que Josué viveu cento e dez anos, dos quais quarenta com Moisés, aprendendo com ele, e que depois da morte de Moisés foi o chefe do povo durante vinte e cinco anos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.29",
+      "original": "forty of which he lived with Moses, in order to learn what might be for his advantage afterwards"
+    },
+    {
+      "titulo": "O monte Gaas",
+      "texto": "Gaas quer dizer \"tremor\"; é uma colina no território de Efraim, e Josué foi sepultado no lado norte dela.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaash",
+      "original": "A shaking, a hill, on the north side of which Joshua was buried"
+    },
+    {
+      "titulo": "Gabaat",
+      "texto": "A palavra traduzida por \"colina\" em 24,33 é Gibeá, nome de várias povoações da Palestina, em geral sobre um outeiro ou perto dele; o MS deixa-a como nome de lugar, Gabaat.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 1",
+      "original": "The word here rendered “hill” is Gibeah, the name of several towns in Palestine which were generally on or near a hill."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Tamnat Saraa fica a 28,2 km de Siquem.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Timnath-heres",
+        "openbible:Shechem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

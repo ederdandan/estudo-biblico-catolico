@@ -1,0 +1,148 @@
+{
+  "id": "JOS.7.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "7:2"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Hai",
+      "versos": [
+        "7:2",
+        "7:3",
+        "7:4",
+        "7:5"
+      ],
+      "ident": "Et Tell",
+      "lat": 31.916944,
+      "lon": 35.261111,
+      "fonte": "openbible:Ai 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "7:2"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Betaven",
+      "versos": [
+        "7:2"
+      ],
+      "ident": "Tell Maryam",
+      "lat": 31.86921,
+      "lon": 35.26807,
+      "fonte": "openbible:Beth-aven 1"
+    },
+    {
+      "nome": "Sabarim",
+      "versos": [
+        "7:5"
+      ],
+      "ident": "western cliff of Wadi Makkuk",
+      "lat": 31.907274,
+      "lon": 35.310588,
+      "fonte": "openbible:Shebarim"
+    },
+    {
+      "nome": "vale de Achor",
+      "versos": [
+        "7:24",
+        "7:26"
+      ],
+      "ident": "Al Buqay’ah",
+      "lat": 31.71667,
+      "lon": 35.38333,
+      "fonte": "openbible:Valley of Achor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Achan",
+      "versos": [
+        "7:1",
+        "7:18",
+        "7:19",
+        "7:20",
+        "7:24"
+      ],
+      "resumo": "Na queda de Jericó tomou, contra a ordem divina, ouro, prata e uma veste preciosa, e escondeu-os na tenda. Descoberto pela sorte, foi apedrejado no vale de Achor, e sobre as cinzas levantou-se um montão de pedras.",
+      "original": "It was then found that Achan was guilty, and he was stoned to death in the valley of Achor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achan"
+    },
+    {
+      "nome": "Charmi",
+      "versos": [
+        "7:1",
+        "7:18"
+      ],
+      "resumo": "Pai de Achan, \"o perturbador de Israel\".",
+      "original": "the father of Achan (Josh. 7:1), “the troubler of Israel.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Carmi 3"
+    },
+    {
+      "nome": "Zabdi",
+      "versos": [
+        "7:1",
+        "7:17",
+        "7:18"
+      ],
+      "resumo": "Antepassado de Achan.",
+      "original": "An ancestor of Achan (Josh. 7:1, 17, 18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zabdi 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Achar",
+      "texto": "Em 1 Cr 2,7 Achan é chamado Achar, \"o que perturba\", em memória do seu crime.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achan",
+      "original": "Called also Achar, i.e., one who troubles (1 Chr. 2:7), in commemoration of his crime"
+    },
+    {
+      "titulo": "O vale da perturbação",
+      "texto": "Achor quer dizer \"perturbação\". O nome ficou proverbial, e Oseias (2,15) dá-lhe sentido contrário: o vale de Achor seria \"porta de esperança\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achor",
+      "original": "“The valley of Achor for a door of hope;”"
+    },
+    {
+      "titulo": "Betaven",
+      "texto": "Betaven quer dizer \"casa do nada\", isto é, dos ídolos; ficava nas montanhas de Benjamim, a leste de Betel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beth-aven",
+      "original": "House of nothingness; i.e., “of idols”, a place in the mountains of Benjamin, east of Bethel"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Jericó fica a 18,0 km de Hai.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jericho 1",
+        "openbible:Ai 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

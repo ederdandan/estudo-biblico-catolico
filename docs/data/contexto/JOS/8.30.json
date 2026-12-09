@@ -1,0 +1,67 @@
+{
+  "id": "JOS.8.30",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "monte Hebal",
+      "versos": [
+        "8:30",
+        "8:33"
+      ],
+      "ident": "Mount Ebal",
+      "lat": 32.234,
+      "lon": 35.2733,
+      "fonte": "openbible:Mount Ebal"
+    },
+    {
+      "nome": "monte Garizim",
+      "versos": [
+        "8:33"
+      ],
+      "ident": "Mount Gerizim",
+      "lat": 32.199444,
+      "lon": 35.272778,
+      "fonte": "openbible:Mount Gerizim"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O primeiro grande altar",
+      "texto": "O Hebal, ao norte de Siquem, tem 3.076 pés (uns 940 m) de altitude. Nele se ergueu o primeiro grande altar ao Senhor (Dt 27,5-8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ebal 1",
+      "original": "This mountain was also the site of the first great altar erected to Jehovah (Deut. 27:5-8; Josh. 8:30-35)."
+    },
+    {
+      "titulo": "Bênçãos e maldições",
+      "texto": "Nas encostas do Garizim ficaram as tribos que respondiam às bênçãos; as que estavam no Hebal respondiam \"Amém\" às maldições, enquanto Josué lia toda a lei no vale.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gerizim",
+      "original": "as those gathered on Ebal responded with a loud Amen to the rehearsal of the curses pronounced on the disobedient"
+    },
+    {
+      "titulo": "Mais tarde, em Josefo",
+      "texto": "Josefo põe esta cerimônia depois de cinco anos de guerra, já com o tabernáculo em Silo: metade do exército no Garizim, metade no Hebal, onde ficava o altar, e as maldições gravadas no altar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.19",
+      "original": "and placed one half of them on Mount Gerizzim, and the other half on Mount Ebal, on which mountain the altar was"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte Hebal fica a 3,8 km de o monte Garizim.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Ebal",
+        "openbible:Mount Gerizim"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

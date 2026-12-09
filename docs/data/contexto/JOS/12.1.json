@@ -1,0 +1,144 @@
+{
+  "id": "JOS.12.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "torrente de Arnon",
+      "versos": [
+        "12:1",
+        "12:2"
+      ],
+      "ident": "another name for the Arnon",
+      "lat": 31.465833,
+      "lon": 35.573333,
+      "fonte": "openbible:Valley of the Arnon"
+    },
+    {
+      "nome": "monte Hermon",
+      "versos": [
+        "12:1",
+        "12:5"
+      ],
+      "ident": "Mount Hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Mount Hermon"
+    },
+    {
+      "nome": "Hesebon",
+      "versos": [
+        "12:2",
+        "12:5"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    },
+    {
+      "nome": "Edrai",
+      "versos": [
+        "12:4"
+      ],
+      "ident": "Daraa",
+      "lat": 32.625278,
+      "lon": 36.106111,
+      "fonte": "openbible:Edrei 1"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "12:9"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "12:10"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Magedo",
+      "versos": [
+        "12:21"
+      ],
+      "ident": "Tel Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Megiddo"
+    },
+    {
+      "nome": "Tersa",
+      "versos": [
+        "12:24"
+      ],
+      "ident": "Tell el Farah",
+      "lat": 32.2874,
+      "lon": 35.3378,
+      "fonte": "openbible:Tirzah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Seon",
+      "versos": [
+        "12:2",
+        "12:5"
+      ],
+      "resumo": "Rei dos amorreus, cuja terra ia do Arnon ao Jaboc. Foi morto com os filhos e todo o povo, e as suas cidades muradas foram tomadas.",
+      "original": "The whole country on the east of Jordan, from the Arnon to the Jabbok, was possessed by the Amorites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sihon"
+    },
+    {
+      "nome": "Og",
+      "versos": [
+        "12:4"
+      ],
+      "resumo": "Rei de Basan, vencido por Moisés numa batalha em Edrai.",
+      "original": "the king of Bashan, who was defeated by Moses in a pitched battle at Edrei",
+      "origem": "ia+fonte",
+      "fonte": "easton:Og"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Trinta e um reis",
+      "texto": "Josué venceu seis nações e trinta e um reis; Josefo dá o mesmo número de reis vencidos.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Joshua",
+        "josefo:Ant 5.1.20"
+      ],
+      "original": "Six nations and thirty-one kings were conquered by him"
+    },
+    {
+      "titulo": "O Arnon",
+      "texto": "O Arnon, fronteira sul de Israel além do Jordão, corre umas 80 milhas (uns 130 km) por uma garganta funda até ao mar Morto; no verão fica quase seco.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Arnon",
+      "original": "The stream is almost dry in summer."
+    },
+    {
+      "titulo": "Magedo",
+      "texto": "Magedo, antiga cidade real cananeia, ficou para Manassés, mas os israelitas só a ocuparam de todo no tempo de Salomão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Megiddo",
+      "original": "but does not seem to have been fully occupied by the Israelites till the time of Solomon"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,112 @@
+{
+  "id": "JOS.3.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Crossing the Jordan into Canaan"
+  },
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "3:1",
+        "3:8",
+        "3:11",
+        "3:13",
+        "3:14",
+        "3:15",
+        "3:17"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Setim",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Tall el Hammam",
+      "lat": 31.84018,
+      "lon": 35.67368,
+      "fonte": "openbible:Shittim"
+    },
+    {
+      "nome": "Adom",
+      "versos": [
+        "3:16"
+      ],
+      "ident": "Tell ed Damiyeh",
+      "lat": 32.103933,
+      "lon": 35.546789,
+      "fonte": "openbible:Adam"
+    },
+    {
+      "nome": "Sartan",
+      "versos": [
+        "3:16"
+      ],
+      "ident": "Tell es Sa’idiyeh",
+      "lat": 32.26769,
+      "lon": 35.577241,
+      "fonte": "openbible:Zarethan"
+    },
+    {
+      "nome": "Mar Morto",
+      "versos": [
+        "3:16"
+      ],
+      "ident": "Dead Sea",
+      "lat": 31.5,
+      "lon": 35.5,
+      "fonte": "openbible:Salt Sea"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "3:16"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Onde as águas pararam",
+      "texto": "O ponto em que a corrente parou foi a cidade de Adom, junto de Sartan, provavelmente perto de Socoth, na foz do Jaboc, a umas 30 milhas (uns 48 km) rio acima do acampamento; todo esse trecho do leito ficou seco para as tribos passarem.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zaretan",
+      "original": "The point of arrest was the “city of Adam beside Zaretan,” probably near Succoth, at the mouth of the Jabbok, some 30 miles up the river from where the people were encamped."
+    },
+    {
+      "titulo": "Adom",
+      "texto": "A cidade de Adom ficava na margem ocidental do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adam, the city of",
+      "original": "It stood “beside Zarethan,” on the west bank of Jordan (1 Kings 4:12)."
+    },
+    {
+      "titulo": "Sem pontes",
+      "texto": "Josefo diz que o rio corria forte, que nunca se tinham lançado pontes sobre ele e que os hebreus não tinham barcos. Na passagem iam à frente os sacerdotes com a arca, depois os levitas com o tabernáculo, e o povo por tribos, com as mulheres e as crianças no meio.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.3",
+      "original": "for the river ran with a strong current, and could not be passed over with bridges, for there never had been bridges laid over it hitherto"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Adom fica a 27,6 km de Jericó.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Adam",
+        "openbible:Jericho 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

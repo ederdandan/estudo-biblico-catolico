@@ -1,0 +1,127 @@
+{
+  "id": "JOS.18.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Silo",
+      "versos": [
+        "18:1",
+        "18:8",
+        "18:9",
+        "18:10"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "18:12",
+        "18:21"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "18:12",
+        "18:13",
+        "18:22"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "18:25"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "18:25"
+      ],
+      "ident": "Al Ram",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 1"
+    },
+    {
+      "nome": "Jebus",
+      "versos": [
+        "18:16",
+        "18:28"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jebus"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "18:28"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Cariatiarim",
+      "versos": [
+        "18:14",
+        "18:15",
+        "18:28"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Silo",
+      "texto": "Silo, \"lugar de descanso\", era uma cidade de Efraim, ao norte de Betel. O tabernáculo ficou ali depois da conquista, durante todo o tempo dos juízes, até a arca cair nas mãos dos filisteus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shiloh",
+      "original": "Here the tabernacle was set up after the Conquest (Josh. 18:1-10), where it remained during all the period of the judges till the ark fell into the hands of the Philistines."
+    },
+    {
+      "titulo": "A beleza do lugar",
+      "texto": "Josefo diz que Josué pôs o tabernáculo em Silo pela beleza do lugar, até que as circunstâncias permitissem construir um templo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.19",
+      "original": "for that seemed a fit place for it, because of the beauty of its situation, until such thee as their affairs would permit them to build a temple"
+    },
+    {
+      "titulo": "Agrimensores",
+      "texto": "Segundo Josefo, com os enviados foram geômetras, e mandou-se avaliar a terra pela qualidade e não só pelo tamanho, porque às vezes uma jeira de uma terra valia por mil de outra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.21",
+      "original": "for which reason Joshua thought the land for the tribes should be divided by estimation of its goodness, rather than the largeness of its measure"
+    },
+    {
+      "titulo": "A parte mais estreita",
+      "texto": "Josefo diz que a parte de Benjamim era a mais estreita de todas, por causa da qualidade da terra, porque incluía Jericó e Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.22",
+      "original": "and this lot was the narrowest of all, by reason of the goodness of the land, for it included Jericho and the city of Jerusalem"
+    }
+  ],
+  "revisado": false
+}

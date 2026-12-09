@@ -1,0 +1,162 @@
+{
+  "id": "JOS.9.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "9:3",
+        "9:17"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    },
+    {
+      "nome": "Cafira",
+      "versos": [
+        "9:17"
+      ],
+      "ident": "Khirbet el Kefireh",
+      "lat": 31.8309,
+      "lon": 35.106769,
+      "fonte": "openbible:Chephirah"
+    },
+    {
+      "nome": "Berot",
+      "versos": [
+        "9:17"
+      ],
+      "ident": "Khirbet el Burj",
+      "lat": 31.82383,
+      "lon": 35.1872,
+      "fonte": "openbible:Beeroth"
+    },
+    {
+      "nome": "Cariatiarim",
+      "versos": [
+        "9:17"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "9:6"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Hesebon",
+      "versos": [
+        "9:10"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    },
+    {
+      "nome": "Basan",
+      "versos": [
+        "9:10"
+      ],
+      "ident": "Bashan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Bashan"
+    },
+    {
+      "nome": "Astarot",
+      "versos": [
+        "9:10"
+      ],
+      "ident": "Tell Ashtara",
+      "lat": 32.804167,
+      "lon": 36.015833,
+      "fonte": "openbible:Ashtaroth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Heveu",
+      "versos": [
+        "9:1"
+      ],
+      "resumo": "Uma das tribos primitivas espalhadas pela Palestina, do Hermon até Gabaon, no sul; o nome é interpretado como \"os do meio da terra\" ou \"aldeões\".",
+      "original": "One of the original tribes scattered over Palestine, from Hermon to Gibeon in the south.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hivites"
+    },
+    {
+      "nome": "Seon",
+      "versos": [
+        "9:10"
+      ],
+      "resumo": "Rei dos amorreus, vencido por Israel, que tomou as suas cidades muradas e toda a terra dos amorreus.",
+      "original": "his walled towns were captured",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sihon"
+    },
+    {
+      "nome": "Og",
+      "versos": [
+        "9:10"
+      ],
+      "resumo": "Rei de Basan; a sua cama (ou antes, sarcófago) de ferro media 9 côvados por 4.",
+      "original": "His bedstead (or rather sarcophagus) was of iron (or ironstone), 9 cubits in length and 4 cubits in breadth.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Og"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Três dias",
+      "texto": "O engano foi descoberto três dias depois, mas o juramento feito \"pelo Senhor Deus de Israel\" foi cumprido e as vidas dos gabaonitas poupadas; ficaram, porém, como servos do santuário (9,23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gibeon",
+      "original": "The deception practised on Joshua was detected three days later; but the oath rashly sworn “by Jehovah God of Israel” was kept, and the lives of the Gibeonites were spared."
+    },
+    {
+      "titulo": "Roupas rasgadas",
+      "texto": "Josefo diz que os embaixadores vestiram de propósito roupas rasgadas, para fazer crer que tinham saído com elas novas e as gastaram na longa viagem; Eleázaro e o senado juraram-lhes amizade, e depois fizeram deles servos públicos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.16",
+      "original": "for indeed they took torn garments, on purpose that they might make him believe so"
+    },
+    {
+      "titulo": "Os nomes",
+      "texto": "Gabaon quer dizer \"cidade do outeiro\", Cafira \"aldeia\" e Berot \"poços\".",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gibeon",
+        "easton:Chephirah",
+        "easton:Beeroth"
+      ],
+      "original": "Hill-city"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Galgala fica a 26,4 km de Gabaon.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gilgal 1",
+        "openbible:Gibeon"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

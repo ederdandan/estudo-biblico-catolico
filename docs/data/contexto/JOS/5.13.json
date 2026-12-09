@@ -1,0 +1,46 @@
+{
+  "id": "JOS.5.13",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "5:13"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josué",
+      "versos": [
+        "5:13",
+        "5:14",
+        "5:15",
+        "5:16"
+      ],
+      "resumo": "Acampado em Galgala, recebeu a visita do príncipe do exército do Senhor, que lhe falou palavras de ânimo.",
+      "original": "and was visited by the Captain of the Lord’s host, who spoke to him encouraging words",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A cidade-chave",
+      "texto": "Jericó era a fortaleza mais forte de toda a terra de Canaan e a chave da Palestina ocidental.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jericho",
+      "original": "and the strongest fortress in all the land of Canaan. It was the key to Western Palestine."
+    }
+  ],
+  "revisado": false
+}

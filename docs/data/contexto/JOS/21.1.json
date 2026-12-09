@@ -1,0 +1,141 @@
+{
+  "id": "JOS.21.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Silo",
+      "versos": [
+        "21:2"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "21:11",
+        "21:13"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "21:17"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    },
+    {
+      "nome": "Anatot",
+      "versos": [
+        "21:18"
+      ],
+      "ident": "Ras el Kharruba",
+      "lat": 31.80752,
+      "lon": 35.25758,
+      "fonte": "openbible:Anathoth"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "21:21"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Gazer",
+      "versos": [
+        "21:21"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    },
+    {
+      "nome": "Manaim",
+      "versos": [
+        "21:37"
+      ],
+      "ident": "Tell edh Dhahab el Gharbi",
+      "lat": 32.18575,
+      "lon": 35.68667,
+      "fonte": "openbible:Mahanaim"
+    },
+    {
+      "nome": "Hesbom",
+      "versos": [
+        "21:37"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Caat",
+      "versos": [
+        "21:5",
+        "21:20",
+        "21:26"
+      ],
+      "resumo": "Segundo filho de Levi e pai de Amrão; desceu ao Egipto com Jacob e viveu cento e trinta e três anos.",
+      "original": "the second son of Levi, and father of Amram (Gen. 46:11)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kohath"
+    },
+    {
+      "nome": "Gerson",
+      "versos": [
+        "21:6",
+        "21:27"
+      ],
+      "resumo": "O filho mais velho de Levi. No deserto, os seus descendentes cuidavam dos panos do tabernáculo; couberam-lhes treze cidades levíticas.",
+      "original": "Thirteen Levitical cities fell to the lot of the Gershonites (Josh. 21:27-33).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gershon"
+    },
+    {
+      "nome": "Merari",
+      "versos": [
+        "21:7",
+        "21:34",
+        "21:38"
+      ],
+      "resumo": "O filho mais novo de Levi, chefe de uma das grandes divisões dos levitas.",
+      "original": "He became the head of one of the great divisions of the Levites (Ex. 6:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merari"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quarenta e oito",
+      "texto": "Josefo diz que Josué mandou dar trinta e oito cidades aos levitas, porque já tinham recebido dez na terra dos amorreus: ao todo, as quarenta e oito de 21,39.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.24",
+      "original": "he enjoined them to give thirty-eight cities to the Levites, for they had already received ten in the country of the Amorites"
+    },
+    {
+      "titulo": "Anatot",
+      "texto": "Anatot, na tribo de Benjamim, a umas 3 milhas (uns 5 km) ao norte de Jerusalém, foi mais tarde a terra natal de Jeremias.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Anathoth",
+      "original": "It is chiefly notable, however, as the birth-place and usual residence of Jeremiah"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,95 @@
+{
+  "id": "JOS.14.1",
+  "quando": {
+    "ano": -1444,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se a 14,1-10.",
+    "fonte": "theographic:event/Dividing the land"
+  },
+  "lugares": [
+    {
+      "nome": "Galgala",
+      "versos": [
+        "14:6"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Cadesbarne",
+      "versos": [
+        "14:6",
+        "14:7"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "14:13",
+        "14:14",
+        "14:15"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Caleb",
+      "versos": [
+        "14:6",
+        "14:13",
+        "14:14"
+      ],
+      "resumo": "Filho de Jefone, um dos chefes de família de Judá. Com Josué, foi o único dos exploradores a animar o povo a subir e tomar a terra. Aos 85 anos foi ter com Josué em Galgala e pediu a herança que Moisés lhe prometera.",
+      "original": "The last notice we have of Caleb is when (being then eighty-five years of age) he came to Joshua at the camp at Gilgal",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caleb 3"
+    },
+    {
+      "nome": "Eleázaro",
+      "versos": [
+        "14:1"
+      ],
+      "resumo": "Filho de Aarão e sumo sacerdote; ajudou na partilha da terra depois da conquista.",
+      "original": "He assisted in the distribution of the land after the conquest (Josh. 14:1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Só dois",
+      "texto": "De todos os recenseados de vinte anos para cima, só Caleb e Josué não morreram no deserto (Nm 14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caleb 3",
+      "original": "All the people that had been numbered, from twenty years old and upward, perished in the wilderness except these two."
+    },
+    {
+      "titulo": "Hebron",
+      "texto": "Hebron, uma das cidades mais antigas do mundo, fica a meio caminho entre Jerusalém e Bersabeia, a umas 20 milhas (uns 32 km) em linha reta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hebron 1",
+      "original": "about midway between Jerusalem and Beersheba, from which it is distant about 20 miles in a straight line"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Galgala fica a 52,1 km de Hebron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gilgal 1",
+        "openbible:Hebron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

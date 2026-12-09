@@ -1,0 +1,120 @@
+{
+  "id": "JOS.5.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "5:1"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "outeiro da Circuncisão",
+      "versos": [
+        "5:3"
+      ],
+      "ident": "within 5 km of Gilgal 1",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gibeath-haaraloth"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "5:4",
+        "5:5",
+        "5:6",
+        "5:9"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "5:9",
+        "5:10"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "5:10"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "5:12"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josué",
+      "versos": [
+        "5:2",
+        "5:3",
+        "5:4",
+        "5:7",
+        "5:9"
+      ],
+      "resumo": "Depois de atravessar o Jordão e acampar em Galgala, circuncidou o povo e celebrou a Páscoa.",
+      "original": "crossing the Jordan, they encamped at Gilgal, where, having circumcised the people, he kept the Passover",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O opróbrio tirado",
+      "texto": "Galgala quer dizer \"rolar\". Ali o povo renovou a circuncisão e celebrou a primeira Páscoa na terra de Canaan, e assim \"rolou para longe\" o opróbrio da escravidão do Egipto (5,9).",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gilgal",
+        "easton:Gilgal 2"
+      ],
+      "original": "renewed the rite of circumcision, and so “rolled away the reproach” of their Egyptian slavery"
+    },
+    {
+      "titulo": "Liberdade",
+      "texto": "Josefo dá outra explicação: Galgala significaria \"liberdade\", porque, passado o Jordão, os hebreus se viam livres das misérias do Egipto e do deserto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.11",
+      "original": "Now the place where Joshua pitched his camp was called Gilgal, which denotes liberty"
+    },
+    {
+      "titulo": "Fim do maná",
+      "texto": "Segundo Josefo, colheram o trigo dos cananeus, que já estava maduro, e acabou o maná, de que se tinham alimentado durante quarenta anos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.4",
+      "original": "for they reaped the corn of the Canaanites, which was now ripe"
+    },
+    {
+      "titulo": "Canaan",
+      "texto": "No tempo de Moisés e de Josué, \"Canaan\" designava toda a região a oeste do Jordão e do mar Morto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Canaan 2",
+      "original": "But in the time of Moses and Joshua it denoted the whole country to the west of the Jordan and the Dead Sea (Deut. 11:30)."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,71 @@
+{
+  "id": "JOS.6.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "6:1",
+        "6:2",
+        "6:17",
+        "6:20",
+        "6:25",
+        "6:26"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Raab",
+      "versos": [
+        "6:17",
+        "6:23",
+        "6:25"
+      ],
+      "resumo": "Ela, a família do pai e tudo o que tinha foram os únicos poupados na destruição da cidade, como os espiões tinham prometido (2,14).",
+      "original": "Only Rahab “and her father’s household, and all that she had,” were preserved from destruction, according to the promise of the spies (Josh. 2:14).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jericho"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Anátema",
+      "texto": "A cidade era \"anátema\" (em hebraico herem, \"consagrada\" ao Senhor): todos os habitantes e todo o despojo deviam ser destruídos; só a prata, o ouro e os vasos de bronze e de ferro iam para o tesouro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jericho",
+      "original": "The city was “accursed” (Heb. herem, “devoted” to Jehovah)"
+    },
+    {
+      "titulo": "As sete trombetas",
+      "texto": "Josefo conta que, a começar pelo primeiro dia da festa da Páscoa, os sacerdotes levaram a arca à volta da cidade tocando as sete trombetas, com parte dos homens armados de guarda, e voltavam ao acampamento; fizeram isto seis dias.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.5",
+      "original": "so on the first day of the feast [of the passover], the priests carried the ark round about, with some part of the armed men to be a guard to it"
+    },
+    {
+      "titulo": "Terras para Raab",
+      "texto": "Segundo Josefo, Josué agradeceu a Raab, deu-lhe logo umas terras e teve-a sempre em grande estima.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.7",
+      "original": "whereupon he gave her certain lands immediately, and had her in great esteem ever afterwards"
+    },
+    {
+      "titulo": "A maldição cumprida",
+      "texto": "Hiel, natural de Betel, fortificou Jericó, e caiu sobre ele a maldição de Josué (6,26): durante a obra morreram-lhe todos os filhos (1 Rs 16,34).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiel",
+      "original": "There fell on him for such an act the imprecation of Joshua (6:26)."
+    }
+  ],
+  "revisado": false
+}

@@ -61,7 +61,8 @@
     "Eber (Heber)": "Heber",
     "Eleazar": [
       "Eleazar",
-      "Eteazar"
+      "Eteazar",
+      "Eleázaro"
     ],
     "Eliakim": [
       "Eliacim",
@@ -557,11 +558,40 @@
     "Elisheba": "Isabel",
     "Nadab": "Nadab",
     "Abihu": "Abiu",
-    "Phinehas (Levite)": "Fineias",
+    "Phinehas (Levite)": [
+      "Fineias",
+      "Finéas"
+    ],
     "Miriam": "Maria",
     "Hur": "Hur",
-    "Kohath": "Caath",
-    "Pharaoh": "Faraó"
+    "Kohath": [
+      "Caath",
+      "Caat"
+    ],
+    "Pharaoh": "Faraó",
+    "Sihon": "Seon",
+    "Og": "Og",
+    "Achan": [
+      "Achan",
+      "Acan"
+    ],
+    "Carmi": "Charmi",
+    "Zabdi": "Zabdi",
+    "Adoni-zedek": "Adonisedec",
+    "Hoham": "Ohan",
+    "Debir": "Dabir",
+    "Jabin": "Jabin",
+    "Jobab": "Jobab",
+    "Caleb": "Caleb",
+    "Achsah": "Axa",
+    "Othniel": "Otoniel",
+    "Ahiman": "Aiman",
+    "Talmai": "Tolmaí",
+    "Zelophehad": "Salfaad",
+    "Mahlah": "Maala",
+    "Gershon": "Gerson",
+    "Merari": "Merari",
+    "Zippor": "Sefor"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -633,7 +663,10 @@
       "lugar",
       "Pretório"
     ],
-    "Ramah": "Ramá",
+    "Ramah": [
+      "Ramá",
+      "Rama"
+    ],
     "Salim": "Salím",
     "Samaria": "Samaria",
     "Sea of Galilee": "mar da Galileia",
@@ -702,7 +735,8 @@
     ],
     "Red Sea": [
       "Mar Vermelho",
-      "Vermelho"
+      "Vermelho",
+      "mar Vermelho"
     ],
     "Haran": [
       "Caran",
@@ -898,7 +932,10 @@
       "vale de Sidim",
       "Sidim"
     ],
-    "Salt Sea": "mar salgado",
+    "Salt Sea": [
+      "mar salgado",
+      "Mar Morto"
+    ],
     "Dan": "Dan",
     "Hobah": "Hoba",
     "Valley of Shaveh": [
@@ -908,7 +945,10 @@
     "Shur": "Sur",
     "Kadesh": "Cades",
     "Gerar": "Gerara",
-    "Beersheba": "Bersabeia",
+    "Beersheba": [
+      "Bersabeia",
+      "Bersabee"
+    ],
     "Paran": "Faran",
     "Moriah": [
       "Moriá",
@@ -936,8 +976,15 @@
     "Gilead": "Galaad",
     "Galeed": "Galaad",
     "Jegar-sahadutha": "Cabeço da testemunha",
-    "Mahanaim": "Maanaim",
-    "Seir": "Seir",
+    "Mahanaim": [
+      "Maanaim",
+      "Manain",
+      "Manaim"
+    ],
+    "Seir": [
+      "Seir",
+      "monte Seir"
+    ],
     "Edom": "Edom",
     "Jabbok": "Jaboc",
     "Peniel": "Fanuel",
@@ -945,7 +992,11 @@
     "Succoth": "Socoth",
     "Ephrath": "Efrata",
     "Eder": "Torre do rebanho",
-    "Kiriath-arba": "Arbeia",
+    "Kiriath-arba": [
+      "Arbeia",
+      "Cariat-Arbe",
+      "Cariatarbe"
+    ],
     "Bozrah": "Bosra",
     "Moab": "Moab",
     "Valley of Gerar": "vale de Gerara",
@@ -987,6 +1038,93 @@
     "Sin": "deserto de Sin",
     "Sinai": "Sinai",
     "Rephidim": "Rafidim",
-    "Massah": "Tentação"
+    "Massah": "Tentação",
+    "Lebanon": "Líbano",
+    "Great Sea": "mar grande",
+    "Shittim": "Setim",
+    "Adam": "Adom",
+    "Zarethan": "Sartan",
+    "Sea of the Plain": "mar do deserto",
+    "Gilgal": "Galgala",
+    "Gibeath-haaraloth": "outeiro da Circuncisão",
+    "Beth-aven": "Betaven",
+    "Shebarim": "Sabarim",
+    "Valley of Achor": "vale de Achor",
+    "Mount Ebal": "monte Hebal",
+    "Gibeon": "Gabaon",
+    "Chephirah": [
+      "Cafira",
+      "Cafara"
+    ],
+    "Beeroth": "Berot",
+    "Kiriath-jearim": "Cariatiarim",
+    "Heshbon": [
+      "Hesebon",
+      "Hesbom"
+    ],
+    "Bashan": "Basan",
+    "Ashtaroth": "Astarot",
+    "Lachish": "Laquis",
+    "Beth-horon": "Bet-horon",
+    "Azekah": "Azeca",
+    "Makkedah": "Maceda",
+    "Libnah": "Lebna",
+    "Gezer": "Gazer",
+    "Eglon": "Eglon",
+    "Debir": "Dabir",
+    "Kadesh-barnea": "Cadesbarne",
+    "Hazor": "Asor",
+    "Madon": "Madon",
+    "Achshaph": [
+      "Acsaf",
+      "Axaf"
+    ],
+    "Hermon": "Hermon",
+    "Mount Hermon": [
+      "Hermon",
+      "monte Hermon"
+    ],
+    "Merom": "águas de Merom",
+    "Misrephoth-maim": "águas de Maserefot",
+    "Baal-gad": "Baalgad",
+    "River of Arnon": "torrente de Arnon",
+    "Edrei": "Edrai",
+    "Megiddo": "Magedo",
+    "Tirzah": "Tersa",
+    "Gath": "Get",
+    "Ekron": "Acaron",
+    "Medeba": "Medaba",
+    "Kiriath-sepher": "Cariat-Sefer",
+    "Kiriath-sannah": "Cariatsena",
+    "Engedi": "Engadi",
+    "Ziklag": "Siceleg",
+    "Kiriath-baal": [
+      "Cariatbaal",
+      "Cariat-baal"
+    ],
+    "Beth-shean": "Betsan",
+    "Taanach": [
+      "Tenac",
+      "Tanac"
+    ],
+    "En-dor": "Endor",
+    "Dor": "Dor",
+    "Shiloh": "Silo",
+    "Jebus": "Jebus",
+    "Tabor (Mountain)": "Tabor",
+    "Shunem": "Suném",
+    "Kedesh": "Cedes",
+    "Leshem": "Lesem",
+    "Timnath-serah": "Tamnat Saraa",
+    "Bezer": "Bosor",
+    "Ramoth": "Ramot",
+    "Golan": "Gaulon",
+    "Anathoth": "Anatot",
+    "Peor": "Beelfegor",
+    "River": [
+      "Eufrates",
+      "rio"
+    ],
+    "Gaash": "monte Gaas"
   }
 }

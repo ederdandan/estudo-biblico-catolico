@@ -1,0 +1,169 @@
+{
+  "id": "JOS.15.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "15:13",
+        "15:14",
+        "15:54"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Dabir",
+      "versos": [
+        "15:15",
+        "15:16",
+        "15:49"
+      ],
+      "ident": "Khirbet Rabud",
+      "lat": 31.43209,
+      "lon": 35.01485,
+      "fonte": "openbible:Debir 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "15:8",
+        "15:63"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Engadi",
+      "versos": [
+        "15:62"
+      ],
+      "ident": "Ein Gedi",
+      "lat": 31.45,
+      "lon": 35.383333,
+      "fonte": "openbible:Engedi"
+    },
+    {
+      "nome": "Bersabee",
+      "versos": [
+        "15:28"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Siceleg",
+      "versos": [
+        "15:31"
+      ],
+      "ident": "Tell esh Sharia",
+      "lat": 31.3912,
+      "lon": 34.6816,
+      "fonte": "openbible:Ziklag"
+    },
+    {
+      "nome": "Laquis",
+      "versos": [
+        "15:39"
+      ],
+      "ident": "Tell ed Duweir",
+      "lat": 31.565278,
+      "lon": 34.849167,
+      "fonte": "openbible:Lachish"
+    },
+    {
+      "nome": "Cariatiarim",
+      "versos": [
+        "15:9",
+        "15:60"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Axa",
+      "versos": [
+        "15:16",
+        "15:17"
+      ],
+      "resumo": "A única filha de Caleb. Foi prometida em casamento a quem tomasse Dabir, ou Cariat-Sefer, e coube a Otoniel.",
+      "original": "She was offered in marriage to the man who would lead an attack on the city of Debir, or Kirjath-sepher.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achsah"
+    },
+    {
+      "nome": "Otoniel",
+      "versos": [
+        "15:17"
+      ],
+      "resumo": "O primeiro dos juízes, irmão mais novo de Caleb. Ganhou a mão de Axa pela coragem na expedição contra Dabir; mais tarde livrou Israel do rei da Mesopotâmia, e a terra teve paz quarenta anos.",
+      "original": "Lion of God, the first of the judges.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Othniel"
+    },
+    {
+      "nome": "Aiman",
+      "versos": [
+        "15:14"
+      ],
+      "resumo": "Um dos três irmãos enacins, gigantes, que Caleb e os exploradores viram no monte de Hebron (Nm 13,23); foram depois expulsos e mortos.",
+      "original": "One of the three giant Anakim brothers whom Caleb and the spies saw in Mount Hebron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahiman 1"
+    },
+    {
+      "nome": "Tolmaí",
+      "versos": [
+        "15:14"
+      ],
+      "resumo": "Um dos enacins de Hebron, mortos pelos homens de Judá comandados por Caleb.",
+      "original": "One of the Anakim of Hebron, who were slain by the men of Judah under Caleb",
+      "origem": "ia+fonte",
+      "fonte": "easton:Talmai 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Cidade das letras",
+      "texto": "Cariat-Sefer quer dizer \"cidade dos livros\" (o MS traduz \"cidade das letras\", 15,15). O nome mostra que os cananeus conheciam a escrita; os \"livros\" seriam pedras ou tijolos gravados.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kirjath-sepher",
+      "original": "The name of this town is an evidence that the Canaanites were acquainted with writing and books."
+    },
+    {
+      "titulo": "Engadi",
+      "texto": "Engadi, \"fonte do cabrito\", fica na margem ocidental do mar Morto; mais tarde Davi refugiou-se no deserto vizinho, fugindo de Saul.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Engedi",
+      "original": "Fountain of the kid, place in the wilderness of Judah (Josh. 15:62), on the western shore of the Dead Sea"
+    },
+    {
+      "titulo": "A parte de Judá",
+      "texto": "Josefo diz que a Judá coube a parte alta da Judeia até Jerusalém, com a largura até ao lago de Sodoma, e que na sua parte estavam as cidades de Ascalon e Gaza.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.22",
+      "original": "Judah had assigned him by lot the upper part of Judea, reaching as far as Jerusalem, and its breadth extended to the Lake of Sodom"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Hebron fica a 13,3 km de Dabir.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Hebron",
+        "openbible:Debir 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

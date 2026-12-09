@@ -1,0 +1,92 @@
+{
+  "id": "JOS.4.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "4:1",
+        "4:3",
+        "4:5",
+        "4:7",
+        "4:8",
+        "4:9",
+        "4:10",
+        "4:12",
+        "4:16",
+        "4:17",
+        "4:18",
+        "4:19",
+        "4:20",
+        "4:22",
+        "4:23",
+        "4:24"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "4:13",
+        "4:19"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "4:19",
+        "4:20"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "4:23",
+        "4:24"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Galgala",
+      "texto": "Galgala, na planície de Jericó, foi o primeiro acampamento depois da passagem do Jordão. Ali se ergueram as doze pedras tiradas do leito do rio, e ali ficou o tabernáculo até ser levado para Silo (18,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gilgal 2",
+      "original": "Here the twelve memorial stones, taken from the bed of the Jordan, were set up; and here also the tabernacle remained till it was removed to Shiloh (18:1)."
+    },
+    {
+      "titulo": "O altar das pedras",
+      "texto": "Josefo diz que os hebreus andaram mais cinquenta estádios e acamparam a dez estádios (menos de 2 km) de Jericó, e que Josué fez das pedras tiradas do rio um altar, onde ofereceu sacrifício.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.4",
+      "original": "So the Hebrews went on farther fifty furlongs, and pitched their camp at the distance of ten furlongs from Jericho"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Galgala fica a 1,8 km de Jericó.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gilgal 1",
+        "openbible:Jericho 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

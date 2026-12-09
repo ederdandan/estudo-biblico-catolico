@@ -1,0 +1,178 @@
+{
+  "id": "JOS.10.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de conquista, que o Theographic faz começar em c. 1450 a.C. e durar sete anos.",
+    "fonte": "theographic:event/War with Canaanites"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "10:1",
+        "10:2",
+        "10:3",
+        "10:5",
+        "10:23"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "10:1",
+        "10:2",
+        "10:4",
+        "10:5",
+        "10:6",
+        "10:7",
+        "10:10",
+        "10:12"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "10:3",
+        "10:5",
+        "10:23"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Laquis",
+      "versos": [
+        "10:3",
+        "10:5",
+        "10:23"
+      ],
+      "ident": "Tell ed Duweir",
+      "lat": 31.565278,
+      "lon": 34.849167,
+      "fonte": "openbible:Lachish"
+    },
+    {
+      "nome": "Bet-horon",
+      "versos": [
+        "10:10",
+        "10:11"
+      ],
+      "ident": "another name for Lower Beth-horon",
+      "lat": 31.895,
+      "lon": 35.083611,
+      "fonte": "openbible:Beth-horon"
+    },
+    {
+      "nome": "Azeca",
+      "versos": [
+        "10:10",
+        "10:11"
+      ],
+      "ident": "Tel Azekah",
+      "lat": 31.700226,
+      "lon": 34.935696,
+      "fonte": "openbible:Azekah"
+    },
+    {
+      "nome": "Maceda",
+      "versos": [
+        "10:10",
+        "10:16",
+        "10:17",
+        "10:21"
+      ],
+      "ident": "Khirbet el Qom",
+      "lat": 31.534716,
+      "lon": 34.966564,
+      "fonte": "openbible:Makkedah"
+    },
+    {
+      "nome": "vale de Ajalon",
+      "versos": [
+        "10:12"
+      ],
+      "ident": "Ayalon Valley",
+      "lat": 31.8675,
+      "lon": 34.959444,
+      "fonte": "openbible:Valley of Aijalon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Adonisedec",
+      "versos": [
+        "10:1",
+        "10:3"
+      ],
+      "resumo": "O nome quer dizer \"senhor da justiça\". Rei em Jerusalém quando os israelitas entraram na terra, juntou os reis cananeus contra eles e foi desbaratado por Josué quando cercava Gabaon.",
+      "original": "Lord of justice or righteousness, was king in Jerusalem at the time when the Israelites invaded Palestine (Josh. 10:1, 3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adoni-zedec"
+    },
+    {
+      "nome": "Ohan",
+      "versos": [
+        "10:3"
+      ],
+      "resumo": "Rei de Hebron que entrou na liga contra Gabaon; foi vencido com os aliados.",
+      "original": "the king of Hebron who joined the league against Gibeon. He and his allies were defeated",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hoham"
+    },
+    {
+      "nome": "Dabir",
+      "versos": [
+        "10:3"
+      ],
+      "resumo": "Rei de Eglon, um dos cinco reis que fugiram para a caverna de Maceda e ficaram ali encerrados até Josué voltar da perseguição.",
+      "original": "The king of Eglon, one of the five Canaanitish kings who were hanged by Joshua",
+      "origem": "ia+fonte",
+      "fonte": "easton:Debir 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O livro do Justo",
+      "texto": "O \"livro do Justo\" (a Vulgata diz \"livro dos justos\") era provavelmente uma coleção nacional de cânticos em louvor dos heróis de Israel. Dele restam só dois trechos: as palavras de Josué nesta batalha e o lamento de Davi por Saul e Jônatas (2 Sm 1,18-27).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jasher",
+      "original": "was probably a kind of national sacred song-book, a collection of songs in praise of the heroes of Israel"
+    },
+    {
+      "titulo": "A descida de Bet-horon",
+      "texto": "Bet-horon eram duas povoações, a de cima e a de baixo, a umas 2 milhas (uns 3 km) uma da outra; entre elas descia o caminho de Gabaon para a planície. Foi o primeiro combate dos hebreus em campo aberto, e o granizo matou mais cananeus do que as espadas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beth-horon",
+      "original": "Jehovah interposed in behalf of Israel by a terrific hailstorm, which caused more deaths among the Canaanites than did the swords of the Israelites."
+    },
+    {
+      "titulo": "Nos livros do Templo",
+      "texto": "Josefo diz que Josué marchou dia e noite para socorrer Gabaon, e que o dia mais longo que o costume está registrado \"nos livros guardados no Templo\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.17",
+      "original": "is expressed in the books laid up in the temple"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Gabaon fica a 40,4 km de Maceda.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gibeon",
+        "openbible:Makkedah"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

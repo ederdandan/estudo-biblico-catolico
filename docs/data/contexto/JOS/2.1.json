@@ -1,0 +1,135 @@
+{
+  "id": "JOS.2.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Crossing the Jordan into Canaan"
+  },
+  "lugares": [
+    {
+      "nome": "Setim",
+      "versos": [
+        "2:1"
+      ],
+      "ident": "Tall el Hammam",
+      "lat": 31.84018,
+      "lon": 35.67368,
+      "fonte": "openbible:Shittim"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "2:1",
+        "2:2",
+        "2:3",
+        "2:7",
+        "2:13"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "2:1",
+        "2:7",
+        "2:10",
+        "2:23"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Raab",
+      "versos": [
+        "2:1",
+        "2:3"
+      ],
+      "resumo": "Quando Jericó caiu, ela e toda a sua família foram poupadas, como os espiões tinham prometido, e passaram a fazer parte do povo judeu. Mais tarde casou com Salmon, príncipe da tribo de Judá (Mt 1,5).",
+      "original": "When the city of Jericho fell (6:17-25), Rahab and her whole family were preserved according to the promise of the spies, and were incorporated among the Jewish people. She afterwards became the wife of Salmon, a prince of the tribe of Judah (Ruth 4:21; 1 Chr. 2:11; Matt. 1:5).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rahab"
+    },
+    {
+      "nome": "Seon",
+      "versos": [
+        "2:10"
+      ],
+      "resumo": "Rei dos amorreus, senhor de toda a terra a leste do Jordão, do Arnon ao Jaboc. Recusou passagem aos israelitas, saiu a combatê-los e foi derrotado.",
+      "original": "The whole country on the east of Jordan, from the Arnon to the Jabbok, was possessed by the Amorites, whose king, Sihon, refused to permit the Israelites to pass through his territory",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sihon"
+    },
+    {
+      "nome": "Og",
+      "versos": [
+        "2:10"
+      ],
+      "resumo": "Rei de Basan, vencido por Moisés numa batalha em Edrai, onde morreu com os filhos; o seu reino foi dado a Ruben, a Gad e à meia tribo de Manassés.",
+      "original": "the king of Bashan, who was defeated by Moses in a pitched battle at Edrei, and was slain along with his sons (Deut. 1:4)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Og"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O linho no terraço",
+      "texto": "Era o tempo da colheita da cevada, e no vale do Jordão o linho e a cevada amadurecem ao mesmo tempo: por isso havia feixes de linho a secar no terraço de Raab (2,6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rahab",
+      "original": "It was the time of the barley harvest, and flax and barley are ripe at the same time in the Jordan valley, so that the bundles of flax stalks might have been expected to be drying just then"
+    },
+    {
+      "titulo": "A estalagem",
+      "texto": "Josefo conta que os espiões foram cear numa estalagem junto ao muro, mantida por Raab, e que o rei soube deles enquanto ceava. Raab escondeu-os sob talos de linho postos a secar no telhado.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.2",
+      "original": "she hid the spies under stalks of flax, which were laid to dry on the top of her house"
+    },
+    {
+      "titulo": "Setim",
+      "texto": "O nome quer dizer \"acácias\". Era uma planície na terra de Moab, onde os israelitas acamparam depois das vitórias sobre Seon e Og.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shittim",
+      "original": "a plain or valley in the land of Moab where the Israelites were encamped after their two victories over Sihon and Og"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Setim fica a 21,9 km de Jericó.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Shittim",
+        "openbible:Jericho 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

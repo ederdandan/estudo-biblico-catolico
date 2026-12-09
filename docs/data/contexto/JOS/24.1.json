@@ -1,0 +1,142 @@
+{
+  "id": "JOS.24.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Siquém",
+      "versos": [
+        "24:1",
+        "24:25"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "24:2",
+        "24:3",
+        "24:14",
+        "24:15"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    },
+    {
+      "nome": "monte Seir",
+      "versos": [
+        "24:4"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "24:4",
+        "24:5",
+        "24:6",
+        "24:7",
+        "24:14",
+        "24:17"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "24:6"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "24:8",
+        "24:11"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "24:11"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Taré",
+      "versos": [
+        "24:2"
+      ],
+      "resumo": "Saiu com a família de Ur dos Caldeus com intenção de ir para Canaan, mas ficou em Haran, onde morreu com duzentos e cinco anos.",
+      "original": "died at the age of two hundred and five years (Gen. 11:24-32; Josh. 24:2)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Terah"
+    },
+    {
+      "nome": "Balac",
+      "versos": [
+        "24:9"
+      ],
+      "resumo": "Filho de Sefor e rei dos moabitas. Com medo dos israelitas acampados junto das suas fronteiras, chamou Balaão para os amaldiçoar, mas em vão.",
+      "original": "From fear of the Israelites, who were encamped near the confines of his territory, he applied to Balaam (q.v.) to curse them; but in vain (Josh. 24:9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balak"
+    },
+    {
+      "nome": "Sefor",
+      "versos": [
+        "24:9"
+      ],
+      "resumo": "O nome quer dizer \"passarinho\"; pai de Balac, rei de Moab.",
+      "original": "A little bird, the father of Balak, king of Moab (Num. 22:2, 4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zippor"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O mesmo lugar",
+      "texto": "Josué fez a aliança em Siquem no mesmo lugar em que, ao entrar na terra, o povo respondera à lei desde o Hebal e o Garizim; e a grande pedra foi posta \"debaixo dum carvalho\", talvez o velho carvalho de Moré (Gn 12,6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shechem 3",
+      "original": "at the very place where, on first entering the land, they had responded to the law from Ebal and Gerizim (Josh. 24:25)"
+    },
+    {
+      "titulo": "Além do rio",
+      "texto": "O \"rio\" de 24,2-3 é o Eufrates, que a Bíblia chama muitas vezes só \"o rio\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euphrates",
+      "original": "It is generally called in the Bible simply “the river”"
+    },
+    {
+      "titulo": "Josué em Siquem",
+      "texto": "Josefo diz que, depois de despedir a grande assembleia, Josué ficou a morar em Siquem.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.1.28",
+      "original": "while he himself lived in Shechem"
+    }
+  ],
+  "revisado": false
+}
