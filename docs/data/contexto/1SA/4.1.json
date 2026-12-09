@@ -1,0 +1,123 @@
+{
+  "id": "1SA.4.1",
+  "quando": {
+    "ano": -1121,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Heli e à tomada da arca (4,11-18); o Theographic põe o começo dos quarenta anos de Heli como juiz (4,18) em c. 1161 a.C.",
+    "fonte": "theographic:event/Death of Eli, Ark Captured"
+  },
+  "lugares": [
+    {
+      "nome": "Pedra do socorro",
+      "versos": [
+        "4:1"
+      ],
+      "ident": "Izbet Sartah",
+      "lat": 32.1046,
+      "lon": 34.9645,
+      "fonte": "openbible:Ebenezer 1"
+    },
+    {
+      "nome": "Afec",
+      "versos": [
+        "4:1"
+      ],
+      "ident": "Tell Ras el Ain",
+      "lat": 32.105,
+      "lon": 34.930417,
+      "fonte": "openbible:Aphek 2"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "4:3",
+        "4:4",
+        "4:12",
+        "4:13"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Heli",
+      "versos": [
+        "4:4",
+        "4:11",
+        "4:13",
+        "4:14",
+        "4:15",
+        "4:16"
+      ],
+      "resumo": "Josefo diz que foi o primeiro da família de Itamar, o outro filho de Aarão, a governar como sumo sacerdote.",
+      "original": "Now Eli was the first of the family of Ithamar, the other son of Aaron, that had the government",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.11.5"
+    },
+    {
+      "nome": "Finéias",
+      "versos": [
+        "4:4",
+        "4:11",
+        "4:17"
+      ],
+      "resumo": "Josefo diz que Finéias já exercia o sumo sacerdócio, porque o pai lho tinha cedido por causa da muita idade.",
+      "original": "for Phineas officiated already as high priest, his father having resigned his office to him, by reason of his great age",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.11.2"
+    },
+    {
+      "nome": "Ofni",
+      "versos": [
+        "4:4",
+        "4:11",
+        "4:17"
+      ],
+      "resumo": "Filho de Heli; morreu com o irmão na desastrosa batalha contra os filisteus em Afec (4,11).",
+      "original": "They both perished in the disastrous battle with the Philistines at Aphek (4:11).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hophni"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Icabod",
+      "texto": "O Easton explica Icabod como \"sem glória\"; Josefo, como \"desonra\", porque o exército tinha sido desonrado.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Ichabod",
+        "josefo:Ant 5.11.4"
+      ],
+      "original": "Icabod, which name signifies disgrace,—and this because the army received a disgrace at this time"
+    },
+    {
+      "titulo": "A primeira vez",
+      "texto": "Foi a primeira vez, desde que Israel se estabelecera em Canaan, que a arca saiu do santuário.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eli",
+      "original": "This was the first time since the settlement of Israel in Canaan that the ark had been removed from the sanctuary."
+    },
+    {
+      "titulo": "A notícia em Silo",
+      "texto": "A notícia do desastre foi levada depressa a Silo, a cerca de 20 milhas (uns 32 km), por um mensageiro de Benjamim. Pelas coordenadas do OpenBible, a Pedra do socorro fica a 31,1 km de Silo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Eli",
+        "openbible:Ebenezer 1",
+        "openbible:Shiloh"
+      ],
+      "original": "The tidings of this great disaster were speedily conveyed to Shiloh, about 20 miles distant"
+    },
+    {
+      "titulo": "Heli à porta",
+      "texto": "Josefo conta que Heli estava sentado num trono alto, a uma das portas da cidade, quando ouviu os lamentos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.11.3",
+      "original": "who sat upon a high throne at one of the gates, heard their mournful cries"
+    }
+  ],
+  "revisado": false
+}

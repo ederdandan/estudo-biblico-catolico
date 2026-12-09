@@ -1,0 +1,130 @@
+{
+  "id": "1SA.11.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Jabes de Galaad",
+      "versos": [
+        "11:1",
+        "11:3",
+        "11:5",
+        "11:9",
+        "11:10"
+      ],
+      "ident": "Tell el Maqlub",
+      "lat": 32.40237,
+      "lon": 35.6823,
+      "fonte": "openbible:Jabesh-gilead"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "11:4"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Bezec",
+      "versos": [
+        "11:8"
+      ],
+      "ident": "Khirbet Ibziq",
+      "lat": 32.36884,
+      "lon": 35.39736,
+      "fonte": "openbible:Bezek 2"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "11:14",
+        "11:15"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "11:11"
+      ],
+      "ident": "Ammon",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Ammon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Naás",
+      "versos": [
+        "11:1",
+        "11:2"
+      ],
+      "resumo": "Rei dos amonitas no tempo de Saul. Josefo diz que já tinha maltratado os judeus do outro lado do Jordão antes de cercar Jabes.",
+      "original": "this Nahash had done a great deal of mischief to the Jews that lived beyond Jordan",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.5.1"
+    },
+    {
+      "nome": "Saul",
+      "versos": [
+        "11:4",
+        "11:5",
+        "11:6",
+        "11:7",
+        "11:11",
+        "11:12",
+        "11:13",
+        "11:15"
+      ],
+      "resumo": "Com esta vitória sobre os amonitas em Jabes, foi reconhecido por todos como rei de Israel.",
+      "original": "gaining a complete victory over the Ammonite invaders at Jabesh (11:1-11). Amid the universal joy occasioned by this victory he was now fully recognized as the king of Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O olho direito",
+      "texto": "Josefo explica a crueldade de Naás: tirando o olho direito, como o esquerdo ficava coberto pelo escudo, os homens ficavam inúteis para a guerra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.5.1",
+      "original": "that when their left eyes were covered by their shields, they might be wholly useless in war"
+    },
+    {
+      "titulo": "Bezec",
+      "texto": "Bezec, onde Saul passou revista às tropas (11,8), ficava algures no centro da terra, perto do vale do Jordão; a identificação provável é Ibzik, 13 milhas (uns 21 km) a nordeste de Siquém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bezek 2",
+      "original": "Probably the modern Ibzik, 13 miles north-east of Shechem."
+    },
+    {
+      "titulo": "Antes do sol nascer",
+      "texto": "Josefo diz que Saul prometeu chegar ao terceiro dia e vencer antes do nascer do sol, para que o sol, ao nascer, os visse já vencedores.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.5.2",
+      "original": "that the sun upon its rising might see that they had already conquered"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Bezec fica a 27,0 km de Jabes de Galaad.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bezek 2",
+        "openbible:Jabesh-gilead"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

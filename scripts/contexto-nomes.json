@@ -638,14 +638,49 @@
     "Abdon": "Abdon",
     "Manoah": "Manué",
     "Delilah": "Dalila",
-    "Dagon": "Dagão",
+    "Dagon": [
+      "Dagão",
+      "Dagon"
+    ],
     "Micah": "Micas",
-    "Jonathan": "Jonatan",
+    "Jonathan": [
+      "Jonatan",
+      "Jónatas"
+    ],
     "Elimelech": "Elimelec",
     "Naomi": "Noemi",
     "Mahlon": "Maalon",
     "Chilion": "Quelion",
-    "Orpah": "Orfa"
+    "Orpah": "Orfa",
+    "Elkanah": "Elcana",
+    "Jeroham": "Jeroão",
+    "Elihu": "Eliu",
+    "Nahath": "Toú",
+    "Zuph": "Suf",
+    "Hannah": "Ana",
+    "Peninnah": "Fenena",
+    "Eli": "Heli",
+    "Hophni": "Ofni",
+    "Phinehas": "Finéias",
+    "Abinadab": "Abinadab",
+    "Abiah": "Abia",
+    "Abiel": "Abiel",
+    "Zeror": "Seror",
+    "Bechorath": "Becorat",
+    "Aphiah": "Afia",
+    "Saul": "Saul",
+    "Matri": "Metri",
+    "Nahash": "Naás",
+    "Bedan": "Badan",
+    "Ahitub": "Aquitob",
+    "Ichabod": "Icabod",
+    "Merab": "Merob",
+    "Michal": "Micol",
+    "Ahinoam": "Aquinoam",
+    "Ahimaaz": "Aquimaas",
+    "Abner": "Abner",
+    "Ner": "Ner",
+    "Agag": "Agag"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -894,7 +929,10 @@
     "Ptolemais": "Ptolemaida",
     "Cos": "Cós",
     "Antipatris": "Antípatris",
-    "Aphek": "Antípatris",
+    "Aphek": [
+      "Antípatris",
+      "Afec"
+    ],
     "Adramyttium": [
       "Adramíteo"
     ],
@@ -1001,7 +1039,9 @@
     "Gerar": "Gerara",
     "Beersheba": [
       "Bersabeia",
-      "Bersabee"
+      "Bersabee",
+      "Bersabea",
+      "Bersabée"
     ],
     "Paran": "Faran",
     "Moriah": [
@@ -1117,7 +1157,10 @@
       "Cafara"
     ],
     "Beeroth": "Berot",
-    "Kiriath-jearim": "Cariatiarim",
+    "Kiriath-jearim": [
+      "Cariatiarim",
+      "Cariatarim"
+    ],
     "Heshbon": [
       "Hesebon",
       "Hesbom"
@@ -1133,7 +1176,10 @@
     "Eglon": "Eglon",
     "Debir": "Dabir",
     "Kadesh-barnea": "Cadesbarne",
-    "Hazor": "Asor",
+    "Hazor": [
+      "Asor",
+      "Hasor"
+    ],
     "Madon": "Madon",
     "Achshaph": [
       "Acsaf",
@@ -1244,8 +1290,38 @@
     "Gibeah": "Gabaa",
     "Baal-tamar": "Baaltamar",
     "Rimmon": "Remon",
-    "Jabesh-gilead": "Jabes-Galaad",
+    "Jabesh-gilead": [
+      "Jabes-Galaad",
+      "Jabes de Galaad"
+    ],
     "Lebonah": "Lebona",
-    "Ephrathah": "Efrata"
+    "Ephrathah": "Efrata",
+    "Ramathaim-zophim": [
+      "Ramatain — Sofim",
+      "Ramatain"
+    ],
+    "Ebenezer": "Pedra do socorro",
+    "Beth-shemesh": "Betsames",
+    "Beth-car": "Betcar",
+    "Shen": "Sen",
+    "Bethel": "Betel",
+    "Shalishah": "Salisa",
+    "Shaalim": "Salim",
+    "Zuph": "Sufi",
+    "Tabor (Plain)": "carvalho de Tabor",
+    "Gibeath-elohim": "outeiro de Deus",
+    "Jabesh": "Jabes",
+    "Ammon": "Amon",
+    "Michmash": "Macmas",
+    "Geba": "Gabaa",
+    "Valley of Zeboim": "vale de Seboim",
+    "Migron": "Magron",
+    "Bozez": "Boses",
+    "Seneh": "Sene",
+    "Aijalon": "Ajalon",
+    "Zobah": "Soba",
+    "Amalek": "Amalec",
+    "Carmel": "Carmelo",
+    "Havilah": "Hevila"
   }
 }

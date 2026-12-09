@@ -1,0 +1,167 @@
+{
+  "id": "1SA.14.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Macmas",
+      "versos": [
+        "14:5"
+      ],
+      "ident": "Mukhmas",
+      "lat": 31.872817,
+      "lon": 35.276858,
+      "fonte": "openbible:Michmash"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "14:5"
+      ],
+      "ident": "Jaba",
+      "lat": 31.8575,
+      "lon": 35.261111,
+      "fonte": "openbible:Geba 1"
+    },
+    {
+      "nome": "Magron",
+      "versos": [
+        "14:2"
+      ],
+      "ident": "Tell Maryam",
+      "lat": 31.86921,
+      "lon": 35.26807,
+      "fonte": "openbible:Migron 1"
+    },
+    {
+      "nome": "Boses",
+      "versos": [
+        "14:4"
+      ],
+      "ident": "Bozez",
+      "lat": 31.857165,
+      "lon": 35.287147,
+      "fonte": "openbible:Bozez"
+    },
+    {
+      "nome": "Sene",
+      "versos": [
+        "14:4"
+      ],
+      "ident": "Seneh",
+      "lat": 31.853094,
+      "lon": 35.286169,
+      "fonte": "openbible:Seneh"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "14:3"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Betaven",
+      "versos": [
+        "14:23"
+      ],
+      "ident": "Tell Maryam",
+      "lat": 31.86921,
+      "lon": 35.26807,
+      "fonte": "openbible:Beth-aven 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aquias",
+      "versos": [
+        "14:3",
+        "14:18"
+      ],
+      "resumo": "Filho de Aquitob e irmão de Icabod (14,3.18).",
+      "original": "Son of Ahitub (1 Sam. 14:3, 18), Ichabod’s brother",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahijah 3"
+    },
+    {
+      "nome": "Aquitob",
+      "versos": [
+        "14:3"
+      ],
+      "resumo": "Filho de Finéias. Por morte do avô Heli, sucedeu-lhe no cargo de sumo sacerdote, e teve por sucessor o filho Aquias.",
+      "original": "The son of Phinehas. On the death of his grandfather Eli he succeeded to the office of high priest, and was himself succeeded by his son Ahijah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahitub 1"
+    },
+    {
+      "nome": "Icabod",
+      "versos": [
+        "14:3"
+      ],
+      "resumo": "Filho de Finéias, nascido no dia da morte do pai; a mãe deu-lhe o nome e morreu (4,19-22).",
+      "original": "his wife, on hearing of his death, gave birth to a son, whom she called “Ichabod,” and then she died",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 2"
+    },
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "14:1",
+        "14:3",
+        "14:4",
+        "14:6",
+        "14:8",
+        "14:12",
+        "14:13",
+        "14:14",
+        "14:17",
+        "14:21"
+      ],
+      "resumo": "Com o seu escudeiro desceu ao vale e trepou de gatas até ao alto do rochedo de Boses, onde estava o posto avançado dos filisteus.",
+      "original": "on their hands and knees climbed to the top of the narrow rocky ridge called Bozez, where was the outpost of the Philistine army",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Boses e Sene",
+      "texto": "Sene, \"a acácia\" ou \"espinheiro da rocha\", era o penhasco do lado sul do vale, ao sul de Macmas, por onde Jónatas subiu; o rochedo em frente, do outro lado, chamava-se Boses.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Seneh",
+      "original": "The rock opposite, on the other side of the wady, was called Bozez."
+    },
+    {
+      "titulo": "Das tocas",
+      "texto": "Josefo diz que os filisteus, ao verem os dois, disseram: \"Os hebreus estão a sair das suas tocas e cavernas.\"",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.6.2",
+      "original": "The Hebrews come out of their dens and caves"
+    },
+    {
+      "titulo": "Nações diferentes",
+      "texto": "Josefo explica a confusão: o exército filisteu era formado de nações diferentes, que não se conheciam, e uns tomaram os outros por inimigos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.6.2",
+      "original": "because they were of different nations, suspected one another to be enemies"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Macmas fica a 2,3 km de Gabaa.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Michmash",
+        "openbible:Geba 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

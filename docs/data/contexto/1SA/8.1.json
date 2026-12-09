@@ -1,0 +1,75 @@
+{
+  "id": "1SA.8.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Bersabea",
+      "versos": [
+        "8:2"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "8:4"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joel",
+      "versos": [
+        "8:2"
+      ],
+      "resumo": "O mais velho dos dois filhos de Samuel, nomeados por ele juízes em Bersabea (8,2).",
+      "original": "The oldest of Samuel’s two sons appointed by him as judges in Beersheba (1 Sam. 8:2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joel 1"
+    },
+    {
+      "nome": "Abia",
+      "versos": [
+        "8:2"
+      ],
+      "resumo": "Segundo filho de Samuel. A sua conduta como juiz em Bersabea, com a do irmão, causou o descontentamento do povo e levou-o a pedir um rei.",
+      "original": "led to popular discontent, and ultimately provoked the people to demand a royal form of government",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abijah 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Samuel e a realeza",
+      "texto": "Josefo diz que o pedido afligiu Samuel, por amor à justiça e por aversão ao governo de um rei, e que passou a noite inteira acordado.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.3.3",
+      "original": "These words greatly afflicted Samuel, on account of his innate love of justice, and his hatred to kingly government"
+    },
+    {
+      "titulo": "Como escravos",
+      "texto": "Na versão de Josefo, Samuel avisa que o rei faria dos israelitas seus servos, como escravos comprados a dinheiro.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.3.5",
+      "original": "as if they were slaves bought with money"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Rama fica a 77,2 km de Bersabea.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ramah 4",
+        "openbible:Beersheba 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

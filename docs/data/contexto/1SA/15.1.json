@@ -1,0 +1,135 @@
+{
+  "id": "1SA.15.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Amalec",
+      "versos": [
+        "15:2",
+        "15:3",
+        "15:5",
+        "15:8",
+        "15:20",
+        "15:32"
+      ],
+      "ident": "Amalek",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Amalek"
+    },
+    {
+      "nome": "Hevila",
+      "versos": [
+        "15:7"
+      ],
+      "ident": "another name for Havilah 2",
+      "lat": 23,
+      "lon": 46,
+      "fonte": "openbible:Havilah 3"
+    },
+    {
+      "nome": "Sur",
+      "versos": [
+        "15:7"
+      ],
+      "ident": "region around Ar Ruwaysat",
+      "lat": 30.493333,
+      "lon": 32.956667,
+      "fonte": "openbible:Shur"
+    },
+    {
+      "nome": "Carmelo",
+      "versos": [
+        "15:12"
+      ],
+      "ident": "Khirbet el Kirmil",
+      "lat": 31.422876,
+      "lon": 35.132952,
+      "fonte": "openbible:Carmel 1"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "15:12",
+        "15:21",
+        "15:33"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "15:34"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "15:34"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Agag",
+      "versos": [
+        "15:8",
+        "15:9",
+        "15:20",
+        "15:32",
+        "15:33"
+      ],
+      "resumo": "Rei dos amalecitas. Josefo diz que Saul admirou tanto a beleza e a alta estatura do seu corpo que o julgou digno de ser poupado.",
+      "original": "the beauty and tallness of whose body he admired so much, that he thought him worthy of preservation",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.7.2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Agag",
+      "texto": "Os reis dos amalecitas tinham o nome hereditário de Agag. Eram um povo de pastores, e por isso nómada, que vivia \"desde Hevila até Sur\" (15,7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amalekite",
+      "original": "Their kings bore the hereditary name of Agag"
+    },
+    {
+      "titulo": "Os cineus",
+      "texto": "Cineus quer dizer \"ferreiros\": era uma tribo do deserto entre o sul da Palestina e os montes do Sinai. Jetro era desta tribo; mostraram bondade a Israel na travessia do deserto, e por isso Saul os mandou retirar-se (15,6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kenites",
+      "original": "Smiths, the name of a tribe inhabiting the desert lying between southern Palestine and the mountains of Sinai. Jethro was of this tribe"
+    },
+    {
+      "titulo": "Sur",
+      "texto": "Sur quer dizer \"muro\": era provavelmente parte do deserto da Arábia, na fronteira nordeste do Egipto. O nome viria do muro que os egípcios construíram para defender essa fronteira.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shur",
+      "original": "The name was probably given to it from the wall (or shur) which the Egyptians built to defend their frontier on the north-east from the desert tribes."
+    },
+    {
+      "titulo": "A capa rasgada",
+      "texto": "Josefo conta que, ao rasgar-se a capa, Samuel disse que assim seria tirado o reino a Saul e dado a um homem bom e justo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.7.5",
+      "original": "that after the same manner should the kingdom be rent from him, and that a good and a just man should take it"
+    }
+  ],
+  "revisado": false
+}

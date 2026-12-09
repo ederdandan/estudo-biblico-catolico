@@ -1,0 +1,87 @@
+{
+  "id": "1SA.2.12",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Silo",
+      "versos": [
+        "2:14"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ofni",
+      "versos": [
+        "2:34"
+      ],
+      "resumo": "Filho de Heli. Pela sua conduta escandalosa trouxe a maldição sobre a casa do pai; por causa da sua maldade, ele e o irmão foram chamados \"filhos de Belial\", isto é, homens sem valor (2,12).",
+      "original": "For their wickedness they were called “sons of Belial,” i.e., worthless men (2:12).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hophni"
+    },
+    {
+      "nome": "Finéias",
+      "versos": [
+        "2:34"
+      ],
+      "resumo": "Filho de Heli. Ele e o irmão Ofni cometeram grandes crimes, que trouxeram a ruína sobre a casa de Heli.",
+      "original": "He and his brother Hophni were guilty of great crimes, for which destruction came on the house of Eli",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 2"
+    },
+    {
+      "nome": "Heli",
+      "versos": [
+        "2:12",
+        "2:20",
+        "2:22",
+        "2:27"
+      ],
+      "resumo": "Sumo sacerdote. Não repreendeu os filhos com a severidade devida, e assim atraiu sobre a sua casa o juízo de Deus.",
+      "original": "He failed to reprove them so sternly as he ought to have done, and so brought upon his house the judgment of God",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eli"
+    },
+    {
+      "nome": "Samuel",
+      "versos": [
+        "2:18",
+        "2:21",
+        "2:26"
+      ],
+      "resumo": "Em Silo, as mulheres que serviam no tabernáculo cuidavam das suas necessidades, e Heli da sua formação religiosa; assim passaram provavelmente doze anos da sua vida.",
+      "original": "Here his bodily wants and training were attended to by the women who served in the tabernacle, while Eli cared for his religious culture. Thus, probably, twelve years of his life passed away.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Samuel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O éfode de linho",
+      "texto": "O éfode era uma veste sagrada, usada primeiro pelo sumo sacerdote e depois pelos sacerdotes comuns; era de linho fino, em duas peças que pendiam do pescoço e cobriam as costas e o peito. Samuel também o usou (2,18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephod",
+      "original": "It was worn by Samuel, and also by David (2 Sam. 6:14). It was made of fine linen, and consisted of two pieces, which hung from the neck, and covered both the back and front"
+    },
+    {
+      "titulo": "A pequena túnica",
+      "texto": "A palavra hebraica da \"pequena túnica\" que Ana levava ao filho todos os anos (2,19), meil, é a mesma que designa o manto do éfode do sumo sacerdote: uma veste sacerdotal comprida, para servir no tabernáculo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hannah",
+      "original": "“a little coat” (Heb. meil, a term used to denote the “robe” of the ephod worn by the high priest, Ex. 28:31), a priestly robe, a long upper tunic"
+    },
+    {
+      "titulo": "Os pecados dos filhos",
+      "texto": "Josefo diz que os filhos de Heli tiravam à força parte das ofertas e que a sua vida inteira não era melhor do que uma tirania; o pai irritava-se com eles e esperava o castigo de Deus.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.10.1",
+      "original": "nay, the whole course of their lives was no better than tyranny. Their father therefore was angry at them for such their wickedness"
+    }
+  ],
+  "revisado": false
+}

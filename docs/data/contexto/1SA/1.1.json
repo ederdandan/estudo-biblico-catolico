@@ -1,0 +1,137 @@
+{
+  "id": "1SA.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ramatain-Sofim",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "another name for Ramah 4",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramathaim-zophim"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "1:3",
+        "1:9",
+        "1:24"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "1:19"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Elcana",
+      "versos": [
+        "1:1",
+        "1:4",
+        "1:8",
+        "1:19",
+        "1:21",
+        "1:23"
+      ],
+      "resumo": "Efrateu que morava em Rama, homem rico e de posição elevada. Teve duas mulheres: Ana, mãe de Samuel, e Fenena.",
+      "original": "He was “an Ephrathite” (1 Sam. 1:1, 4, 8), but lived at Ramah, a man of wealth and high position. He had two wives, Hannah, who was the mother of Samuel, and Peninnah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elkanah 2"
+    },
+    {
+      "nome": "Ana",
+      "versos": [
+        "1:2",
+        "1:5",
+        "1:8",
+        "1:9",
+        "1:13",
+        "1:15",
+        "1:19",
+        "1:20",
+        "1:22"
+      ],
+      "resumo": "Mulher de Elcana e mãe de Samuel. Morava em Ramatain-Sofim e ia todos os anos a Silo, onde Josué tinha armado o tabernáculo, para assistir aos sacrifícios prescritos pela lei.",
+      "original": "Her home was at Ramathaim-zophim, whence she was wont every year to go to Shiloh, where the tabernacle had been pitched by Joshua, to attend the offering of sacrifices there according to the law",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hannah"
+    },
+    {
+      "nome": "Fenena",
+      "versos": [
+        "1:2",
+        "1:4"
+      ],
+      "resumo": "A outra mulher de Elcana. Josefo diz que Elcana teve filhos dela, mas amava mais a Ana, embora estéril.",
+      "original": "He had children by the latter; but he loved the other best, although she was barren.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.10.2"
+    },
+    {
+      "nome": "Heli",
+      "versos": [
+        "1:3",
+        "1:9",
+        "1:12",
+        "1:13",
+        "1:14",
+        "1:17",
+        "1:25"
+      ],
+      "resumo": "Sumo sacerdote quando a arca estava em Silo; foi o primeiro da linhagem de Itamar, o quarto filho de Aarão, a exercer esse cargo.",
+      "original": "the high priest when the ark was at Shiloh (1 Sam. 1:3, 9). He was the first of the line of Ithamar, Aaron’s fourth son (1 Chr. 24:3; comp. 2 Sam. 8:17), who held that office.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eli"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O nome de Samuel",
+      "texto": "O Easton explica Samuel como \"ouvido por Deus\"; Josefo, como \"pedido a Deus\", que é a razão dada pela própria mãe (1,20).",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Samuel",
+        "josefo:Ant 5.10.3"
+      ],
+      "original": "they gave the name of Samuel, which may be styled one that was asked of God"
+    },
+    {
+      "titulo": "O desmame",
+      "texto": "Entre os hebreus, as crianças, que as próprias mães costumavam amamentar, em geral só eram desmamadas aos três ou quatro anos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Wean",
+      "original": "were not generally weaned till they were three or four years old"
+    },
+    {
+      "titulo": "Cabelo comprido e água",
+      "texto": "Josefo conta que, consagrado a Deus, o menino deixou crescer o cabelo e só bebia água.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.10.3",
+      "original": "Accordingly his hair was suffered to grow long, and his drink was water."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Rama fica a 23,0 km de Silo.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ramah 4",
+        "openbible:Shiloh"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

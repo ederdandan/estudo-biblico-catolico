@@ -1,0 +1,153 @@
+{
+  "id": "1SA.14.24",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Macmas",
+      "versos": [
+        "14:31"
+      ],
+      "ident": "Mukhmas",
+      "lat": 31.872817,
+      "lon": 35.276858,
+      "fonte": "openbible:Michmash"
+    },
+    {
+      "nome": "Ajalon",
+      "versos": [
+        "14:31"
+      ],
+      "ident": "Yalo",
+      "lat": 31.841111,
+      "lon": 35.023611,
+      "fonte": "openbible:Aijalon 1"
+    },
+    {
+      "nome": "Moab",
+      "versos": [
+        "14:47"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "14:47"
+      ],
+      "ident": "Ammon",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Ammon"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "14:47"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Soba",
+      "versos": [
+        "14:47"
+      ],
+      "ident": "Zobah",
+      "lat": 33.935278,
+      "lon": 36.150833,
+      "fonte": "openbible:Zobah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Merob",
+      "versos": [
+        "14:49"
+      ],
+      "resumo": "A mais velha das duas filhas de Saul (14,49).",
+      "original": "the eldest of Saul’s two daughters (1 Sam. 14:49)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merab"
+    },
+    {
+      "nome": "Micol",
+      "versos": [
+        "14:49"
+      ],
+      "resumo": "A mais nova das duas filhas de Saul e de sua mulher Aquinoam.",
+      "original": "the younger of Saul’s two daughters by his wife Ahinoam (1 Sam. 14:49, 50)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michal"
+    },
+    {
+      "nome": "Aquinoam",
+      "versos": [
+        "14:50"
+      ],
+      "resumo": "Filha de Aquimaas e mulher de Saul (14,50).",
+      "original": "The daughter of Ahimaaz, and wife of Saul (1 Sam. 14:50).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahinoam 1"
+    },
+    {
+      "nome": "Abner",
+      "versos": [
+        "14:50",
+        "14:51"
+      ],
+      "resumo": "Filho de Ner e chefe do exército de Saul.",
+      "original": "He was commander-in-chief of Saul’s army",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abner"
+    },
+    {
+      "nome": "Ner",
+      "versos": [
+        "14:50",
+        "14:51"
+      ],
+      "resumo": "Pai de Abner. Cis e Ner eram irmãos, filhos de Abiel; por isso Saul e Abner eram primos.",
+      "original": "And hence this Kish and Ner were brothers, and Saul and Abner were first cousins",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ner"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Até Ajalon",
+      "texto": "Os filisteus foram perseguidos umas 16 milhas (uns 26 km), em direção à Filisteia, até ao vale de Ajalon. Pelas coordenadas do OpenBible, Macmas fica a 24,2 km de Ajalon.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Michmash",
+        "openbible:Michmash",
+        "openbible:Aijalon 1"
+      ],
+      "original": "pursued for some 16 miles towards Philistia as far as the valley of Aijalon"
+    },
+    {
+      "titulo": "Um bosque cheio de abelhas",
+      "texto": "Josefo diz que o bosque onde Jónatas provou o mel pertencia à tribo de Efraim e era espesso e cheio de abelhas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.6.3",
+      "original": "they were now in a wood belonging to the tribe of Ephraim, which was thick and full of bees"
+    },
+    {
+      "titulo": "Soba",
+      "texto": "Soba era uma província ou reino sírio que se estendia das encostas orientais do Líbano para norte e leste, em direção ao Eufrates. Saul e David fizeram guerra aos seus reis.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zobah",
+      "original": "a Syrian province or kingdom to the south of Coele-Syria, and extending from the eastern slopes of Lebanon north and east toward the Euphrates"
+    }
+  ],
+  "revisado": false
+}

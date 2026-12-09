@@ -1,0 +1,102 @@
+{
+  "id": "1SA.5.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Pedra do socorro",
+      "versos": [
+        "5:1"
+      ],
+      "ident": "Izbet Sartah",
+      "lat": 32.1046,
+      "lon": 34.9645,
+      "fonte": "openbible:Ebenezer 1"
+    },
+    {
+      "nome": "Azoto",
+      "versos": [
+        "5:1",
+        "5:3",
+        "5:5",
+        "5:6",
+        "5:7"
+      ],
+      "ident": "Tel Ashdod",
+      "lat": 31.7572,
+      "lon": 34.6578,
+      "fonte": "openbible:Ashdod"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "5:8",
+        "5:9",
+        "5:10"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "Acaron",
+      "versos": [
+        "5:10"
+      ],
+      "ident": "Tel Miqne",
+      "lat": 31.7775,
+      "lon": 34.851944,
+      "fonte": "openbible:Ekron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Dagon",
+      "versos": [
+        "5:2",
+        "5:3",
+        "5:4",
+        "5:5",
+        "5:7"
+      ],
+      "resumo": "Deus nacional dos filisteus. Os seus templos mais famosos eram os de Gaza e de Azoto.",
+      "original": "The most famous of the temples of Dagon were at Gaza (Judg. 16:23-30) and Ashdod (1 Sam. 5:1-7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dagon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Azoto",
+      "texto": "Azoto, \"fortaleza\", era uma cidade dos filisteus a meio caminho entre Gaza e Jope, a 3 milhas (uns 5 km) do Mediterrâneo, e um dos principais centros do culto de Dagon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ashdod",
+      "original": "about midway between Gaza and Joppa, and 3 miles from the Mediterranean. It was one of the chief seats of the worship of Dagon (1 Sam. 5:5)."
+    },
+    {
+      "titulo": "Os tumores",
+      "texto": "O Easton pensa que os tumores eram, mais provavelmente, furúnculos malignos, de carácter infeccioso e mortal.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Haemorrhoids",
+      "original": "more probably malignant boils of an infectious and fatal character"
+    },
+    {
+      "titulo": "Prostrado diante da arca",
+      "texto": "Josefo diz que os de Azoto, cada vez que voltavam ao templo, encontravam Dagon caído, como em atitude de adoração diante da arca.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.1.1",
+      "original": "found him still lying along, in a posture of adoration to the ark"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Azoto fica a 19,0 km de Get.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ashdod",
+        "openbible:Gath 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

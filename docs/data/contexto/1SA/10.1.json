@@ -1,0 +1,111 @@
+{
+  "id": "1SA.10.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "carvalho de Tabor",
+      "versos": [
+        "10:3"
+      ],
+      "ident": "within 2 km of Bethel 1",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Tabor 3"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "10:3"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "outeiro de Deus",
+      "versos": [
+        "10:5"
+      ],
+      "ident": "another name for Gibeah 1",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeath-elohim"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "10:10"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "10:8"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saul",
+      "versos": [
+        "10:11",
+        "10:12",
+        "10:14",
+        "10:15",
+        "10:16"
+      ],
+      "resumo": "Ungido em segredo por Samuel, recebeu três sinais que confirmavam a sua vocação; ao chegar a Gabaa, o Espírito de Deus veio sobre ele.",
+      "original": "giving him three signs in confirmation of his call to be king. When Saul reached his home in Gibeah the last of these signs was fulfilled, and the Sprit of God came upon him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2"
+    },
+    {
+      "nome": "Raquel",
+      "versos": [
+        "10:2"
+      ],
+      "resumo": "Mulher de Jacob. Junto do seu sepulcro, nos confins de Benjamim, Saul havia de encontrar dois homens com notícias das jumentas (10,2).",
+      "original": "one of Jacob’s wives (Gen. 29:6, 28)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rachel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O carvalho de Tabor",
+      "texto": "O Easton lê \"o carvalho de Tabor\" e diz que era provavelmente o Carvalho do pranto de Gn 35,8, onde foi sepultada Débora, ama de Rebeca.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabor 3",
+      "original": "This was probably the Allon-bachuth of Gen. 35:8."
+    },
+    {
+      "titulo": "Também Saul entre os profetas?",
+      "texto": "A mudança repentina do simples homem do campo espantou o povo, e a pergunta \"Porventura também Saul está entre os profetas?\" passou a provérbio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2",
+      "original": "“Is Saul also among the prophets?”, a saying which passed into a “proverb.”"
+    },
+    {
+      "titulo": "O óleo e o beijo",
+      "texto": "Josefo conta que Samuel mandou o criado à frente, derramou o óleo sobre a cabeça do jovem e beijou-o.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.4.2",
+      "original": "then did the prophet take a vessel of oil, and poured it upon the head of the young man, and kissed him"
+    }
+  ],
+  "revisado": false
+}

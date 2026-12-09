@@ -1,0 +1,128 @@
+{
+  "id": "1SA.9.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Salisa",
+      "versos": [
+        "9:4"
+      ],
+      "ident": "about 15 km around Baal-shalishah",
+      "lat": 32.1525,
+      "lon": 35.044167,
+      "fonte": "openbible:Shalishah"
+    },
+    {
+      "nome": "Salim",
+      "versos": [
+        "9:4"
+      ],
+      "ident": "another name for Shual",
+      "lat": 31.954444,
+      "lon": 35.300278,
+      "fonte": "openbible:Shaalim"
+    },
+    {
+      "nome": "Sufi",
+      "versos": [
+        "9:5"
+      ],
+      "ident": "about 10 km around Ramathaim-zophim",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Zuph"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Cis",
+      "versos": [
+        "9:1",
+        "9:3"
+      ],
+      "resumo": "Benjamita, filho de Abiel e pai do rei Saul. Tudo o que se conta dele é que mandou o filho procurar as jumentas e que foi sepultado em Sela.",
+      "original": "All that is recorded of him is that he sent his son Saul in search of his asses that had strayed, and that he was buried in Zelah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kish 5"
+    },
+    {
+      "nome": "Saul",
+      "versos": [
+        "9:2",
+        "9:3",
+        "9:5",
+        "9:7",
+        "9:8",
+        "9:10",
+        "9:15",
+        "9:17",
+        "9:18",
+        "9:19",
+        "9:21",
+        "9:22",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27"
+      ],
+      "resumo": "Filho de Cis, da tribo de Benjamim, primeiro rei da nação. Josefo diz que era jovem de bela presença e de grande estatura, mas que a sua inteligência valia ainda mais.",
+      "original": "a young man of a comely countenance, and of a tall body, but his understanding and his mind were preferable to what was visible in him",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Saul 2",
+        "josefo:Ant 6.4.1"
+      ]
+    },
+    {
+      "nome": "Samuel",
+      "versos": [
+        "9:14",
+        "9:15",
+        "9:17",
+        "9:18",
+        "9:19",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27"
+      ],
+      "resumo": "Josefo diz que Samuel pedia todos os dias a Deus que lhe mostrasse quem havia de ser rei, e que na véspera Deus lhe anunciou um jovem da tribo de Benjamim.",
+      "original": "he would send him a certain young man out of the tribe of Benjamin about this hour of the day",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.4.1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O caminho de Saul",
+      "texto": "Saul e o criado foram de Gabaa para noroeste, pelo monte de Efraim, e depois para nordeste até à terra de Salisa, daí para leste até à terra de Salim, e por fim à região de Sufi, perto de Rama.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2",
+      "original": "Saul and his servant went toward the north-west over Mount Ephraim, and then turning north-east they came to “the land of Shalisha,” and thence eastward to the land of Shalim, and at length came to the district of Zuph, near Samuel’s home at Ramah"
+    },
+    {
+      "titulo": "Vidente",
+      "texto": "\"Vidente\" era um nome dado às vezes aos profetas, por causa das visões que recebiam; aparece pela primeira vez em 1 Sm 9,9.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Seer",
+      "original": "A name sometimes applied to the prophets because of the visions granted to them. It is first found in 1 Sam. 9:9."
+    },
+    {
+      "titulo": "Sem paga",
+      "texto": "Josefo observa que o criado oferecia a quarta parte de um siclo por engano, sem saber que o profeta não aceitava paga.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.4.1",
+      "original": "as not knowing that the prophet received no such reward"
+    },
+    {
+      "titulo": "A terra de Sufi",
+      "texto": "A região de Sufi, onde ficava Rama, a cidade de Samuel, tirou provavelmente o nome de Suf, antepassado de Elcana.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zuph, Land of",
+      "original": "a district in which lay Samuel’s city, Ramah. It was probably so named after Elkanah’s son, Zuph"
+    }
+  ],
+  "revisado": false
+}

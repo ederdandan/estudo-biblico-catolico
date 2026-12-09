@@ -1,0 +1,151 @@
+{
+  "id": "1SA.6.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betsames",
+      "versos": [
+        "6:9",
+        "6:12",
+        "6:13",
+        "6:14",
+        "6:15",
+        "6:18",
+        "6:19",
+        "6:20"
+      ],
+      "ident": "Tel Bet Shemesh",
+      "lat": 31.750621,
+      "lon": 34.974744,
+      "fonte": "openbible:Beth-shemesh 1"
+    },
+    {
+      "nome": "Acaron",
+      "versos": [
+        "6:16",
+        "6:17"
+      ],
+      "ident": "Tel Miqne",
+      "lat": 31.7775,
+      "lon": 34.851944,
+      "fonte": "openbible:Ekron"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "6:17"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "Azot",
+      "versos": [
+        "6:17"
+      ],
+      "ident": "Tel Ashdod",
+      "lat": 31.7572,
+      "lon": 34.6578,
+      "fonte": "openbible:Ashdod"
+    },
+    {
+      "nome": "Gaza",
+      "versos": [
+        "6:17"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    },
+    {
+      "nome": "Ascalon",
+      "versos": [
+        "6:17"
+      ],
+      "ident": "Tel Ashkelon",
+      "lat": 31.663889,
+      "lon": 34.545833,
+      "fonte": "openbible:Ashkelon"
+    },
+    {
+      "nome": "Cariatiarim",
+      "versos": [
+        "6:21",
+        "7:1"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "7:1"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abinadab",
+      "versos": [
+        "7:1"
+      ],
+      "resumo": "Levita de Cariatiarim. A arca ficou em sua casa vinte anos, até David a levar dali.",
+      "original": "It remained there twenty years, till it was at length removed by David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abinadab 1"
+    },
+    {
+      "nome": "Eleázaro",
+      "versos": [
+        "7:1"
+      ],
+      "resumo": "Morador de Cariatiarim, \"santificado\" para guardar a arca, mas sem licença para lhe tocar, enquanto ela esteve em casa de seu pai Abinadab.",
+      "original": "An inhabitant of Kirjath-jearim who was “sanctified” to take charge of the ark, although not allowed to touch it, while it remained in the house of his father Abinadab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os ratos",
+      "texto": "O rato do texto é o rato-do-campo, cujas pragas são destruidoras como as dos gafanhotos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mouse",
+      "original": "by the terrible visitation of field-mice, which are like locusts in their destructive effects"
+    },
+    {
+      "titulo": "As vacas e os bezerros",
+      "texto": "Josefo explica a prova: fechando os bezerros, se as vacas mesmo assim seguissem para a terra dos hebreus, era sinal de que a arca era a causa dos males.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.1.2",
+      "original": "that in case they went the way to the Hebrews, and ascended to their country, they should suppose that the ark was the cause of their misfortunes"
+    },
+    {
+      "titulo": "Betsames",
+      "texto": "Betsames era uma cidade sacerdotal da tribo de Dan, na fronteira norte de Judá, 14 milhas (uns 23 km) a oeste de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beth-shemesh 1",
+      "original": "A sacerdotal city in the tribe of Dan (Josh. 21:16; 1 Sam. 6:15), on the north border of Judah"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Betsames fica a 13,8 km de Cariatiarim.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Beth-shemesh 1",
+        "openbible:Kiriath-jearim"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,160 @@
+{
+  "id": "1SA.13.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Macmas",
+      "versos": [
+        "13:2",
+        "13:5",
+        "13:11",
+        "13:16",
+        "13:23"
+      ],
+      "ident": "Mukhmas",
+      "lat": 31.872817,
+      "lon": 35.276858,
+      "fonte": "openbible:Michmash"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "13:2"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "13:2",
+        "13:15"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "13:4",
+        "13:7",
+        "13:8",
+        "13:12",
+        "13:15"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Betaven",
+      "versos": [
+        "13:5"
+      ],
+      "ident": "Tell Maryam",
+      "lat": 31.86921,
+      "lon": 35.26807,
+      "fonte": "openbible:Beth-aven 1"
+    },
+    {
+      "nome": "Efra",
+      "versos": [
+        "13:17"
+      ],
+      "ident": "Taybeh",
+      "lat": 31.954444,
+      "lon": 35.300278,
+      "fonte": "openbible:Ophrah 1"
+    },
+    {
+      "nome": "Bet-horon",
+      "versos": [
+        "13:18"
+      ],
+      "ident": "another name for Lower Beth-horon",
+      "lat": 31.895,
+      "lon": 35.083611,
+      "fonte": "openbible:Beth-horon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "13:2",
+        "13:3",
+        "13:16",
+        "13:22"
+      ],
+      "resumo": "Filho mais velho do rei Saul. Como o pai, era homem de grande força e agilidade.",
+      "original": "Like his father, he was a man of great strength and activity",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 2"
+    },
+    {
+      "nome": "Saul",
+      "versos": [
+        "13:1",
+        "13:2",
+        "13:3",
+        "13:4",
+        "13:7",
+        "13:9",
+        "13:10",
+        "13:11",
+        "13:13",
+        "13:15",
+        "13:16",
+        "13:22"
+      ],
+      "resumo": "Esperou sete dias em Galgala, como Samuel tinha marcado (10,8); impaciente, ao fim do sétimo dia ofereceu ele mesmo o holocausto.",
+      "original": "Saul now tarried for seven days in Gilgal before making any movement, as Samuel had appointed (10:8)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nenhum ferreiro",
+      "texto": "Os filisteus não deixavam os hebreus ter ferreiros, para não fazerem espadas e lanças; assim procuravam tornar permanente a sua conquista.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Smith",
+      "original": "Thus the Philistines sought to make their conquest permanent"
+    },
+    {
+      "titulo": "Amolar nos filisteus",
+      "texto": "Josefo acrescenta que os filisteus tinham proibido aos hebreus usar ferro, e que os lavradores tinham de ir aos filisteus para amolar a relha ou a enxada.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.6.1",
+      "original": "whether it were the coulter or the spade, or any instrument of husbandry, they came to the Philistines to do it"
+    },
+    {
+      "titulo": "A passagem de Macmas",
+      "texto": "Macmas ficava do lado norte de um vale fundo e escarpado, chamado \"a passagem de Macmas\" (13,23), no caminho por onde vinha do norte qualquer exército invasor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michmash",
+      "original": "It lay on the line of march of an invading army from the north"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Macmas fica a 17,3 km de Galgala.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Michmash",
+        "openbible:Gilgal 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

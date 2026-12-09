@@ -1,0 +1,88 @@
+{
+  "id": "1SA.10.17",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Masfa",
+      "versos": [
+        "10:17"
+      ],
+      "ident": "Tell en Nasbeh",
+      "lat": 31.885136,
+      "lon": 35.216417,
+      "fonte": "openbible:Mizpah 3"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "10:26"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Metri",
+      "versos": [
+        "10:21"
+      ],
+      "resumo": "Família da tribo de Benjamim sobre a qual caiu a sorte, antes de cair sobre Saul (10,21). Josefo chama-lhe Matri.",
+      "original": "that which was called Matri was taken",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.4.5"
+    },
+    {
+      "nome": "Saul",
+      "versos": [
+        "10:21",
+        "10:26"
+      ],
+      "resumo": "Josefo diz que se escondeu por modéstia, para não parecer que tomava o governo por vontade própria; quando o trouxeram, era mais alto que todos e de estatura majestosa.",
+      "original": "Now he was taller than any of them, and his stature was very majestic.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.4.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A sorte",
+      "texto": "Os hebreus recorriam à sorte como meio de conhecer a vontade de Deus; foi assim na eleição de Saul para rei (10,20-21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lot",
+      "original": "the election of Saul to be king (1 Sam. 10:20, 21)"
+    },
+    {
+      "titulo": "Viva o rei!",
+      "texto": "Quando Saul foi apresentado, o homem de melhor porte de todo o Israel, ouviu-se pela primeira vez em Israel o grito \"Viva o rei!\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2",
+      "original": "the air was rent for the first time in Israel by the loud cry, “God save the king!”"
+    },
+    {
+      "titulo": "Gabaa",
+      "texto": "Gabaa, \"colina\", mais conhecida como \"Gabaa de Saul\", foi a terra natal de Saul e continuou a ser a sua residência depois de rei.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gibeah",
+      "original": "This was the birthplace of Saul, and continued to be his residence after he became king"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Masfa fica a 7,0 km de Gabaa.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mizpah 3",
+        "openbible:Gibeah 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

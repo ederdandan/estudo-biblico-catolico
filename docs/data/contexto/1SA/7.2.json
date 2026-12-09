@@ -1,0 +1,148 @@
+{
+  "id": "1SA.7.2",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cariatarim",
+      "versos": [
+        "7:2"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    },
+    {
+      "nome": "Masfa",
+      "versos": [
+        "7:5",
+        "7:6",
+        "7:7",
+        "7:11",
+        "7:12",
+        "7:16"
+      ],
+      "ident": "Tell en Nasbeh",
+      "lat": 31.885136,
+      "lon": 35.216417,
+      "fonte": "openbible:Mizpah 3"
+    },
+    {
+      "nome": "Betcar",
+      "versos": [
+        "7:11"
+      ],
+      "ident": "another name for Lower Beth-horon",
+      "lat": 31.895,
+      "lon": 35.083611,
+      "fonte": "openbible:Beth-car"
+    },
+    {
+      "nome": "Pedra do socorro",
+      "versos": [
+        "7:12"
+      ],
+      "ident": "in the region between Mizpah and Shen",
+      "lat": 31.940941,
+      "lon": 35.23695,
+      "fonte": "openbible:Ebenezer 2"
+    },
+    {
+      "nome": "Sen",
+      "versos": [
+        "7:12"
+      ],
+      "ident": "another name for Jeshanah",
+      "lat": 31.99855,
+      "lon": 35.26029,
+      "fonte": "openbible:Shen"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "7:16"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "7:16"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "7:17"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Samuel",
+      "versos": [
+        "7:3",
+        "7:5",
+        "7:6",
+        "7:8",
+        "7:9",
+        "7:10",
+        "7:12",
+        "7:13",
+        "7:15"
+      ],
+      "resumo": "Durante os vinte anos de opressão dos filisteus foi uma força espiritual na terra; de Rama, a sua cidade natal, onde morava, a sua influência estendia-se para todos os lados.",
+      "original": "During all these dreary years Samuel was a spiritual power in the land. From Ramah, his native place, where he resided, his influence went forth on every side",
+      "origem": "ia+fonte",
+      "fonte": "easton:Samuel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A Pedra do socorro",
+      "texto": "O hebraico Eben-ezer quer dizer \"pedra do socorro\": o memorial que Samuel ergueu pela vitória sobre os filisteus. Josefo chama-lhe \"Pedra do Poder\".",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Eben-ezer",
+        "josefo:Ant 6.2.2"
+      ],
+      "original": "there he set up a stone as a boundary of their victory and their enemies' flight, and called it the Stone of Power"
+    },
+    {
+      "titulo": "Sen",
+      "texto": "Sen quer dizer \"dente\": provavelmente um rochedo ou penhasco em forma de dente, bem visível. O lugar é desconhecido.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shen",
+      "original": "A tooth, probably some conspicuous tooth-shaped rock or crag"
+    },
+    {
+      "titulo": "O tremor de terra",
+      "texto": "Josefo conta que Deus abalou o chão debaixo dos filisteus com um terramoto, abrindo fendas, e depois os assustou com trovões e relâmpagos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.2.2",
+      "original": "God disturbed their enemies with an earthquake, and moved the ground under them"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Masfa fica a 3,7 km de Rama.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mizpah 3",
+        "openbible:Ramah 4"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,100 @@
+{
+  "id": "1SA.12.1",
+  "quando": {
+    "ano": -1094,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Saul, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Saul"
+  },
+  "lugares": [
+    {
+      "nome": "Hasor",
+      "versos": [
+        "12:9"
+      ],
+      "ident": "Tel Hazor",
+      "lat": 33.018333,
+      "lon": 35.569167,
+      "fonte": "openbible:Hazor 1"
+    },
+    {
+      "nome": "Moab",
+      "versos": [
+        "12:9"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "12:12"
+      ],
+      "ident": "Ammon",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Ammon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sisara",
+      "versos": [
+        "12:9"
+      ],
+      "resumo": "General do exército de Jabin, derrotado pelo exército de Barac na planície de Esdrelon.",
+      "original": "The captain of Jabin’s army (Judg. 4:2), which was routed and destroyed by the army of Barak on the plain of Esdraelon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sisera 1"
+    },
+    {
+      "nome": "Jerobaal",
+      "versos": [
+        "12:11"
+      ],
+      "resumo": "Outro nome de Gedeão (Jz 6,32), o primeiro dos juízes cuja história é contada em pormenor.",
+      "original": "Called also Jerubbaal (Judg. 6:29, 32), was the first of the judges whose history is circumstantially narrated",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gideon"
+    },
+    {
+      "nome": "Badan",
+      "versos": [
+        "12:11"
+      ],
+      "resumo": "Um dos juízes de Israel (12,11). Não se sabe ao certo quem era.",
+      "original": "One of the judges of Israel (1 Sam. 12:11). It is uncertain who he was.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bedan"
+    },
+    {
+      "nome": "Jefté",
+      "versos": [
+        "12:11"
+      ],
+      "resumo": "Juiz que livrou Israel da opressão dos amonitas e julgou Israel seis anos.",
+      "original": "who delivered Israel from the oppression of the Ammonites (Judg. 11:1-33), and judged Israel six years",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jephthah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Trovões na sega",
+      "texto": "No tempo da sega do trigo, trovões e chuva eram quase desconhecidos na Palestina; por isso o povo temeu tanto (12,17-18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Thunder",
+      "original": "for at such a season (the wheat-harvest) thunder and rain were almost unknown in Palestine"
+    },
+    {
+      "titulo": "Tempestade de inverno",
+      "texto": "Josefo chama ao sinal pedido por Samuel \"uma tempestade de inverno no meio da colheita\", coisa que nunca ninguém tinha visto ali.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.5.6",
+      "original": "a winter storm in the midst of harvest"
+    }
+  ],
+  "revisado": false
+}

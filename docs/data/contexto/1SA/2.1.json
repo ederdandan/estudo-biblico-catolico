@@ -1,0 +1,48 @@
+{
+  "id": "1SA.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Rama",
+      "versos": [
+        "2:11"
+      ],
+      "ident": "another name for Ramah 1",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 4"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ana",
+      "versos": [
+        "2:1"
+      ],
+      "resumo": "Mulher de Elcana. Depois de levar o filho a Silo e de o entregar a Heli, a sua alegria desabafou neste cântico (2,1-10).",
+      "original": "Her gladness of heart then found vent in that remarkable prophetic song (2:1-10; comp. Luke 1:46-55)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hannah"
+    },
+    {
+      "nome": "Elcana",
+      "versos": [
+        "2:11"
+      ],
+      "resumo": "Marido de Ana. Era efrateu, mas morava em Rama, para onde voltou depois de deixar o menino em Silo (2,11).",
+      "original": "He was “an Ephrathite” (1 Sam. 1:1, 4, 8), but lived at Ramah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elkanah 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O cântico e o Magnificat",
+      "texto": "O Easton aproxima o cântico de Ana do cântico de Maria em Lucas (Lc 1,46-55).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hannah",
+      "original": "that remarkable prophetic song (2:1-10; comp. Luke 1:46-55)"
+    }
+  ],
+  "revisado": false
+}
