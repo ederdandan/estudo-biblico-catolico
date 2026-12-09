@@ -1,0 +1,60 @@
+{
+  "id": "JDG.16.4",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "vale de Sorec",
+      "versos": [
+        "16:4"
+      ],
+      "ident": "Nahal Sorek",
+      "lat": 31.755833,
+      "lon": 35.05,
+      "fonte": "openbible:Valley of Sorek"
+    },
+    {
+      "nome": "Gaza",
+      "versos": [
+        "16:21"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Dalila",
+      "versos": [
+        "16:4",
+        "16:6",
+        "16:10",
+        "16:12",
+        "16:13",
+        "16:18"
+      ],
+      "resumo": "Mulher que morava no vale de Sorec. Os príncipes dos filisteus subornaram-na para descobrir o segredo da força de Sansão; tentou três vezes em vão e à quarta conseguiu.",
+      "original": "She tried on three occasions to obtain from him this secret in vain. On the fourth occasion she wrung it from him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Delilah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O vale de Sorec",
+      "texto": "Sorec quer dizer \"vinha escolhida\". O vale, um leito de torrente que drena as colinas a oeste da Judeia, desagua no mar cerca de 8 milhas (uns 13 km) ao sul de Jope.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sorek",
+      "original": "Choice vine, the name of a valley, i.e., a torrent-bed"
+    },
+    {
+      "titulo": "Dalila",
+      "texto": "Segundo Josefo, Dalila fingia admirar os feitos de Sansão para lhe arrancar, com astúcia, o segredo da sua força.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.11",
+      "original": "she pretended to admire the actions he had done, and contrived to get out of him by subtlety"
+    }
+  ],
+  "revisado": false
+}

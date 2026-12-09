@@ -1,0 +1,149 @@
+{
+  "id": "JDG.20.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Masfa",
+      "versos": [
+        "20:1",
+        "20:3"
+      ],
+      "ident": "Tell en Nasbeh",
+      "lat": 31.885136,
+      "lon": 35.216417,
+      "fonte": "openbible:Mizpah 3"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "20:1"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Bersabee",
+      "versos": [
+        "20:1"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "20:1"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "20:4",
+        "20:5",
+        "20:9",
+        "20:10",
+        "20:13",
+        "20:14",
+        "20:15",
+        "20:19",
+        "20:20",
+        "20:21",
+        "20:25",
+        "20:29",
+        "20:30",
+        "20:31",
+        "20:33",
+        "20:34",
+        "20:36",
+        "20:37",
+        "20:43"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "20:31"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Baaltamar",
+      "versos": [
+        "20:33"
+      ],
+      "ident": "Ras et Tawil",
+      "lat": 31.831498,
+      "lon": 35.241283,
+      "fonte": "openbible:Baal-tamar"
+    },
+    {
+      "nome": "rochedo de Remon",
+      "versos": [
+        "20:45",
+        "20:47"
+      ],
+      "ident": "El Jai Cave",
+      "lat": 31.84762,
+      "lon": 35.305139,
+      "fonte": "openbible:Rimmon 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Finéas",
+      "versos": [
+        "20:28"
+      ],
+      "resumo": "Filho de Eleázaro, o sumo sacerdote. Josefo diz que foi por ele que os israelitas suplicaram a Deus, e que pela sua profecia Deus lhes prometeu a vitória.",
+      "original": "Accordingly God promised them so to do, by the prophesying of Phineas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.2.10"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Masfa",
+      "texto": "Masfa, \"a torre de vigia\", era uma cidade de Benjamim onde o povo costumava reunir-se nos grandes perigos da nação.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mizpah 5",
+      "original": "where the people were accustomed to meet in great national emergencies"
+    },
+    {
+      "titulo": "Primeiro, uma embaixada",
+      "texto": "Josefo explica que a lei não permitia levar um exército contra quem tivesse feito injúria sem antes mandar uma embaixada, para ver se se arrependia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.2.9",
+      "original": "it being part of their law, that they should not bring an army against foreigners themselves, when they appear to have been injurious, without sending an ambassage first, and trying thereby whether they will repent or not"
+    },
+    {
+      "titulo": "Baaltamar",
+      "texto": "Baaltamar quer dizer \"senhor das palmeiras\": era um lugar de Benjamim perto de Gabaa, um dos santuários ou bosques de Baal.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal-tamar",
+      "original": "Lord of palm trees, a place in the tribe of Benjamin near Gibeah of Saul (Judg. 20:33). It was one of the sanctuaries or groves of Baal."
+    },
+    {
+      "titulo": "O rochedo de Remon",
+      "texto": "No rochedo de Remon os benjamitas que escaparam resistiram quatro meses depois da batalha de Gabaa (20,47).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rimmon 4",
+      "original": "where they maintained themselves for four months after the fearful battle at Gibeah"
+    }
+  ],
+  "revisado": false
+}

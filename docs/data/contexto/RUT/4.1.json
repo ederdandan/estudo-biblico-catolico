@@ -1,0 +1,111 @@
+{
+  "id": "RUT.4.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Belém",
+      "versos": [
+        "4:11"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Efrata",
+      "versos": [
+        "4:11"
+      ],
+      "ident": "another name for Bethlehem 1",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Ephrathah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Booz",
+      "versos": [
+        "4:1",
+        "4:5",
+        "4:8",
+        "4:9",
+        "4:13",
+        "4:21"
+      ],
+      "resumo": "Pela lei do levirato, coube-lhe o dever de casar com Rute, a moabita (4,1-13).",
+      "original": "By the “levirate law” the duty devolved on him of marrying Ruth the Moabitess (Ruth 4:1-13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Boaz 1"
+    },
+    {
+      "nome": "Obed",
+      "versos": [
+        "4:17",
+        "4:21",
+        "4:22"
+      ],
+      "resumo": "Filho de Booz e Rute. Josefo diz que o nome, em hebraico, quer dizer \"servo\".",
+      "original": "for Obed in the Hebrew dialect signifies a servant",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.9.4"
+    },
+    {
+      "nome": "Isai",
+      "versos": [
+        "4:17",
+        "4:22"
+      ],
+      "resumo": "Filho de Obed. Foi pai de oito filhos, o mais novo dos quais era David (1 Sm 17,12).",
+      "original": "He was the father of eight sons, the youngest of whom was David (1 Sam. 17:12).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jesse"
+    },
+    {
+      "nome": "Esron",
+      "versos": [
+        "4:18",
+        "4:19"
+      ],
+      "resumo": "O mais velho dos dois filhos de Farés.",
+      "original": "The older of the two sons of Pharez",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hezron 2"
+    },
+    {
+      "nome": "Naason",
+      "versos": [
+        "4:20"
+      ],
+      "resumo": "Filho de Aminadab e príncipe dos filhos de Judá no tempo do primeiro recenseamento das tribos no deserto. Morreu no deserto.",
+      "original": "prince of the children of Judah at the time of the first numbering of the tribes in the wilderness",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nahshon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Efrata",
+      "texto": "Efrata era o nome antigo de Belém de Judá (Gn 35,16.19; 48,7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephratah 2",
+      "original": "The ancient name of Bethlehem in Judah (Gen. 35:16, 19; 48:7)."
+    },
+    {
+      "titulo": "Na genealogia de Jesus",
+      "texto": "Rute, uma estrangeira, está entre as antepassadas de Jesus na genealogia de Mateus (Mt 1,5).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ruth",
+      "original": "Thus Ruth, a Gentile, is among the maternal progenitors of our Lord (Matt. 1:5)."
+    },
+    {
+      "titulo": "Um filho no mesmo ano",
+      "texto": "Josefo diz que Booz e Rute tiveram um filho dentro de um ano, e que a própria Noemi foi ama da criança.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.9.4",
+      "original": "Booz married Ruth, and they had a son within a year's time. Naomi was herself a nurse to this child"
+    }
+  ],
+  "revisado": false
+}

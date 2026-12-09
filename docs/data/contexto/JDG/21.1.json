@@ -1,0 +1,120 @@
+{
+  "id": "JDG.21.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Masfa",
+      "versos": [
+        "21:1",
+        "21:5",
+        "21:8"
+      ],
+      "ident": "Tell en Nasbeh",
+      "lat": 31.885136,
+      "lon": 35.216417,
+      "fonte": "openbible:Mizpah 3"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "21:19"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Jabes-Galaad",
+      "versos": [
+        "21:8",
+        "21:9",
+        "21:10",
+        "21:12",
+        "21:14"
+      ],
+      "ident": "Tell el Maqlub",
+      "lat": 32.40237,
+      "lon": 35.6823,
+      "fonte": "openbible:Jabesh-gilead"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "21:2",
+        "21:12",
+        "21:19",
+        "21:21"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "rochedo de Remon",
+      "versos": [
+        "21:13"
+      ],
+      "ident": "El Jai Cave",
+      "lat": 31.84762,
+      "lon": 35.305139,
+      "fonte": "openbible:Rimmon 1"
+    },
+    {
+      "nome": "Lebona",
+      "versos": [
+        "21:19"
+      ],
+      "ident": "Khan el Lubban",
+      "lat": 32.059064,
+      "lon": 35.249795,
+      "fonte": "openbible:Lebonah"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "21:19"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Jabes-Galaad",
+      "texto": "Jabes-Galaad, a leste do Jordão, ficava no alto de uma das colinas verdes de Galaad. Mais tarde, os seus habitantes sepultaram os corpos de Saul e dos filhos debaixo de uma árvore perto da cidade (1 Sm 31,11-13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jabesh-Gilead",
+      "original": "buried the bones under a tree near the city (1 Sam. 31:11-13)"
+    },
+    {
+      "titulo": "Lebona",
+      "texto": "Lebona quer dizer \"incenso\"; era uma cidade perto de Silo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lebonah",
+      "original": "Frankincense, a town near Shiloh"
+    },
+    {
+      "titulo": "Nas vinhas",
+      "texto": "Josefo conta que os duzentos benjamitas se esconderam, dois ou três juntos, nas vinhas e noutros lugares, e que depois se dedicaram à lavoura e a tribo logo voltou a crescer.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.2.12",
+      "original": "these Benjamites got them wives, and fell to agriculture, and took good care to recover their former happy state"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Silo fica a 15,5 km de Betel.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Shiloh",
+        "openbible:Bethel 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,99 @@
+{
+  "id": "JDG.19.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Belém",
+      "versos": [
+        "19:1",
+        "19:2",
+        "19:3",
+        "19:18"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Jebus",
+      "versos": [
+        "19:10",
+        "19:11"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jebus"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "19:10"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "19:12",
+        "19:13",
+        "19:14",
+        "19:15",
+        "19:16"
+      ],
+      "ident": "Tel el Ful",
+      "lat": 31.823113,
+      "lon": 35.230718,
+      "fonte": "openbible:Gibeah 1"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "19:13"
+      ],
+      "ident": "Al Ram",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Jebus",
+      "texto": "Jebus era o nome da cidade cananeia que ficava sobre o monte Sião; era um lugar de grande força natural, e a sua conquista foi um dos feitos mais brilhantes de David (2 Sm 5,8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jebus",
+      "original": "It was a place of great natural strength, and its capture was one of David’s most brilliant achievements (2 Sam. 5:8)."
+    },
+    {
+      "titulo": "Gabaa",
+      "texto": "Gabaa, \"colina\", mais conhecida depois como \"Gabaa de Saul\", ficava cerca de 3 milhas (uns 5 km) ao norte de Jerusalém. Foi a terra natal de Saul.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gibeah",
+      "original": "This was the birthplace of Saul"
+    },
+    {
+      "titulo": "Mais vinte estádios",
+      "texto": "Josefo diz que, perto de Jerusalém, já tinham andado trinta estádios, e que o levita não quis pousar entre estrangeiros e preferiu andar mais vinte até uma cidade israelita.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.2.8",
+      "original": "but desired rather to go twenty furlongs farther, and so to take their lodgings in some Israelite city"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Belém fica a 13,4 km de Gabaa.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethlehem 1",
+        "openbible:Gibeah 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

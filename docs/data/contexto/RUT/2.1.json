@@ -1,0 +1,64 @@
+{
+  "id": "RUT.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Belém",
+      "versos": [
+        "2:4"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Moab",
+      "versos": [
+        "2:6"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Booz",
+      "versos": [
+        "2:1",
+        "2:3",
+        "2:4",
+        "2:5",
+        "2:8",
+        "2:11",
+        "2:14",
+        "2:15",
+        "2:19",
+        "2:23"
+      ],
+      "resumo": "Rico morador de Belém, parente de Maalon, o primeiro marido de Rute.",
+      "original": "a wealthy Bethlehemite",
+      "origem": "ia+fonte",
+      "fonte": "easton:Boaz 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Respigar",
+      "texto": "Pela lei de Moisés (Lv 19,9; 23,22; Dt 24,21), os cantos dos campos não se ceifavam e o feixe esquecido não se ia buscar: ficavam para os pobres respigarem.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Glean",
+      "original": "They were to be left for the poor to glean."
+    },
+    {
+      "titulo": "O parente",
+      "texto": "A lei dava ao parente mais próximo o direito de resgatar e recomprar, e também de vingar o sangue; em hebraico chamava-se goel, \"o que resgata\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goel",
+      "original": "The Jewish law gave the right of redeeming and repurchasing, as well as of avenging blood, to the next relative, who was accordingly called by this name."
+    }
+  ],
+  "revisado": false
+}

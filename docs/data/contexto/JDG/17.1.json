@@ -1,0 +1,47 @@
+{
+  "id": "JDG.17.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Belém",
+      "versos": [
+        "17:7",
+        "17:8",
+        "17:9"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Micas",
+      "versos": [
+        "17:1",
+        "17:4",
+        "17:5",
+        "17:8",
+        "17:9",
+        "17:10",
+        "17:12",
+        "17:13"
+      ],
+      "resumo": "Homem do monte de Efraim; a sua história (Jz 17–18) leva ao relato da fixação da tribo de Dan no norte da Palestina.",
+      "original": "A man of Mount Ephraim, whose history so far is introduced in Judg. 17, apparently for the purpose of leading to an account of the settlement of the tribe of Dan in Northern Palestine",
+      "origem": "ia+fonte",
+      "fonte": "easton:Micah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Terafins",
+      "texto": "Os terafins (o nome quer dizer \"doadores de prosperidade\") eram ídolos de forma humana, grandes ou pequenos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Teraphim",
+      "original": "Givers of prosperity, idols in human shape, large or small"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,108 @@
+{
+  "id": "JDG.15.1",
+  "quando": {
+    "ano": -1120,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se aos vinte anos em que Sansão julgou Israel (15,20).",
+    "fonte": "theographic:event/Judgeship of Samson"
+  },
+  "lugares": [
+    {
+      "nome": "rochedo de Etão",
+      "versos": [
+        "15:8",
+        "15:11"
+      ],
+      "ident": "Arak Ismain",
+      "lat": 31.763715,
+      "lon": 35.025793,
+      "fonte": "openbible:Etam 1"
+    },
+    {
+      "nome": "Lequi",
+      "versos": [
+        "15:9",
+        "15:14",
+        "15:19"
+      ],
+      "ident": "Khirbet es Siyyagh",
+      "lat": 31.748796,
+      "lon": 35.001006,
+      "fonte": "openbible:Lehi"
+    },
+    {
+      "nome": "Ramatlequi",
+      "versos": [
+        "15:17"
+      ],
+      "ident": "another name for Lehi",
+      "lat": 31.748796,
+      "lon": 35.001006,
+      "fonte": "openbible:Ramath-lehi"
+    },
+    {
+      "nome": "Fonte do que invoca",
+      "versos": [
+        "15:19"
+      ],
+      "ident": "within 1 km of Lehi",
+      "lat": 31.748796,
+      "lon": 35.001006,
+      "fonte": "openbible:En-hakkore"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sansão",
+      "versos": [
+        "15:1",
+        "15:3",
+        "15:4",
+        "15:6",
+        "15:7",
+        "15:10",
+        "15:11",
+        "15:12",
+        "15:16"
+      ],
+      "resumo": "Julgou Israel vinte anos (15,20), mas desse tempo não há nenhum registo da sua vida.",
+      "original": "During the twenty years following this he judged Israel; but we have no record of his life.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Samson"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Raposas ou chacais",
+      "texto": "O Easton observa que a palavra hebraica traduzida por \"raposa\" (shu'al) pode significar aqui o chacal, mais fácil de apanhar e que caça em grandes bandos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Fox",
+      "original": "In Judg. 15:4, 5, the reference is in all probability to the jackal."
+    },
+    {
+      "titulo": "O rochedo de Etão",
+      "texto": "Josefo chama Etão de \"rochedo forte da tribo de Judá\"; o Easton diz que era uma fortaleza natural.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 5.8.8",
+        "easton:Etam 1"
+      ],
+      "original": "he dwelt at Etam, which is a strong rock of the tribe of Judah"
+    },
+    {
+      "titulo": "A Queixada",
+      "texto": "Josefo diz que o lugar passou a chamar-se Queixada por causa do feito de Sansão, e que antes não tinha nome nenhum.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.8",
+      "original": "which is now called the Jaw-bone, on account of the great action there performed by Samson, though of old it had no particular name at all"
+    },
+    {
+      "titulo": "A fonte",
+      "texto": "O nome hebraico da fonte, En-Hacoré, quer dizer \"fonte do que clama\": brotou em resposta à oração de Sansão, esgotado depois da matança.",
+      "origem": "ia+fonte",
+      "fonte": "easton:En-hakkore",
+      "original": "Fountain of the crier, the name of the spring in Lehi which burst forth in answer to Samson’s prayer"
+    }
+  ],
+  "revisado": false
+}

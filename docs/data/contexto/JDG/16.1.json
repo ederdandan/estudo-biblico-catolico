@@ -1,0 +1,54 @@
+{
+  "id": "JDG.16.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gaza",
+      "versos": [
+        "16:1",
+        "16:2"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "16:3"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sansão",
+      "versos": [
+        "16:1",
+        "16:2",
+        "16:3"
+      ],
+      "resumo": "Josefo conta que, depois da luta da Queixada, Sansão passou a desprezar os filisteus e foi a Gaza.",
+      "original": "After this fight Samson held the Philistines in contempt, and came to Gaza",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.10"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Gaza fica a 60,5 km de Hebron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gaza",
+        "openbible:Hebron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

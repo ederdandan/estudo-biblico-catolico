@@ -1,0 +1,110 @@
+{
+  "id": "JDG.13.1",
+  "quando": {
+    "ano": -1140,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao domínio dos filisteus sobre Israel (13,1).",
+    "fonte": "theographic:event/Philistine Dominion"
+  },
+  "lugares": [
+    {
+      "nome": "Saraa",
+      "versos": [
+        "13:2",
+        "13:25"
+      ],
+      "ident": "Tel Tzora",
+      "lat": 31.773992,
+      "lon": 34.985289,
+      "fonte": "openbible:Zorah"
+    },
+    {
+      "nome": "Estaol",
+      "versos": [
+        "13:25"
+      ],
+      "ident": "Khirbet Deir Shubeib",
+      "lat": 31.797726,
+      "lon": 34.985967,
+      "fonte": "openbible:Eshtaol"
+    },
+    {
+      "nome": "Campo de Dan",
+      "versos": [
+        "13:25"
+      ],
+      "ident": "in the region between Eshtaol and Zorah",
+      "lat": 31.778023,
+      "lon": 34.998916,
+      "fonte": "openbible:Mahaneh-dan 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Manué",
+      "versos": [
+        "13:2",
+        "13:8",
+        "13:9",
+        "13:11",
+        "13:12",
+        "13:13",
+        "13:15",
+        "13:16",
+        "13:17",
+        "13:19",
+        "13:20",
+        "13:21",
+        "13:22"
+      ],
+      "resumo": "Danita, pai de Sansão. Josefo descreve-o como homem de grande virtude, sem dúvida o principal da sua terra.",
+      "original": "a person of such great virtue, that he had few men his equals, and without dispute the principal person of his country",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.2"
+    },
+    {
+      "nome": "Sansão",
+      "versos": [
+        "13:24"
+      ],
+      "resumo": "Filho de Manué, nascido em Saraa. Foi nazareno de Deus desde o nascimento, o primeiro nazareno mencionado na Escritura (13,3-5).",
+      "original": "He was a “Nazarite unto God” from his birth, the first Nazarite mentioned in Scripture",
+      "origem": "ia+fonte",
+      "fonte": "easton:Samson"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nazareno",
+      "texto": "O voto de nazareno (Nm 6,2-21) obrigava a três coisas: abster-se de vinho e de bebida forte, não cortar o cabelo enquanto durasse o voto e evitar o contacto com os mortos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nazarite",
+      "original": "The vow of a Nazarite involved these three things, (1) abstinence from wine and strong drink, (2) refraining from cutting the hair off the head during the whole period of the continuance of the vow, and (3) the avoidance of contact with the dead."
+    },
+    {
+      "titulo": "O nome de Sansão",
+      "texto": "O Easton explica o nome de Sansão como \"do sol\"; Josefo diz que significa \"o que é forte\".",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Samson",
+        "josefo:Ant 5.8.4"
+      ],
+      "original": "they called the child, when he was born, Samson, which name signifies one that is strong"
+    },
+    {
+      "titulo": "Saraa",
+      "texto": "Saraa, cidade da baixada de Judá dada depois à tribo de Dan, ficava no alto de uma colina que domina o vale de Sorec.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zorah",
+      "original": "It was situated on the crest of a hill overlooking the valley of Sorek"
+    },
+    {
+      "titulo": "Subiu na fumaça",
+      "texto": "Josefo conta que o anjo tocou a carne com a vara que tinha na mão, que ela se consumiu numa chama, e que ele subiu ao céu à vista de todos, pela fumaça, como num carro.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.3",
+      "original": "the angel ascended openly, in their sight, up to heaven, by means of the smoke, as by a vehicle"
+    }
+  ],
+  "revisado": false
+}

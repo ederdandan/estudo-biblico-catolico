@@ -1,0 +1,153 @@
+{
+  "id": "JDG.18.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Saraa",
+      "versos": [
+        "18:2",
+        "18:8",
+        "18:11"
+      ],
+      "ident": "Tel Tzora",
+      "lat": 31.773992,
+      "lon": 34.985289,
+      "fonte": "openbible:Zorah"
+    },
+    {
+      "nome": "Estaol",
+      "versos": [
+        "18:2",
+        "18:8",
+        "18:11"
+      ],
+      "ident": "Khirbet Deir Shubeib",
+      "lat": 31.797726,
+      "lon": 34.985967,
+      "fonte": "openbible:Eshtaol"
+    },
+    {
+      "nome": "Cariatiarim",
+      "versos": [
+        "18:12"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    },
+    {
+      "nome": "Campo de Dan",
+      "versos": [
+        "18:12"
+      ],
+      "ident": "in the region between Eshtaol and Zorah",
+      "lat": 31.778023,
+      "lon": 34.998916,
+      "fonte": "openbible:Mahaneh-dan 1"
+    },
+    {
+      "nome": "Lais",
+      "versos": [
+        "18:7",
+        "18:14",
+        "18:27",
+        "18:29"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "18:7",
+        "18:28"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    },
+    {
+      "nome": "Roob",
+      "versos": [
+        "18:28"
+      ],
+      "ident": "in the Beqaa Valley",
+      "lat": 34.008889,
+      "lon": 36.145278,
+      "fonte": "openbible:Beth-rehob"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "18:31"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Micas",
+      "versos": [
+        "18:2",
+        "18:3",
+        "18:4",
+        "18:13",
+        "18:15",
+        "18:18",
+        "18:22",
+        "18:23",
+        "18:26",
+        "18:27",
+        "18:31"
+      ],
+      "resumo": "Homem do monte de Efraim, a cuja casa chegaram os cinco exploradores de Dan (18,2), e cujo ídolo os danitas levaram consigo.",
+      "original": "A man of Mount Ephraim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Micah 1"
+    },
+    {
+      "nome": "Jonatan",
+      "versos": [
+        "18:30"
+      ],
+      "resumo": "Levita descendente de Gersam. Tornou-se sacerdote do ídolo em Dan, e esse ofício continuou na sua família até ao cativeiro (18,30).",
+      "original": "He became priest of the idol image at Dan, and this office continued in his family till the Captivity.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Empurrados para os montes",
+      "texto": "Josefo conta que os cananeus expulsaram os danitas para a região montanhosa, sem lhes deixar parte nenhuma da planície, e que os cinco homens foram até perto do monte Líbano e das nascentes do Jordão menor.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.3.1",
+      "original": "So these men went as far as the neighborhood of Mount Libanus, and the fountains of the Lesser Jordan"
+    },
+    {
+      "titulo": "Lais",
+      "texto": "Lais era uma cidade dos sidónios no extremo norte da Palestina, perto das nascentes do Jordão; chamou-se também Lesem (Js 19,47) e Dan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Laish 1",
+      "original": "It lay near the sources of the Jordan"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Lais fica a 175,5 km de Saraa.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Dan",
+        "openbible:Zorah"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

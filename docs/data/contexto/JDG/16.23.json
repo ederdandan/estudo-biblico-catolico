@@ -1,0 +1,89 @@
+{
+  "id": "JDG.16.23",
+  "quando": {
+    "ano": -1100,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Samson destroys Temple of Dagon"
+  },
+  "lugares": [
+    {
+      "nome": "Estaol",
+      "versos": [
+        "16:31"
+      ],
+      "ident": "Khirbet Deir Shubeib",
+      "lat": 31.797726,
+      "lon": 34.985967,
+      "fonte": "openbible:Eshtaol"
+    },
+    {
+      "nome": "Saraa",
+      "versos": [
+        "16:31"
+      ],
+      "ident": "Tel Tzora",
+      "lat": 31.773992,
+      "lon": 34.985289,
+      "fonte": "openbible:Zorah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Dagão",
+      "versos": [
+        "16:23"
+      ],
+      "resumo": "Deus nacional dos filisteus. O nome vem de dag, \"peixe\"; o ídolo tinha corpo de peixe, com cabeça e mãos de homem.",
+      "original": "This idol had the body of a fish with the head and hands of a man.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dagon"
+    },
+    {
+      "nome": "Sansão",
+      "versos": [
+        "16:23",
+        "16:25",
+        "16:26",
+        "16:27",
+        "16:28",
+        "16:29",
+        "16:30"
+      ],
+      "resumo": "Josefo diz que governou os israelitas vinte anos e que, ao derrubar a casa, morreram com ele três mil homens.",
+      "original": "he rushed with force against them, and overthrew the house, by overthrowing its pillars, with three thousand men in it, who were all slain, and Samson with them",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.12"
+    },
+    {
+      "nome": "Manué",
+      "versos": [
+        "16:31"
+      ],
+      "resumo": "Pai de Sansão; em seu sepulcro, entre Saraa e Estaol, foi sepultado o filho (16,31).",
+      "original": "here he was buried in the burying-place of Manoah his father",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eshtaol"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sepultado na sua terra",
+      "texto": "Josefo diz que os parentes levaram o corpo de Sansão e o sepultaram em Sarasat, a sua terra, com o resto da família.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.12",
+      "original": "his kindred took away his body, and buried it in Sarasat his own country, with the rest of his family"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Saraa fica a 2,6 km de Estaol.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Zorah",
+        "openbible:Eshtaol"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

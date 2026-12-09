@@ -1,0 +1,128 @@
+{
+  "id": "RUT.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Moab",
+      "versos": [
+        "1:1",
+        "1:2",
+        "1:6",
+        "1:22"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "1:1",
+        "1:2",
+        "1:19",
+        "1:22"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Elimelec",
+      "versos": [
+        "1:2",
+        "1:3"
+      ],
+      "resumo": "O nome quer dizer \"Deus é o meu rei\". Da tribo de Judá e parente de Booz, morava em Belém no tempo dos juízes; por causa de uma grande fome foi viver com a família na terra de Moab.",
+      "original": "God his king, a man of the tribe of Judah, of the family of the Hezronites, and kinsman of Boaz, who dwelt in Bethlehem in the days of the judges.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elimelech"
+    },
+    {
+      "nome": "Noemi",
+      "versos": [
+        "1:2",
+        "1:3",
+        "1:8",
+        "1:11",
+        "1:19",
+        "1:20",
+        "1:21",
+        "1:22"
+      ],
+      "resumo": "Mulher de Elimelec, mãe de Maalon e Quelion e sogra de Rute.",
+      "original": "the wife of Elimelech, and mother of Mahlon and Chilion, and mother-in-law of Ruth",
+      "origem": "ia+fonte",
+      "fonte": "easton:Naomi"
+    },
+    {
+      "nome": "Maalon",
+      "versos": [
+        "1:2",
+        "1:5"
+      ],
+      "resumo": "O mais velho dos dois filhos de Elimelec e Noemi. Casou com Rute e morreu sem filhos na terra de Moab.",
+      "original": "the elder of Elimelech the Bethlehemite’s two sons by Naomi. He married Ruth and died childless",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mahlon"
+    },
+    {
+      "nome": "Quelion",
+      "versos": [
+        "1:2",
+        "1:5"
+      ],
+      "resumo": "O filho mais novo de Elimelec e Noemi. Josefo diz que casou com Orfa.",
+      "original": "Orpah for Chillon, and Ruth for Mahlon",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Chilion",
+        "josefo:Ant 5.9.1"
+      ]
+    },
+    {
+      "nome": "Orfa",
+      "versos": [
+        "1:4",
+        "1:14"
+      ],
+      "resumo": "Moabita. Depois da morte do marido acompanhou Noemi parte do caminho para Belém e depois voltou para Moab.",
+      "original": "accompanied Naomi, her mother-in-law, part of the way to Bethlehem, and then returned to Moab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Orpah"
+    },
+    {
+      "nome": "Rute",
+      "versos": [
+        "1:4",
+        "1:14",
+        "1:16",
+        "1:22"
+      ],
+      "resumo": "Moabita, mulher de Maalon. Depois da morte do marido não quis deixar a sogra e foi com ela para Belém, onde veio a casar com Booz; foi mãe de Obed, avô de David.",
+      "original": "She became the mother of Obed, the grandfather of David.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ruth"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Noemi e Mara",
+      "texto": "Josefo explica que, em hebraico, Noemi quer dizer \"felicidade\" e Mara, \"tristeza\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.9.2",
+      "original": "Now Naomi signifies in the Hebrew tongue happiness, and Mara, sorrow."
+    },
+    {
+      "titulo": "A terra de Moab",
+      "texto": "A terra de Moab ficava a leste do Jordão e do mar Morto, ao sul do Arnon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moab 2",
+      "original": "on the east of Jordan and the Dead Sea, and south of the Arnon"
+    }
+  ],
+  "revisado": false
+}

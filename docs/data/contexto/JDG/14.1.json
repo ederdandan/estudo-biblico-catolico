@@ -1,0 +1,87 @@
+{
+  "id": "JDG.14.1",
+  "quando": {
+    "ano": -1140,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao domínio dos filisteus sobre Israel (14,4).",
+    "fonte": "theographic:event/Philistine Dominion"
+  },
+  "lugares": [
+    {
+      "nome": "Tamnata",
+      "versos": [
+        "14:1",
+        "14:2",
+        "14:5"
+      ],
+      "ident": "Tel Batash",
+      "lat": 31.784831,
+      "lon": 34.910297,
+      "fonte": "openbible:Timnah 1"
+    },
+    {
+      "nome": "Ascalon",
+      "versos": [
+        "14:19"
+      ],
+      "ident": "Tel Ashkelon",
+      "lat": 31.663889,
+      "lon": 34.545833,
+      "fonte": "openbible:Ashkelon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sansão",
+      "versos": [
+        "14:1",
+        "14:3",
+        "14:5",
+        "14:7",
+        "14:10",
+        "14:12",
+        "14:15",
+        "14:16",
+        "14:20"
+      ],
+      "resumo": "Josefo conta que, quando o leão o atacou, Sansão, embora desarmado, o recebeu de frente e o estrangulou com as mãos.",
+      "original": "though he was naked, he received his onset, and strangled him with his hands",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O enigma",
+      "texto": "Para o Easton, o enigma de Sansão (14,12-18) é o mais antigo e, a rigor, o único exemplo de enigma na Bíblia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Riddle",
+      "original": "The oldest and, strictly speaking, the only example of a riddle was that propounded by Samson (Judg. 14:12-18)."
+    },
+    {
+      "titulo": "Companheiros ou guardas",
+      "texto": "Josefo diz que os de Tamnata, com medo da força do jovem, lhe deram trinta companheiros durante a festa de casamento, em aparência para lhe fazer companhia, mas na realidade para o vigiar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.8.6",
+      "original": "in pretense to be his companions, but in reality to be a guard upon him"
+    },
+    {
+      "titulo": "Tamnata",
+      "texto": "Tamnata ficava cerca de 20 milhas (uns 32 km) a oeste de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timnah 1",
+      "original": "It was about 20 miles west of Jerusalem."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Tamnata fica a 7,2 km de Saraa.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Timnah 1",
+        "openbible:Zorah"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

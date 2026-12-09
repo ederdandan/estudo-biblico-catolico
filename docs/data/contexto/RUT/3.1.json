@@ -1,0 +1,38 @@
+{
+  "id": "RUT.3.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Noemi",
+      "versos": [
+        "3:1"
+      ],
+      "resumo": "Josefo diz que foi ela quem arranjou que Rute se deitasse junto de Booz, pensando que lhes seria vantajoso que ele falasse com a jovem.",
+      "original": "she thought it might be for their advantage that he should discourse with the girl",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.9.3"
+    },
+    {
+      "nome": "Booz",
+      "versos": [
+        "3:2",
+        "3:7"
+      ],
+      "resumo": "Josefo conta que de manhã, antes de os servos começarem o trabalho, mandou Rute embora com cevada, para evitar qualquer murmuração, \"pois nada de mal se tinha feito\".",
+      "original": "because it was but prudent to avoid any reproach that might arise on that account, especially when there had been nothing done that was ill",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.9.3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O parente mais próximo",
+      "texto": "O goel era o parente varão mais próximo que estivesse vivo; sobre ele recaíam deveres importantes para com os seus parentes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kinsman",
+      "original": "The goel among the Hebrews was the nearest male blood relation alive. Certain important obligations devolved upon him toward his next of kin."
+    }
+  ],
+  "revisado": false
+}

@@ -117,7 +117,10 @@
     "Jehoram": "Jorão",
     "Jehoshaphat": "Josafat",
     "Jeremiah": "Jeremias",
-    "Jesse": "Jessé",
+    "Jesse": [
+      "Jessé",
+      "Isai"
+    ],
     "Jesus Christ": "Jesus",
     "Joanna": "Joana",
     "John the Apostle": "João",
@@ -198,7 +201,10 @@
     "Pontius Pilate": "Pilatos",
     "Rachab": "Raab",
     "Rachel": "Raquel",
-    "Ram": "Arão",
+    "Ram": [
+      "Arão",
+      "Aram"
+    ],
     "Rehoboam": "Roboão",
     "Reu": [
       "Ragau",
@@ -206,7 +212,10 @@
     ],
     "Rhesa": "Resa",
     "Rufus": "Rufo",
-    "Ruth": "Rut",
+    "Ruth": [
+      "Rut",
+      "Rute"
+    ],
     "Sadoc": "Sadoc",
     "Salah": "Sale",
     "Salathiel": "Salatiel",
@@ -563,7 +572,10 @@
     "Puah": "Fua",
     "Jethro": "Jetro",
     "Zipporah": "Séfora",
-    "Gershom": "Gersão",
+    "Gershom": [
+      "Gersão",
+      "Gersam"
+    ],
     "Amram": "Amrão",
     "Elisheba": "Isabel",
     "Nadab": "Nadab",
@@ -623,7 +635,17 @@
     "Jair": "Jair",
     "Chemosh": "Camos",
     "Ibzan": "Abesan",
-    "Abdon": "Abdon"
+    "Abdon": "Abdon",
+    "Manoah": "Manué",
+    "Delilah": "Dalila",
+    "Dagon": "Dagão",
+    "Micah": "Micas",
+    "Jonathan": "Jonatan",
+    "Elimelech": "Elimelec",
+    "Naomi": "Noemi",
+    "Mahlon": "Maalon",
+    "Chilion": "Quelion",
+    "Orpah": "Orfa"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1049,7 +1071,10 @@
     "Pau": "Fau",
     "Dothan": "Dotain",
     "Vale of Hebron": "vale de Hebron",
-    "Timnah": "Tamnas",
+    "Timnah": [
+      "Tamnas",
+      "Tamnata"
+    ],
     "On": "Heliópolis",
     "Goshen": "Gessen",
     "Rameses": [
@@ -1205,6 +1230,22 @@
     "Minnith": "Menit",
     "Abel-keramim": "Abel-Keramin",
     "Pirathon": "Faraton",
-    "Mizpah": "Masfa"
+    "Mizpah": "Masfa",
+    "Zorah": "Saraa",
+    "Eshtaol": "Estaol",
+    "Mahaneh-dan": "Campo de Dan",
+    "Etam": "Etão",
+    "Lehi": "Lequi",
+    "Ramath-lehi": "Ramatlequi",
+    "En-hakkore": "Fonte do que invoca",
+    "Valley of Sorek": "vale de Sorec",
+    "Laish": "Lais",
+    "Beth-rehob": "Roob",
+    "Gibeah": "Gabaa",
+    "Baal-tamar": "Baaltamar",
+    "Rimmon": "Remon",
+    "Jabesh-gilead": "Jabes-Galaad",
+    "Lebonah": "Lebona",
+    "Ephrathah": "Efrata"
   }
 }
