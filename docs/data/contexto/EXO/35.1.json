@@ -1,0 +1,48 @@
+{
+  "id": "EXO.35.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Beseleel",
+      "versos": [
+        "35:30",
+        "36:1",
+        "36:2"
+      ],
+      "resumo": "Recebeu, com Ooliab, a execução do plano do tabernáculo; os dois tinham dom especial de sabedoria e de arte.",
+      "original": "The execution of the plan mysteriously given to Moses was intrusted to Bezaleel and Aholiab, who were specially endowed with wisdom and artistic skill",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacle 4"
+    },
+    {
+      "nome": "Ooliab",
+      "versos": [
+        "35:34",
+        "36:1",
+        "36:2"
+      ],
+      "resumo": "Artífice da tribo de Dan, associado a Beseleel e subordinado a ele; cuidava dos tecidos.",
+      "original": "while Aholiab, who was associated with him and subordinate to him, had the charge of the textile fabrics (36:1, 2; 38:22)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bezaleel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ofertas de sobra",
+      "texto": "O povo deu tanto que Moisés teve de o conter (36,6). Grande parte do que deram devia vir das dádivas que os egípcios lhes fizeram na véspera da saída (12,35-36).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacle 4",
+      "original": "These stores, from which they so liberally contributed for this purpose, must have consisted in a great part of the gifts which the Egyptians so readily bestowed on them on the eve of the Exodus (12:35, 36)."
+    },
+    {
+      "titulo": "Neto de Maria",
+      "texto": "Josefo faz Beseleel neto de Maria, irmã de Moisés, e diz que as mulheres também quiseram fazer a sua parte, nas vestes dos sacerdotes.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.6.1",
+      "original": "Besaleel, the son of Uri, of the tribe of Judah, the grandson of Miriam, the sister of their conductor"
+    }
+  ],
+  "revisado": false
+}

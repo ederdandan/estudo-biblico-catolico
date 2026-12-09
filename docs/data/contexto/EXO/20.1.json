@@ -1,0 +1,46 @@
+{
+  "id": "EXO.20.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Ten Commandments Given"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "20:2"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As dez palavras",
+      "texto": "O nome \"decálogo\" foi dado pelos Padres gregos; no original, à letra, são \"as dez palavras\". Foram escritas primeiro em duas tábuas de pedra (31,18), que Moisés quebrou (32,19), e escritas de novo por Deus (34,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Decalogue",
+      "original": "The name given by the Greek fathers to the ten commandments; “the ten words,” as the original is more literally rendered (Ex. 20:3-17). These commandments were at first written on two stone slabs (31:18), which were broken by Moses throwing them down on the ground (32:19). They were written by God a second time (34:1)."
+    },
+    {
+      "titulo": "A voz",
+      "texto": "Josefo diz que todo o povo ouviu uma voz vinda do alto, sem que lhe escapasse palavra, e que não é lícito aos judeus transcrever à letra essas palavras: dá só o sentido delas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.4",
+      "original": "which it is not lawful for us to set down directly, but their import we will declare"
+    },
+    {
+      "titulo": "O resumo de Josefo",
+      "texto": "Na lista de Josefo: um só Deus, a quem se deve adorar; não fazer imagem de ser vivo para a adorar; não jurar por Deus em coisa falsa; guardar o sétimo dia; honrar os pais; não matar; não cometer adultério; não furtar; não dar falso testemunho; não desejar o que é de outro.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.5",
+      "original": "The first commandment teaches us that there is but one God, and that we ought to worship him only."
+    }
+  ],
+  "revisado": false
+}

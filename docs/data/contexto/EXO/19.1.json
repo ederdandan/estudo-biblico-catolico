@@ -1,0 +1,120 @@
+{
+  "id": "EXO.19.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Ten Commandments Given"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "19:1",
+        "19:4"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Rafidim",
+      "versos": [
+        "19:2"
+      ],
+      "ident": "along Wadi Rufaiyil",
+      "lat": 28.623056,
+      "lon": 33.880278,
+      "fonte": "openbible:Rephidim"
+    },
+    {
+      "nome": "deserto de Sinai",
+      "versos": [
+        "19:1",
+        "19:2"
+      ],
+      "ident": "about 50 km around Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Wilderness of Sinai"
+    },
+    {
+      "nome": "monte Sinai",
+      "versos": [
+        "19:11",
+        "19:18",
+        "19:20",
+        "19:23"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "19:3",
+        "19:7",
+        "19:8",
+        "19:9",
+        "19:10",
+        "19:14",
+        "19:17",
+        "19:19",
+        "19:20",
+        "19:21",
+        "19:23",
+        "19:25"
+      ],
+      "resumo": "Subiu ao monte para receber de Deus a lei, depois de mandar o povo acampar junto do monte e guardar-se puro durante três dias.",
+      "original": "he ascended up to Mount Sinai",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.1"
+    },
+    {
+      "nome": "Aarão",
+      "versos": [
+        "19:24"
+      ],
+      "resumo": "É o único que o Senhor manda subir com Moisés (19,24); mais tarde, com Nadab, Abiu e setenta anciãos, acompanhou-o parte do caminho monte acima.",
+      "original": "Afterwards, when encamped before Sinai, and when Moses at the command of God ascended the mount to receive the tables of the law, Aaron and his two sons, Nadab and Abihu, along with seventy of the elders of Israel, were permitted to accompany him part of the way",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um ano no Sinai",
+      "texto": "Os hebreus chegaram ao Sinai no terceiro mês depois da saída e ficaram acampados ali cerca de um ano inteiro. Os últimos 22 capítulos do Êxodo, todo o Levítico e Números 1–11 contam o que se passou nesse tempo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sinai",
+      "original": "the name of the mountain district which was reached by the Hebrews in the third month after the Exodus. Here they remained encamped for about a whole year."
+    },
+    {
+      "titulo": "O caminho",
+      "texto": "Do mar Vermelho até este acampamento, contando todas as voltas do percurso, foram cerca de 150 milhas (uns 240 km).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sinai",
+      "original": "Their journey from the Red Sea to this encampment, including all the windings of the route, was about 150 miles."
+    },
+    {
+      "titulo": "O monte inacessível",
+      "texto": "Josefo diz que o Sinai é o mais alto dos montes da região, difícil de subir pela altura e pelos precipícios, e temido por causa da fama de que Deus morava ali.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.1",
+      "original": "which is the highest of all the mountains that are in that country 9 and is not only very difficult to be ascended by men, on account of its vast altitude, but because of the sharpness of its precipices also"
+    },
+    {
+      "titulo": "A tempestade",
+      "texto": "Segundo Josefo, ao terceiro dia, antes do nascer do sol, uma nuvem como nunca se vira cobriu o acampamento, com ventos fortes, chuva, relâmpagos e trovões; e ele acrescenta que conta o fato como está nos livros sagrados.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.2",
+      "original": "but on the third day, before the sun was up, a cloud spread itself over the whole camp of the Hebrews, such a one as none had before seen"
+    }
+  ],
+  "revisado": false
+}

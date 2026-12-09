@@ -1,0 +1,42 @@
+{
+  "id": "EXO.26.1",
+  "quando": {
+    "ano": -1489,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à construção do Tabernáculo, ordenada aqui e feita nos capítulos 36 a 40.",
+    "fonte": "theographic:event/Tabernacle Built"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Mishkan",
+      "texto": "O nome hebraico do tabernáculo, mishkan, quer dizer \"morada\": uma tenda-templo móvel, feita segundo o modelo que Deus mostrou a Moisés no monte.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacle 4",
+      "original": "The sacred tent (Heb. mishkan, “the dwelling-place”); the movable tent-temple which Moses erected for the service of God, according to the “pattern” which God himself showed to him on the mount (Ex. 25:9; Heb. 8:5)."
+    },
+    {
+      "titulo": "Quatro coberturas",
+      "texto": "Sobre a armação havia quatro coberturas: a de linho bordado com querubins, a de pelo de cabra, a de peles de carneiro tingidas de vermelho e, por cima, mais uma de peles.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacle 4",
+      "original": "This framework was covered with four coverings, the first of linen, in which figures of the symbolic cherubim were wrought with needlework"
+    },
+    {
+      "titulo": "Virado ao nascente",
+      "texto": "Josefo diz que Moisés pôs o tabernáculo no meio do átrio com a frente para o oriente, para que o sol, ao nascer, lhe mandasse os primeiros raios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.6.3",
+      "original": "Moses placed it in the middle of that court, with its front to the east, that, when the sun arose, it might send its first rays upon it."
+    },
+    {
+      "titulo": "O altar dos holocaustos",
+      "texto": "O altar de 27,1-8 era um quadrado oco de acácia revestido de bronze, com \"pontas\" nos cantos; chama-se também \"altar de bronze\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Altar 1",
+      "original": "It was a hollow square, 5 cubits in length and in breadth, and 3 cubits in height. It was made of shittim wood, and was overlaid with plates of brass. Its corners were ornamented with “horns”"
+    }
+  ],
+  "revisado": false
+}

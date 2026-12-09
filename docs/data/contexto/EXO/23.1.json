@@ -1,0 +1,42 @@
+{
+  "id": "EXO.23.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "23:9",
+        "23:15"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os ázimos",
+      "texto": "Josefo diz que a festa dos pães ázimos vem logo depois da Páscoa, no dia quinze do mês de Nisan, e dura sete dias.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.5",
+      "original": "The feast of unleavened bread succeeds that of the passover, and falls on the fifteenth day of the month, and continues seven days, wherein they feed on unleavened bread"
+    },
+    {
+      "titulo": "Asartha",
+      "texto": "Josefo chama Pentecostes à festa do quinquagésimo dia, \"a que os hebreus chamam Asartha\"; nela se oferece a Deus um pão de farinha de trigo, com fermento.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.6",
+      "original": "on the fiftieth day, which is Pentecost, but is called by the Hebrews Asartha, which signifies Pentecost, they bring to God a loaf, made of wheat flour, of two tenth deals, with leaven"
+    },
+    {
+      "titulo": "As tendas",
+      "texto": "Para a festa do dia quinze do sétimo mês, Josefo diz que a lei manda armar tendas em cada casa e levar nas mãos ramos de murta, salgueiro e palmeira, com uma cidra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.4",
+      "original": "Upon the fifteenth day of the same month, when the season of the year is changing for winter, the law enjoins us to pitch tabernacles in every one of our houses"
+    }
+  ],
+  "revisado": false
+}

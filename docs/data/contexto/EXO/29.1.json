@@ -1,0 +1,58 @@
+{
+  "id": "EXO.29.1",
+  "quando": {
+    "ano": -1489,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à construção do Tabernáculo, ordenada aqui e feita nos capítulos 36 a 40.",
+    "fonte": "theographic:event/Tabernacle Built"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "29:46"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "29:4",
+        "29:5",
+        "29:9",
+        "29:10",
+        "29:15",
+        "29:19",
+        "29:20",
+        "29:21",
+        "29:24",
+        "29:26",
+        "29:27",
+        "29:28",
+        "29:29",
+        "29:32",
+        "29:35",
+        "29:44"
+      ],
+      "resumo": "No monte, Moisés recebeu as instruções sobre o culto; de acordo com elas, Aarão e os filhos foram consagrados ao sacerdócio (Lv 8).",
+      "original": "On the mount, Moses received instructions regarding the system of worship which was to be set up among the people; and in accordance therewith Aaron and his sons were consecrated to the priest’s office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Pela virtude",
+      "texto": "Josefo diz que Deus mandou dar o sumo sacerdócio a Aarão por ser, pela sua virtude, o mais digno, e que Moisés pediu ao povo que o aprovasse.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.1",
+      "original": "God appeared to Moses, and enjoined him to bestow the high priesthood upon Aaron his brother, as upon him that best of them all deserved to obtain that honor, on account of his virtue."
+    }
+  ],
+  "revisado": false
+}

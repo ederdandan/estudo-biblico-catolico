@@ -1,0 +1,48 @@
+{
+  "id": "EXO.24.12",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte Sinai",
+      "versos": [
+        "24:16"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josué",
+      "versos": [
+        "24:13"
+      ],
+      "resumo": "Tornou-se ministro ou servo de Moisés e acompanhou-o parte do caminho quando ele subiu ao Sinai para receber as duas tábuas.",
+      "original": "He became Moses’ minister or servant, and accompanied him part of the way when he ascended Mount Sinai to receive the two tables (Ex. 32:17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    },
+    {
+      "nome": "Hur",
+      "versos": [
+        "24:14"
+      ],
+      "resumo": "Ficou com Aarão encarregado do povo enquanto Moisés estava no Sinai. Era provavelmente da tribo de Judá e avô de Beseleel.",
+      "original": "He was associated with Aaron in charge of the people when Moses was absent on Sinai (Ex. 24:14). He was probably of the tribe of Judah, and grandfather of Bezaleel (Ex. 31:2; 35:30; 1 Chr. 2:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hur 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Quarenta dias de espera",
+      "texto": "Josefo conta o medo do povo durante os quarenta dias: uns diziam que Moisés tinha caído entre as feras, outros que tinha ido para junto de Deus; mas o acampamento não se moveu, porque Moisés mandara esperar ali.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.7",
+      "original": "some saying that he was fallen among wild beasts; and those that were of this opinion were chiefly such as were ill-disposed to him; but others said that he was departed, and gone to God"
+    }
+  ],
+  "revisado": false
+}

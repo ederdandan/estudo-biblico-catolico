@@ -1,0 +1,52 @@
+{
+  "id": "EXO.32.15",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "32:23"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josué",
+      "versos": [
+        "32:17"
+      ],
+      "resumo": "Ministro de Moisés, acompanhara-o parte do caminho monte acima e desceu com ele.",
+      "original": "He became Moses’ minister or servant, and accompanied him part of the way when he ascended Mount Sinai to receive the two tables (Ex. 32:17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os levitas",
+      "texto": "Foi neste episódio que a tribo de Levi se pôs à parte e começou a ocupar um lugar próprio; foi escolhida para o serviço do santuário pelo zelo que mostrou (32,26).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levite",
+      "original": "But it was not till that terrible scene in connection with the sin of the golden calf that the tribe of Levi stood apart and began to occupy a distinct position (Ex. 32)."
+    },
+    {
+      "titulo": "As tábuas quebradas",
+      "texto": "As primeiras tábuas, quebradas por Moisés ao pé do monte (32,19), foram escritas de novo por Deus (34,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Decalogue",
+      "original": "These commandments were at first written on two stone slabs (31:18), which were broken by Moses throwing them down on the ground (32:19). They were written by God a second time (34:1)."
+    },
+    {
+      "titulo": "O bezerro destruído",
+      "texto": "O bezerro era uma imagem fundida, feita pelos israelitas no Sinai, e foi destruído por ordem de Moisés (32,20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Golden calf",
+      "original": "This was a molten image of a calf which the idolatrous Israelites formed at Sinai."
+    }
+  ],
+  "revisado": false
+}

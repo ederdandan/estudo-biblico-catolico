@@ -1,0 +1,46 @@
+{
+  "id": "EXO.40.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "40:1",
+        "40:14",
+        "40:16",
+        "40:17",
+        "40:19",
+        "40:21",
+        "40:23",
+        "40:25",
+        "40:27",
+        "40:29",
+        "40:30",
+        "40:31",
+        "40:33"
+      ],
+      "resumo": "No primeiro dia do primeiro mês do segundo ano depois da saída, ergueu o tabernáculo, e a nuvem da presença divina desceu sobre ele.",
+      "original": "On the first day of the first month of the second year after the Exodus, it was formally set up, and the cloud of the divine presence descended on it (Ex. 39:22-43; 40:1-38).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacle 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A lua nova de Nisan",
+      "texto": "Josefo diz que a consagração foi no começo do segundo ano, na lua nova do mês que os macedónios chamam Xântico e os hebreus Nisan.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.4",
+      "original": "But at the beginning of the second year, on the month Xanthicus, as the Macedonians call it, but on the month Nisan, as the Hebrews call it, on the new moon, they consecrated the tabernacle"
+    },
+    {
+      "titulo": "O orvalho",
+      "texto": "Segundo Josefo, o céu estava limpo, mas havia uma névoa só sobre o tabernáculo, nem muito espessa nem muito rala, e dela caía um orvalho suave.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.5",
+      "original": "The sky was clear, but there was a mist over the tabernacle only"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EXO.20.18",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Altar de terra",
+      "texto": "A palavra hebraica para altar, mizbe’ah, vem de um verbo que quer dizer \"imolar\". O altar podia ser de terra (20,24) ou de pedra não lavrada (20,25).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Altar",
+      "original": "(Heb. mizbe’ah, from a word meaning “to slay”), any structure of earth (Ex. 20:24) or unwrought stone (20:25) on which sacrifices were offered."
+    },
+    {
+      "titulo": "Mais leis",
+      "texto": "Josefo conta que, nos dias seguintes, o povo foi à tenda de Moisés pedir-lhe outras leis de Deus, e ele as deu.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.6",
+      "original": "but on the following days they came to his tent, and desired him to bring them, besides, other laws from God."
+    }
+  ],
+  "revisado": false
+}

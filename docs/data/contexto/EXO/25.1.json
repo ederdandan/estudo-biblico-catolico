@@ -1,0 +1,45 @@
+{
+  "id": "EXO.25.1",
+  "quando": {
+    "ano": -1489,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à construção do Tabernáculo, ordenada aqui e feita nos capítulos 36 a 40.",
+    "fonte": "theographic:event/Tabernacle Built"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Aron",
+      "texto": "A arca sagrada tem em hebraico um nome comum, ’aron, que designa qualquer caixa ou cofre; distingue-se das outras por títulos como \"arca do testemunho\" (25,22). Josefo diz que na sua língua se chamava Eron.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Ark",
+        "josefo:Ant 3.6.5"
+      ],
+      "original": "The sacred ark is designated by a different Hebrew word, ’aron’, which is the common name for a chest or coffer used for any purpose"
+    },
+    {
+      "titulo": "O propiciatório",
+      "texto": "O hebraico kapporeth quer dizer \"cobertura\": é a tampa da arca. A Vulgata traduziu propitiatorium, de onde vem o \"propiciatório\" do Matos Soares.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mercy-seat",
+      "original": "(Heb. kapporeth, a “covering;” LXX. and N.T., hilasterion; Vulg., propitiatorium), the covering or lid of the ark of the covenant"
+    },
+    {
+      "titulo": "O candeeiro em Roma",
+      "texto": "A forma do candeeiro descrito em 25,31-40 pode ver-se no Arco de Tito, em Roma: foi levado pelos romanos do templo de Jerusalém no ano 70.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Candlestick",
+      "original": "Its form is described in Ex. 25:31-40; 37:17-24, and may be seen represented on the Arch of Titus at Rome. It was among the spoils taken by the Romans from the temple of Jerusalem (A.D. 70)."
+    },
+    {
+      "titulo": "Os pães da proposição",
+      "texto": "Eram doze pães de flor de farinha, postos em duas filas de seis sobre a mesa, e renovados cada sábado (Lv 24,5-9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shewbread",
+      "original": "This bread consisted of twelve loaves made of the finest flour. They were flat and thin, and were placed in two rows of six each on a table in the holy place before the Lord. They were renewed every Sabbath (Lev. 24:5-9)"
+    }
+  ],
+  "revisado": false
+}

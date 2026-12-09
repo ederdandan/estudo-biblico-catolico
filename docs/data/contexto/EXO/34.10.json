@@ -1,0 +1,56 @@
+{
+  "id": "EXO.34.10",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "34:18"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "monte Sinai",
+      "versos": [
+        "34:29",
+        "34:32"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Heveu",
+      "versos": [
+        "34:11"
+      ],
+      "resumo": "Uma das tribos primitivas da Palestina; viviam sobretudo no norte da Palestina ocidental.",
+      "original": "They principally inhabited the northern confines of Western Palestine (Josh. 11:3; Judg. 3:3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hivites"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A aliança do Sinai",
+      "texto": "A aliança do Sinai (34,27-28) foi renovada depois várias vezes na história de Israel, como em Dt 29 e em Ne 9.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Covenant 1",
+      "original": "and of the covenant of Sinai (Ex. 34:27, 28; Lev. 26:15), which was afterwards renewed at different times in the history of Israel (Deut. 29; Josh. 1:24; 2 Chr. 15; 23; 29; 34; Ezra 10; Neh. 9)"
+    },
+    {
+      "titulo": "O véu",
+      "texto": "O véu que Moisés punha no rosto chama-se em hebraico masveh.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Veil, vail 3",
+      "original": "Masveh (Ex. 34:33, 35), the veil on the face of Moses."
+    }
+  ],
+  "revisado": false
+}

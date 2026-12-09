@@ -1,0 +1,42 @@
+{
+  "id": "EXO.24.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "24:1",
+        "24:9"
+      ],
+      "resumo": "Com os dois filhos, Nadab e Abiu, e setenta anciãos de Israel, acompanhou Moisés parte do caminho monte acima e viu de longe a manifestação da glória do Deus de Israel.",
+      "original": "Aaron and his two sons, Nadab and Abihu, along with seventy of the elders of Israel, were permitted to accompany him part of the way, and to behold afar off the manifestation of the glory of Israel’s God",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    },
+    {
+      "nome": "Nadab",
+      "versos": [
+        "24:1",
+        "24:9"
+      ],
+      "resumo": "O mais velho dos quatro filhos de Aarão. Mais tarde morreu com Abiu por ter oferecido fogo estranho (Lv 10,1-2).",
+      "original": "The eldest of Aaron’s four sons (Ex. 6:23; Num. 3:2). He with his brothers and their father were consecrated as priests of Jehovah (Ex. 28:1). He afterwards perished with Abihu for the sin of offering strange fire on the altar of burnt-offering (Lev. 10:1, 2; Num. 3:4; 26:60).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nadab 1"
+    },
+    {
+      "nome": "Abiu",
+      "versos": [
+        "24:1",
+        "24:9"
+      ],
+      "resumo": "O nome quer dizer \"ele é meu pai\", isto é, \"adorador de Deus\". Segundo filho de Aarão; com o pai e o irmão mais velho, acompanhou os setenta anciãos parte do caminho monte acima.",
+      "original": "Father of Him; i.e., “worshipper of God”, the second of the sons of Aaron (Ex. 6:23; Num. 3:2; 26:60; 1 Chr. 6:3). Along with his three brothers he was consecrated to the priest’s office (Ex. 28:1). With his father and elder brother he accompanied the seventy elders part of the way up the mount with Moses (Ex. 24:1, 9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abihu"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

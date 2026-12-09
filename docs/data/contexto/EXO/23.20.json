@@ -1,0 +1,72 @@
+{
+  "id": "EXO.23.20",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "23:31"
+      ],
+      "ident": "Gulf of Aqaba",
+      "lat": 28.75,
+      "lon": 34.75,
+      "fonte": "openbible:Red Sea 2"
+    },
+    {
+      "nome": "mar dos Filisteus",
+      "versos": [
+        "23:31"
+      ],
+      "ident": "Mediterranean Sea",
+      "lat": 31.804819,
+      "lon": 34.17035,
+      "fonte": "openbible:Great Sea"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "23:31"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Heveu",
+      "versos": [
+        "23:28"
+      ],
+      "resumo": "Uma das tribos primitivas espalhadas pela Palestina, do Hermon até Gabaon; o nome é interpretado como \"os do meio da terra\" ou \"os das aldeias\".",
+      "original": "One of the original tribes scattered over Palestine, from Hermon to Gibeon in the south. The name is interpreted as “midlanders” or “villagers” (Gen. 10:17; 1 Chr. 1:15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hivites"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O rio",
+      "texto": "O Eufrates é chamado na Bíblia, em geral, simplesmente \"o rio\", como em 23,31. O nome grego quer dizer \"água doce\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Euphrates",
+      "original": "It is generally called in the Bible simply “the river” (Ex. 23:31), or “the great river” (Deut. 1:7)."
+    },
+    {
+      "titulo": "As vespas",
+      "texto": "O hebraico tsir’ah quer dizer \"que pica\". Há quem tome a palavra em sentido figurado, como o pânico que tomaria os cananeus; na Palestina há quatro espécies de vespões, maiores que os da Europa e muito numerosos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hornet",
+      "original": "Heb. tsir’ah, “stinging”, (Ex. 23:28; Deut. 7:20; Josh. 24:12)."
+    },
+    {
+      "titulo": "Yam Suph",
+      "texto": "O nome hebraico do mar Vermelho é Yam Suph; suph é uma espécie de alga que o mar lança em grande quantidade nas praias. \"Mar Vermelho\" é o nome que lhe davam os gregos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Red Sea",
+      "original": "The Hebrew name generally given to this sea is Yam Suph. This word suph means a woolly kind of sea-weed, which the sea casts up in great abundance on its shores."
+    }
+  ],
+  "revisado": false
+}

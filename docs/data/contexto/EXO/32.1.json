@@ -1,0 +1,38 @@
+{
+  "id": "EXO.32.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "32:1",
+        "32:4",
+        "32:7",
+        "32:8",
+        "32:11",
+        "32:12"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "32:1",
+        "32:2",
+        "32:3",
+        "32:5"
+      ],
+      "resumo": "Enquanto Moisés estava no monte, cedeu ao clamor do povo, por medo, ignorância ou fraqueza de caráter, e fez-lhe um bezerro de ouro.",
+      "original": "While Moses remained on the mountain with God, Aaron returned unto the people; and yielding through fear, or ignorance, or instability of character, to their clamour, made unto them a golden calf, and set it up as an object of worship",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

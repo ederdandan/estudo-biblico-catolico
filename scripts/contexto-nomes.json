@@ -17,6 +17,11 @@
     "Adam": "Adão",
     "Addi": "Adi",
     "Ahaz": "Acaz",
+    "Ahisamach": [
+      "Aquisamech",
+      "Àquisamech"
+    ],
+    "Aholiab": "Ooliab",
     "Alexander": "Alexandre",
     "Alphaeus": "Alfeu",
     "Amminadab": "Aminadab",
@@ -37,6 +42,7 @@
     "Barabbas": "Barrabás",
     "Bartholomew": "Bartolomeu",
     "Bartimaeus": "Bartimeu",
+    "Bezaleel": "Beseleel",
     "Boaz": "Booz",
     "Caiaphas": "Caifás",
     "Cainan (antediluvian patriarch)": "Cainan",
@@ -53,7 +59,10 @@
     "Daughter of Herodias": "filha de Herodíades",
     "David": "David",
     "Eber (Heber)": "Heber",
-    "Eleazar": "Eleazar",
+    "Eleazar": [
+      "Eleazar",
+      "Eteazar"
+    ],
     "Eliakim": [
       "Eliacim",
       "Eliaquim"
@@ -87,6 +96,7 @@
     "Holy Spirit": "Espírito Santo",
     "Isaac": "Isaac",
     "Isaiah": "Isaías",
+    "Ithamar": "Itamar",
     "Jacob": "Jacob",
     "Jacob (Israel)": [
       "Jacob",
@@ -174,6 +184,7 @@
     "Neri": "Neri",
     "Nicodemus": "Nicodemos",
     "Noah": "Noé",
+    "Nun": "Nun",
     "Obed": "Obed",
     "Peleg": "Faleg",
     "Phanuel": "Fanuel",
@@ -224,6 +235,7 @@
     "Thomas": "Tomé",
     "Tiberius": "Tibério",
     "Timaeus": "Timeu",
+    "Uri": "Uri",
     "Uriah": "Urias",
     "Uzziah": "Ozias",
     "Wife of Simon": "mulher de Simão",
@@ -625,6 +637,10 @@
     "Salim": "Salím",
     "Samaria": "Samaria",
     "Sea of Galilee": "mar da Galileia",
+    "Sea of the Philistines": [
+      "mar dos Filisteus",
+      "Filisteus"
+    ],
     "Sea of Tiberias": "mar de Tiberíades",
     "Sheep Gate": "porta das Ovelhas",
     "Sidon": "Sidónia",

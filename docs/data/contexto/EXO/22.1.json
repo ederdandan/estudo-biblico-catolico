@@ -1,0 +1,34 @@
+{
+  "id": "EXO.22.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "22:21"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Cinco por um",
+      "texto": "No resumo de Josefo, quem rouba gado paga quatro vezes o valor, menos no caso do boi, pelo qual paga cinco vezes (22,1).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.27",
+      "original": "Let him that hath stolen cattle pay fourfold what is lost, excepting the case of an ox, for which let the thief pay fivefold."
+    },
+    {
+      "titulo": "O ladrão",
+      "texto": "Josefo também dá por inocente quem mata o homem que está a roubar a sua casa, ainda que ele só estivesse a arrombar a parede (22,2).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.27",
+      "original": "If any one kill a man that is stealing something out of his house, let him be esteemed guiltless, although the man were only breaking in at the wall."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,42 @@
+{
+  "id": "EXO.30.1",
+  "quando": {
+    "ano": -1489,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à construção do Tabernáculo, ordenada aqui e feita nos capítulos 36 a 40.",
+    "fonte": "theographic:event/Tabernacle Built"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O altar de ouro",
+      "texto": "O altar do incenso, chamado também \"altar de ouro\", ficava no lugar santo, diante do véu; era uma mesa pequena e móvel de acácia revestida de ouro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Altar 2",
+      "original": "This altar was a small movable table, made of acacia wood overlaid with gold (Ex. 37:25, 26)."
+    },
+    {
+      "titulo": "Duas vezes ao dia",
+      "texto": "Segundo Josefo, o incenso oferecia-se duas vezes por dia, antes do nascer e ao pôr do sol.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.3",
+      "original": "incense 19 was to be offered twice a-day, both before sun-rising and at sun- setting."
+    },
+    {
+      "titulo": "O siclo",
+      "texto": "Josefo diz que o siclo dos hebreus equivalia a quatro dracmas áticas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.2",
+      "original": "which shekel is a piece among the Hebrews, and is equal to four Athenian drachmae."
+    },
+    {
+      "titulo": "A bacia",
+      "texto": "A bacia de bronze servia para os sacerdotes lavarem as mãos e os pés ao entrar no tabernáculo; ficava no átrio, entre o altar e a porta.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Laver",
+      "original": "It contained water wherewith the priests washed their hands and feet when they entered the tabernacle (40:32). It stood in the court between the altar and the door of the tabernacle (30:19, 21)."
+    }
+  ],
+  "revisado": false
+}

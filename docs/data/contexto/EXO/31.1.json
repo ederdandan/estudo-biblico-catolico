@@ -1,0 +1,73 @@
+{
+  "id": "EXO.31.1",
+  "quando": {
+    "ano": -1489,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à construção do Tabernáculo, ordenada aqui e feita nos capítulos 36 a 40.",
+    "fonte": "theographic:event/Tabernacle Built"
+  },
+  "lugares": [
+    {
+      "nome": "monte Sinai",
+      "versos": [
+        "31:18"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Beseleel",
+      "versos": [
+        "31:2"
+      ],
+      "resumo": "O nome quer dizer \"à sombra de Deus\". O artífice das obras de arte do tabernáculo, sobretudo em metal, madeira e pedra. Era da tribo de Judá, filho de Uri e neto de Hur.",
+      "original": "In the shadow of God; i.e., “under his protection”, the artificer who executed the work of art in connection with the tabernacle in the wilderness (Ex. 31:2; 35:30). He was engaged principally in works of metal, wood, and stone",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bezaleel"
+    },
+    {
+      "nome": "Hur",
+      "versos": [
+        "31:2"
+      ],
+      "resumo": "Avô de Beseleel; era provavelmente o mesmo Hur que, com Aarão, sustentou as mãos de Moisés (17,10-12).",
+      "original": "He was probably of the tribe of Judah, and grandfather of Bezaleel (Ex. 31:2; 35:30; 1 Chr. 2:19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hur 2"
+    },
+    {
+      "nome": "Ooliab",
+      "versos": [
+        "31:6"
+      ],
+      "resumo": "O nome quer dizer \"tenda do pai\". Artífice da tribo de Dan, ajudante de Beseleel, encarregado dos tecidos.",
+      "original": "Tent of the father, an artist of the tribe of Dan, appointed to the work of preparing materials for the tabernacle (Ex. 31:6; 35:34; 36:1, 2; 38:23).",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Aholiab",
+        "easton:Bezaleel"
+      ]
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Cinco em cada tábua",
+      "texto": "Josefo diz que os dez mandamentos estavam gravados nas duas tábuas, cinco em cada uma, e que a escrita era da mão de Deus.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.8",
+      "original": "he showed them the two tables, with the ten commandments engraven upon them, five upon each table; and the writing was by the hand of God."
+    },
+    {
+      "titulo": "O sábado",
+      "texto": "O nome vem do verbo hebraico shabbath, \"descansar do trabalho\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sabbath",
+      "original": "(Heb. verb shabbath, meaning “to rest from labour”), the day of rest."
+    }
+  ],
+  "revisado": false
+}

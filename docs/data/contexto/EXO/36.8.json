@@ -1,0 +1,48 @@
+{
+  "id": "EXO.36.8",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Beseleel",
+      "versos": [
+        "37:1",
+        "38:22"
+      ],
+      "resumo": "Segundo Josefo, ele e Ooliab foram os mais hábeis dos artífices, e Beseleel foi julgado o melhor.",
+      "original": "Besaleel and Aholiab appeared to be the most skillful of the workmen; for they invented finer works than what others had done before them, and were of great abilities to gain notions of what they were formerly ignorant of; and of these, Besaleel was judged to be the best.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.4"
+    },
+    {
+      "nome": "Itamar",
+      "versos": [
+        "38:21"
+      ],
+      "resumo": "O filho mais novo de Aarão; depois da morte de Nadab e Abiu, só ele e Eleazar exerceram o sacerdócio.",
+      "original": "after the death of Nadab and Abihu, he and Eleazar alone discharged the functions of that office (Lev. 10:6, 12; Num. 3:4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ithamar"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os espelhos",
+      "texto": "A bacia era de bronze (ou antes, cobre), feita com os espelhos de metal que as mulheres trouxeram do Egipto (38,8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Laver",
+      "original": "That which was originally used in the tabernacle was of brass (rather copper; Heb. nihsheth), made from the metal mirrors the women brought out of Egypt (Ex. 38:8)."
+    },
+    {
+      "titulo": "Sete meses",
+      "texto": "Toda a obra foi feita em sete meses; Josefo diz o mesmo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Tabernacle 4",
+        "josefo:Ant 3.8.4"
+      ],
+      "original": "The whole tabernacle was completed in seven months."
+    }
+  ],
+  "revisado": false
+}

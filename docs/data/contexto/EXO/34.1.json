@@ -1,0 +1,28 @@
+{
+  "id": "EXO.34.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte Sinai",
+      "versos": [
+        "34:2",
+        "34:4"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As segundas tábuas",
+      "texto": "As primeiras tábuas de pedra foram quebradas por Moisés (32,19); aqui as palavras são escritas por Deus pela segunda vez.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Decalogue",
+      "original": "They were written by God a second time (34:1)."
+    }
+  ],
+  "revisado": false
+}

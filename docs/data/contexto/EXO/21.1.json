@@ -1,0 +1,30 @@
+{
+  "id": "EXO.21.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Seis anos",
+      "texto": "Josefo, que resume as leis de Moisés no livro 4 das Antiguidades, repete esta: quem for vendido a um do seu povo o servirá seis anos e no sétimo sairá livre.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.28",
+      "original": "If any one be sold to one of his own nation, let him serve him six years, and on the seventh let him go free."
+    },
+    {
+      "titulo": "Roubo de homem",
+      "texto": "Também em Josefo o roubo de um homem é punido com a morte (21,16).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.27",
+      "original": "Let death be the punishment for stealing a man"
+    },
+    {
+      "titulo": "O boi que marra",
+      "texto": "Josefo recorda a lei do boi que mata um escravo ou uma escrava: o boi é apedrejado, e o dono paga trinta siclos ao senhor do morto (21,32).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.36",
+      "original": "But if the ox have killed a man-servant, or a maid-servant, let him be stoned; and let the owner of the ox pay thirty shekels 31 to the master of him that was slain"
+    }
+  ],
+  "revisado": false
+}
