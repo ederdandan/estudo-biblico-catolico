@@ -1,0 +1,124 @@
+{
+  "id": "2KI.21.1",
+  "quando": {
+    "ano": -696,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Manassés. O evento cobre 21,1-18.",
+    "fonte": "theographic:event/Reign of Manasseh"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "21:1",
+        "21:4",
+        "21:7",
+        "21:12",
+        "21:13",
+        "21:16",
+        "21:19"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "21:13"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "jardim de Oza",
+      "versos": [
+        "21:18",
+        "21:26"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Uzza"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Manassés",
+      "versos": [
+        "21:1",
+        "21:9",
+        "21:11",
+        "21:16",
+        "21:17",
+        "21:18",
+        "21:20"
+      ],
+      "resumo": "Josefo diz que Manassés não poupou nem os profetas, matando alguns deles todos os dias, até Jerusalém ficar inundada de sangue (cf. 21,16).",
+      "original": "nor would he spare the prophets, for he every day slew some of them, till Jerusalem was overflown with blood",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.3.1"
+    },
+    {
+      "nome": "Hafsiba",
+      "versos": [
+        "21:1"
+      ],
+      "resumo": "Mulher de Ezequias e mãe do rei Manassés (21,1).",
+      "original": "The wife of Hezekiah and mother of king Manasseh",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hephzibah 1"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "21:18",
+        "21:19",
+        "21:23",
+        "21:24",
+        "21:25"
+      ],
+      "resumo": "Filho de Manassés e décimo quarto rei de Judá. Foi assassinado pelos seus próprios servos, que conspiraram contra ele (21,23).",
+      "original": "by his own servants, who conspired against him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amon 2"
+    },
+    {
+      "nome": "Messalemet",
+      "versos": [
+        "21:19"
+      ],
+      "resumo": "Filha de Harus, mulher de Manassés e mãe de Amon (21,19).",
+      "original": "the wife of Manasseh, and the mother of Amon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Meshullemeth"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Jardim de Oza",
+      "texto": "Jardim onde foram sepultados Manassés e Amon (21,18.26). Ficava provavelmente perto do palácio do rei em Jerusalém, ou fazia parte dos seus terrenos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uzza",
+      "original": "It was probably near the king’s palace in Jerusalem, or may have formed part of the palace grounds."
+    },
+    {
+      "titulo": "A idade de Manassés",
+      "texto": "Josefo diz que Manassés viveu sessenta e sete anos, reinou cinquenta e cinco e foi sepultado no seu próprio jardim (cf. 21,1.18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.3.2",
+      "original": "When therefore he had lived sixty-seven years, he departed this life, having reigned fifty-five years, and was buried in his own garden"
+    },
+    {
+      "titulo": "A idade de Amon",
+      "texto": "Josefo diz que Amon morreu com vinte e quatro anos de vida, dos quais reinou dois (cf. 21,19).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.4.1",
+      "original": "when he had lived twenty-four years, and of them had reigned two"
+    }
+  ],
+  "revisado": false
+}

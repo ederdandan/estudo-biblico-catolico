@@ -1,0 +1,143 @@
+{
+  "id": "2KI.17.24",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "17:24",
+        "17:26",
+        "17:27",
+        "17:28",
+        "17:29"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Babilônia",
+      "versos": [
+        "17:24",
+        "17:30"
+      ],
+      "ident": "Babylon",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Babylon 1"
+    },
+    {
+      "nome": "Cuta",
+      "versos": [
+        "17:24",
+        "17:30"
+      ],
+      "ident": "Tell Ibrahim",
+      "lat": 32.760028,
+      "lon": 44.612861,
+      "fonte": "openbible:Cuth"
+    },
+    {
+      "nome": "Ava",
+      "versos": [
+        "17:24"
+      ],
+      "ident": "another name for Ivvah",
+      "lat": 34.684722,
+      "lon": 36.690556,
+      "fonte": "openbible:Avva"
+    },
+    {
+      "nome": "Emat",
+      "versos": [
+        "17:24",
+        "17:30"
+      ],
+      "ident": "another name for Hamath 1",
+      "lat": 35.1365,
+      "lon": 36.75,
+      "fonte": "openbible:Hamath-zobah"
+    },
+    {
+      "nome": "Sefarvaim",
+      "versos": [
+        "17:24",
+        "17:31"
+      ],
+      "ident": "another name for Sibraim",
+      "lat": 34.401068,
+      "lon": 36.636361,
+      "fonte": "openbible:Sepharvaim"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "17:28"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Adramelec",
+      "versos": [
+        "17:31"
+      ],
+      "resumo": "Ídolo: uma forma do deus-sol adorada pelos habitantes de Sefarvaim e trazida pelos colonos para a Samaria (17,31).",
+      "original": "a form of the sun-god worshipped by the inhabitants of Sepharvaim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adrammelech 1"
+    },
+    {
+      "nome": "Anamelec",
+      "versos": [
+        "17:31"
+      ],
+      "resumo": "Um dos deuses adorados pela gente de Sefarvaim que colonizou a Samaria (17,31). O nome quer dizer \"Anu é rei\".",
+      "original": "The name means “Anu is king.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Anammelech"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nergel",
+      "texto": "Nergel (17,30) era um dos principais deuses dos assírios e babilônios, deus da guerra e da caça, ligado a Cuta como seu deus tutelar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nergal",
+      "original": "one of the chief gods of the Assyrians and Babylonians (2 Kings 17:30), the god of war and hunting"
+    },
+    {
+      "titulo": "Cuteus e samaritanos",
+      "texto": "Josefo diz que os povos levados para a Samaria eram cinco nações, cada uma com os seus deuses, e que se chamam em hebraico cuteus e em grego samaritanos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.14.3",
+      "original": "and are called in the Hebrew tongue Cutlans, but in the Greek tongue Samaritans"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Babilônia fica a 866,4 km de Samaria.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Babylon 1",
+        "openbible:Samaria 1"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Cuta fica a 30,0 km de Babilônia.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Cuth",
+        "openbible:Babylon 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

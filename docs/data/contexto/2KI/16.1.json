@@ -1,0 +1,174 @@
+{
+  "id": "2KI.16.1",
+  "quando": {
+    "ano": -741,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Acaz.",
+    "fonte": "theographic:event/Reign of Ahaz"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "16:2",
+        "16:5"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "16:5",
+        "16:6",
+        "16:7"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    },
+    {
+      "nome": "Aila",
+      "versos": [
+        "16:6"
+      ],
+      "ident": "Aqaba",
+      "lat": 29.530676,
+      "lon": 34.999999,
+      "fonte": "openbible:Elath"
+    },
+    {
+      "nome": "Assíria",
+      "versos": [
+        "16:7",
+        "16:8",
+        "16:9",
+        "16:10",
+        "16:18"
+      ],
+      "ident": "Assyria",
+      "lat": 36.3594,
+      "lon": 43.1528,
+      "fonte": "openbible:Assyria"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "16:9",
+        "16:10",
+        "16:11",
+        "16:12"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Cirene",
+      "versos": [
+        "16:9"
+      ],
+      "ident": "Der",
+      "lat": 33.123611,
+      "lon": 45.931389,
+      "fonte": "openbible:Kir 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Acaz",
+      "versos": [
+        "16:1",
+        "16:2",
+        "16:5",
+        "16:7",
+        "16:8",
+        "16:10",
+        "16:11",
+        "16:15",
+        "16:16",
+        "16:17",
+        "16:19",
+        "16:20"
+      ],
+      "resumo": "Filho e sucessor de Joatão. Pediu socorro contra Rasin e Faceia a Teglatfalasar, rei da Assíria (16,7-9), para grande dano do seu reino e humilhante sujeição aos assírios.",
+      "original": "to Tiglath-pileser, the king of Assyria, to the great injury of his kingdom and his own humilating subjection to the Assyrians",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahaz 2"
+    },
+    {
+      "nome": "Rasin",
+      "versos": [
+        "16:5",
+        "16:6",
+        "16:9"
+      ],
+      "resumo": "Rei da Síria, que se uniu a Faceia para atacar o reino de Judá (16,5). Damasco foi tomada, Rasin morto pelo rei assírio e o seu povo levado cativo (16,9).",
+      "original": "Damascus was taken, and Rezin was slain in battle by the Assyrian king, and his people carried into captivity",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rezin"
+    },
+    {
+      "nome": "Teglatfalasar",
+      "versos": [
+        "16:7",
+        "16:10"
+      ],
+      "resumo": "Rei da Assíria. Josefo diz que tomou Damasco à força, matou Rasin e estabeleceu em Damasco uma colônia de assírios (cf. 16,9).",
+      "original": "and brought a colony of Assyrians, and planted them in Damascus",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.12.3"
+    },
+    {
+      "nome": "Urias",
+      "versos": [
+        "16:10",
+        "16:11",
+        "16:15",
+        "16:16"
+      ],
+      "resumo": "Sumo sacerdote no tempo de Acaz. A mando do rei, construiu um altar semelhante ao que este vira em Damasco, para ficar no lugar do altar de bronze (16,10-16).",
+      "original": "at whose bidding he constructed an idolatrous altar like one the king had seen at Damascus, to be set up instead of the brazen altar",
+      "origem": "ia+fonte",
+      "fonte": "easton:Urijah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Cirene",
+      "texto": "O MS chama Cirene ao lugar (Kir, no hebraico; o nome quer dizer \"muro\" ou \"fortaleza\") para onde Teglatfalasar levou cativos os sírios depois de tomar Damasco (16,9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kir",
+      "original": "A wall or fortress, a place to which Tiglath-pileser carried the Syrians captive after he had taken the city of Damascus"
+    },
+    {
+      "titulo": "Acaz em Damasco",
+      "texto": "Josefo diz que Acaz levou consigo o ouro e a prata dos tesouros do rei e do templo e foi a Damasco entregá-los ao rei da Assíria, como tinham combinado (cf. 16,8.10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.12.3",
+      "original": "and he carried them with him, and came to Damascus, and gave it to the king of Assyria, according to his agreement"
+    },
+    {
+      "titulo": "A idade de Acaz",
+      "texto": "Josefo diz que Acaz morreu com trinta e seis anos de vida, dos quais reinou dezesseis (cf. 16,2).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.12.3",
+      "original": "having lived thirty-six years, and of them reigned sixteen"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Damasco fica a 217,4 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Damascus",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

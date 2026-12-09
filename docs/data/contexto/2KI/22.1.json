@@ -1,0 +1,129 @@
+{
+  "id": "2KI.22.1",
+  "quando": {
+    "ano": -639,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Josias.",
+    "fonte": "theographic:event/Reign of Josiah"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "22:1",
+        "22:14"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Besecat",
+      "versos": [
+        "22:1"
+      ],
+      "ident": "Ed Dawaimeh",
+      "lat": 31.536874,
+      "lon": 34.913176,
+      "fonte": "openbible:Bozkath"
+    },
+    {
+      "nome": "segundo bairro",
+      "versos": [
+        "22:14"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Second Quarter"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josias",
+      "versos": [
+        "22:1",
+        "22:3"
+      ],
+      "resumo": "Filho e sucessor de Amon. Subiu ao trono com oito anos (22,1). Destaca-se entre todos os reis da linhagem de Davide pela lealdade inabalável ao Senhor (23,25).",
+      "original": "He stands foremost among all the kings of the line of David for unswerving loyalty to Jehovah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Josiah"
+    },
+    {
+      "nome": "Safan",
+      "versos": [
+        "22:3",
+        "22:8",
+        "22:9",
+        "22:10",
+        "22:12",
+        "22:14"
+      ],
+      "resumo": "Escriba ou secretário do rei Josias (22,3). O seu neto Godolias foi governador da Judeia (25,22).",
+      "original": "His grandson Gedaliah was governor of Judea",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shaphan"
+    },
+    {
+      "nome": "Helcias",
+      "versos": [
+        "22:4",
+        "22:8",
+        "22:10",
+        "22:12",
+        "22:14"
+      ],
+      "resumo": "Sumo sacerdote no reinado de Josias. Achou num canto escondido do templo um livro chamado \"livro da lei\" (22,8) e \"livro da aliança\" (23,2).",
+      "original": "he discovered in some hidden corner of the building a book called the “book of the law”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hilkiah 6"
+    },
+    {
+      "nome": "Holda",
+      "versos": [
+        "22:14"
+      ],
+      "resumo": "Profetisa, mulher de Selum. Foi consultada sobre o \"livro da lei\" que o sumo sacerdote Helcias encontrara (22,14-20).",
+      "original": "She was consulted regarding the “book of the law” discovered by the high priest Hilkiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Huldah"
+    },
+    {
+      "nome": "Aicão",
+      "versos": [
+        "22:12",
+        "22:14"
+      ],
+      "resumo": "Filho do secretário Safan e pai de Godolias, governador da Judeia depois da destruição de Jerusalém pelos babilônios (25,22).",
+      "original": "He was the son of Shaphan, the royal secretary, and the father of Gedaliah, governor of Judea after the destruction of Jerusalem by the Babylonians",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahikam"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Segundo bairro",
+      "texto": "Em hebraico mishneh, \"segundo\" (22,14). Pode designar a cidade baixa, construída depois da parte da cidade no monte Sião e cercada por um segundo muro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:College",
+      "original": "It properly means the “second,” and may therefore denote the lower city (Acra), which was built after the portion of the city on Mount Zion, and was enclosed by a second wall."
+    },
+    {
+      "titulo": "O marido de Holda",
+      "texto": "Josefo diz que Selum, marido de Holda, era homem de dignidade e de família ilustre.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.4.2",
+      "original": "which Shallum was a man of dignity, and of an eminent family"
+    },
+    {
+      "titulo": "Aos doze anos",
+      "texto": "Josefo diz que Josias, aos doze anos, já dava provas da sua piedade e justiça.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.4.1",
+      "original": "And when he was twelve years old, he gave demonstrations of his religious and righteous behavior"
+    }
+  ],
+  "revisado": false
+}

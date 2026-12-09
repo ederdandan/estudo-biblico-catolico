@@ -1,0 +1,207 @@
+{
+  "id": "2KI.14.1",
+  "quando": {
+    "ano": -838,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Amasias. O evento cobre 14,1-22.",
+    "fonte": "theographic:event/Reign of Amaziah"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "14:2",
+        "14:13",
+        "14:19",
+        "14:20"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "vale das Salinas",
+      "versos": [
+        "14:7"
+      ],
+      "ident": "Es Sebkha",
+      "lat": 31.050508,
+      "lon": 35.406271,
+      "fonte": "openbible:Valley of Salt"
+    },
+    {
+      "nome": "Betsames",
+      "versos": [
+        "14:11",
+        "14:13"
+      ],
+      "ident": "Tel Bet Shemesh",
+      "lat": 31.750621,
+      "lon": 34.974744,
+      "fonte": "openbible:Beth-shemesh 1"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "14:14",
+        "14:16",
+        "14:23",
+        "14:29"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Laquis",
+      "versos": [
+        "14:19"
+      ],
+      "ident": "Tell ed Duweir",
+      "lat": 31.565278,
+      "lon": 34.849167,
+      "fonte": "openbible:Lachish"
+    },
+    {
+      "nome": "Elat",
+      "versos": [
+        "14:22"
+      ],
+      "ident": "Aqaba",
+      "lat": 29.530676,
+      "lon": 34.999999,
+      "fonte": "openbible:Elath"
+    },
+    {
+      "nome": "Get-Ofer",
+      "versos": [
+        "14:25"
+      ],
+      "ident": "Tel Gat Hefer",
+      "lat": 32.738056,
+      "lon": 35.319722,
+      "fonte": "openbible:Gath-hepher"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "14:28"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Amasias",
+      "versos": [
+        "14:1",
+        "14:8",
+        "14:9",
+        "14:11",
+        "14:13",
+        "14:15",
+        "14:17",
+        "14:18",
+        "14:21",
+        "14:23"
+      ],
+      "resumo": "Filho e sucessor de Joás no trono de Judá. Foi vencido por Joás, rei de Israel, a quem desafiara para a batalha (14,8-14). Morreu em Laquis, para onde fugira, e o seu corpo foi levado a Jerusalém em cima de cavalos (14,19-20).",
+      "original": "He was slain at Lachish, whither he had fled, and his body was brought upon horses to Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amaziah 2"
+    },
+    {
+      "nome": "Joás",
+      "versos": [
+        "14:1",
+        "14:8",
+        "14:9",
+        "14:11",
+        "14:13",
+        "14:15",
+        "14:16",
+        "14:17",
+        "14:23",
+        "14:27"
+      ],
+      "resumo": "Rei de Israel. Josefo diz que, depois de derrubar quatrocentos côvados do muro, entrou em Jerusalém com o seu carro pela brecha (cf. 14,13).",
+      "original": "drove his chariot through the breach into Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.9.3"
+    },
+    {
+      "nome": "Jeroboão",
+      "versos": [
+        "14:16",
+        "14:23",
+        "14:27",
+        "14:28",
+        "14:29"
+      ],
+      "resumo": "Jeroboão II, filho e sucessor de Joás. Estendeu Israel até aos seus antigos limites (14,25). O seu reinado de quarenta e um anos foi o mais próspero que Israel conhecera até então.",
+      "original": "His reign of forty-one years was the most prosperous that Israel had ever known as yet.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeroboam 2"
+    },
+    {
+      "nome": "Jonas",
+      "versos": [
+        "14:25"
+      ],
+      "resumo": "Filho de Amati, de Get-Ofer. Profeta de Israel, predisse a restauração dos antigos limites do reino (14,25-27).",
+      "original": "He was a prophet of Israel, and predicted the restoration of the ancient boundaries",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonah"
+    },
+    {
+      "nome": "Azarias",
+      "versos": [
+        "14:21"
+      ],
+      "resumo": "Filho de Amasias, a quem o povo fez rei de Judá em lugar do pai (14,21).",
+      "original": "One of Amaziah’s sons, whom the people made king of Judah in his father’s stead",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uzziah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A profecia de Jonas",
+      "texto": "Josefo diz que Jonas predisse a Jeroboão que venceria os sírios e alargaria o reino, ao norte até à cidade de Emat e ao sul até ao lago Asfaltite (o mar Morto).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.10.1",
+      "original": "enlarge the bounds of his kingdom on the northern parts to the city Hamath, and on the southern to the lake Asphaltitis"
+    },
+    {
+      "titulo": "Betsames",
+      "texto": "Foi o lugar do encontro entre Joás, rei de Israel, e Amasias, rei de Judá, em que este ficou prisioneiro (14,11.13). Pelas coordenadas do OpenBible, Betsames fica a 24,7 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Beth-shemesh 1",
+        "openbible:Beth-shemesh 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "It was the scene of an encounter between Jehoash, king of Israel, and Amaziah, king of Judah, in which the latter was made prisoner"
+    },
+    {
+      "titulo": "Elat",
+      "texto": "Cidade da Idumeia, no golfo oriental do mar Vermelho. Esteve nos domínios de Salomão, mas depois se revoltou; foi recuperada e mantida por algum tempo no reinado de Ozias (14,22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elath",
+      "original": "It was, however, recovered and held for a time under king Uzziah"
+    },
+    {
+      "titulo": "Get-Ofer",
+      "texto": "Cidade da Baixa Galileia, a cerca de 5 milhas (uns 8 km) de Nazaré; terra natal de Jonas (14,25).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gath-hepher",
+      "original": "a town of Lower Galilee, about 5 miles from Nazareth; the birthplace of Jonah"
+    }
+  ],
+  "revisado": false
+}

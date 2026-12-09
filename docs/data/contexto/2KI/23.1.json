@@ -1,0 +1,192 @@
+{
+  "id": "2KI.23.1",
+  "quando": {
+    "ano": -639,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Josias.",
+    "fonte": "theographic:event/Reign of Josiah"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "23:1",
+        "23:2",
+        "23:4",
+        "23:5",
+        "23:6",
+        "23:8",
+        "23:9",
+        "23:13",
+        "23:20",
+        "23:23",
+        "23:24",
+        "23:27",
+        "23:30"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Cedron",
+      "versos": [
+        "23:4",
+        "23:6",
+        "23:12"
+      ],
+      "ident": "Kidron River",
+      "lat": 31.780278,
+      "lon": 35.24,
+      "fonte": "openbible:Kidron"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "23:4",
+        "23:15",
+        "23:16",
+        "23:17",
+        "23:19"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "23:8"
+      ],
+      "ident": "Jaba",
+      "lat": 31.8575,
+      "lon": 35.261111,
+      "fonte": "openbible:Geba 1"
+    },
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "23:8"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Tofet",
+      "versos": [
+        "23:10"
+      ],
+      "ident": "in the Valley of Hinnom",
+      "lat": 31.769167,
+      "lon": 35.228056,
+      "fonte": "openbible:Topheth"
+    },
+    {
+      "nome": "vale do filho de Enom",
+      "versos": [
+        "23:10"
+      ],
+      "ident": "Hinnom Valley",
+      "lat": 31.769167,
+      "lon": 35.228056,
+      "fonte": "openbible:Valley of Hinnom"
+    },
+    {
+      "nome": "Magedo",
+      "versos": [
+        "23:29",
+        "23:30"
+      ],
+      "ident": "Tel Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Megiddo"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Josias",
+      "versos": [
+        "23:16",
+        "23:19",
+        "23:23",
+        "23:24",
+        "23:28",
+        "23:29",
+        "23:30"
+      ],
+      "resumo": "Josefo diz que Josias foi também ter com os israelitas que tinham escapado ao cativeiro dos assírios e os persuadiu a deixar as práticas ímpias (cf. 23,19).",
+      "original": "Josiah went also to such other Israelites as had escaped captivity and slavery under the Assyrians",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.4.5"
+    },
+    {
+      "nome": "Moloc",
+      "versos": [
+        "23:10"
+      ],
+      "resumo": "Deus nacional dos amonitas, a quem se sacrificavam crianças pelo fogo (23,10).",
+      "original": "the name of the national god of the Ammonites, to whom children were sacrificed by fire",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moloch"
+    },
+    {
+      "nome": "Camos",
+      "versos": [
+        "23:13"
+      ],
+      "resumo": "Deus dos moabitas. O seu culto, a \"abominação de Moab\", foi introduzido em Jerusalém por Salomão e abolido por Josias (23,13).",
+      "original": "was introduced at Jerusalem by Solomon (1 Kings 11:7), but was abolished by Josiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chemosh"
+    },
+    {
+      "nome": "Faraó Necao",
+      "versos": [
+        "23:29"
+      ],
+      "resumo": "Rei do Egipto, filho e sucessor de Psamético, contemporâneo de Josias (23,29).",
+      "original": "An Egyptian king, the son and successor of Psammetichus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Necho II"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tofet",
+      "texto": "Parte do vale de Enom (23,10). O nome viria do hebraico toph, \"tambor\", porque o barulho desse instrumento abafaria os gritos das crianças ali sacrificadas; ou de uma palavra que quer dizer \"queimar\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tophet",
+      "original": "because the cries of children here sacrificed by the priests of Moloch were drowned by the noise of such an instrument"
+    },
+    {
+      "titulo": "A profecia de Betel",
+      "texto": "Josefo diz que a predição feita a Jeroboão sobre o altar de Betel se cumpriu trezentos e sessenta e um anos depois (cf. 23,15-18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.4.4",
+      "original": "And it happened that those predictions took effect after three hundred and sixty-one years."
+    },
+    {
+      "titulo": "Desde Samuel",
+      "texto": "Josefo diz que não se celebrara festa assim entre os hebreus desde os tempos do profeta Samuel (cf. 23,22).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.4.5",
+      "original": "there had been no other festival thus celebrated by the Hebrews from the times of Samuel the prophet"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Magedo fica a 90,0 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Megiddo",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

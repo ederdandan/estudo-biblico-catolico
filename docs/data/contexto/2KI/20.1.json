@@ -1,0 +1,113 @@
+{
+  "id": "2KI.20.1",
+  "quando": {
+    "ano": -725,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Ezequias.",
+    "fonte": "theographic:event/Reign of Hezekiah"
+  },
+  "lugares": [
+    {
+      "nome": "Babilônia",
+      "versos": [
+        "20:12",
+        "20:14",
+        "20:17",
+        "20:18"
+      ],
+      "ident": "Babylon",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Babylon 1"
+    },
+    {
+      "nome": "Assíria",
+      "versos": [
+        "20:6"
+      ],
+      "ident": "Assyria",
+      "lat": 36.3594,
+      "lon": 43.1528,
+      "fonte": "openbible:Assyria"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ezequias",
+      "versos": [
+        "20:1",
+        "20:3",
+        "20:5",
+        "20:8",
+        "20:10",
+        "20:12",
+        "20:13",
+        "20:14",
+        "20:15",
+        "20:16",
+        "20:19",
+        "20:20",
+        "20:21"
+      ],
+      "resumo": "Josefo diz que o que mais o afligia na doença era não ter filhos e ir morrer sem deixar sucessor; por isso pediu a Deus que lhe prolongasse a vida.",
+      "original": "which was the consideration that he was childless",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.2.1"
+    },
+    {
+      "nome": "Isaías",
+      "versos": [
+        "20:1",
+        "20:4",
+        "20:7",
+        "20:8",
+        "20:9",
+        "20:11",
+        "20:14",
+        "20:16",
+        "20:19"
+      ],
+      "resumo": "Josefo diz que Isaías, seguro de nunca ter escrito nada falso, deixou por escrito em livros todas as suas profecias.",
+      "original": "he wrote down all his prophecies, and left them behind him in books",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.2.2"
+    },
+    {
+      "nome": "Berodac Baladan",
+      "versos": [
+        "20:12"
+      ],
+      "resumo": "Filho de Baladan (20,12). Chefe hereditário dos caldeus, então uma pequena tribo estabelecida nos pântanos da foz do Eufrates. Enviou a Ezequias uma carta e presentes (20,12).",
+      "original": "the hereditary chief of the Chaldeans, a small tribe at that time settled in the marshes at the mouth of the Euphrates",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merodach-baladan"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O relógio de Acaz",
+      "texto": "É o único relógio de sol mencionado na Bíblia (20,11). A palavra hebraica (ma’aloth) é traduzida por \"graus\" ou \"degraus\": seriam provavelmente degraus sobre os quais caía a sombra de uma coluna ou obelisco posto no alto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dial",
+      "original": "The ma’aloth was probably stairs on which the shadow of a column or obelisk placed on the top fell."
+    },
+    {
+      "titulo": "Aliado e amigo",
+      "texto": "Josefo diz que Baladan pedia a Ezequias que fosse seu aliado e amigo, e que Ezequias deu um banquete aos embaixadores e lhes mostrou os seus tesouros (cf. 20,13).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.2.2",
+      "original": "desired he would be his ally and his friend"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Babilônia fica a 868,8 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Babylon 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

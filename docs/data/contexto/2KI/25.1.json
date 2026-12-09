@@ -1,0 +1,194 @@
+{
+  "id": "2KI.25.1",
+  "quando": {
+    "ano": -585,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à tomada de Jerusalém. O evento cobre 25,3-17.",
+    "fonte": "theographic:event/Fall of Jerusalem"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "25:1",
+        "25:2",
+        "25:8",
+        "25:9",
+        "25:10"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Babilônia",
+      "versos": [
+        "25:1",
+        "25:6",
+        "25:7",
+        "25:8",
+        "25:11",
+        "25:13",
+        "25:20",
+        "25:21",
+        "25:22",
+        "25:23",
+        "25:24",
+        "25:27",
+        "25:28",
+        "25:29"
+      ],
+      "ident": "Babylon",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Babylon 1"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "25:5"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Reblata",
+      "versos": [
+        "25:6",
+        "25:20",
+        "25:21"
+      ],
+      "ident": "Rableh",
+      "lat": 34.459547,
+      "lon": 36.572623,
+      "fonte": "openbible:Riblah 1"
+    },
+    {
+      "nome": "Masfa",
+      "versos": [
+        "25:23",
+        "25:25"
+      ],
+      "ident": "Tell en Nasbeh",
+      "lat": 31.885136,
+      "lon": 35.216417,
+      "fonte": "openbible:Mizpah 3"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "25:26"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sedecias",
+      "versos": [
+        "25:2",
+        "25:7"
+      ],
+      "resumo": "Josefo diz que Nabucodonosor, ao recebê-lo, o chamou de perverso e violador do pacto, que esquecera a promessa de guardar o país para ele (cf. 25,6).",
+      "original": "Nebuchadnezzar began to call him a wicked wretch, and a covenant- breaker",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.8.2"
+    },
+    {
+      "nome": "Nabuzardan",
+      "versos": [
+        "25:8",
+        "25:11",
+        "25:20"
+      ],
+      "resumo": "General do exército (\"chefe da guarda\"), o segundo em categoria depois do rei. Teve papel de destaque na direção da tomada de Jerusalém (25,8-20).",
+      "original": "in rank next to the king, who appears prominent in directing affairs at the capture of Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nebuzaradan"
+    },
+    {
+      "nome": "Sofonias",
+      "versos": [
+        "25:18"
+      ],
+      "resumo": "O \"segundo sacerdote\" no reinado de Sedecias. Foi morto pelo rei de Babilônia, com outros judeus cativos, em Reblata, no país de Emat (25,18-21).",
+      "original": "He, along with some other captive Jews, was put to death by the king of Babylon “at Riblah in the land of Hamath”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zephaniah 2"
+    },
+    {
+      "nome": "Godolias",
+      "versos": [
+        "25:22",
+        "25:23",
+        "25:24",
+        "25:25"
+      ],
+      "resumo": "Filho de Aicão e neto de Safan. Depois da destruição de Jerusalém, Nabucodonosor deixou-o a governar o país como seu tributário (25,22).",
+      "original": "Nebuchadnezzar left him to govern the country as tributary to him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gedaliah 4"
+    },
+    {
+      "nome": "Ismael",
+      "versos": [
+        "25:23",
+        "25:25"
+      ],
+      "resumo": "Filho de Natanias, \"de sangue real\". Conspirou contra Godolias e matou-o à traição, com outros (25,25).",
+      "original": "He plotted against Gedaliah, and treacherously put him and others to death.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ishmael 2"
+    },
+    {
+      "nome": "Evilmerodac",
+      "versos": [
+        "25:27"
+      ],
+      "resumo": "Filho e sucessor de Nabucodonosor, rei de Babilônia. Libertou Joaquim, preso havia trinta e sete anos, e \"falou-lhe benignamente\" (25,27-28).",
+      "original": "He released him, and “spoke kindly to him.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Evil-merodach"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dezoito meses",
+      "texto": "Josefo diz que o cerco durou dezoito meses, até os sitiados serem vencidos pela fome e pelos dardos que os inimigos lhes atiravam das torres.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.8.1",
+      "original": "And this siege they endured for eighteen months"
+    },
+    {
+      "titulo": "O sumo sacerdote Josedec",
+      "texto": "Josefo diz que também foi levado acorrentado para Babilônia o sumo sacerdote Josedec, filho de Saraias (cf. 25,18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.8.5",
+      "original": "He also led Josedek the high priest away bound."
+    },
+    {
+      "titulo": "A palavra não cumprida",
+      "texto": "Josefo diz que Evilmerodac contou Joaquim (Jeconias) entre os seus amigos mais íntimos, porque o pai dele não cumprira a palavra dada a Jeconias quando este se entregara voluntariamente.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.11.2",
+      "original": "for his father had not kept his faith with Jeconiah, when he voluntarily delivered up himself to him"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Masfa fica a 12,2 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mizpah 3",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

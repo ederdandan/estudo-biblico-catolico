@@ -1,0 +1,148 @@
+{
+  "id": "2KI.17.1",
+  "quando": {
+    "ano": -729,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Oséias. O evento cobre 17,1-4.",
+    "fonte": "theographic:event/Reign of Hoshea"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "17:1",
+        "17:5",
+        "17:6"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Assíria",
+      "versos": [
+        "17:3",
+        "17:4",
+        "17:5",
+        "17:6",
+        "17:23"
+      ],
+      "ident": "Assyria",
+      "lat": 36.3594,
+      "lon": 43.1528,
+      "fonte": "openbible:Assyria"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "17:4",
+        "17:7"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Haia",
+      "versos": [
+        "17:6"
+      ],
+      "ident": "about 60 km around Halahha",
+      "lat": 36.43173,
+      "lon": 43.19459,
+      "fonte": "openbible:Halah"
+    },
+    {
+      "nome": "Abor",
+      "versos": [
+        "17:6"
+      ],
+      "ident": "Khabur River",
+      "lat": 35.130298,
+      "lon": 40.427284,
+      "fonte": "openbible:Habor"
+    },
+    {
+      "nome": "Gozan",
+      "versos": [
+        "17:6"
+      ],
+      "ident": "Tell Halaf",
+      "lat": 36.826785,
+      "lon": 40.03967,
+      "fonte": "openbible:Gozan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Oséias",
+      "versos": [
+        "17:1",
+        "17:3",
+        "17:4",
+        "17:6"
+      ],
+      "resumo": "Filho de Ela, o último rei de Israel. Conspirou contra Faceia, o seu predecessor, e matou-o (15,30).",
+      "original": "He conspired against and slew his predecessor, Pekah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hoshea 3"
+    },
+    {
+      "nome": "Salmanasar",
+      "versos": [
+        "17:3"
+      ],
+      "resumo": "Rei assírio. Fez guerra a Oséias, rei de Israel, subjugou-o e obrigou-o a pagar um tributo anual (17,3).",
+      "original": "He made war against Hoshea, the king of Israel, whom he subdued and compelled to pay an annual tribute.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shalman"
+    },
+    {
+      "nome": "Sua",
+      "versos": [
+        "17:4"
+      ],
+      "resumo": "Rei etíope que pôs o Egipto sob o seu domínio. Oséias pediu-lhe ajuda contra o rei assírio Salmanasar (17,4).",
+      "original": "an Ethiopian king who brought Egypt under his sway",
+      "origem": "ia+fonte",
+      "fonte": "easton:So"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Para a Média e a Pérsia",
+      "texto": "Josefo diz que Salmanasar destruiu por completo o governo dos israelitas e transferiu todo o povo para a Média e a Pérsia (cf. 17,6: \"cidades dos Medos\").",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.14.1",
+      "original": "quite demolished the government of the Israelites, and transplanted all the people into Media and Persia"
+    },
+    {
+      "titulo": "O cerco de Tiro",
+      "texto": "Josefo cita o historiador Menandro, que traduziu para o grego os arquivos de Tiro: Salmanasar também fez guerra a Tiro, e os tírios aguentaram cinco anos de cerco bebendo a água dos poços que tinham cavado.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.14.2",
+      "original": "This continued for five years; and still the Tyrians bore the siege, and drank of the water they had out of the wells they dug."
+    },
+    {
+      "titulo": "Haia",
+      "texto": "Distrito da Média para onde os reis assírios levaram israelitas cativos (17,6; 18,11).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Halah",
+      "original": "A district of Media to which captive Israelites were transported by the Assyrian kings"
+    },
+    {
+      "titulo": "Gozan",
+      "texto": "Região da Mesopotâmia, junto do rio Habor, afluente do Eufrates. Pelas coordenadas do OpenBible, Gozan fica a 672,8 km de Samaria.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gozan",
+        "openbible:Gozan",
+        "openbible:Samaria 1"
+      ],
+      "original": "It was situated in Mesopotamia, on the river Habor"
+    }
+  ],
+  "revisado": false
+}

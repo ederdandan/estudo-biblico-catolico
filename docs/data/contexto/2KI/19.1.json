@@ -1,0 +1,182 @@
+{
+  "id": "2KI.19.1",
+  "quando": {
+    "ano": -725,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Ezequias.",
+    "fonte": "theographic:event/Reign of Hezekiah"
+  },
+  "lugares": [
+    {
+      "nome": "Lobna",
+      "versos": [
+        "19:8"
+      ],
+      "ident": "Tell Bornat",
+      "lat": 31.629897,
+      "lon": 34.873472,
+      "fonte": "openbible:Libnah 1"
+    },
+    {
+      "nome": "Laquis",
+      "versos": [
+        "19:8"
+      ],
+      "ident": "Tell ed Duweir",
+      "lat": 31.565278,
+      "lon": 34.849167,
+      "fonte": "openbible:Lachish"
+    },
+    {
+      "nome": "Etiópia",
+      "versos": [
+        "19:9"
+      ],
+      "ident": "Cush 1",
+      "lat": 16.935139,
+      "lon": 33.75075,
+      "fonte": "openbible:Cush 1"
+    },
+    {
+      "nome": "Gozan",
+      "versos": [
+        "19:12"
+      ],
+      "ident": "Tell Halaf",
+      "lat": 36.826785,
+      "lon": 40.03967,
+      "fonte": "openbible:Gozan"
+    },
+    {
+      "nome": "Haran",
+      "versos": [
+        "19:12"
+      ],
+      "ident": "Harran",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Haran"
+    },
+    {
+      "nome": "Resef",
+      "versos": [
+        "19:12"
+      ],
+      "ident": "Resafa",
+      "lat": 35.627778,
+      "lon": 38.756389,
+      "fonte": "openbible:Rezeph"
+    },
+    {
+      "nome": "Telassar",
+      "versos": [
+        "19:12"
+      ],
+      "ident": "Til Barsip",
+      "lat": 36.7014,
+      "lon": 38.0865,
+      "fonte": "openbible:Telassar"
+    },
+    {
+      "nome": "Nínive",
+      "versos": [
+        "19:36"
+      ],
+      "ident": "Nineveh",
+      "lat": 36.3594,
+      "lon": 43.1528,
+      "fonte": "openbible:Nineveh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Isaías",
+      "versos": [
+        "19:2",
+        "19:5",
+        "19:6",
+        "19:20"
+      ],
+      "resumo": "Filho de Amós. Exerceu o ofício de profeta nos reinados de Ozias (Azarias), Joatão, Acaz e Ezequias.",
+      "original": "He exercised the functions of his office during the reigns of Uzziah (or Azariah), Jotham, Ahaz, and Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Isaiah 1"
+    },
+    {
+      "nome": "Senaquerib",
+      "versos": [
+        "19:16",
+        "19:20",
+        "19:36"
+      ],
+      "resumo": "Josefo diz que Senaquerib cercava Pelúsio, no Egipto, e levantou o cerco ao saber que Taraca, rei dos etíopes, vinha com grandes forças em socorro dos egípcios (cf. 19,9).",
+      "original": "heard that Tirhaka, king of the Ethiopians, was coming and bringing great forces to aid the Egyptians",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.1.4"
+    },
+    {
+      "nome": "Taraca",
+      "versos": [
+        "19:9"
+      ],
+      "resumo": "Antes de reinar no Egipto, fora rei da Etiópia, que com o Egipto formava então uma só nação (19,9). Foi um grande guerreiro, de quem pouco se sabe.",
+      "original": "He was a great warrior, and but little is known of him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tirhakah"
+    },
+    {
+      "nome": "Serasar",
+      "versos": [
+        "19:37"
+      ],
+      "resumo": "Filho de Senaquerib, rei da Assíria. Com o irmão Adrameleque assassinou o pai, e depois fugiram para a terra da Armênia (19,37).",
+      "original": "He and his brother Adrammelech murdered their father, and then fled into the land of Armenia",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sharezer"
+    },
+    {
+      "nome": "Assaradão",
+      "versos": [
+        "19:37"
+      ],
+      "resumo": "Sucessor de Senaquerib (19,37). Fora isto, a Escritura só diz dele que estabeleceu colonos na Samaria (Esd 4,2).",
+      "original": "Nothing further is recorded of him in Scripture, except that he settled certain colonists in Samaria",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esarhaddon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nesroque",
+      "texto": "Deus assírio. Senaquerib foi morto no templo deste ídolo (19,37).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nisroch",
+      "original": "Sennacherib was killed in the temple of this idol"
+    },
+    {
+      "titulo": "Os ratos de Heródoto",
+      "texto": "Josefo cita Heródoto, que conta que, no cerco de Pelúsio, uma multidão de ratos roeu numa só noite os arcos e o resto das armas dos assírios; Josefo nota que Heródoto chama a Senaquerib rei dos árabes, e não dos assírios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.1.4",
+      "original": "a multitude of mice gnawed to pieces in one night both the bows and the rest of the armor of the Assyrians"
+    },
+    {
+      "titulo": "Uma peste",
+      "texto": "Josefo atribui a morte dos cento e oitenta e cinco mil (19,35) a uma peste que Deus mandou sobre o exército assírio.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.1.5",
+      "original": "for God had sent a pestilential distemper upon his army"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Lobna fica a 7,5 km de Laquis.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Libnah 1",
+        "openbible:Lachish"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

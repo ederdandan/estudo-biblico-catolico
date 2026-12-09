@@ -1,0 +1,205 @@
+{
+  "id": "2KI.23.31",
+  "quando": {
+    "ano": -608,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Joacaz, filho de Josias. O evento cobre 23,31-35.",
+    "fonte": "theographic:event/Reign of Jehoahaz (Shallum)"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "23:31",
+        "23:33",
+        "23:36",
+        "24:4",
+        "24:8",
+        "24:10",
+        "24:14",
+        "24:15",
+        "24:18",
+        "24:20"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Lobna",
+      "versos": [
+        "23:31",
+        "24:18"
+      ],
+      "ident": "Tell Bornat",
+      "lat": 31.629897,
+      "lon": 34.873472,
+      "fonte": "openbible:Libnah 1"
+    },
+    {
+      "nome": "Rebla",
+      "versos": [
+        "23:33"
+      ],
+      "ident": "Rableh",
+      "lat": 34.459547,
+      "lon": 36.572623,
+      "fonte": "openbible:Riblah 1"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "23:34",
+        "24:7"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Babilônia",
+      "versos": [
+        "24:1",
+        "24:7",
+        "24:10",
+        "24:11",
+        "24:12",
+        "24:15",
+        "24:16",
+        "24:17",
+        "24:20"
+      ],
+      "ident": "Babylon",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Babylon 1"
+    },
+    {
+      "nome": "torrente do Egipto",
+      "versos": [
+        "24:7"
+      ],
+      "ident": "Wadi al Arish",
+      "lat": 31.145708,
+      "lon": 33.80649,
+      "fonte": "openbible:Brook of Egypt"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "24:7"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joacaz",
+      "versos": [
+        "23:31",
+        "23:34"
+      ],
+      "resumo": "Filho de Josias. Reinou três meses sobre Judá; deposto por Faraó Necao, foi levado prisioneiro para o Egipto, onde morreu no cativeiro (23,31-34).",
+      "original": "was deposed by Pharaoh-Necho from the throne, and carried away prisoner into Egypt, where he died in captivity",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoahaz 3"
+    },
+    {
+      "nome": "Amital",
+      "versos": [
+        "23:31",
+        "24:18"
+      ],
+      "resumo": "Filha de Jeremias de Lobna, mulher do rei Josias e mãe dos reis Joacaz e Sedecias (23,31; 24,18).",
+      "original": "the daughter of Jeremiah of Libnah, wife of king Josiah, and mother of king Jehoahaz",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hamutal"
+    },
+    {
+      "nome": "Joaquim",
+      "versos": [
+        "23:34",
+        "23:35",
+        "23:36",
+        "24:1",
+        "24:5",
+        "24:6",
+        "24:19"
+      ],
+      "resumo": "Filho de Josias, chamado antes Eliacim. Faraó Necao depôs Joacaz, pôs Eliacim no trono em seu lugar e mudou-lhe o nome para Joaquim (23,34).",
+      "original": "setting Eliakim on the throne in his stead, and changing his name to Jehoiakim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoiakim"
+    },
+    {
+      "nome": "Nabucodonosor",
+      "versos": [
+        "24:1",
+        "24:10",
+        "24:11"
+      ],
+      "resumo": "Rei de Babilônia, filho e sucessor de Nabopolassar. Foi o maior e mais poderoso de todos os reis babilônios.",
+      "original": "He was the greatest and most powerful of all the Babylonian kings.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nebuchadnezzar"
+    },
+    {
+      "nome": "Joaquim",
+      "versos": [
+        "24:6",
+        "24:8",
+        "24:12",
+        "24:15"
+      ],
+      "resumo": "Filho do rei Joaquim e com o mesmo nome no MS (24,6-15); noutros livros é chamado Jeconias. Sucedeu-lhe o tio, Matanias, chamado Sedecias (24,17).",
+      "original": "He is also called Jeconiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoiachin"
+    },
+    {
+      "nome": "Sedecias",
+      "versos": [
+        "24:17",
+        "24:18",
+        "24:20"
+      ],
+      "resumo": "Último rei de Judá, filho de Josias e de Amital. Chamava-se Matanias; Nabucodonosor, ao pô-lo no trono como sucessor de Joaquim, mudou-lhe o nome para Sedecias (24,17-18).",
+      "original": "His original name was Mattaniah; but when Nebuchadnezzar placed him on the throne as the successor to Jehoiachin he changed his name to Zedekiah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zedekiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Rebla",
+      "texto": "Cidade antiga na fronteira norte da Palestina, a 35 milhas (uns 56 km) a nordeste de Baalbek, na margem oriental do Orontes. Ali acampou Necao depois de vencer o exército de Josias em Magedo, e ali teve Nabucodonosor o seu quartel-general (23,33; 25,6). Pelas coordenadas do OpenBible, Rebla fica a 323,3 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Riblah",
+        "openbible:Riblah 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "Here Nebuchadnezzar had his head-quarters in his campaign against Jerusalem, and here also Necho fixed his camp after he had routed Josiah’s army at Megiddo"
+    },
+    {
+      "titulo": "Até Pelúsio",
+      "texto": "Josefo diz que Nabucodonosor venceu Necao junto ao Eufrates, em Carquemis, passou o rio e tomou toda a Síria até Pelúsio, exceto a Judeia (cf. 24,7).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.6.1",
+      "original": "So the king of Babylon passed over Euphrates, and took all Syria, as far as Pelusium, excepting Judea."
+    },
+    {
+      "titulo": "Para poupar a cidade",
+      "texto": "Josefo diz que Joaquim, filho de Joaquim, era de índole branda e justa e não quis ver a cidade em perigo por sua causa; por isso se entregou com a mãe e os parentes aos generais babilônios (cf. 24,12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.7.1",
+      "original": "but because he was of a gentle and just disposition, he did not desire to see the city endangered on his account"
+    }
+  ],
+  "revisado": false
+}

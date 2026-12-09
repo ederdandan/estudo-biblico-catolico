@@ -1,0 +1,203 @@
+{
+  "id": "2KI.18.1",
+  "quando": {
+    "ano": -725,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Ezequias.",
+    "fonte": "theographic:event/Reign of Hezekiah"
+  },
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "18:2",
+        "18:17",
+        "18:22",
+        "18:35"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Laquis",
+      "versos": [
+        "18:14",
+        "18:17"
+      ],
+      "ident": "Tell ed Duweir",
+      "lat": 31.565278,
+      "lon": 34.849167,
+      "fonte": "openbible:Lachish"
+    },
+    {
+      "nome": "Gaza",
+      "versos": [
+        "18:8"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    },
+    {
+      "nome": "Samaria",
+      "versos": [
+        "18:9",
+        "18:10",
+        "18:34"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "campo do Pisoeiro",
+      "versos": [
+        "18:17"
+      ],
+      "ident": "within 500 m of En-rogel",
+      "lat": 31.767198,
+      "lon": 35.235985,
+      "fonte": "openbible:Washer’s Field"
+    },
+    {
+      "nome": "Emat",
+      "versos": [
+        "18:34"
+      ],
+      "ident": "another name for Hamath 1",
+      "lat": 35.1365,
+      "lon": 36.75,
+      "fonte": "openbible:Hamath-zobah"
+    },
+    {
+      "nome": "Arfad",
+      "versos": [
+        "18:34"
+      ],
+      "ident": "Tell Rifat",
+      "lat": 36.4725,
+      "lon": 37.094722,
+      "fonte": "openbible:Arpad"
+    },
+    {
+      "nome": "Sefarvaim",
+      "versos": [
+        "18:34"
+      ],
+      "ident": "another name for Sibraim",
+      "lat": 34.401068,
+      "lon": 36.636361,
+      "fonte": "openbible:Sepharvaim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ezequias",
+      "versos": [
+        "18:1",
+        "18:9",
+        "18:10",
+        "18:13",
+        "18:14",
+        "18:15",
+        "18:16",
+        "18:17",
+        "18:19",
+        "18:22",
+        "18:29",
+        "18:30",
+        "18:31",
+        "18:32",
+        "18:37"
+      ],
+      "resumo": "Filho e sucessor de Acaz no trono de Judá; reinou vinte e nove anos (18,2). Empenhou-se em abolir a idolatria do seu reino.",
+      "original": "He set himself to abolish idolatry from his kingdom",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hezekiah 1"
+    },
+    {
+      "nome": "Senaquerib",
+      "versos": [
+        "18:13"
+      ],
+      "resumo": "Filho de Sargão, a quem sucedeu no trono da Assíria. Invadiu Judá e devastou a terra por todos os lados, tomando e destruindo muitas cidades (18,13).",
+      "original": "devastated the land on every side, taking and destroying many cities",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sennacherib"
+    },
+    {
+      "nome": "o copeiro-mor",
+      "versos": [
+        "18:17",
+        "18:19",
+        "18:26",
+        "18:27",
+        "18:28",
+        "18:37"
+      ],
+      "resumo": "O hebraico diz Rabsaces, título do chefe dos copeiros ou vizir da corte assíria. Foi um dos mensageiros de Senaquerib a Ezequias (18,17-37).",
+      "original": "the name given to the chief cup-bearer or the vizier of the Assyrian court",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rabshakeh"
+    },
+    {
+      "nome": "Eliacim",
+      "versos": [
+        "18:18",
+        "18:26",
+        "18:37"
+      ],
+      "resumo": "Filho de Helcias, mordomo-mor da casa do rei. Foi enviado a receber a mensagem dos assírios invasores e a levá-la a Isaías (18,18; 19,2).",
+      "original": "The son of Hilkiah, who was sent to receive the message of the invading Assyrians and report it to Isaiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliakim 3"
+    },
+    {
+      "nome": "Joaé",
+      "versos": [
+        "18:18",
+        "18:26",
+        "18:37"
+      ],
+      "resumo": "Filho de Asaf, arquivista ou cronista do rei Ezequias (18,18.26.37).",
+      "original": "The son of Asaph, and “recorder” (q.v.) or chronicler to King Hezekiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joah 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Noestan",
+      "texto": "Nome de desprezo (\"coisa de bronze\") que Ezequias deu à serpente que Moisés fizera no deserto, quando os israelitas passaram a tratá-la como ídolo e a queimar-lhe incenso (18,4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nehushtan",
+      "original": "a name of contempt given to the serpent Moses had made in the wilderness"
+    },
+    {
+      "titulo": "A promessa quebrada",
+      "texto": "Josefo diz que Senaquerib jurou aos embaixadores que, recebidos os trezentos talentos de prata e os trinta de ouro, se retiraria sem fazer mal; recebeu o dinheiro e não cumpriu o que prometera (cf. 18,14-17).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.1.1",
+      "original": "Accordingly, the Assyrian king took it, and yet had no regard to what he had promised"
+    },
+    {
+      "titulo": "Em hebraico",
+      "texto": "Josefo diz que o copeiro-mor falou em hebraico porque conhecia bem essa língua (cf. 18,26-28).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 10.1.2",
+      "original": "for he was skillful in that language"
+    },
+    {
+      "titulo": "Campo do Pisoeiro",
+      "texto": "Lugar perto de Jerusalém, à beira da estrada a oeste da cidade, não longe da \"piscina superior\" (18,17). Ali os pisoeiros exerciam o seu ofício.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Fuller’s field",
+      "original": "Here the fullers pursued their occupation."
+    }
+  ],
+  "revisado": false
+}

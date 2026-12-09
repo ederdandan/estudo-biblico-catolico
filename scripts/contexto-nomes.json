@@ -119,7 +119,10 @@
     "James (Son of Zebedee)": "Tiago",
     "Janna": "Jane",
     "Jared": "Jared",
-    "Jehoiachin": "Jeconias",
+    "Jehoiachin": [
+      "Jeconias",
+      "Joaquim"
+    ],
     "Jehoiada": [
       "Joiada",
       "Jojada"
@@ -261,7 +264,10 @@
     "Timaeus": "Timeu",
     "Uri": "Uri",
     "Uriah": "Urias",
-    "Uzziah": "Ozias",
+    "Uzziah": [
+      "Ozias",
+      "Azarias"
+    ],
     "Wife of Simon": "mulher de Simão",
     "Zacchaeus": "Zaqueu",
     "Zacharias": "Zacarias",
@@ -875,7 +881,51 @@
     "Shimeath": "Semaat",
     "Jehozabad": "Jozabad",
     "Shimrith": "Somer",
-    "Amaziah": "Amasias"
+    "Amaziah": "Amasias",
+    "Zachariah": "Zacarias",
+    "Shallum": "Selum",
+    "Menahem": "Manaem",
+    "Tilgath-pilneser": [
+      "Ful",
+      "Teglatfalasar"
+    ],
+    "Pekahiah": "Faceias",
+    "Pekah": "Faceia",
+    "Rezin": "Rasin",
+    "Urijah": "Urias",
+    "Hoshea": "Oséias",
+    "Shalmaneser": "Salmanasar",
+    "So": "Sua",
+    "Adrammelech": [
+      "Adramelec",
+      "Adrameleque"
+    ],
+    "Anammelech": "Anamelec",
+    "Sennacherib": "Senaquerib",
+    "Rabshakeh": "copeiro-mor",
+    "Joah": "Joaé",
+    "Hilkiah": "Helcias",
+    "Tirhakah": "Taraca",
+    "Sharezer": "Serasar",
+    "Esar-haddon": "Assaradão",
+    "Baladan": [
+      "Baladan",
+      "Berodac Baladan"
+    ],
+    "Hephzi-bah": "Hafsiba",
+    "Meshullemeth": "Messalemet",
+    "Shaphan": "Safan",
+    "Huldah": "Holda",
+    "Ahikam": "Aicão",
+    "Pharaoh-nechoh": "Faraó Necao",
+    "Hamutal": "Amital",
+    "Jehoiakim": "Joaquim",
+    "Nebuchadnezzar": "Nabucodonosor",
+    "Nebuzar-adan": "Nabuzardan",
+    "Zephaniah": "Sofonias",
+    "Gedaliah": "Godolias",
+    "Ishmael": "Ismael",
+    "Evil-merodach": "Evilmerodac"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1605,21 +1655,34 @@
     "Tiphsah": "Tapsa",
     "Gebal": "Gíblios",
     "House of the Forest of Lebanon": "Casa do Bosque do Líbano",
-    "Brook of Egypt": "rio do Egipto",
+    "Brook of Egypt": [
+      "rio do Egipto",
+      "torrente do Egipto"
+    ],
     "Cabul": "terra de Cabul",
     "Lower Beth-horon": "Betoron-a-Baixa",
     "Baalath": "Balaat",
     "Ezion-geber": "Asiongaber",
-    "Elath": "Ailat",
+    "Elath": [
+      "Ailat",
+      "Elat",
+      "Aila"
+    ],
     "Eloth": "Ailat",
     "Ophir": "Ofir",
     "Sheba": "Sabá",
     "Kue": "Coa",
     "Zeredah": "Sareda",
-    "Abel-beth-maacah": "Abelcasa de Maaca",
+    "Abel-beth-maacah": [
+      "Abelcasa de Maaca",
+      "Abel-Bet-Maca"
+    ],
     "Chinneroth": "Cenerot",
     "Chinnereth": "Cenerot",
-    "Ijon": "Alon",
+    "Ijon": [
+      "Alon",
+      "Aion"
+    ],
     "Gibbethon": "Gebeton",
     "Tishbe": "Tesbita",
     "Cherith": "Carit",
@@ -1634,6 +1697,32 @@
     "Ibleam": "Jeblaam",
     "Beth-eked": "cabana de pastores",
     "Sur": "Sur",
-    "Silla": "Sela"
+    "Silla": "Sela",
+    "Gath-hepher": "Get-Ofer",
+    "Kir": "Cirene",
+    "Halah": "Haia",
+    "Habor": [
+      "Abor",
+      "Habor"
+    ],
+    "Gozan": "Gozan",
+    "Cuthah": "Cuta",
+    "Cuth": "Cuta",
+    "Avva": "Ava",
+    "Sepharvaim": "Sefarvaim",
+    "Arpad": "Arfad",
+    "Field": "campo do Pisoeiro",
+    "Rezeph": "Resef",
+    "Telassar": "Telassar",
+    "Cush": "Etiópia",
+    "Uzza": "jardim de Oza",
+    "Bozkath": "Besecat",
+    "Second Quarter": "segundo bairro",
+    "Topheth": "Tofet",
+    "Valley of the Son of Hinnom": "vale do filho de Enom",
+    "Riblah": [
+      "Rebla",
+      "Reblata"
+    ]
   }
 }

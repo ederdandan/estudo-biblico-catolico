@@ -1,0 +1,258 @@
+{
+  "id": "2KI.15.1",
+  "quando": {
+    "ano": -809,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Azarias (Ozias). O evento cobre 15,1-7.",
+    "fonte": "theographic:event/Reign of Uzziah"
+  },
+  "lugares": [
+    {
+      "nome": "Samaria",
+      "versos": [
+        "15:8",
+        "15:13",
+        "15:14",
+        "15:17",
+        "15:23",
+        "15:25",
+        "15:27"
+      ],
+      "ident": "Samaria",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Samaria 1"
+    },
+    {
+      "nome": "Tersa",
+      "versos": [
+        "15:14",
+        "15:16"
+      ],
+      "ident": "Tell el Farah",
+      "lat": 32.2874,
+      "lon": 35.3378,
+      "fonte": "openbible:Tirzah"
+    },
+    {
+      "nome": "Assíria",
+      "versos": [
+        "15:19",
+        "15:20",
+        "15:29"
+      ],
+      "ident": "Assyria",
+      "lat": 36.3594,
+      "lon": 43.1528,
+      "fonte": "openbible:Assyria"
+    },
+    {
+      "nome": "Aion",
+      "versos": [
+        "15:29"
+      ],
+      "ident": "Tell Dibbine",
+      "lat": 33.345278,
+      "lon": 35.59,
+      "fonte": "openbible:Ijon"
+    },
+    {
+      "nome": "Abel-Bet-Maca",
+      "versos": [
+        "15:29"
+      ],
+      "ident": "Tel Abel Beth Maacah",
+      "lat": 33.258051,
+      "lon": 35.581007,
+      "fonte": "openbible:Abel-beth-maacah"
+    },
+    {
+      "nome": "Cedes",
+      "versos": [
+        "15:29"
+      ],
+      "ident": "Tel Kedesh",
+      "lat": 33.111638,
+      "lon": 35.529517,
+      "fonte": "openbible:Kedesh 1"
+    },
+    {
+      "nome": "Asor",
+      "versos": [
+        "15:29"
+      ],
+      "ident": "Tel Hazor",
+      "lat": 33.018333,
+      "lon": 35.569167,
+      "fonte": "openbible:Hazor 1"
+    },
+    {
+      "nome": "Galileia",
+      "versos": [
+        "15:29"
+      ],
+      "ident": "Galilee",
+      "lat": 32.76,
+      "lon": 35.527,
+      "fonte": "openbible:Galilee 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Azarias (Ozias)",
+      "versos": [
+        "15:1",
+        "15:6",
+        "15:7",
+        "15:8",
+        "15:13",
+        "15:17",
+        "15:23",
+        "15:27",
+        "15:30",
+        "15:32",
+        "15:34"
+      ],
+      "resumo": "Filho de Amasias; o MS chama-o Azarias e, em 15,30-34, Ozias. O seu longo reinado, de cerca de cinquenta e dois anos (15,2), foi dos mais prósperos de Judá.",
+      "original": "His long reign of about fifty-two years",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uzziah 1"
+    },
+    {
+      "nome": "Zacarias",
+      "versos": [
+        "15:8",
+        "15:11"
+      ],
+      "resumo": "Filho de Jeroboão II. Reinou seis meses e foi morto por Selum (15,8-10). Com ele acabou a dinastia de Jeú (cf. 15,12).",
+      "original": "In him the dynasty of Jehu came to an end.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zachariah 1"
+    },
+    {
+      "nome": "Selum",
+      "versos": [
+        "15:10",
+        "15:13",
+        "15:14",
+        "15:15"
+      ],
+      "resumo": "Filho de Jabes, de quem nada mais se sabe. Matou Zacarias e reinou um mês em Samaria (15,10-14).",
+      "original": "The son of Jabesh, otherwise unknown.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shallum 1"
+    },
+    {
+      "nome": "Manaem",
+      "versos": [
+        "15:14",
+        "15:16",
+        "15:17",
+        "15:19",
+        "15:20",
+        "15:21",
+        "15:22",
+        "15:23"
+      ],
+      "resumo": "Josefo diz que Manaem era o general do exército e estava na cidade de Tersa quando soube da morte de Zacarias.",
+      "original": "for Menahem, the general of his army, who was at that time in the city Tirzah",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.11.1"
+    },
+    {
+      "nome": "Ful",
+      "versos": [
+        "15:19"
+      ],
+      "resumo": "Rei assírio. Manaem deu-lhe o enorme tributo de mil talentos de prata (15,19). Poder pagá-lo mostrava a riqueza do pequeno reino de Israel, mesmo naquela época de desordem e mau governo.",
+      "original": "The fact that this tribute could be paid showed the wealthy condition of the little kingdom of Israel even in this age of disorder and misgovernment.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pul 1"
+    },
+    {
+      "nome": "Faceias",
+      "versos": [
+        "15:22",
+        "15:23",
+        "15:26"
+      ],
+      "resumo": "Filho e sucessor de Manaem. Foi assassinado no palácio real de Samaria por Faceia, um dos capitães do seu exército (15,23-26).",
+      "original": "He was murdered in the royal palace of Samaria by Pekah, one of the captains of his army",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pekahiah"
+    },
+    {
+      "nome": "Faceia",
+      "versos": [
+        "15:25",
+        "15:27",
+        "15:29",
+        "15:30",
+        "15:31",
+        "15:32",
+        "15:37"
+      ],
+      "resumo": "Filho de Romelia. Capitão do exército de Faceias, matou-o com a ajuda de um bando de galaaditas e sucedeu-lhe no trono (15,25).",
+      "original": "the son of Remaliah a captain in the army of Pekahiah, king of Israel, whom he slew, with the aid of a band of Gileadites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pekah"
+    },
+    {
+      "nome": "Teglatfalasar",
+      "versos": [
+        "15:29"
+      ],
+      "resumo": "Rei da Assíria. Castigou Faceia tomando-lhe uma parte considerável do reino e levando cativos muitos dos seus habitantes (15,29).",
+      "original": "punished Pekah by taking a considerable portion of his kingdom, and carrying off",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tiglath-Pileser III."
+    },
+    {
+      "nome": "Joatão",
+      "versos": [
+        "15:5",
+        "15:7",
+        "15:30",
+        "15:32",
+        "15:36",
+        "15:38"
+      ],
+      "resumo": "Filho e sucessor de Ozias. Governou no temor de Deus, e o seu reinado foi próspero.",
+      "original": "He ruled in the fear of God, and his reign was prosperous.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jotham 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Trinta dias",
+      "texto": "Josefo diz que Selum não guardou o reino mais de trinta dias (cf. 15,13: \"somente durante um mês\").",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 9.11.1",
+      "original": "kept it no longer than thirty days"
+    },
+    {
+      "titulo": "Tersa",
+      "texto": "Antiga cidade real dos cananeus. Foi a principal residência dos reis de Israel até Amri tomar Samaria. Pelas coordenadas do OpenBible, Tersa fica a 13,5 km de Samaria.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Tirza 1",
+        "openbible:Tirzah",
+        "openbible:Samaria 1"
+      ],
+      "original": "It remained the chief residence of the kings of Israel till Omri took Samaria"
+    },
+    {
+      "titulo": "Abel-Bet-Maca",
+      "texto": "Cidade do norte da Palestina, perto de Dã e de Aion, na tribo de Neftali. Foi cercada por Joab, por Benadad e por Teglatfalasar (15,29). Pelas coordenadas do OpenBible, fica a 115,0 km de Samaria.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Abel-beth-maachah",
+        "openbible:Abel-beth-maacah",
+        "openbible:Samaria 1"
+      ],
+      "original": "It was besieged by Joab (2 Sam. 20:14), by Benhadad (1 Kings 15:20), and by Tiglath-pileser (2 Kings 15:29)"
+    }
+  ],
+  "revisado": false
+}
