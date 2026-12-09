@@ -1,7 +1,10 @@
 {
   "_nota": "Nomes do Theographic e do OpenBible (inglês) → forma do Matos Soares. Uma lista dá variantes: a primeira é a exibida; as outras só servem para conferir o texto (grafias da edição, ex.: Belfagé, Galielia). Conferidos pelo build-contexto.mjs base (avisos quando o nome não aparece na perícope). Revisar à vontade.",
   "pessoas": {
-    "Aaron": "Arão",
+    "Aaron": [
+      "Arão",
+      "Aarão"
+    ],
     "Abel": "Abel",
     "Abiathar": "Abiatar",
     "Abijah": "Abias",
@@ -55,7 +58,10 @@
       "Eliacim",
       "Eliaquim"
     ],
-    "Eliezer": "Eliezer",
+    "Eliezer": [
+      "Eliezer",
+      "Elieser"
+    ],
     "Elijah": "Elias",
     "Elisabeth": "Isabel",
     "Elisha": "Eliseu",
@@ -157,7 +163,10 @@
     "Naaman": "Naaman",
     "Nagge": "Nagé",
     "Nahor (father of Terah)": "Nacor",
-    "Nahshon": "Naasson",
+    "Nahshon": [
+      "Naasson",
+      "Naason"
+    ],
     "Naphtali": "Neftali",
     "Nathan": "Natan",
     "Nathanael": "Natanael",
@@ -517,13 +526,30 @@
     "Kenaz": "Cenez",
     "Omar": "Omar",
     "Potiphar": "Putifar",
-    "Hirah": ["Hirão", "Hiras"],
+    "Hirah": [
+      "Hirão",
+      "Hiras"
+    ],
     "Shuah": "Sue",
     "Onan": "Onan",
     "Shelah": "Sela",
     "Asenath": "Aseneth",
     "Poti-pherah": "Putifar",
-    "Machir": "Maquir"
+    "Machir": "Maquir",
+    "Shiphrah": "Séfoira",
+    "Puah": "Fua",
+    "Jethro": "Jetro",
+    "Zipporah": "Séfora",
+    "Gershom": "Gersão",
+    "Amram": "Amrão",
+    "Elisheba": "Isabel",
+    "Nadab": "Nadab",
+    "Abihu": "Abiu",
+    "Phinehas (Levite)": "Fineias",
+    "Miriam": "Maria",
+    "Hur": "Hur",
+    "Kohath": "Caath",
+    "Pharaoh": "Faraó"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -924,9 +950,27 @@
     "Timnah": "Tamnas",
     "On": "Heliópolis",
     "Goshen": "Gessen",
-    "Rameses": "Ramsés",
+    "Rameses": [
+      "Ramsés",
+      "Ramessés"
+    ],
     "Atad": "eira de Atad",
     "Abel-mizraim": "Pranto do Egito",
-    "Paddan": "Mesopotâmia"
+    "Paddan": "Mesopotâmia",
+    "Pithom": "Fitom",
+    "Raamses": "Ramessés",
+    "Horeb": "Horeb",
+    "Mount Horeb": "Horeb",
+    "Etham": "Etam",
+    "Pi-hahiroth": "Fiairoth",
+    "Migdol": "Magdalum",
+    "Migdol 1": "Magdalum",
+    "Baal-zephon": "Bedsefon",
+    "Marah": "Mara",
+    "Elim": "Elim",
+    "Sin": "deserto de Sin",
+    "Sinai": "Sinai",
+    "Rephidim": "Rafidim",
+    "Massah": "Tentação"
   }
 }

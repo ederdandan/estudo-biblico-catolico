@@ -1,0 +1,63 @@
+{
+  "id": "EXO.10.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "10:2",
+        "10:6",
+        "10:7",
+        "10:12",
+        "10:13",
+        "10:14",
+        "10:15",
+        "10:19"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "10:19"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os gafanhotos",
+      "texto": "O nome hebraico do gafanhoto nesta praga (arbeh) aponta para a \"multidão\". Também esta praga foi anunciada.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague 8",
+      "original": "The Hebrew name of this insect, arbeh, points to the “multitudinous” character of this visitation. Warning was given before this plague came."
+    },
+    {
+      "titulo": "Os que escurecem o sol",
+      "texto": "Os hebreus chamavam aos gafanhotos \"os inumeráveis\", e os árabes \"os que escurecem o sol\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Locust",
+      "original": "the hebrews called them ‘the countless,’ and the Arabs knew them as ‘the darkeners of the sun.’"
+    },
+    {
+      "titulo": "O mar Vermelho",
+      "texto": "O nome hebraico do mar Vermelho é Yam Suph; suph é uma espécie de alga lanosa que o mar lança em abundância nas praias. \"Mar Vermelho\" é o nome que lhe davam os gregos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Red Sea",
+      "original": "The Hebrew name generally given to this sea is Yam Suph. This word suph means a woolly kind of sea-weed, which the sea casts up in great abundance on its shores."
+    }
+  ],
+  "revisado": false
+}

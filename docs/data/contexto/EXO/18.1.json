@@ -1,0 +1,82 @@
+{
+  "id": "EXO.18.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "Madian",
+      "versos": [
+        "18:1"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "18:1",
+        "18:8",
+        "18:9",
+        "18:10"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jetro",
+      "versos": [
+        "18:1",
+        "18:2",
+        "18:5",
+        "18:6",
+        "18:9",
+        "18:10",
+        "18:12"
+      ],
+      "resumo": "Pouco depois da vitória sobre Amalec, veio ao encontro de Moisés, trazendo Séfora e os dois filhos; encontraram-se no \"monte de Deus\".",
+      "original": "While the Israelites were encamped at Sinai, and soon after their victory over Amalek, Jethro came to meet Moses, bringing with him Zipporah and her two sons.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jethro"
+    },
+    {
+      "nome": "Gersão",
+      "versos": [
+        "18:3"
+      ],
+      "resumo": "O nome quer dizer \"expulsão\"; o mais velho dos dois filhos de Moisés nascidos em Madian.",
+      "original": "The elder of the two sons of Moses born to him in Midian (Ex. 2:22; 18:3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gershom 2"
+    },
+    {
+      "nome": "Elieser",
+      "versos": [
+        "18:4"
+      ],
+      "resumo": "O outro filho de Moisés nascido em Madian. Ficou com a mãe e o irmão junto de Jetro quando Moisés voltou ao Egito, e foram restituídos a Moisés quando Jetro soube da saída do Egito.",
+      "original": "One of the two sons of Moses, born during his sojourn in Midian (Ex. 18:4; 1 Chr. 23:15, 17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliezer 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os nomes dos filhos",
+      "texto": "Josefo explica os dois nomes: o primeiro quer dizer, em hebraico, que ele estava numa terra estranha; o segundo, que pela ajuda do Deus dos pais tinha escapado dos egípcios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.13.1",
+      "original": "Now the former of those names, Gersom, in the Hebrew tongue, signifies that he was in a strange land"
+    }
+  ],
+  "revisado": false
+}

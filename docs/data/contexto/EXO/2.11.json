@@ -1,0 +1,95 @@
+{
+  "id": "EXO.2.11",
+  "quando": {
+    "ano": -1530,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à fuga de Moisés (2,15).",
+    "fonte": "theographic:event/Moses Flees Pharaoh"
+  },
+  "lugares": [
+    {
+      "nome": "Madian",
+      "versos": [
+        "2:15",
+        "2:16"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "2:23"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "2:11",
+        "2:14",
+        "2:15",
+        "2:17",
+        "2:21"
+      ],
+      "resumo": "Fugiu do Egito para a terra de Madian e encontrou um novo lar na família do sacerdote de Madian, onde ficou quarenta anos (At 7,30).",
+      "original": "He was providentially led to find a new home with the family of Reuel, where he remained for forty years (Acts 7:30)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Séfora",
+      "versos": [
+        "2:21"
+      ],
+      "resumo": "O nome quer dizer \"pássaro\" (no feminino). Filha do sacerdote de Madian, tornou-se mulher de Moisés.",
+      "original": "A female bird. Reuel’s daughter, who became the wife of Moses (Ex. 2:21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zipporah"
+    },
+    {
+      "nome": "Gersão",
+      "versos": [
+        "2:22"
+      ],
+      "resumo": "O mais velho dos dois filhos que Moisés teve em Madian.",
+      "original": "The elder of the two sons of Moses born to him in Midian (Ex. 2:22; 18:3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gershom 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A guerra da Etiópia",
+      "texto": "Josefo conserva uma tradição em que Moisés, ainda na corte, comandou o exército egípcio contra os etíopes e os venceu; depois os egípcios, por inveja e medo, quiseram matá-lo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Moses",
+        "josefo:Ant 2.11.1"
+      ],
+      "original": "There is a tradition recorded by Josephus that he took a lead in the war which was then waged between Egypt and Ethiopia"
+    },
+    {
+      "titulo": "Os pastores e o poço",
+      "texto": "Josefo explica que, sendo a terra pobre de água, os pastores costumavam apoderar-se dos poços antes dos outros, para que não faltasse água aos seus rebanhos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.11.2",
+      "original": "For that country having but little water, the shepherds used to seize on the wells before others came"
+    },
+    {
+      "titulo": "Madian",
+      "texto": "Os madianitas eram uma tribo árabe nômade; a península do Sinai era o pasto dos seus rebanhos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Midianite",
+      "original": "The peninsula of Sinai was the pasture-ground for their flocks."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,57 @@
+{
+  "id": "EXO.8.20",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "8:21",
+        "8:24"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Gessen",
+      "versos": [
+        "8:22"
+      ],
+      "ident": "Goshen 1",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Goshen 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As moscas",
+      "texto": "Na quarta praga, a palavra hebraica (arob) foi traduzida pelos Setenta por \"mosca-de-cão\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague 4",
+      "original": "The plague of flies (Heb. arob, rendered by the LXX. dog-fly), Ex. 8:21-24."
+    },
+    {
+      "titulo": "Gessen",
+      "texto": "Gessen ficava a leste do Nilo; era chamada também \"terra de Ramessés\", porque as cidades de Fitom e Ramessés estavam dentro dos seus limites.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Goshen 1",
+      "original": "and “the land of Rameses” (47:11; Ex. 12:37), for the towns Pithom and Rameses lay within its borders"
+    },
+    {
+      "titulo": "Animais nunca vistos",
+      "texto": "Josefo diz que Deus encheu o país de várias espécies de bichos daninhos, nunca vistos antes, de modo que a terra ficou sem lavradores.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.3",
+      "original": "for he filled that country full of various sorts of pestilential creatures, with their various properties, such indeed as had never come into the sight of men before"
+    }
+  ],
+  "revisado": false
+}

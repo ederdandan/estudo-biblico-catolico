@@ -1,0 +1,47 @@
+{
+  "id": "EXO.8.16",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "8:16",
+        "8:17"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Mosquitos",
+      "texto": "A palavra hebraica desta terceira praga (kinnim) quer dizer propriamente mosquitos, vindos \"do pó da terra\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague 3",
+      "original": "The plague of lice (Heb. kinnim, properly gnats or mosquitoes; comp. Ps. 78:45; 105:31), “out of the dust of the land” (Ex. 8:16-19)."
+    },
+    {
+      "titulo": "Sem aviso",
+      "texto": "Como a sexta praga, a terceira veio sem aviso.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague 6",
+      "original": "The sixth plague, of “boils and blains,” like the third, was sent without warning (Ex. 9:8-12)."
+    },
+    {
+      "titulo": "Os magos",
+      "texto": "Os magos que reconheceram aqui \"o dedo de Deus\" eram escribas sagrados, intérpretes de presságios.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magicians",
+      "original": "were sacred scribes who acted as interpreters of omens"
+    }
+  ],
+  "revisado": false
+}

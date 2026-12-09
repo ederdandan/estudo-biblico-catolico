@@ -1,0 +1,108 @@
+{
+  "id": "EXO.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "1:1",
+        "1:5",
+        "1:8",
+        "1:15",
+        "1:17",
+        "1:18",
+        "1:19"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Fitom",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Tell er Retaba",
+      "lat": 30.5475,
+      "lon": 31.963611,
+      "fonte": "openbible:Pithom"
+    },
+    {
+      "nome": "Ramessés",
+      "versos": [
+        "1:11"
+      ],
+      "ident": "Qantir",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Rameses"
+    },
+    {
+      "nome": "Nilo",
+      "versos": [
+        "1:22"
+      ],
+      "ident": "Nile River",
+      "lat": 31.4653,
+      "lon": 30.3667,
+      "fonte": "openbible:Nile"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Séfoira",
+      "versos": [
+        "1:15"
+      ],
+      "resumo": "O nome quer dizer \"beleza\"; uma das parteiras de 1,15.",
+      "original": "Beauty, one of the Egyptian midwives (Ex. 1:15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shiphrah"
+    },
+    {
+      "nome": "Fua",
+      "versos": [
+        "1:15"
+      ],
+      "resumo": "Uma das duas parteiras que temeram a Deus e se recusaram a matar os meninos hebreus ao nascerem.",
+      "original": "One of the two midwives who feared God, and refused to kill the Hebrew male children at their birth (Ex. 1:15-21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Puah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Fitom",
+      "texto": "O nome egípcio Pa-Tum quer dizer \"casa de Tum\", o deus-sol. Nas ruínas acharam-se restos de supostos celeiros, e os montes de entulho mostram que a cidade foi construída com tijolos, em parte sem palha.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pithom",
+      "original": "Egyptian, Pa-Tum, “house of Tum,” the sun-god"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Fitom fica a 30,6 km de Ramessés.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Pithom",
+        "openbible:Rameses"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "O rio",
+      "texto": "O Nilo não é nomeado assim na Escritura: o Antigo Testamento o chama muitas vezes simplesmente \"o rio\", como em 1,22.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nile",
+      "original": "or simply “the river” (Gen. 41:1; Ex. 1:22, etc.)"
+    },
+    {
+      "titulo": "O escriba sagrado",
+      "texto": "Josefo conta que um dos escribas sagrados do Egito predisse ao rei o nascimento de um menino israelita que abateria o domínio egípcio; por medo disso o rei mandou lançar ao rio os meninos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.9.2",
+      "original": "One of those sacred scribes, 18 who are very sagacious in foretelling future events truly, told the king, that about this time there would a child be born to the Israelites, who, if he were reared, would bring the Egyptian dominion low"
+    }
+  ],
+  "revisado": false
+}

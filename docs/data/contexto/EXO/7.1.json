@@ -1,0 +1,67 @@
+{
+  "id": "EXO.7.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "7:3",
+        "7:4",
+        "7:5",
+        "7:11"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "7:1",
+        "7:2",
+        "7:6",
+        "7:7",
+        "7:8",
+        "7:9",
+        "7:10",
+        "7:12"
+      ],
+      "resumo": "Era a \"boca\" ou \"profeta\" de Moisés (7,1-2), isto é, falava por ele.",
+      "original": "He was to be the “mouth” or “prophet” of Moses, i.e., was to speak for him",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os magos",
+      "texto": "Os magos do Egito eram escribas sagrados que interpretavam presságios, \"reveladores de coisas secretas\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Magicians",
+      "original": "were sacred scribes who acted as interpreters of omens, or “revealers of secret things.”"
+    },
+    {
+      "titulo": "Janes",
+      "texto": "Janes é um dos egípcios que \"resistiram a Moisés\", segundo 2Tm 3,8, onde aparece com Jambres.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jannes",
+      "original": "One of the Egyptians who “withstood Moses” (2 Tim. 3:8)."
+    },
+    {
+      "titulo": "As varas",
+      "texto": "Josefo conta que o rei chamou Moisés de escravo fugido que voltava com truques e artes mágicas, e mandou os sacerdotes fazerem o mesmo; a vara de Moisés devorou as varas deles, que pareciam dragões.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.13.3",
+      "original": "and devoured the rods of the Egyptians, which seemed to be dragons, until it had consumed them all"
+    }
+  ],
+  "revisado": false
+}

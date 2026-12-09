@@ -1,0 +1,98 @@
+{
+  "id": "EXO.15.22",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "15:22"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    },
+    {
+      "nome": "Sur",
+      "versos": [
+        "15:22"
+      ],
+      "ident": "region around Ar Ruwaysat",
+      "lat": 30.493333,
+      "lon": 32.956667,
+      "fonte": "openbible:Shur"
+    },
+    {
+      "nome": "Mara",
+      "versos": [
+        "15:23",
+        "15:25",
+        "15:27"
+      ],
+      "ident": "Ain Hawarah",
+      "lat": 29.34604,
+      "lon": 32.94284,
+      "fonte": "openbible:Marah"
+    },
+    {
+      "nome": "Elim",
+      "versos": [
+        "15:27"
+      ],
+      "ident": "along Wadi Gharandal",
+      "lat": 29.254722,
+      "lon": 32.915833,
+      "fonte": "openbible:Elim"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "15:26"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Mara",
+      "texto": "Mara é provavelmente a atual Ain Hawarah, onde ainda há várias fontes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Marah",
+      "original": "This was probably the ‘Ain Hawarah, where there are still several springs"
+    },
+    {
+      "titulo": "Elim",
+      "texto": "O nome quer dizer \"árvores\". Foi identificada com o Wady Ghurundel; ali o povo provavelmente ficou bastante tempo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elim",
+      "original": "It has been identified with the Wady Ghurundel"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Mara fica a 10,5 km de Elim.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Marah",
+        "openbible:Elim"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "A água adoçada",
+      "texto": "Josefo conta que Moisés partiu um pau ao meio, no sentido do comprimento, lançou-o no poço e mandou os homens mais fortes tirar água, até que o resto ficou bom de beber; e diz que \"Mar\" quer dizer amargura.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.1.2",
+      "original": "he bid the strongest men among them that stood there, to draw up water"
+    }
+  ],
+  "revisado": false
+}

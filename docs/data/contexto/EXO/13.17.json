@@ -1,0 +1,98 @@
+{
+  "id": "EXO.13.17",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto (13,18).",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "13:17",
+        "13:18"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "13:18"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    },
+    {
+      "nome": "Socoth",
+      "versos": [
+        "13:20"
+      ],
+      "ident": "Tell el Maskhuta",
+      "lat": 30.5527,
+      "lon": 32.099,
+      "fonte": "openbible:Succoth 2"
+    },
+    {
+      "nome": "Etam",
+      "versos": [
+        "13:20"
+      ],
+      "ident": "another name for Pithom",
+      "lat": 30.5475,
+      "lon": 31.963611,
+      "fonte": "openbible:Etham"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "José",
+      "versos": [
+        "13:19"
+      ],
+      "resumo": "A promessa de levar os seus ossos foi cumprida: na saída do Egito os descendentes levaram o corpo durante os quarenta anos no deserto e o sepultaram em Siquem.",
+      "original": "This promise was faithfully observed.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joseph 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A coluna de nuvem",
+      "texto": "A coluna de nuvem era a nuvem de glória que indicava a presença de Deus guiando o povo pelo deserto; ia adiante do povo na marcha e, de noite, tornava-se coluna de fogo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cloud",
+      "original": "Cloud, the pillar of, was the glory-cloud which indicated God’s presence leading the ransomed people through the wilderness (Ex. 13:22; 33:9, 10)."
+    },
+    {
+      "titulo": "Etam",
+      "texto": "Etam talvez seja outro nome de Khetam, \"fortaleza\", no muro que defendia a fronteira do Egito. Foi o terceiro acampamento dos israelitas (Nm 33,6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Etham",
+      "original": "Perhaps another name for Khetam, or “fortress,” on the Shur or great wall of Egypt"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Socoth fica a 13,0 km de Etam.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Succoth 2",
+        "openbible:Etham"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "O caminho dos filisteus",
+      "texto": "Josefo diz que Moisés evitou o caminho da terra dos filisteus, que tinham contendas antigas com os hebreus, para que não soubessem da partida.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.15.3",
+      "original": "As also he led them this way on account of the Philistines, who had quarreled with them, and hated them of old, that by all means they might not know of their departure"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,55 @@
+{
+  "id": "EXO.5.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "5:4",
+        "5:12"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "5:1",
+        "5:4",
+        "5:20"
+      ],
+      "resumo": "Foi fiel à sua missão e esteve ao lado de Moisés em todas as entrevistas com o Faraó.",
+      "original": "He was faithful to his trust, and stood by Moses in all his interviews with Pharaoh.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A palha",
+      "texto": "A palha era usada no fabrico dos tijolos (5,7-18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Straw",
+      "original": "Used in brick-making (Ex. 5:7-18)."
+    },
+    {
+      "titulo": "Tijolos sem palha",
+      "texto": "Nas ruínas de Fitom, uma das cidades-armazéns de 1,11, os tijolos são em parte feitos sem palha.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pithom",
+      "original": "Its immense ruin-heaps show that it was built of bricks, and partly also of bricks without straw."
+    },
+    {
+      "titulo": "De dia e de noite",
+      "texto": "Josefo diz que o rei os fez trabalhar duro nos tijolos durante o dia e juntar a palha à noite.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.13.4",
+      "original": "he made them to work hard at brick-making in the day-time, and to gather chaff in the night"
+    }
+  ],
+  "revisado": false
+}

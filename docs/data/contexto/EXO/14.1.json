@@ -1,0 +1,83 @@
+{
+  "id": "EXO.14.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "Fiairoth",
+      "versos": [
+        "14:2",
+        "14:9"
+      ],
+      "ident": "within 1 km of Baal-zephon",
+      "lat": 30.860556,
+      "lon": 32.171389,
+      "fonte": "openbible:Pi-hahiroth"
+    },
+    {
+      "nome": "Magdalum",
+      "versos": [
+        "14:2"
+      ],
+      "ident": "Tell el Herr",
+      "lat": 30.96478,
+      "lon": 32.49286,
+      "fonte": "openbible:Migdol 1"
+    },
+    {
+      "nome": "Bedsefon",
+      "versos": [
+        "14:2",
+        "14:9"
+      ],
+      "ident": "Tell Defenneh",
+      "lat": 30.860556,
+      "lon": 32.171389,
+      "fonte": "openbible:Baal-zephon"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "14:5",
+        "14:7",
+        "14:8",
+        "14:9",
+        "14:11",
+        "14:12"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Fiairoth",
+      "texto": "O nome quer dizer \"lugar onde crescem os juncos\". Como o estado do istmo de Suez no tempo do Êxodo não se conhece bem, este e os outros acampamentos de Israel no Egito não se podem determinar com certeza.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pi-hahiroth",
+      "original": "The condition of the Isthmus of Suez at the time of the Exodus is not exactly known, and hence this, with the other places mentioned as encampments of Israel in Egypt, cannot be definitely ascertained."
+    },
+    {
+      "titulo": "Bedsefon",
+      "texto": "O nome quer dizer \"Baal do norte\"; era uma cidade egípcia junto do mar, e Baal-zapuna era para os egípcios um lugar de culto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal-zephon",
+      "original": "Baal of the north, an Egyptian town on the shores of the Gulf of Suez"
+    },
+    {
+      "titulo": "O exército",
+      "texto": "Josefo dá ao exército que perseguiu os hebreus seiscentos carros, cinquenta mil cavaleiros e duzentos mil infantes, e diz que os encurralaram entre montanhas e o mar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.15.3",
+      "original": "for the number that pursued after them was six hundred chariots, with fifty thousand horsemen, and two hundred thousand foot-men, all armed"
+    }
+  ],
+  "revisado": false
+}

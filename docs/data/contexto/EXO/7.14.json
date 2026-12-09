@@ -1,0 +1,64 @@
+{
+  "id": "EXO.7.14",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Nilo",
+      "versos": [
+        "7:15",
+        "7:17",
+        "7:18",
+        "7:20",
+        "7:21",
+        "7:24",
+        "7:25"
+      ],
+      "ident": "Nile River",
+      "lat": 31.4653,
+      "lon": 30.3667,
+      "fonte": "openbible:Nile"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "7:19",
+        "7:21",
+        "7:22"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Dez pragas",
+      "texto": "As pragas do Egito foram dez; esta é a primeira.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague",
+      "original": "Plagues of Egypt were ten in number."
+    },
+    {
+      "titulo": "O Nilo",
+      "texto": "O Nilo é formado por dois rios: o Nilo Branco, que nasce no lago Vitória, e o Nilo Azul, que nasce nas montanhas da Abissínia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nile",
+      "original": "It consists of two rivers, the White Nile, which takes its rise in the Victoria Nyanza, and the Blue Nile, which rises in the Abyssinian Mountains."
+    },
+    {
+      "titulo": "Só para os egípcios",
+      "texto": "Josefo acrescenta que a água, além da cor de sangue, causava dores e tormentos a quem a bebia; mas para os hebreus era doce e boa de beber.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.1",
+      "original": "Such was the river to the Egyptians; but it was sweet and fit for drinking to the Hebrews"
+    }
+  ],
+  "revisado": false
+}

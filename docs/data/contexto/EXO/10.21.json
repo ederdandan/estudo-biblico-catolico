@@ -1,0 +1,40 @@
+{
+  "id": "EXO.10.21",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "10:21",
+        "10:22"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Sem aviso",
+      "texto": "A nona praga veio pouco depois da dos gafanhotos, sem aviso especial; não chegou à terra de Gessen.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague 9",
+      "original": "After a short interval the plague of darkness succeeded that of the locusts; and it came without any special warning (Ex. 10:21-29)."
+    },
+    {
+      "titulo": "Três dias",
+      "texto": "Josefo descreve as trevas espessas, que impediam a vista e até a respiração, durante três dias e três noites; e diz que o rei ameaçou cortar a cabeça a Moisés se voltasse.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.5",
+      "original": "threatened to cut off his head if he came any more to trouble him these matters"
+    }
+  ],
+  "revisado": false
+}

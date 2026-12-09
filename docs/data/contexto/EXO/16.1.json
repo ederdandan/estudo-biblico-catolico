@@ -1,0 +1,96 @@
+{
+  "id": "EXO.16.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "deserto de Sin",
+      "versos": [
+        "16:1"
+      ],
+      "ident": "Debbet er Ramleh",
+      "lat": 29.147778,
+      "lon": 33.536667,
+      "fonte": "openbible:Sin"
+    },
+    {
+      "nome": "Elim",
+      "versos": [
+        "16:1"
+      ],
+      "ident": "along Wadi Gharandal",
+      "lat": 29.254722,
+      "lon": 32.915833,
+      "fonte": "openbible:Elim"
+    },
+    {
+      "nome": "Sinai",
+      "versos": [
+        "16:1"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "16:1",
+        "16:3",
+        "16:6",
+        "16:32"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Canaan",
+      "versos": [
+        "16:35"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O maná",
+      "texto": "O nome vem da pergunta \"Que é isto?\" (16,15). Se se guardava para a manhã seguinte, criava bichos; mas, como no sábado não caía, na véspera vinha porção dobrada, que se conservava sem se corromper.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Manna",
+      "original": "If any was kept over till the following morning, it became corrupt with worms; but as on the Sabbath none fell, on the preceding day a double portion was given, and that could be kept over to supply the wants of the Sabbath without becoming corrupt."
+    },
+    {
+      "titulo": "As codornizes",
+      "texto": "Os israelitas receberam codornizes duas vezes: aqui, no deserto de Sin, e depois em Quibrot-Ataava (Nm 11,31). Essas aves passam em multidões incontáveis pelas costas do Mediterrâneo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Quails",
+      "original": "The Israelites were twice relieved in their privation by a miraculous supply of quails, (1) in the wilderness of Sin (Ex. 16:13)"
+    },
+    {
+      "titulo": "O gomor",
+      "texto": "O gomor, décima parte do efi (16,36), equivalia a meio galão de medida seca (uns 2 litros).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Omer",
+      "original": "A handful, one-tenth of an ephah=half a gallon dry measure (Ex. 16:22, 32, 33, 36)=“tenth deal.”"
+    },
+    {
+      "titulo": "\"Man\"",
+      "texto": "Josefo diz que os hebreus chamam a este alimento maná, porque \"man\", na sua língua, é a pergunta \"Que é isto?\"; e que no seu tempo ainda caía naquela região uma chuva de maná.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.1.6",
+      "original": "Now the Hebrews call this food manna: for the particle man, in our language, is the asking of a question."
+    }
+  ],
+  "revisado": false
+}

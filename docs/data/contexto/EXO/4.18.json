@@ -1,0 +1,76 @@
+{
+  "id": "EXO.4.18",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "4:18",
+        "4:19",
+        "4:20",
+        "4:21",
+        "4:24",
+        "4:29"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Madian",
+      "versos": [
+        "4:19"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jetro",
+      "versos": [
+        "4:18"
+      ],
+      "resumo": "Sacerdote de Madian, sogro de Moisés, que o deixou partir para o Egito.",
+      "original": "a prince or priest of Midian",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jethro"
+    },
+    {
+      "nome": "Séfora",
+      "versos": [
+        "4:25"
+      ],
+      "resumo": "Depois do episódio de 4,24-26, ela e os dois filhos foram mandados de volta para junto dos madianitas, onde ficaram até que Moisés os reencontrou (18,2-6).",
+      "original": "In consequence of the event recorded in Ex. 4:24-26, she and her two sons, Gershom and Eliezer, when so far on the way with Moses toward Egypt, were sent back by him to her own kinsfolk, the Midianites, with whom they sojourned till Moses afterwards joined them (18:2-6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zipporah"
+    },
+    {
+      "nome": "Aarão",
+      "versos": [
+        "4:27",
+        "4:28",
+        "4:29",
+        "4:30"
+      ],
+      "resumo": "Foi enviado por Deus ao encontro do irmão, ausente havia muito tempo, para cooperar com ele em tudo o que se exigia para a saída do Egito.",
+      "original": "he was sent by God (Ex. 4:14, 27-30) to meet his long-absent brother, that he might co-operate with him in all that they were required to do in bringing about the Exodus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O encontro",
+      "texto": "Josefo diz que Moisés partiu sabendo que o Faraó do tempo da fuga tinha morrido, e que Aarão o encontrou perto da fronteira; os chefes dos hebreus, a princípio incrédulos, animaram-se ao ver os sinais.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.13.1",
+      "original": "So Moses, when he understood that the Pharaoh, in whose reign he fled away, was dead, asked leave of Raguel to go to Egypt"
+    }
+  ],
+  "revisado": false
+}

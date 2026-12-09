@@ -1,0 +1,83 @@
+{
+  "id": "EXO.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Madian",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    },
+    {
+      "nome": "Horeb",
+      "versos": [
+        "3:1"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "3:7",
+        "3:8",
+        "3:10",
+        "3:11",
+        "3:12"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jetro",
+      "versos": [
+        "3:1"
+      ],
+      "resumo": "O nome quer dizer \"excelência\". Sacerdote de Madian; Moisés foi pastor dos seus rebanhos durante quarenta anos depois do exílio.",
+      "original": "His excellence, or gain, a prince or priest of Midian, who succeeded his father Reuel. Moses spent forty years after his exile from the Egyptian court as keeper of Jethro’s flocks.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jethro"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Horeb",
+      "texto": "Horeb é o nome geral da cordilheira de que o Sinai era um dos picos. É um enorme bloco de montanha, de cerca de 2 milhas (uns 3 km) de comprimento por 1 (uns 1,6 km) de largura.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Horeb",
+      "original": "a general name for the whole mountain range of which Sinai was one of the summits (Ex. 3:1; 17:6; 33:6; Ps. 106:19, etc.). The modern name of the whole range is Jebel Musa. It is a huge mountain block, about 2 miles long by about 1 in breadth"
+    },
+    {
+      "titulo": "A sarça",
+      "texto": "É difícil dizer que planta era a sarça; provavelmente uma mimosa ou acácia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bush",
+      "original": "It is difficult to say what particular kind of plant or bush is here meant. Probably it was the mimosa or acacia."
+    },
+    {
+      "titulo": "O monte que ninguém subia",
+      "texto": "Josefo diz que era o monte mais alto da região e o melhor para pasto, mas não tinha sido pastado porque se pensava que Deus morava ali, e os pastores não ousavam subir.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.12.1",
+      "original": "because of the opinion men had that God dwelt there, the shepherds not daring to ascend up to it"
+    },
+    {
+      "titulo": "O nome",
+      "texto": "Josefo diz que Deus revelou a Moisés o seu santo nome, nunca antes descoberto aos homens, e que dele não lhe é lícito dizer mais.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.12.4",
+      "original": "Whereupon God declared to him his holy name, which had never been discovered to men before; concerning which it is not lawful for me to say any more"
+    }
+  ],
+  "revisado": false
+}

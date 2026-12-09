@@ -1,0 +1,46 @@
+{
+  "id": "EXO.11.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "11:1",
+        "11:3",
+        "11:4",
+        "11:5",
+        "11:6",
+        "11:7",
+        "11:8",
+        "11:9"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A última praga",
+      "texto": "A décima e mais terrível das pragas foi a morte dos primogênitos. A hora foi anunciada, \"pela meia-noite\", e o alcance também: do primogênito do rei ao do mais humilde escravo, e todos os primogênitos dos animais.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague 10",
+      "original": "The last and most fearful of these plagues was the death of the first-born of man and of beast (Ex. 11:4, 5; 12:29, 30)."
+    },
+    {
+      "titulo": "A resposta de Moisés",
+      "texto": "Segundo Josefo, Moisés respondeu ao rei que não lhe falaria mais, porque o próprio rei, com os principais do Egito, haveria de pedir aos hebreus que partissem.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.5",
+      "original": "for he himself, together with the principal men among the Egyptians, should desire the Hebrews away"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "EXO.12.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "12:1",
+        "12:12",
+        "12:13",
+        "12:17",
+        "12:23",
+        "12:27"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A Páscoa",
+      "texto": "A Páscoa era a principal das três grandes festas anuais dos judeus, celebrada em memória da passagem do Senhor sobre as casas dos israelitas; chamava-se também \"festa dos ázimos\", porque nela não se podia comer nem guardar em casa pão fermentado.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Passover",
+      "original": "The name given to the chief of the three great historical annual festivals of the Jews. It was kept in remembrance of the Lord’s passing over the houses of the Israelites (Ex. 12:13) when the first born of all the Egyptians were destroyed."
+    },
+    {
+      "titulo": "O primeiro mês",
+      "texto": "Josefo dá os nomes do mês: Xântico para os macedônios, Farmuti para os egípcios e Nisan para os hebreus; e explica que \"Pascha\" quer dizer a festa da passagem, porque naquele dia Deus passou por cima deles.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.6",
+      "original": "which month is called by the Egyptians Pharmuth, Nisan by the Hebrews; but the Macedonians call it Xanthicus"
+    },
+    {
+      "titulo": "O hissopo",
+      "texto": "Não se sabe ao certo que planta era o hissopo de 12,22: uns pensam numa espécie de manjerona; outros, com mais probabilidade, na alcaparreira, que crescia no Egito, no deserto do Sinai e na Palestina.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hyssop",
+      "original": "Many conjectures have been formed as to what this plant really was."
+    }
+  ],
+  "revisado": false
+}

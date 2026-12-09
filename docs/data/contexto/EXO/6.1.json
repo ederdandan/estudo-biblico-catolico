@@ -1,0 +1,52 @@
+{
+  "id": "EXO.6.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Canaan",
+      "versos": [
+        "6:4"
+      ],
+      "ident": "Canaan",
+      "lat": 32.766667,
+      "lon": 35.333333,
+      "fonte": "openbible:Canaan"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "6:6",
+        "6:7",
+        "6:11",
+        "6:13"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O nome divino",
+      "texto": "O nome com que Deus se revelou aos hebreus (6,2-3) é um nome próprio, não um simples título como \"Senhor\" (adonai). Os judeus posteriores o tinham por tão sagrado que só o sumo sacerdote o pronunciava, no grande Dia da Expiação; ao lê-lo, diziam \"Adonai\", isto é, Senhor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehovah",
+      "original": "The special and significant name (not merely an appellative title such as Lord [adonai]) by which God revealed himself to the ancient Hebrews (Ex. 6:2, 3). This name, the Tetragrammaton of the Greeks, was held by the later Jews to be so sacred that it was never pronounced except by the high priest on the great Day of Atonement, when he entered into the most holy place. Whenever this name occurred in the sacred books they pronounced it, as they still do, “Adonai” (i.e., Lord), thus using another word in its stead."
+    },
+    {
+      "titulo": "Canaan",
+      "texto": "No tempo de Moisés e de Josué, Canaan designava todo o país a oeste do Jordão e do mar Morto. O nome quer dizer \"as terras baixas\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Canaan 2",
+      "original": "But in the time of Moses and Joshua it denoted the whole country to the west of the Jordan and the Dead Sea (Deut. 11:30)."
+    }
+  ],
+  "revisado": false
+}

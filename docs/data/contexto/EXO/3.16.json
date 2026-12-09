@@ -1,0 +1,61 @@
+{
+  "id": "EXO.3.16",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "3:16",
+        "3:17",
+        "3:18",
+        "3:19",
+        "3:20",
+        "3:21",
+        "3:22"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Nilo",
+      "versos": [
+        "4:9"
+      ],
+      "ident": "Nile River",
+      "lat": 31.4653,
+      "lon": 30.3667,
+      "fonte": "openbible:Nile"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "4:14"
+      ],
+      "resumo": "Havia de ser a \"boca\" de Moisés, falando por ele, porque tinha facilidade de palavra.",
+      "original": "He was to be the “mouth” or “prophet” of Moses, i.e., was to speak for him, because he was a man of a ready utterance (7:1, 2, 9, 10, 19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A mão como giz",
+      "texto": "Josefo descreve a mão de Moisés, tirada do seio, \"branca, da cor do giz\", e conta que a água derramada no chão tomou a cor do sangue.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.12.3",
+      "original": "when he took it out it was white, and in color like to chalk"
+    },
+    {
+      "titulo": "A dúvida de Moisés",
+      "texto": "Segundo Josefo, Moisés perguntou como ele, um homem particular e sem recursos, persuadiria o povo a deixar a terra ou forçaria o Faraó a deixá-lo partir.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.12.2",
+      "original": "how I, who am a private man, and one of no abilities, should either persuade my own countrymen to leave the country they now inhabit"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,53 @@
+{
+  "id": "EXO.8.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Nilo",
+      "versos": [
+        "8:3",
+        "8:9",
+        "8:11"
+      ],
+      "ident": "Nile River",
+      "lat": 31.4653,
+      "lon": 30.3667,
+      "fonte": "openbible:Nile"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "8:5",
+        "8:6",
+        "8:7"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A rã",
+      "texto": "O nome hebraico da rã quer dizer \"o que salta no pântano\". No Antigo Testamento ela só aparece ligada a esta praga.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Frog",
+      "original": "(Heb. tsepharde’a, meaning a “marsh-leaper”). This reptile is mentioned in the Old Testament only in connection with one of the plagues which fell on the land of Egypt"
+    },
+    {
+      "titulo": "O mau cheiro",
+      "texto": "Josefo descreve a terra cheia de lodo, as rãs nas vasilhas, na comida e nas camas, e o mau cheiro que subia delas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.2",
+      "original": "There was also an ungrateful smell, and a stink arose from them, as they were born, and as they died therein."
+    }
+  ],
+  "revisado": false
+}

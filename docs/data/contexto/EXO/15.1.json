@@ -1,0 +1,78 @@
+{
+  "id": "EXO.15.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "mar Vermelho",
+      "versos": [
+        "15:4"
+      ],
+      "ident": "Gulf of Suez",
+      "lat": 28.75,
+      "lon": 33,
+      "fonte": "openbible:Red Sea 1"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "15:15"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Moab",
+      "versos": [
+        "15:15"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "15:20",
+        "15:21"
+      ],
+      "resumo": "Irmã de Moisés e de Aarão, chamada \"a profetisa\" (15,20). Conduziu o cântico de triunfo depois da passagem do mar Vermelho. Morreu em Cades, no fim da peregrinação, e ali foi sepultada (Nm 20,1).",
+      "original": "She is called “the prophetess” (Ex. 15:20). She took the lead in the song of triumph after the passage of the Red Sea.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Miriam 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O adufe",
+      "texto": "O adufe (toph) era um pequeno tambor ou pandeiro, instrumento muito antigo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timbrel",
+      "original": "(Heb. toph), a small drum or tambourine"
+    },
+    {
+      "titulo": "Em hexâmetros",
+      "texto": "Josefo diz que os hebreus passaram a noite inteira cantando hinos, e que Moisés compôs a Deus um cântico de louvor em versos hexâmetros.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.16.4",
+      "original": "Moses also composed a song unto God, containing his praises, and a thanksgiving for his kindness, in hexameter verse."
+    },
+    {
+      "titulo": "Moab",
+      "texto": "A terra de Moab ficava a leste do Jordão e do mar Morto, ao sul do Arnon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moab 2",
+      "original": "on the east of Jordan and the Dead Sea, and south of the Arnon (Num. 21:13, 26)"
+    }
+  ],
+  "revisado": false
+}

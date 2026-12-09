@@ -1,0 +1,98 @@
+{
+  "id": "EXO.17.8",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "Rafidim",
+      "versos": [
+        "17:8"
+      ],
+      "ident": "along Wadi Rufaiyil",
+      "lat": 28.623056,
+      "lon": 33.880278,
+      "fonte": "openbible:Rephidim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Amalec",
+      "versos": [
+        "17:8",
+        "17:9",
+        "17:10",
+        "17:11",
+        "17:13",
+        "17:14",
+        "17:16"
+      ],
+      "resumo": "Os amalecitas eram uma tribo nômade de pastores que habitava a Arábia Pétrea, entre o mar Morto e o mar Vermelho. Atacaram os israelitas em Rafidim quando passavam pelo seu território.",
+      "original": "A tribe that dwelt in Arabia Petraea, between the Dead Sea and the Red Sea.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amalekite"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "17:9",
+        "17:10",
+        "17:13",
+        "17:14"
+      ],
+      "resumo": "O nome quer dizer \"o Senhor é a sua ajuda\". Filho de Nun, da tribo de Efraim, sucessor de Moisés; comandou os israelitas na grande batalha contra os amalecitas em Rafidim.",
+      "original": "He shared in all the events of the Exodus, and held the place of commander of the host of the Israelites at their great battle against the Amalekites in Rephidim (Ex. 17:8-16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    },
+    {
+      "nome": "Hur",
+      "versos": [
+        "17:10",
+        "17:12"
+      ],
+      "resumo": "Marido de Maria, irmã de Moisés. Com Aarão, ficou encarregado do povo quando Moisés subiu ao Sinai (24,14).",
+      "original": "The husband of Miriam, Moses’ sister (Ex. 17:10-12).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hur 2"
+    },
+    {
+      "nome": "Aarão",
+      "versos": [
+        "17:10",
+        "17:12"
+      ],
+      "resumo": "Com Hur, cunhado de Moisés, sustentou as mãos cansadas do irmão até Josué e os guerreiros de Israel alcançarem a vitória.",
+      "original": "On this occasion he was attended by Aaron and Hur, his sister’s husband, who held up his wearied hands till Joshua and the chosen warriors of Israel gained the victory (17:8-13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os primeiros",
+      "texto": "Os amalecitas foram \"a primeira das nações\" a fazer guerra a Israel (Nm 24,20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rephidim",
+      "original": "They were the “first of the nations” to make war against Israel (Num. 24:20)."
+    },
+    {
+      "titulo": "Gobolítis e Petra",
+      "texto": "Josefo diz que os que moveram esta guerra viviam em Gobolítis e Petra e eram os mais belicosos das nações vizinhas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.2.1",
+      "original": "Those that induced the rest to do so, were such as inhabited Gobolitis and Petra. They were called Amalekites, and were the most warlike of the nations that lived thereabout"
+    },
+    {
+      "titulo": "Sem mortos",
+      "texto": "Segundo Josefo, nenhum hebreu morreu na batalha, e o despojo trouxe-lhes prata, ouro e vasos de bronze.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.2.5",
+      "original": "Nor was any one of the Hebrews slain"
+    }
+  ],
+  "revisado": false
+}

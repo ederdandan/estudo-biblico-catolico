@@ -1,0 +1,79 @@
+{
+  "id": "EXO.2.1",
+  "quando": {
+    "ano": -1570,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Birth of Moses"
+  },
+  "lugares": [
+    {
+      "nome": "Nilo",
+      "versos": [
+        "2:3",
+        "2:5"
+      ],
+      "ident": "Nile River",
+      "lat": 31.4653,
+      "lon": 30.3667,
+      "fonte": "openbible:Nile"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "2:10"
+      ],
+      "resumo": "A mãe o escondeu em casa por três meses; quando já não podia escondê-lo, fez para ele uma arca de juncos e a pôs entre os juncos da beira do rio, no lugar onde a princesa costumava descer para se banhar.",
+      "original": "His mother concealed him in the house for three months from the knowledge of the civic authorities. But when the task of concealment became difficult, Jochebed contrived to bring her child under the notice of the daughter of the king by constructing for him an ark of bulrushes, which she laid among the flags which grew on the edge of the river at the spot where the princess was wont to come down and bathe.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "filha de Faraó",
+      "versos": [
+        "2:5",
+        "2:7",
+        "2:8",
+        "2:9",
+        "2:10"
+      ],
+      "resumo": "A princesa que adotou o menino Moisés. É lembrada duas vezes no Novo Testamento (At 7,21; Hb 11,24).",
+      "original": "The princess who adopted the infant Moses (q.v.), Ex. 2:10. She is twice mentioned in the New Testament (Acts 7:21: Heb. 11:24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pharaoh’s daughters 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Termutis",
+      "texto": "Josefo chama Termutis à filha do rei e conta que o menino recusou o peito de muitas mulheres egípcias, até que a irmã trouxe a própria mãe.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.9.5",
+      "original": "Thermuthis was the king's daughter."
+    },
+    {
+      "titulo": "O nome",
+      "texto": "Segundo Josefo, os egípcios chamam a água \"Mo\", e aos que são salvos dela \"Uses\"; juntando as duas palavras, a princesa lhe deu o nome.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.9.6",
+      "original": "for the Egyptians call water by the name of Mo, and such as are saved out of it, by the name of Uses"
+    },
+    {
+      "titulo": "A arca",
+      "texto": "Josefo diz que a arca de juncos, feita como um berço, foi untada com betume, que naturalmente impedia a água de entrar entre os juncos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.9.4",
+      "original": "they made an ark of bulrushes, after the manner of a cradle"
+    },
+    {
+      "titulo": "O diadema",
+      "texto": "Josefo conta que o rei, por brincadeira, pôs o diadema na cabeça do menino, e Moisés o atirou ao chão e o pisou, o que pareceu mau presságio para o reino do Egito.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.9.7",
+      "original": "put his diadem upon his head; but Moses threw it down to the ground"
+    }
+  ],
+  "revisado": false
+}

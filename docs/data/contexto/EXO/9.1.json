@@ -1,0 +1,44 @@
+{
+  "id": "EXO.9.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "9:4",
+        "9:6",
+        "9:9"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A peste do gado",
+      "texto": "A palavra hebraica da quinta praga (deber) quer dizer \"destruição\", \"grande mortandade\". Atingiu só o gado dos egípcios que estava no campo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Murrain",
+      "original": "Heb. deber, “destruction,” a “great mortality”, the fifth plague that fell upon the Egyptians (Ex. 9:3). It was some distemper that resulted in the sudden and widespread death of the cattle. It was confined to the cattle of the Egyptians that were in the field (9:6)."
+    },
+    {
+      "titulo": "Com e sem aviso",
+      "texto": "A quinta praga foi anunciada antes de vir; a sexta, das úlceras, veio sem aviso, e \"os magos não podiam estar diante de Moisés\" por causa dela.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Plague 5",
+        "easton:Plague 6"
+      ],
+      "original": "Warning was given of its coming."
+    }
+  ],
+  "revisado": false
+}

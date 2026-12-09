@@ -1,0 +1,83 @@
+{
+  "id": "EXO.12.29",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "12:29",
+        "12:30",
+        "12:33",
+        "12:36",
+        "12:39",
+        "12:40",
+        "12:41",
+        "12:42"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Ramessés",
+      "versos": [
+        "12:37"
+      ],
+      "ident": "Qantir",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Rameses"
+    },
+    {
+      "nome": "Socoth",
+      "versos": [
+        "12:37"
+      ],
+      "ident": "Tell el Maskhuta",
+      "lat": 30.5527,
+      "lon": 32.099,
+      "fonte": "openbible:Succoth 2"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Ramessés",
+      "texto": "Ramessés foi o ponto de reunião geral dos israelitas antes de começarem a marcha para fora do Egito. Ainda se veem no lugar grandes massas de tijolos de lodo do Nilo, secos ao sol, alguns misturados com restolho.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rameses",
+      "original": "This was the general rendezvous of the Israelites before they began their march out of Egypt."
+    },
+    {
+      "titulo": "Socoth",
+      "texto": "Socoth foi o primeiro acampamento dos israelitas depois de saírem de Ramessés.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Succoth 1",
+      "original": "The first encampment of the Israelites after leaving Ramesses (Ex. 12:37)"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Ramessés fica a 37,3 km de Socoth.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Rameses",
+        "openbible:Succoth 2"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Os presentes",
+      "texto": "Josefo diz que os egípcios honraram os hebreus com presentes, uns para que partissem depressa, outros pela vizinhança e amizade que tinham com eles.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.6",
+      "original": "They also honored the Hebrews with gifts; 27 some, in order to get them to depart quickly, and others on account of their neighborhood, and the friendship they had with them."
+    }
+  ],
+  "revisado": false
+}

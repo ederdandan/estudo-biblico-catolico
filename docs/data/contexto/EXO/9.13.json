@@ -1,0 +1,53 @@
+{
+  "id": "EXO.9.13",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "9:18",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Gessen",
+      "versos": [
+        "9:26"
+      ],
+      "ident": "Goshen 1",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Goshen 1"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A saraiva",
+      "texto": "A sétima praga, de saraiva com fogo e trovões, foi anunciada antes de vir.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Plague 7",
+      "original": "The plague of hail, with fire and thunder (Ex. 9:13-33). Warning was given of its coming."
+    },
+    {
+      "titulo": "Granizo nunca visto",
+      "texto": "Josefo diz que o clima do Egito nunca tinha sofrido granizo assim, maior que o que cai na primavera nas regiões do norte; quebrou os ramos carregados de fruto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.14.4",
+      "original": "and such hail it was, as the climate of Egypt had never suffered before"
+    }
+  ],
+  "revisado": false
+}

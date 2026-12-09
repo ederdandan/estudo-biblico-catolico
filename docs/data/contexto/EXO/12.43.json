@@ -1,0 +1,52 @@
+{
+  "id": "EXO.12.43",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "12:51",
+        "13:3",
+        "13:8",
+        "13:9",
+        "13:14",
+        "13:15",
+        "13:16"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os primogênitos",
+      "texto": "Deus reclamou para si os primogênitos machos dos homens e dos animais; aos primogênitos se atribuía uma santidade particular.",
+      "origem": "ia+fonte",
+      "fonte": "easton:First-born, Sanctification of the",
+      "original": "A peculiar sanctity was attached to the first-born both of man and of cattle."
+    },
+    {
+      "titulo": "O mês dos trigos novos",
+      "texto": "O mês de 13,4 (Abib) quer dizer \"espiga\": o mês do grão novo, primeiro do ano religioso judaico, que começava pelo equinócio da primavera; depois do Cativeiro chamou-se Nisan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abib",
+      "original": "An ear of corn, the month of newly-ripened grain (Ex. 13:4; 23:15); the first of the Jewish ecclesiastical year"
+    },
+    {
+      "titulo": "Diante dos olhos",
+      "texto": "A ordem de 13,16 queria dizer que os israelitas tivessem os preceitos sempre à vista e atentassem neles. Depois da volta de Babilônia, passaram a entendê-la à letra e a trazer trechos da lei escritos em tiras de pergaminho, os tefilin.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Frontlets",
+      "original": "was that they should keep them distinctly in view and carefully attend to them. But soon after their return from Babylon they began to interpret this injunction literally"
+    }
+  ],
+  "revisado": false
+}

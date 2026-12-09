@@ -1,0 +1,96 @@
+{
+  "id": "EXO.17.1",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "Rafidim",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "along Wadi Rufaiyil",
+      "lat": 28.623056,
+      "lon": 33.880278,
+      "fonte": "openbible:Rephidim"
+    },
+    {
+      "nome": "deserto de Sin",
+      "versos": [
+        "17:1"
+      ],
+      "ident": "Debbet er Ramleh",
+      "lat": 29.147778,
+      "lon": 33.536667,
+      "fonte": "openbible:Sin"
+    },
+    {
+      "nome": "Horeb",
+      "versos": [
+        "17:6"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    },
+    {
+      "nome": "Tentação",
+      "versos": [
+        "17:7"
+      ],
+      "ident": "another name for Meribah 2",
+      "lat": 28.623056,
+      "lon": 33.880278,
+      "fonte": "openbible:Massah"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "17:3"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Tentação",
+      "texto": "O nome hebraico do lugar (Massá) quer dizer \"prova, tentação\"; chamou-se também Meribá.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Massah",
+      "original": "Trial, temptation, a name given to the place where the Israelites, by their murmuring for want of water, provoked Jehovah to anger against them. It is also called Meribah"
+    },
+    {
+      "titulo": "Rafidim",
+      "texto": "O nome quer dizer \"apoios\". Ali não havia água, e o povo estava pronto a apedrejar Moisés, como se ele fosse a causa da sua aflição.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rephidim",
+      "original": "Here no water could be found for the people to drink, and in their impatience they were ready to stone Moses, as if he were the cause of their distress."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Rafidim fica a 13,0 km de Horeb.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Rephidim",
+        "openbible:Mount Horeb"
+      ],
+      "original": null
+    },
+    {
+      "titulo": "Água límpida",
+      "texto": "Josefo diz que, ferida a rocha, a água brotou em grande abundância e muito límpida, e o povo ofereceu sacrifícios de ação de graças.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.1.7",
+      "original": "out of it burst water, and that in great abundance, and very clear"
+    }
+  ],
+  "revisado": false
+}

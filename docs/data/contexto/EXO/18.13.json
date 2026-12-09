@@ -1,0 +1,44 @@
+{
+  "id": "EXO.18.13",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "18:13",
+        "18:15",
+        "18:24",
+        "18:25",
+        "18:26",
+        "18:27"
+      ],
+      "resumo": "Seguiu o conselho do sogro: nomeou juízes subordinados para decidir as causas menores, deixando-lhe só as mais graves, para as levar ao Senhor.",
+      "original": "advised him to appoint subordinate judges, rulers of thousands, of hundreds, of fifties, and of tens, to decide smaller matters, leaving only the weightier matters to be referred to Moses, to be laid before the Lord. This advice Moses adopted (Ex. 18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jethro"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mais divisões",
+      "texto": "Josefo, que chama ao sogro de Moisés Raguel, dá uma divisão mais miúda: chefes de dez mil, de mil, de quinhentos, de cem, de cinquenta, de trinta, de vinte e de dez.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.4.1",
+      "original": "then divide them into five hundreds, and again into hundreds, and into fifties; and set rulers over each of them, who may distinguish them into thirties, and keep them in order; and at last number them by twenties and by tens"
+    },
+    {
+      "titulo": "Crédito ao inventor",
+      "texto": "Josefo louva Moisés por não ter escondido de quem era a ideia: deu o nome de Raguel nos livros que escreveu, como autor desta ordenação do povo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.4.2",
+      "original": "nay, he has named Raguel in the books he wrote, as the person who invented this ordering of the people"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "EXO.14.15",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao começo dos quarenta anos no deserto.",
+    "fonte": "theographic:event/Wilderness Wanderings"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "14:18",
+        "14:20",
+        "14:24",
+        "14:25",
+        "14:30",
+        "14:31"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Onde foi",
+      "texto": "O lugar exato da passagem é muito discutido; o Easton tem por mais bem apoiada a opinião que o põe nas vizinhanças de Suez, no braço do mar que hoje é o golfo de Suez.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Red Sea, Passage of",
+      "original": "There has been great diversity of opinion as to the precise place where this occurred."
+    },
+    {
+      "titulo": "A tempestade",
+      "texto": "Josefo diz que, quando o mar voltou sobre os egípcios, caíram também chuvas, trovões, relâmpagos e raios, e não ficou um só para levar a notícia.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.16.3",
+      "original": "Showers of rain also came down from the sky, and dreadful thunders and lightning, with flashes of fire."
+    },
+    {
+      "titulo": "As armas",
+      "texto": "Segundo Josefo, no dia seguinte o mar e o vento trouxeram ao acampamento as armas dos egípcios, e Moisés armou com elas os hebreus.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.16.6",
+      "original": "On the next day Moses gathered together the weapons of the Egyptians, which were brought to the camp of the Hebrews by the current of the sea"
+    }
+  ],
+  "revisado": false
+}

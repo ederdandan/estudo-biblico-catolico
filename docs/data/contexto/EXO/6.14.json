@@ -1,0 +1,109 @@
+{
+  "id": "EXO.6.14",
+  "quando": {
+    "ano": -1490,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à saída do Egito (12,41).",
+    "fonte": "theographic:event/Exodus from Egypt"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "6:26",
+        "6:27",
+        "6:28",
+        "6:29"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Caath",
+      "versos": [
+        "6:16",
+        "6:18"
+      ],
+      "resumo": "O nome quer dizer \"assembleia\"; segundo filho de Levi e pai de Amrão. Desceu ao Egito com Jacob e viveu cento e trinta e três anos.",
+      "original": "Assembly, the second son of Levi, and father of Amram (Gen. 46:11). He came down to Egypt with Jacob, and lived to the age of one hundred and thirty-three years (Ex. 6:18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kohath"
+    },
+    {
+      "nome": "Amrão",
+      "versos": [
+        "6:18",
+        "6:20"
+      ],
+      "resumo": "Filho de Caath, filho de Levi; pai de Aarão, Maria e Moisés. Morreu no Egito com cento e trinta e sete anos.",
+      "original": "The son of Kohath, the son of Levi.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amram 1"
+    },
+    {
+      "nome": "Isabel",
+      "versos": [
+        "6:23"
+      ],
+      "resumo": "O nome quer dizer \"Deus é o seu juramento\"; filha de Aminadab e mulher de Aarão.",
+      "original": "God is her oath, the daughter of Amminadab and the wife of Aaron (Ex. 6:23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elisheba"
+    },
+    {
+      "nome": "Naason",
+      "versos": [
+        "6:23"
+      ],
+      "resumo": "Filho de Aminadab e príncipe da tribo de Judá no primeiro recenseamento no deserto. O seu nome aparece na forma grega Naasson na genealogia de Cristo (Mt 1,4; Lc 3,32).",
+      "original": "His name occurs in the Greek form Naasson in the genealogy of Christ (Matt, 1:4; Luke 3:32).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nahshon"
+    },
+    {
+      "nome": "Nadab",
+      "versos": [
+        "6:23"
+      ],
+      "resumo": "O mais velho dos quatro filhos de Aarão. Morreu depois com Abiu por ter oferecido fogo estranho (Lv 10,1-2).",
+      "original": "The eldest of Aaron’s four sons (Ex. 6:23; Num. 3:2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nadab 1"
+    },
+    {
+      "nome": "Fineias",
+      "versos": [
+        "6:25"
+      ],
+      "resumo": "Filho de Eleazar, o sumo sacerdote. Ainda jovem, distinguiu-se em Setim pelo zelo contra a imoralidade a que os moabitas tinham arrastado o povo (Nm 25).",
+      "original": "Son of Eleazar, the high priest (Ex. 6:25). While yet a youth he distinguished himself at Shittim by his zeal against the immorality into which the Moabites had tempted the people (Num. 25:1-9)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 1"
+    },
+    {
+      "nome": "Coré",
+      "versos": [
+        "6:21",
+        "6:24"
+      ],
+      "resumo": "Levita, filho de Isaar, irmão de Amrão; mais tarde chefiou uma revolta contra Moisés e Aarão (Nm 16).",
+      "original": "A Levite, the son of Izhar, the brother of Amram, the father of Moses and Aaron (Ex. 6:21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Korah 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sete gerações",
+      "texto": "Josefo faz a mesma conta da genealogia: Moisés, filho de Amrão, filho de Caath, filho de Levi, filho de Jacob, filho de Isaac, filho de Abraão; Abraão era o seu antepassado na sétima geração.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 2.9.6",
+      "original": "For Moses was the son of Amram, who was the son of Caath, whose father Levi was the son of Jacob, who was the son of Isaac, who was the son of Abraham."
+    }
+  ],
+  "revisado": false
+}
