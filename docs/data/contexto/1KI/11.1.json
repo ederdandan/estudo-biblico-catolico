@@ -1,0 +1,141 @@
+{
+  "id": "1KI.11.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Moab",
+      "versos": [
+        "11:1",
+        "11:7"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    },
+    {
+      "nome": "Amon",
+      "versos": [
+        "11:1",
+        "11:7"
+      ],
+      "ident": "Ammon",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Ammon"
+    },
+    {
+      "nome": "Idumeia",
+      "versos": [
+        "11:1"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "11:1"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    },
+    {
+      "nome": "monte fronteiro a Jerusalém (monte das Oliveiras)",
+      "versos": [
+        "11:7"
+      ],
+      "ident": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "fonte": "openbible:Mount of Olives"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "11:7",
+        "11:13"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salomão",
+      "versos": [
+        "11:1",
+        "11:2",
+        "11:4",
+        "11:5",
+        "11:6",
+        "11:7",
+        "11:9",
+        "11:11"
+      ],
+      "resumo": "A primeira metade do seu reinado foi de longe a mais brilhante e próspera; a segunda foi ensombrada pelas idolatrias em que caiu, sobretudo por causa dos casamentos com mulheres pagãs.",
+      "original": "the latter half was clouded by the idolatries into which he fell, mainly from his heathen intermarriages",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon"
+    },
+    {
+      "nome": "Astarte",
+      "versos": [
+        "11:5"
+      ],
+      "resumo": "A principal divindade feminina dos fenícios, muitas vezes associada a Baal. Era a Ishtar dos acádios e a Astarte dos gregos.",
+      "original": "She was the Ishtar of the Accadians and the Astarte of the Greeks",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ashtoreth"
+    },
+    {
+      "nome": "Moloc",
+      "versos": [
+        "11:5",
+        "11:7"
+      ],
+      "resumo": "Deus nacional dos amonitas, a quem se sacrificavam crianças pelo fogo. Salomão levantou-lhe um lugar alto no monte das Oliveiras (11,7), e o culto durou até os dias de Josias.",
+      "original": "Solomon (1 Kings 11:7) erected a high place for this idol on the Mount of Olives",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moloch"
+    },
+    {
+      "nome": "Camos",
+      "versos": [
+        "11:7"
+      ],
+      "resumo": "O deus dos moabitas. O seu culto, \"a abominação de Moab\", foi introduzido em Jerusalém por Salomão (11,7) e abolido por Josias (2Rs 23,13).",
+      "original": "The worship of this god, “the abomination of Moab,” was introduced at Jerusalem by Solomon (1 Kings 11:7), but was abolished by Josiah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chemosh"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mulheres de muitos povos",
+      "texto": "Josefo diz que Salomão casou com mulheres sidónias, tírias, amonitas e idumeias, contra as leis de Moisés, que proibiam casar com quem não fosse do próprio povo (11,1-2).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.7.5",
+      "original": "he transgressed the laws of Moses, which forbade Jews to marry any but those that were of their own people"
+    },
+    {
+      "titulo": "O monte das Oliveiras",
+      "texto": "Cordilheira a leste de Jerusalém, separada dela pelo vale do Cedron; chama-se assim pelas oliveiras que lhe cobrem as encostas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Olives, Mount of",
+      "original": "So called from the olive trees with which its sides are clothed, is a mountain ridge on the east of Jerusalem"
+    }
+  ],
+  "revisado": false
+}

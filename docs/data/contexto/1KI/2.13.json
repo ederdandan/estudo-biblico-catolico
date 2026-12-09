@@ -1,0 +1,183 @@
+{
+  "id": "1KI.2.13",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Sunam",
+      "versos": [
+        "2:17",
+        "2:21"
+      ],
+      "ident": "Sulam",
+      "lat": 32.605633,
+      "lon": 35.334306,
+      "fonte": "openbible:Shunem"
+    },
+    {
+      "nome": "Anatot",
+      "versos": [
+        "2:26"
+      ],
+      "ident": "Ras el Kharruba",
+      "lat": 31.80752,
+      "lon": 35.25758,
+      "fonte": "openbible:Anathoth"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "2:27"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:36",
+        "2:38",
+        "2:40",
+        "2:41"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Cedron",
+      "versos": [
+        "2:37"
+      ],
+      "ident": "Kidron River",
+      "lat": 31.780278,
+      "lon": 35.24,
+      "fonte": "openbible:Kidron"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "2:39",
+        "2:40",
+        "2:41"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abisag",
+      "versos": [
+        "2:17",
+        "2:21",
+        "2:22"
+      ],
+      "resumo": "Josefo diz que Adonias pediu a Betsabé que lhe obtivesse Abisag, que dormira junto de Davide mas continuava virgem, porque o rei era velho demais.",
+      "original": "because his father was too old, he did not lie with her, and she was still a virgin",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.1.2"
+    },
+    {
+      "nome": "Abiatar",
+      "versos": [
+        "2:22",
+        "2:26",
+        "2:27",
+        "2:35"
+      ],
+      "resumo": "Foi deposto, o único caso registrado de deposição de um sumo sacerdote, e desterrado por Salomão para a sua terra, Anatot, por ter tomado parte na tentativa de pôr Adonias no trono. Assim o sacerdócio saiu da casa de Itamar.",
+      "original": "Abiathar was deposed (the sole historical instance of the deposition of a high priest) and banished to his home at Anathoth by Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abiathar"
+    },
+    {
+      "nome": "Sadoc",
+      "versos": [
+        "2:35"
+      ],
+      "resumo": "Josefo diz que, com a deposição de Abiatar, o sumo sacerdócio passou da casa de Itamar para a família de Fineias, em Sadoc (2,35).",
+      "original": "So it was transferred to the family of Phineas, to Zadok.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.1.3"
+    },
+    {
+      "nome": "Banaias",
+      "versos": [
+        "2:25",
+        "2:29",
+        "2:30",
+        "2:34",
+        "2:35",
+        "2:46"
+      ],
+      "resumo": "Josefo diz que, depois de executar Joab, Banaias foi nomeado chefe de todo o exército (2,35).",
+      "original": "he was himself appointed to be captain of the whole army",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.1.4"
+    },
+    {
+      "nome": "Semei",
+      "versos": [
+        "2:36",
+        "2:38",
+        "2:39",
+        "2:40",
+        "2:41",
+        "2:42",
+        "2:44"
+      ],
+      "resumo": "Josefo diz que Semei agradeceu a Salomão a ordem e jurou obedecer; três anos depois, ao saber que dois servos tinham fugido para Get, foi buscá-los às pressas (2,39-40).",
+      "original": "when he heard that two of his servants were run away from him, and were in Gath, he went for his servants in haste",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.1.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um trono à direita",
+      "texto": "Josefo diz que Salomão foi ao encontro da mãe, abraçou-a e mandou pôr outro trono à sua direita (2,19).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.1.2",
+      "original": "he sat thereon, and bid them set another throne on the right hand for his mother"
+    },
+    {
+      "titulo": "Anatot",
+      "texto": "Cidade da tribo de Benjamim, terra natal e residência de Jeremias. Ficava a cerca de 3 milhas (uns 5 km) ao norte de Jerusalém. Pelas coordenadas do OpenBible, Anatot fica a 4,1 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Anathoth",
+        "openbible:Anathoth",
+        "openbible:Jerusalem"
+      ],
+      "original": "It lay about 3 miles north of Jerusalem."
+    },
+    {
+      "titulo": "Cedron",
+      "texto": "Torrente de inverno que corre pelo vale de Josafat, a leste de Jerusalém, entre a cidade e o monte das Oliveiras.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kidron",
+      "original": "the winter torrent which flows through the Valley of Jehoshaphat, on the eastern side of Jerusalem, between the city and the Mount of Olives"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Get fica a 37,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gath 1",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

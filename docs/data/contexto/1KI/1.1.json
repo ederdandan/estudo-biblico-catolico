@@ -1,0 +1,142 @@
+{
+  "id": "1KI.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Sunam",
+      "versos": [
+        "1:3"
+      ],
+      "ident": "Sulam",
+      "lat": 32.605633,
+      "lon": 35.334306,
+      "fonte": "openbible:Shunem"
+    },
+    {
+      "nome": "pedra de Zoelet",
+      "versos": [
+        "1:9"
+      ],
+      "ident": "within 100 m of En-rogel",
+      "lat": 31.767198,
+      "lon": 35.235985,
+      "fonte": "openbible:Serpent’s Stone"
+    },
+    {
+      "nome": "fonte de Rogel",
+      "versos": [
+        "1:9"
+      ],
+      "ident": "Bir Ayub",
+      "lat": 31.767198,
+      "lon": 35.235985,
+      "fonte": "openbible:En-rogel"
+    },
+    {
+      "nome": "Gion",
+      "versos": [
+        "1:33",
+        "1:38",
+        "1:45"
+      ],
+      "ident": "Gihon Spring",
+      "lat": 31.772919,
+      "lon": 35.236383,
+      "fonte": "openbible:Gihon 2"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abisag",
+      "versos": [
+        "1:3",
+        "1:15"
+      ],
+      "resumo": "O nome quer dizer \"dada ao erro\". Jovem de Sunam, notável pela beleza, escolhida para servir Davide na velhice (1,3-4).",
+      "original": "a young woman of Shunem, distinguished for her beauty. She was chosen to minister to David in his old age",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abishag"
+    },
+    {
+      "nome": "Hagit",
+      "versos": [
+        "1:5",
+        "1:11"
+      ],
+      "resumo": "O nome quer dizer \"festiva\" ou \"a dançarina\". Mulher de Davide e mãe de Adonias.",
+      "original": "Festive; the dancer, a wife of David and the mother of Adonijah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Haggith"
+    },
+    {
+      "nome": "Adonias",
+      "versos": [
+        "1:5",
+        "1:7",
+        "1:8",
+        "1:9",
+        "1:11",
+        "1:13",
+        "1:18",
+        "1:24",
+        "1:25",
+        "1:41",
+        "1:42",
+        "1:43",
+        "1:49",
+        "1:50",
+        "1:51"
+      ],
+      "resumo": "Josefo diz que era o quarto filho de Davide, um jovem belo e alto, nascido de Hagit, e de índole semelhante à de Absalão.",
+      "original": "Now the fourth son of David was a beautiful young man, and tall, born to him of Haggith his wife",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.4"
+    },
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "1:42",
+        "1:43"
+      ],
+      "resumo": "Filho do pontífice Abiatar. Ficou do lado de Davide na revolta de Absalão (2Sm 15,27.36). É o último descendente de Heli de que há registro.",
+      "original": "He is the last descendant of Eli of whom there is any record.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O conselho dos médicos",
+      "texto": "Josefo diz que foram os médicos que aconselharam escolher uma virgem formosa para dormir ao lado do rei e lhe dar calor (1,1-2).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.3",
+      "original": "when the physicians came together, they agreed to this advice"
+    },
+    {
+      "titulo": "Pedra de Zoelet",
+      "texto": "O nome quer dizer \"pedra da serpente\". Era um planalto rochoso perto da aldeia de Siloé e da fonte de Rogel, que avança sobre o vale do Cedron.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zoheleth",
+      "original": "The serpent-stone, a rocky plateau near the centre of the village of Siloam, and near the fountain of En-rogel"
+    },
+    {
+      "titulo": "Fonte de Rogel",
+      "texto": "O nome quer dizer \"fonte dos pisoeiros\", porque ali os pisoeiros pisavam a roupa na água.",
+      "origem": "ia+fonte",
+      "fonte": "easton:En-rogel",
+      "original": "also called the “fullers’ fountain,” because fullers here trod the clothes in water"
+    },
+    {
+      "titulo": "Gion",
+      "texto": "Era a única fonte natural de água em Jerusalém ou perto dela, e brotava fora dos muros, na margem ocidental do vale do Cedron. Pelas coordenadas do OpenBible, Gion fica a 0,6 km da fonte de Rogel.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gihon 2",
+        "openbible:Gihon 2",
+        "openbible:En-rogel"
+      ],
+      "original": "The only natural spring of water in or near Jerusalem is the “Fountain of the Virgin” (q.v.), which rises outside the city walls on the west bank of the Kidron valley."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,117 @@
+{
+  "id": "1KI.5.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Tiro",
+      "versos": [
+        "5:1"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Líbano",
+      "versos": [
+        "5:6",
+        "5:9",
+        "5:14"
+      ],
+      "ident": "Lebanon",
+      "lat": 33.54,
+      "lon": 35.583611,
+      "fonte": "openbible:Lebanon"
+    },
+    {
+      "nome": "mar",
+      "versos": [
+        "5:9"
+      ],
+      "ident": "Mediterranean Sea",
+      "lat": 31.804819,
+      "lon": 34.17035,
+      "fonte": "openbible:Great Sea"
+    },
+    {
+      "nome": "Gíblios",
+      "versos": [
+        "5:18"
+      ],
+      "ident": "Byblos",
+      "lat": 34.119167,
+      "lon": 35.645833,
+      "fonte": "openbible:Gebal 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hirão",
+      "versos": [
+        "5:1",
+        "5:2",
+        "5:7",
+        "5:8",
+        "5:10",
+        "5:11",
+        "5:12",
+        "5:18"
+      ],
+      "resumo": "Rei de Tiro. Fez aliança com Davide e ajudou-o a construir o palácio, mandando operários e cedros do Líbano (2Sm 5,11). Depois da morte de Davide fez aliança semelhante com Salomão e ajudou-o muito na construção do templo.",
+      "original": "After the death of David he entered into a similar alliance with Solomon, and assisted him greatly in building the temple",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 2"
+    },
+    {
+      "nome": "Adonirão",
+      "versos": [
+        "5:14"
+      ],
+      "resumo": "Josefo diz que Adoram era o encarregado deste tributo de trinta mil trabalhadores, que trabalhavam um mês no Líbano e descansavam dois em casa (5,13-14).",
+      "original": "and it was Adoram who was over this tribute",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.9"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os sidónios",
+      "texto": "Na carta que Josefo atribui a Salomão, o rei pede a Hirão gente para cortar madeira no Líbano, porque os sidónios eram mais hábeis nisso que o seu povo (5,6).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.6",
+      "original": "for the Sidonians are more skillful than our people in cutting of wood"
+    },
+    {
+      "titulo": "Trigo por madeira",
+      "texto": "Josefo diz que Hirão pediu trigo em troca da madeira, porque os tírios moravam numa ilha (5,9).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.7",
+      "original": "because we inhabit in an island"
+    },
+    {
+      "titulo": "As cartas nos arquivos de Tiro",
+      "texto": "Josefo diz que as cópias das cartas entre Salomão e Hirão se conservavam ainda no seu tempo, não só nos livros dos judeus, mas também entre os tírios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.8",
+      "original": "The copies of these epistles remain at this day, and are preserved not only in our books, but among the Tyrians also"
+    },
+    {
+      "titulo": "Gíblios",
+      "texto": "Gebal era uma cidade fenícia perto da costa, ao norte de Beirute, que os gregos chamavam Biblos. Pelas coordenadas do OpenBible, fica a 103,1 km de Tiro.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gebal 2",
+        "openbible:Gebal 1",
+        "openbible:Tyre"
+      ],
+      "original": "A Phoenician city, not far from the sea coast, to the north of Beyrout (Ezek. 27:9); called by the Greeks Byblos."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,158 @@
+{
+  "id": "1KI.2.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Davide (2,10-11).",
+    "fonte": "theographic:event/Death of David"
+  },
+  "lugares": [
+    {
+      "nome": "Galaad",
+      "versos": [
+        "2:7"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Baurim",
+      "versos": [
+        "2:8"
+      ],
+      "ident": "Ras Tumeim",
+      "lat": 31.7912,
+      "lon": 35.25694,
+      "fonte": "openbible:Bahurim"
+    },
+    {
+      "nome": "acampamento (Maanaim)",
+      "versos": [
+        "2:8"
+      ],
+      "ident": "Tell edh Dhahab el Gharbi",
+      "lat": 32.18575,
+      "lon": 35.68667,
+      "fonte": "openbible:Mahanaim"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "2:8"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "2:10"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "2:11"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "2:11"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Davide",
+      "versos": [
+        "2:1",
+        "2:10",
+        "2:11",
+        "2:12"
+      ],
+      "resumo": "Josefo diz que morreu com setenta anos e que deixou mais riquezas do que qualquer outro rei, dos hebreus ou de outras nações.",
+      "original": "he died, having lived seventy years",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.15.2"
+    },
+    {
+      "nome": "Berzelai",
+      "versos": [
+        "2:7"
+      ],
+      "resumo": "Galaadita de Rogelim que se distinguiu pela lealdade a Davide e sustentou com generosidade os que acompanhavam o rei (2Sm 17,27). No leito de morte, Davide recomendou os filhos dele a Salomão (2,7).",
+      "original": "David on his death-bed, remembering his kindness, commended Barzillai’s children to the care of Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barzillai 2"
+    },
+    {
+      "nome": "Semei",
+      "versos": [
+        "2:8"
+      ],
+      "resumo": "Benjamita da casa de Saul que apedrejou e amaldiçoou Davide em Baurim, quando fugia de Jerusalém na revolta de Absalão (2Sm 16,5-13).",
+      "original": "A Benjamite of the house of Saul, who stoned and cursed David when he reached Bahurim in his flight from Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shimei 2"
+    },
+    {
+      "nome": "Jeter",
+      "versos": [
+        "2:5"
+      ],
+      "resumo": "Pai de Amasa, general de Davide (2,5).",
+      "original": "The father of Amasa, David’s general",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jether 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O tesouro do sepulcro",
+      "texto": "Josefo diz que Davide foi sepultado com grandes riquezas e que, mil e trezentos anos depois, o sumo sacerdote Hircano, cercado por Antíoco, abriu uma câmara do sepulcro e tirou dali três mil talentos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.15.3",
+      "original": "opened one room of David's sepulcher, and took out three thousand talents"
+    },
+    {
+      "titulo": "Hebron e Jerusalém",
+      "texto": "Hebron ficava mais ou menos a meio caminho entre Jerusalém e Bersabé, a cerca de 20 milhas (uns 32 km) de cada uma em linha reta. Pelas coordenadas do OpenBible, Hebron fica a 30,6 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Hebron 1",
+        "openbible:Hebron",
+        "openbible:Jerusalem"
+      ],
+      "original": "about midway between Jerusalem and Beersheba, from which it is distant about 20 miles in a straight line"
+    },
+    {
+      "titulo": "Baurim",
+      "texto": "Ficava a leste de Jerusalém, na estrada para o vale do Jordão. Pelas coordenadas do OpenBible, Baurim fica a 2,7 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Bahurim",
+        "openbible:Bahurim",
+        "openbible:Jerusalem"
+      ],
+      "original": "a place east of Jerusalem (2 Sam. 3:16; 19:16), on the road to the Jordan valley"
+    }
+  ],
+  "revisado": false
+}

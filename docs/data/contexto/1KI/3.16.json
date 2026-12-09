@@ -1,0 +1,35 @@
+{
+  "id": "1KI.3.16",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Um modelo para os juízes",
+      "texto": "Josefo diz que conta o caso para que os que têm de julgar questões semelhantes tomem a sagacidade do rei como modelo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.2",
+      "original": "those that are concerned in such matters may take this sagacity of the king for a pattern"
+    },
+    {
+      "titulo": "O riso do povo",
+      "texto": "Josefo diz que, quando o rei mandou dividir o menino, todos riram dele em segredo, como de um simples jovem (3,25).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.2",
+      "original": "Hereupon all the people privately laughed at the king, as no more than a youth."
+    },
+    {
+      "titulo": "Uma mente divina",
+      "texto": "Josefo diz que, desde aquele dia, o povo passou a atendê-lo como a quem tinha uma mente divina (3,28).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.2",
+      "original": "after that day attended to him as to one that had a divine mind"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,161 @@
+{
+  "id": "1KI.9.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "terra de Cabul",
+      "versos": [
+        "9:13"
+      ],
+      "ident": "Cabul 2",
+      "lat": 32.868333,
+      "lon": 35.211389,
+      "fonte": "openbible:Cabul 2"
+    },
+    {
+      "nome": "Heser",
+      "versos": [
+        "9:15"
+      ],
+      "ident": "Tel Hazor",
+      "lat": 33.018333,
+      "lon": 35.569167,
+      "fonte": "openbible:Hazor 1"
+    },
+    {
+      "nome": "Gazer",
+      "versos": [
+        "9:15",
+        "9:16",
+        "9:17"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    },
+    {
+      "nome": "Betoron-a-Baixa",
+      "versos": [
+        "9:17"
+      ],
+      "ident": "Beit Ur al Tahta",
+      "lat": 31.895,
+      "lon": 35.083611,
+      "fonte": "openbible:Lower Beth-horon"
+    },
+    {
+      "nome": "Balaat",
+      "versos": [
+        "9:18"
+      ],
+      "ident": "another name for Baalath 1",
+      "lat": 31.838514,
+      "lon": 34.78225,
+      "fonte": "openbible:Baalath 2"
+    },
+    {
+      "nome": "Asiongaber",
+      "versos": [
+        "9:26"
+      ],
+      "ident": "Jezirat Faraun",
+      "lat": 29.462839,
+      "lon": 34.86005,
+      "fonte": "openbible:Ezion-geber"
+    },
+    {
+      "nome": "Ailat",
+      "versos": [
+        "9:26"
+      ],
+      "ident": "Aqaba",
+      "lat": 29.530676,
+      "lon": 34.999999,
+      "fonte": "openbible:Elath"
+    },
+    {
+      "nome": "Ofir",
+      "versos": [
+        "9:28"
+      ],
+      "ident": "southwestern Arabia",
+      "lat": 18.216667,
+      "lon": 42.5,
+      "fonte": "openbible:Ophir"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hirão",
+      "versos": [
+        "9:11",
+        "9:12",
+        "9:14",
+        "9:27"
+      ],
+      "resumo": "Josefo cita os historiadores de Tiro Menandro e Dio, segundo os quais Salomão e Hirão trocavam enigmas, e quem não os resolvesse pagava uma multa em dinheiro.",
+      "original": "but that he who could not solve them should pay money to them that did solve them",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.5.3"
+    },
+    {
+      "nome": "Faraó",
+      "versos": [
+        "9:16"
+      ],
+      "resumo": "Josefo explica que \"faraó\", na língua egípcia, quer dizer \"rei\".",
+      "original": "Pharaoh, in the Egyptian tongue, signifies a king",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.6.2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Cabul",
+      "texto": "Josefo diz que o nome Cabul, na língua dos fenícios, quer dizer \"o que não agrada\" (9,13). Pelas coordenadas do OpenBible, a terra de Cabul fica a 44,8 km de Tiro.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 8.5.3",
+        "openbible:Cabul 2",
+        "openbible:Tyre"
+      ],
+      "original": "which name, if it be interpreted according to the language of the Phoenicians, denotes what does not please"
+    },
+    {
+      "titulo": "Palmira",
+      "texto": "Josefo diz que Salomão construiu no deserto uma grande cidade, porque só ali havia fontes e poços, e lhe deu o nome de Tadmor, que os gregos chamam Palmira (9,18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.6.1",
+      "original": "he gave it the name of Tadmor, and that is the name it is still called by at this day among the Syrians, but the Greeks name it Palmyra"
+    },
+    {
+      "titulo": "O dote de Gazer",
+      "texto": "Os cananeus conservaram Gazer até o tempo de Salomão, quando o rei do Egipto a tomou e a deu a Salomão como parte do dote da princesa egípcia (9,16). Pelas coordenadas do OpenBible, Gazer fica a 16,0 km de Betoron-a-Baixa.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gezer",
+        "openbible:Gezer",
+        "openbible:Lower Beth-horon"
+      ],
+      "original": "The Canaanites retained possession of it till the time of Solomon, when the king of Egypt took it and gave it to Solomon as a part of the dowry of the Egyptian princess whom he married"
+    },
+    {
+      "titulo": "Asiongaber e Ofir",
+      "texto": "Josefo diz que Asiongaber se chamava no seu tempo Berenice e ficava perto de Ailat, e identifica Ofir com o Quersoneso Áureo, na Índia. Pelas coordenadas do OpenBible, Asiongaber fica a 15,5 km de Ailat.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 8.6.4",
+        "openbible:Ezion-geber",
+        "openbible:Elath"
+      ],
+      "original": "it is now called Berenice, and is not far from the city Eloth"
+    }
+  ],
+  "revisado": false
+}

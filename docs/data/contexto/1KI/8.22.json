@@ -1,0 +1,47 @@
+{
+  "id": "1KI.8.22",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "8:51",
+        "8:53"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A casa eterna",
+      "texto": "Na oração que Josefo põe na boca de Salomão, a casa eterna de Deus são o céu, o ar, a terra e o mar, que ele penetra sem ficar contido nos seus limites (8,27).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.2",
+      "original": "we know it to be the heaven, and the air, and the earth, and the sea, which thou pervadest, nor art thou contained within their limits"
+    },
+    {
+      "titulo": "Também os estrangeiros",
+      "texto": "Segundo Josefo, Salomão pede que Deus ouça também os que viessem dos confins do mundo, para que todos vissem que os hebreus não eram insociáveis nem inimigos dos de outros povos (8,41-43).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.3",
+      "original": "we are not ourselves of an unsociable nature, nor behave ourselves like enemies to such as are not of our own people"
+    },
+    {
+      "titulo": "A voz que sobe",
+      "texto": "Josefo faz Salomão dizer que a voz é o melhor instrumento para agradecer a Deus, porque a recebemos do ar e pelo ar ela sobe.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.3",
+      "original": "which, as we have it from the air, so do we know that by that air it ascends upwards"
+    }
+  ],
+  "revisado": false
+}

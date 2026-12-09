@@ -1,0 +1,182 @@
+{
+  "id": "1KI.4.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Tanac",
+      "versos": [
+        "4:12"
+      ],
+      "ident": "Tell Ta’anakh",
+      "lat": 32.521526,
+      "lon": 35.219122,
+      "fonte": "openbible:Taanach"
+    },
+    {
+      "nome": "Magedo",
+      "versos": [
+        "4:12"
+      ],
+      "ident": "Tel Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Megiddo"
+    },
+    {
+      "nome": "Ramot de Galaad",
+      "versos": [
+        "4:13"
+      ],
+      "ident": "Tall er Rumeith",
+      "lat": 32.499852,
+      "lon": 36.014988,
+      "fonte": "openbible:Ramoth-gilead"
+    },
+    {
+      "nome": "Argob",
+      "versos": [
+        "4:13"
+      ],
+      "ident": "Argob",
+      "lat": 32.9695,
+      "lon": 36.455383,
+      "fonte": "openbible:Argob"
+    },
+    {
+      "nome": "Tapsa",
+      "versos": [
+        "4:24"
+      ],
+      "ident": "another name for Thapsacus",
+      "lat": 35.95,
+      "lon": 38.16667,
+      "fonte": "openbible:Tiphsah 1"
+    },
+    {
+      "nome": "Gaza",
+      "versos": [
+        "4:24"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "4:25"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "4:25"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Zabud",
+      "versos": [
+        "4:5"
+      ],
+      "resumo": "Filho de Natan; era o \"amigo do rei\" na corte de Salomão (4,5).",
+      "original": "the son of Nathan, who was “king’s friend” in the court of Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zabud"
+    },
+    {
+      "nome": "Aizar",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "O nome quer dizer \"irmão do canto\", isto é, cantor. Era o oficial posto \"sobre a casa\" de Salomão (4,6).",
+      "original": "Brother of song = singer, the officer who was “over the household” of Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahishar"
+    },
+    {
+      "nome": "Adonirão",
+      "versos": [
+        "4:6"
+      ],
+      "resumo": "Encarregado do \"tributo\", isto é, da leva de trabalhadores. Foi apedrejado pelos israelitas quando se revoltaram contra Roboão (2Cr 10,18).",
+      "original": "He was stoned by the Israelites after they had revolted from Rehoboam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadoram 3"
+    },
+    {
+      "nome": "Gaber",
+      "versos": [
+        "4:19"
+      ],
+      "resumo": "Um dos intendentes de Salomão, com jurisdição sobre parte de Galaad: todo o reino de Seon e parte do de Og (4,19).",
+      "original": "one of Solomon’s purveyors, having jurisdiction over a part of Gilead, comprising all the kingdom of Sihon and part of the kingdom of Og",
+      "origem": "ia+fonte",
+      "fonte": "easton:Geber"
+    },
+    {
+      "nome": "Etan",
+      "versos": [
+        "4:31"
+      ],
+      "resumo": "Chamado \"o Ezraíta\", distinguia-se pela sabedoria (4,31). É apontado como autor do salmo 88 (89 na numeração hebraica).",
+      "original": "“The Ezrahite,” distinguished for his wisdom",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ethan 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Como um filósofo",
+      "texto": "Josefo diz que Salomão falou de cada espécie de árvore, do hissopo ao cedro, e de todos os animais da terra, do mar e do ar, e que os descreveu \"como um filósofo\" (4,33).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.2.5",
+      "original": "described them all like a philosopher"
+    },
+    {
+      "titulo": "Argob",
+      "texto": "Região de rochedos de cerca de 30 por 20 milhas (uns 48 por 32 km), no planalto de Basan, onde havia sessenta cidades muradas governadas por Og (4,13). No Novo Testamento chama-se Traconítide.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Argob",
+      "original": "On this “island” stood sixty walled cities, ruled over by Og. It is called Trachonitis (“the rugged region”) in the New Testament"
+    },
+    {
+      "titulo": "De Tapsa a Gaza",
+      "texto": "Tapsa é provavelmente Tápsaco, grande e rica cidade na margem ocidental do Eufrates, por onde passava todo o comércio por terra entre o oriente e o ocidente. Pelas coordenadas do OpenBible, Tapsa fica a 601,2 km de Gaza (4,24).",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Tiphsah",
+        "openbible:Tiphsah 1",
+        "openbible:Gaza"
+      ],
+      "original": "All the land traffic between the east and the west passed through it."
+    },
+    {
+      "titulo": "Tanac e Magedo",
+      "texto": "Tanac era uma antiga cidade real dos cananeus, na borda sudoeste da planície de Esdrelon, 4 milhas (uns 6 km) ao sul de Magedo. Pelas coordenadas do OpenBible, Tanac fica a 7,8 km de Magedo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Taanach",
+        "openbible:Taanach",
+        "openbible:Megiddo"
+      ],
+      "original": "an ancient royal city of the Canaanites, on the south-western border of the plain of Esdraelon, 4 miles south of Megiddo"
+    }
+  ],
+  "revisado": false
+}

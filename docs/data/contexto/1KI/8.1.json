@@ -1,0 +1,94 @@
+{
+  "id": "1KI.8.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "8:1"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    },
+    {
+      "nome": "Sião",
+      "versos": [
+        "8:1"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Zion"
+    },
+    {
+      "nome": "Santo dos Santos",
+      "versos": [
+        "8:6"
+      ],
+      "ident": "in the Holy Place 2",
+      "lat": 31.777778,
+      "lon": 35.235556,
+      "fonte": "openbible:Most Holy Place 2"
+    },
+    {
+      "nome": "lugar santo",
+      "versos": [
+        "8:8",
+        "8:10"
+      ],
+      "ident": "on Mount Moriah",
+      "lat": 31.777778,
+      "lon": 35.235556,
+      "fonte": "openbible:Holy Place 2"
+    },
+    {
+      "nome": "Horeb",
+      "versos": [
+        "8:9"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O mês de Etanim",
+      "texto": "O nome quer dizer \"mês dos dons\", isto é, das ofertas da vindima. Depois do Cativeiro chamou-se Tisri e correspondia a parte de setembro e outubro (8,2).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ethanim",
+      "original": "The month of gifts, i.e., of vintage offerings; called Tisri after the Exile; corresponding to part of September and October."
+    },
+    {
+      "titulo": "A festa dos Tabernáculos",
+      "texto": "Josefo diz que a reunião coincidiu com a festa dos Tabernáculos, que os hebreus celebravam como a mais santa e eminente das festas.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.1",
+      "original": "The feast of tabernacles happened to fall at the same time, which was celebrated by the Hebrews as a most holy and most eminent feast."
+    },
+    {
+      "titulo": "A nuvem",
+      "texto": "Josefo diz que a nuvem era suave, não como as nuvens de chuva do inverno, e que escureceu o lugar a ponto de um sacerdote não distinguir o outro (8,10-11).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.2",
+      "original": "This cloud so darkened the place, that one priest could not discern another"
+    },
+    {
+      "titulo": "Sião",
+      "texto": "Uma das colinas sobre as quais Jerusalém foi construída: a do sudeste, cercada de vales profundos por todos os lados menos o norte.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zion",
+      "original": "It was the south-eastern hill of Jerusalem."
+    }
+  ],
+  "revisado": false
+}

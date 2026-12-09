@@ -1,0 +1,66 @@
+{
+  "id": "1KI.8.54",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "entrada de Emat",
+      "versos": [
+        "8:65"
+      ],
+      "ident": "Labweh",
+      "lat": 34.19491,
+      "lon": 36.34956,
+      "fonte": "openbible:Lebo-hamath"
+    },
+    {
+      "nome": "rio do Egipto",
+      "versos": [
+        "8:65"
+      ],
+      "ident": "Wadi al Arish",
+      "lat": 31.145708,
+      "lon": 33.80649,
+      "fonte": "openbible:Brook of Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Fogo sobre o altar",
+      "texto": "Josefo conta que, quando Salomão encheu o altar de vítimas, desceu do ar um fogo que se lançou sobre o altar, à vista de todos, e consumiu os sacrifícios.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.4",
+      "original": "there came a fire running out of the air, and rushed with violence upon the altar, in the sight of all, and caught hold of and consumed the sacrifices"
+    },
+    {
+      "titulo": "As primeiras vítimas",
+      "texto": "Josefo diz que foi então que o templo provou pela primeira vez as vítimas, e que todos os hebreus, com as mulheres e os filhos, banquetearam ali (8,63).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.5",
+      "original": "for then it was that the temple did first of all taste of the victims"
+    },
+    {
+      "titulo": "A volta para casa",
+      "texto": "Josefo diz que o povo voltou cantando hinos e que a alegria lhes tirou o cansaço da viagem (8,66).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.4.6",
+      "original": "the pleasure they enjoyed took away the sense of the pains they all underwent in their journey home"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, a entrada de Emat fica a 414,2 km de o rio do Egipto.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lebo-hamath",
+        "openbible:Brook of Egypt"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,63 @@
+{
+  "id": "1KI.6.1",
+  "quando": {
+    "ano": -1011,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à construção do templo.",
+    "fonte": "theographic:event/Construction of Solomon's Temple"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "6:1"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Santo dos Santos",
+      "versos": [
+        "6:16"
+      ],
+      "ident": "in the Holy Place 2",
+      "lat": 31.777778,
+      "lon": 35.235556,
+      "fonte": "openbible:Most Holy Place 2"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O mês de Zio",
+      "texto": "O nome quer dizer \"brilho, esplendor\", isto é, \"o mês das flores\", o segundo mês (6,1.37). Os judeus mais tarde o chamaram Iyar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zif",
+      "original": "It was called Iyar by the later Jews."
+    },
+    {
+      "titulo": "O mês de Bul",
+      "texto": "O nome quer dizer \"chuvoso\". Era o oitavo mês do ano religioso e o segundo do ano civil (6,38); mais tarde chamou-se Marchesvan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bul",
+      "original": "Rainy, the eighth ecclesiastical month of the year (1 Kings 6:38), and the second month of the civil year; later called Marchesvan"
+    },
+    {
+      "titulo": "Sem marca de martelo",
+      "texto": "Josefo diz que as pedras polidas se ajustavam tão bem que não se via sinal de martelo nem de outro instrumento, como se se tivessem unido por si mesmas (6,7).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.3.2",
+      "original": "there appeared to the spectators no sign of any hammer, or other instrument of architecture"
+    },
+    {
+      "titulo": "O Santo dos Santos",
+      "texto": "Chamado também \"casa interior\" (6,27). Tinha 20 côvados de comprimento, de largura e de altura (6,20), e as paredes e o pavimento eram revestidos de ouro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Temple, Solomon’s 1",
+      "original": "It was 20 cubits in length, breadth, and height."
+    }
+  ],
+  "revisado": false
+}

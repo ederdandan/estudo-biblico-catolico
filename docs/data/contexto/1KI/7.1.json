@@ -1,0 +1,103 @@
+{
+  "id": "1KI.7.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Casa do Bosque do Líbano",
+      "versos": [
+        "7:2"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:House of the Forest of Lebanon"
+    },
+    {
+      "nome": "Tiro",
+      "versos": [
+        "7:13",
+        "7:14"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Socot",
+      "versos": [
+        "7:46"
+      ],
+      "ident": "Tell Deir Alla",
+      "lat": 32.1966,
+      "lon": 35.62118,
+      "fonte": "openbible:Succoth 1"
+    },
+    {
+      "nome": "Sartan",
+      "versos": [
+        "7:46"
+      ],
+      "ident": "Tell es Sa’idiyeh",
+      "lat": 32.26769,
+      "lon": 35.577241,
+      "fonte": "openbible:Zarethan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hirão",
+      "versos": [
+        "7:13",
+        "7:40",
+        "7:45"
+      ],
+      "resumo": "O mestre de obras que o rei Hirão mandou a Salomão. Fundiu as grandes obras de bronze do templo em terra argilosa no vale do Jordão, entre Socot e Sartan (7,46).",
+      "original": "He cast the magnificent brazen works for Solomon’s temple in clay-beds in the valley of Jordan, between Succoth and Zarthan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Treze anos",
+      "texto": "Josefo diz que o palácio levou mais tempo que o templo porque os materiais não tinham sido preparados com tanta antecedência e porque era morada de reis, e não de Deus (7,1).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.5.1",
+      "original": "this was only a habitation for kings, and not for God, it was longer in finishing"
+    },
+    {
+      "titulo": "Colunas ocas",
+      "texto": "Josefo diz que as duas colunas eram ocas e que o bronze tinha a espessura de quatro dedos (7,15).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.3.4",
+      "original": "the thickness of the brass was four fingers' breadth"
+    },
+    {
+      "titulo": "Jaquim e Booz",
+      "texto": "Jaquim quer dizer \"firme\". Não se sabe por que razão a outra coluna se chamou Booz. As duas foram quebradas e levadas para Babilónia por Nabucodonosor.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Jachin",
+        "easton:Boaz 2"
+      ],
+      "original": "These pillars were broken up and carried to Babylon by Nebuchadnezzar."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Socot fica a 8,9 km de Sartan.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Succoth 1",
+        "openbible:Zarethan"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

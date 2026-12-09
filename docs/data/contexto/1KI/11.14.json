@@ -1,0 +1,170 @@
+{
+  "id": "1KI.11.14",
+  "quando": {
+    "ano": -974,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Salomão (11,43).",
+    "fonte": "theographic:event/Death of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Edom",
+      "versos": [
+        "11:14",
+        "11:15",
+        "11:16"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Madian",
+      "versos": [
+        "11:18"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    },
+    {
+      "nome": "Faran",
+      "versos": [
+        "11:18"
+      ],
+      "ident": "Paran",
+      "lat": 30.303218,
+      "lon": 34.776667,
+      "fonte": "openbible:Paran"
+    },
+    {
+      "nome": "Soba",
+      "versos": [
+        "11:23",
+        "11:24"
+      ],
+      "ident": "Zobah",
+      "lat": 33.935278,
+      "lon": 36.150833,
+      "fonte": "openbible:Zobah"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "11:24"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Sareda",
+      "versos": [
+        "11:26"
+      ],
+      "ident": "Deir Ghassaneh",
+      "lat": 32.04638,
+      "lon": 35.09719,
+      "fonte": "openbible:Zeredah 1"
+    },
+    {
+      "nome": "Silo",
+      "versos": [
+        "11:29"
+      ],
+      "ident": "Khirbet Seilun",
+      "lat": 32.055703,
+      "lon": 35.289536,
+      "fonte": "openbible:Shiloh"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Adad",
+      "versos": [
+        "11:14",
+        "11:17",
+        "11:19",
+        "11:21",
+        "11:25"
+      ],
+      "resumo": "Da descendência real de Edom. Fugiu para o Egipto, onde casou com a irmã da mulher de Faraó, e tornou-se um dos adversários de Salomão.",
+      "original": "He fled into Egypt, where he married the sister of Pharaoh’s wife",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadad 3"
+    },
+    {
+      "nome": "Razon",
+      "versos": [
+        "11:23"
+      ],
+      "resumo": "Deixou o serviço de Adadezer, rei de Soba, quando este foi derrotado por Davide, fez-se capitão de um bando de salteadores, tomou Damasco e tornou-se rei da Síria. Durante séculos, desde então, os sírios foram inimigos de Israel.",
+      "original": "For centuries after this the Syrians were the foes of Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rezon"
+    },
+    {
+      "nome": "Jeroboão",
+      "versos": [
+        "11:26",
+        "11:28",
+        "11:29",
+        "11:31",
+        "11:40"
+      ],
+      "resumo": "Josefo diz que ficou sem pai em criança e foi criado pela mãe, e que Salomão, vendo-o ativo e ousado, o encarregou dos muros que construía à volta de Jerusalém (11,27-28).",
+      "original": "he made him the curator of the walls which he built round about Jerusalem",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.7.7"
+    },
+    {
+      "nome": "Aias",
+      "versos": [
+        "11:29",
+        "11:30"
+      ],
+      "resumo": "Profeta de Silo, chamado \"o Silonita\". Registram-se duas profecias suas: a da divisão das dez tribos (11,31-39) e a que fez à mulher de Jeroboão (14,6-16).",
+      "original": "A prophet of Shiloh (1 Kings 11:29; 14:2), called the “Shilonite,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahijah 7"
+    },
+    {
+      "nome": "Sesac",
+      "versos": [
+        "11:40"
+      ],
+      "resumo": "É Sheshonk I, rei do Egipto. O registro das suas guerras e conquistas adorna o pórtico dos chamados \"reis bubastitas\" em Karnak, a antiga Tebas, e entre elas está a da Judeia.",
+      "original": "Among these conquests is a record of that of Judea.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shishak I"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sareda",
+      "texto": "Cidade ao norte do monte Efraim, terra natal de Jeroboão (11,26). Pelas coordenadas do OpenBible, Sareda fica a 18,2 km de Silo.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Zereda",
+        "openbible:Zeredah 1",
+        "openbible:Shiloh"
+      ],
+      "original": "a city on the north of Mount Ephraim; the birthplace of Jeroboam"
+    },
+    {
+      "titulo": "Soba",
+      "texto": "Província ou reino sírio ao sul da Celessíria, que se estendia das encostas orientais do Líbano para o norte e o leste, em direção ao Eufrates. Pelas coordenadas do OpenBible, Soba fica a 49,3 km de Damasco.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Zobah",
+        "openbible:Zobah",
+        "openbible:Damascus"
+      ],
+      "original": "a Syrian province or kingdom to the south of Coele-Syria, and extending from the eastern slopes of Lebanon north and east toward the Euphrates"
+    }
+  ],
+  "revisado": false
+}

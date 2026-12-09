@@ -1,0 +1,138 @@
+{
+  "id": "1KI.10.1",
+  "quando": {
+    "ano": -1014,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Salomão, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of Solomon"
+  },
+  "lugares": [
+    {
+      "nome": "Sabá",
+      "versos": [
+        "10:1",
+        "10:4",
+        "10:10",
+        "10:13"
+      ],
+      "ident": "Sheba",
+      "lat": 15.348333,
+      "lon": 44.206389,
+      "fonte": "openbible:Sheba 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "10:2",
+        "10:26",
+        "10:27"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Ofir",
+      "versos": [
+        "10:11"
+      ],
+      "ident": "southwestern Arabia",
+      "lat": 18.216667,
+      "lon": 42.5,
+      "fonte": "openbible:Ophir"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "10:28",
+        "10:29"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Coa",
+      "versos": [
+        "10:28"
+      ],
+      "ident": "Adana",
+      "lat": 37,
+      "lon": 35.325,
+      "fonte": "openbible:Kue"
+    },
+    {
+      "nome": "Síria",
+      "versos": [
+        "10:29"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Syria 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "rainha de Sabá",
+      "versos": [
+        "10:1",
+        "10:4",
+        "10:10",
+        "10:13"
+      ],
+      "resumo": "Josefo diz que era dada à filosofia e admirável também por outros motivos, e que veio para tirar a prova por si mesma, e não por ouvir dizer.",
+      "original": "she was inquisitive into philosophy, and one that on other accounts also was to be admired",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.6.5"
+    },
+    {
+      "nome": "Hirão",
+      "versos": [
+        "10:11",
+        "10:22"
+      ],
+      "resumo": "Rei de Tiro. Tomou parte no comércio de Salomão com os mares do oriente (9,27; 10,11).",
+      "original": "He also took part in Solomon’s traffic to the Eastern Seas",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sabá",
+      "texto": "Era o reino dos sabeus, no sul da Arábia, que faziam o comércio de especiarias com os outros povos do mundo antigo. Pelas coordenadas do OpenBible, Sabá fica a 2.040,6 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Sheba 4",
+        "openbible:Sheba 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "Sheba, in fact, was Saba in Southern Arabia, the Sabaeans of classical geography, who carried on the trade in spices with the other peoples of the ancient world."
+    },
+    {
+      "titulo": "O bálsamo",
+      "texto": "Josefo diz que, segundo se contava, a raiz do bálsamo que a sua terra ainda produzia era presente desta rainha.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.6.6",
+      "original": "They say also that we possess the root of that balsam which our country still bears by this woman's gift."
+    },
+    {
+      "titulo": "Barcos de Tarsis",
+      "texto": "\"Barcos de Tarsis\" às vezes quer dizer só navios para viagens longas, de grande porte, fosse qual fosse o porto de destino; assim se chamavam os de Salomão (10,22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tarshish 2",
+      "original": "“Ships of Tarshish” is an expression sometimes denoting simply ships intended for a long voyage"
+    },
+    {
+      "titulo": "Os cavaleiros do rei",
+      "texto": "Josefo conta que Salomão saía de manhã, vestido de branco, num carro, entre cavaleiros jovens de cabelos compridos, polvilhados todos os dias com pó de ouro, até Etam, lugar de belos jardins a cinquenta estádios de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 8.7.3",
+      "original": "They had also dust of gold every day sprinkled on their hair"
+    }
+  ],
+  "revisado": false
+}

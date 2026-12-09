@@ -729,7 +729,10 @@
     "Baanah": "Baana",
     "Rechab": "Recab",
     "Mephibosheth": "Mifiboset",
-    "Hiram": "Hiram",
+    "Hiram": [
+      "Hiram",
+      "Hirão"
+    ],
     "Uzzah": "Oza",
     "Hadarezer": "Adadezer",
     "Toi": "Tou",
@@ -771,7 +774,10 @@
     "Chimham": "Camaam",
     "Sheba": "Seba",
     "Bichri": "Bocri",
-    "Adoniram": "Aduram",
+    "Adoniram": [
+      "Aduram",
+      "Adonirão"
+    ],
     "Ahilud": "Ailud",
     "Ira": [
       "Ira",
@@ -790,7 +796,22 @@
       "Eleanan"
     ],
     "Ornan": "Areuna",
-    "Dodo": "Dodo"
+    "Dodo": "Dodo",
+    "Abishag": "Abisag",
+    "Haggith": "Hagit",
+    "Zabud": "Zabud",
+    "Ahishar": "Aizar",
+    "Geber": "Gaber",
+    "Ethan": "Etan",
+    "Queen of Sheba": "rainha de Sabá",
+    "Ashtoreth": "Astarte",
+    "Molech": "Moloc",
+    "Milcom": "Moloc",
+    "Hadad": "Adad",
+    "Rezon": "Razon",
+    "Jeroboam": "Jeroboão",
+    "Ahijah": "Aias",
+    "Shishak": "Sesac"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1152,7 +1173,8 @@
       "Bersabeia",
       "Bersabee",
       "Bersabea",
-      "Bersabée"
+      "Bersabée",
+      "Bersabé"
     ],
     "Paran": "Faran",
     "Moriah": [
@@ -1292,7 +1314,8 @@
     "Kadesh-barnea": "Cadesbarne",
     "Hazor": [
       "Asor",
-      "Hasor"
+      "Hasor",
+      "Heser"
     ],
     "Madon": "Madon",
     "Achshaph": [
@@ -1497,6 +1520,25 @@
     "Kabzeel": "Cabseel",
     "Netophah": "Netofat",
     "Jazer": "Jazer",
-    "Gob": "Gob"
+    "Gob": "Gob",
+    "Gihon": "Gion",
+    "Serpent's Stone": "pedra de Zoelet",
+    "Serpent’s Stone": "pedra de Zoelet",
+    "Ramoth-gilead": "Ramot de Galaad",
+    "Argob": "Argob",
+    "Tiphsah": "Tapsa",
+    "Gebal": "Gíblios",
+    "House of the Forest of Lebanon": "Casa do Bosque do Líbano",
+    "Brook of Egypt": "rio do Egipto",
+    "Cabul": "terra de Cabul",
+    "Lower Beth-horon": "Betoron-a-Baixa",
+    "Baalath": "Balaat",
+    "Ezion-geber": "Asiongaber",
+    "Elath": "Ailat",
+    "Eloth": "Ailat",
+    "Ophir": "Ofir",
+    "Sheba": "Sabá",
+    "Kue": "Coa",
+    "Zeredah": "Sareda"
   }
 }
