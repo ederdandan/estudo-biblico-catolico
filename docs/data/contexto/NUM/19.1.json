@@ -1,0 +1,30 @@
+{
+  "id": "NUM.19.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A vaca vermelha em Josefo",
+      "texto": "Josefo descreve uma vaca que nunca tinha puxado o arado, perfeita e toda vermelha, morta a pouca distância do acampamento, num lugar perfeitamente limpo; lançavam no fogo pau de cedro, hissopo e lã escarlate, e um homem limpo recolhia as cinzas (cf. 19,2-9).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.4.6",
+      "original": "He brought a heifer that had never been used to the plough or to husbandry, that was complete in all its parts, and entirely of a red color"
+    },
+    {
+      "titulo": "A água da purificação",
+      "texto": "Segundo Josefo, punha-se um pouco das cinzas em água de fonte e, com hissopo, aspergiam-se os que tinham tocado num morto, ao terceiro e ao sétimo dia (cf. 19,17-19).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.4.6",
+      "original": "they put a little of these ashes into spring water, with hyssop"
+    },
+    {
+      "titulo": "O hissopo",
+      "texto": "Não se sabe ao certo que planta era. Uns pensam numa espécie de manjerona; outros, com mais probabilidade segundo o Easton, na alcaparreira.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hyssop",
+      "original": "Others with more probability think that it was the caper plant"
+    }
+  ],
+  "revisado": false
+}

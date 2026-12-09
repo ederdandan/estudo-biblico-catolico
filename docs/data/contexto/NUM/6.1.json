@@ -1,0 +1,23 @@
+{
+  "id": "NUM.6.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os três compromissos",
+      "texto": "O voto do nazireu, nome que quer dizer \"separado\", consagrado a Deus, obrigava a três coisas: abster-se de vinho e de bebida forte, não cortar o cabelo enquanto durasse o voto e evitar o contato com os mortos (6,3-7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nazarite",
+      "original": "The vow of a Nazarite involved these three things, (1) abstinence from wine and strong drink, (2) refraining from cutting the hair off the head during the whole period of the continuance of the vow, and (3) the avoidance of contact with the dead."
+    },
+    {
+      "titulo": "O cabelo consagrado",
+      "texto": "Josefo chama nazireus aos que fazem um voto sagrado, deixam crescer o cabelo e não bebem vinho, e diz que o cabelo, quando o consagram e o oferecem em sacrifício, é destinado aos sacerdotes (cf. 6,18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.4.4",
+      "original": "those that are called Nazarites, that suffer their hair to grow long, and use no wine"
+    }
+  ],
+  "revisado": false
+}

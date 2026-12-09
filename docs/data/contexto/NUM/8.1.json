@@ -1,0 +1,23 @@
+{
+  "id": "NUM.8.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O candelabro",
+      "texto": "O tabernáculo era uma tenda sem janelas, e por isso precisava de luz artificial, que vinha do candelabro (8,2-4). Era de ouro fino e acendia-se todas as tardes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Candlestick",
+      "original": "The tabernacle was a tent without windows, and thus artificial light was needed."
+    },
+    {
+      "titulo": "Água de fontes perenes",
+      "texto": "Josefo diz que Moisés separou a tribo de Levi para ser uma tribo santa e purificou-a com água tirada de fontes perenes e com os sacrifícios do costume (cf. 8,6-12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.11.1",
+      "original": "purified them by water taken from perpetual springs"
+    }
+  ],
+  "revisado": false
+}

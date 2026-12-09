@@ -1,0 +1,35 @@
+{
+  "id": "NUM.7.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Naasson",
+      "versos": [
+        "7:12",
+        "7:17"
+      ],
+      "resumo": "Filho de Aminadab, da tribo de Judá; foi o primeiro chefe a apresentar a sua oferta (7,12). A sua irmã foi mulher de Aarão. Morreu no deserto.",
+      "original": "His sister Elisheba was the wife of Aaron. He died in the wilderness",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nahshon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Carros e bois",
+      "texto": "Moisés deu aos meraritas o dobro dos carros e dos bois que deu aos gersonitas, quatro carros e oito bois (7,7-8), porque aqueles levavam as partes mais pesadas do tabernáculo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merarites",
+      "original": "Moses gave twice as many to the Merarites (four waggons and eight oxen) as he gave to the Gershonites"
+    },
+    {
+      "titulo": "Doze dias",
+      "texto": "Josefo diz que os chefes das tribos se juntaram dois a dois e cada par trouxe um carro e uma parelha de bois, seis carros ao todo, que levavam o tabernáculo nas jornadas (cf. 7,3). Os chefes levaram doze dias a oferecer os sacrifícios, um por dia (cf. 7,11-83).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.10",
+      "original": "These heads of tribes were twelve days in sacrificing, one sacrificing every day."
+    }
+  ],
+  "revisado": false
+}

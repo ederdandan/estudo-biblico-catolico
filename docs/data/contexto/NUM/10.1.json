@@ -1,0 +1,62 @@
+{
+  "id": "NUM.10.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "deserto do Sinai",
+      "versos": [
+        "10:12"
+      ],
+      "ident": "about 50 km around Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Wilderness of Sinai"
+    },
+    {
+      "nome": "deserto de Faran",
+      "versos": [
+        "10:12"
+      ],
+      "ident": "Paran",
+      "lat": 30.303218,
+      "lon": 34.776667,
+      "fonte": "openbible:Paran"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hobab",
+      "versos": [
+        "10:29"
+      ],
+      "resumo": "O quenita, parente de Moisés (10,29). Os seus descendentes acompanharam Israel até Canaã: primeiro armaram as tendas perto de Jericó e depois se fixaram no sul, nos confins de Arad.",
+      "original": "His descendants followed Israel to Canaan (Num. 10:29), and at first pitched their tents near Jericho, but afterwards settled in the south in the borders of Arad",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hobab"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "As trombetas de prata",
+      "texto": "Josefo descreve a trombeta de prata feita por Moisés: tinha pouco menos de um côvado de comprimento, um tubo estreito, um pouco mais grosso que uma flauta, e terminava em forma de sino. O seu som chamava-se em hebraico Asosra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.12.6",
+      "original": "In length it was little less than a cubit."
+    },
+    {
+      "titulo": "A ordem da partida",
+      "texto": "Segundo Josefo, ao primeiro toque partiam os acampados a oriente e ao segundo os do sul (cf. 10,5-6); depois se desmontava o tabernáculo, levado no meio, com seis tribos à frente e seis atrás; ao terceiro sinal partiam os do ocidente e ao quarto os do norte.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.12.6",
+      "original": "at the fourth signal those on the north did so likewise"
+    },
+    {
+      "titulo": "O deserto de Faran",
+      "texto": "Região de deserto no nordeste da península do Sinai, entre a Arabá, a leste, e o deserto de Sur, a oeste. Ficava a três dias de marcha do Sinai (10,12.33).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paran",
+      "original": "This district, through which the children of Israel wandered, lay three days’ march from Sinai"
+    }
+  ],
+  "revisado": false
+}

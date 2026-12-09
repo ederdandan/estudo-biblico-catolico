@@ -1,0 +1,23 @@
+{
+  "id": "NUM.5.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Fora do acampamento",
+      "texto": "Os leprosos tinham de viver fora do acampamento ou da cidade (5,1-4). O nome hebraico da doença quer dizer \"golpe\", \"ferida\", porque era tida como um castigo direto da Providência.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Leprosy",
+      "original": "Lepers were required to live outside the camp or city (Num. 5:1-4; 12:10-15, etc.)."
+    },
+    {
+      "titulo": "A prova dos zelos em Josefo",
+      "texto": "Josefo conta que o marido trazia a décima parte de farinha de cevada; um punhado era lançado para Deus e o resto ficava para os sacerdotes. Um sacerdote punha a mulher à porta voltada para o templo, tirava-lhe o véu da cabeça e fazia-a jurar que não tinha ofendido o marido (cf. 5,15-22).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.11.6",
+      "original": "One of the priests set the woman at the gates that are turned towards the temple, and took the veil from her head"
+    }
+  ],
+  "revisado": false
+}

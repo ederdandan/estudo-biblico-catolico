@@ -1,0 +1,30 @@
+{
+  "id": "NUM.18.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os dízimos",
+      "texto": "O dízimo era a décima parte dos produtos da terra, consagrada a fins especiais. A primeira lei de Moisés sobre ele está em Lv 27,30-32; a legislação seguinte, como 18,21-28, regulou o destino dos dízimos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tithe",
+      "original": "Subsequent legislation regulated the destination of the tithes"
+    },
+    {
+      "titulo": "Sem terras",
+      "texto": "Consagrados inteiramente ao serviço do Senhor, os levitas não tinham terras: o Senhor era a sua herança (18,20.23-24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levite",
+      "original": "As being wholly consecrated to the service of the Lord, they had no territorial possessions."
+    },
+    {
+      "titulo": "O dízimo do dízimo",
+      "texto": "Josefo diz que os levitas deviam reservar para os sacerdotes a décima parte dos dízimos que recebiam do povo todos os anos (cf. 18,26-28).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.4.4",
+      "original": "to set apart for them the tenth part of the tithes which they every year receive of the people"
+    }
+  ],
+  "revisado": false
+}

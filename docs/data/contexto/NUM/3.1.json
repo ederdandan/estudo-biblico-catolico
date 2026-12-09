@@ -1,0 +1,124 @@
+{
+  "id": "NUM.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "deserto do Sinai",
+      "versos": [
+        "3:4",
+        "3:14"
+      ],
+      "ident": "about 50 km around Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Wilderness of Sinai"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Nadab",
+      "versos": [
+        "3:2",
+        "3:4"
+      ],
+      "resumo": "O mais velho dos quatro filhos de Aarão (3,2). Morreu com Abiu por ter oferecido fogo estranho (3,4).",
+      "original": "He afterwards perished with Abihu for the sin of offering strange fire",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nadab 1"
+    },
+    {
+      "nome": "Abiu",
+      "versos": [
+        "3:2",
+        "3:4"
+      ],
+      "resumo": "Segundo filho de Aarão. Com Nadab, ofereceu incenso nos turíbulos com fogo \"estranho\", isto é, comum, não tirado do grande altar de bronze; por isso foram mortos (3,4).",
+      "original": "offered incense in their censers filled with “strange” (i.e., common) fire, i.e., not with fire taken from the great brazen altar",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abihu"
+    },
+    {
+      "nome": "Eleazar",
+      "versos": [
+        "3:2",
+        "3:4",
+        "3:32"
+      ],
+      "resumo": "Terceiro filho de Aarão. Depois da morte de Nadab e Abiu, ficou encarregado do santuário (3,32).",
+      "original": "he was appointed to the charge of the sanctuary",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 1"
+    },
+    {
+      "nome": "Itamar",
+      "versos": [
+        "3:2",
+        "3:4"
+      ],
+      "resumo": "O quarto e mais novo dos filhos de Aarão. Depois da morte de Nadab e Abiu, só ele e Eleazar exerciam as funções do sacerdócio (3,4).",
+      "original": "he and Eleazar alone discharged the functions of that office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ithamar"
+    },
+    {
+      "nome": "Gerson",
+      "versos": [
+        "3:17",
+        "3:18",
+        "3:21",
+        "3:25"
+      ],
+      "resumo": "O mais velho dos três filhos de Levi. No deserto, os seus filhos cuidavam dos tecidos do tabernáculo quando este era levado de um lugar para outro: cortinas, véus, coberturas (3,21-26).",
+      "original": "In the wilderness the sons of Gershon had charge of the fabrics of the tabernacle when it was moved from place to place, the curtains, veils, tent-hangings",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gershon"
+    },
+    {
+      "nome": "Caath",
+      "versos": [
+        "3:17",
+        "3:19",
+        "3:27",
+        "3:29"
+      ],
+      "resumo": "Segundo filho de Levi e pai de Amrão (3,19). Desceu ao Egito com Jacob e viveu cento e trinta e três anos.",
+      "original": "He came down to Egypt with Jacob, and lived to the age of one hundred and thirty-three years",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kohath"
+    },
+    {
+      "nome": "Merari",
+      "versos": [
+        "3:17",
+        "3:20",
+        "3:33",
+        "3:35",
+        "3:36"
+      ],
+      "resumo": "O mais novo dos filhos de Levi, nascido antes da descida de Jacob ao Egito. Tornou-se o chefe de uma das grandes divisões dos levitas (3,20.33-37).",
+      "original": "He became the head of one of the great divisions of the Levites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merari"
+    },
+    {
+      "nome": "Suriel",
+      "versos": [
+        "3:35"
+      ],
+      "resumo": "Chefe das famílias de Merari no tempo do Êxodo (3,35). O nome quer dizer \"rocha de Deus\".",
+      "original": "Rock of God, chief of the family of the Merarites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zuriel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Em lugar dos primogênitos",
+      "texto": "O Easton explica que, na saída do Egito, o filho mais velho de cada casa ainda herdava o ofício sacerdotal. Depois, essa primogenitura religiosa passou à tribo de Levi, consagrada desde então ao serviço do santuário (3,11-13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levite",
+      "original": "The religious primogeniture was then conferred on this tribe, which henceforth was devoted to the service of the sanctuary"
+    }
+  ],
+  "revisado": false
+}

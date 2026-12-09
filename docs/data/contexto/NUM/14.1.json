@@ -1,0 +1,89 @@
+{
+  "id": "NUM.14.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "caminho do mar Vermelho",
+      "versos": [
+        "14:25"
+      ],
+      "ident": "road between the Dead Sea and the Gulf of Aqaba",
+      "lat": 29.727222,
+      "lon": 34.998333,
+      "fonte": "openbible:Way of the Red Sea"
+    },
+    {
+      "nome": "Horma",
+      "versos": [
+        "14:45"
+      ],
+      "ident": "Tel Masos",
+      "lat": 31.212285,
+      "lon": 34.958277,
+      "fonte": "openbible:Hormah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Caleb",
+      "versos": [
+        "14:6",
+        "14:24",
+        "14:30",
+        "14:38"
+      ],
+      "resumo": "Ele e Josué foram os únicos poupados quando a praga matou os outros dez exploradores (14,36-38).",
+      "original": "they alone were spared when a plague broke out in which the other ten spies perished",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caleb 3"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "14:6",
+        "14:30",
+        "14:38"
+      ],
+      "resumo": "Filho de Nun, da tribo de Efraim; seria o sucessor de Moisés à frente de Israel.",
+      "original": "The son of Nun, of the tribe of Ephraim, the successor of Moses as the leader of Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    },
+    {
+      "nome": "Jefone",
+      "versos": [
+        "14:6",
+        "14:30",
+        "14:38"
+      ],
+      "resumo": "Pai de Caleb, o companheiro de Josué na exploração de Canaã (14,6.30.38).",
+      "original": "The father of Caleb, who was Joshua’s companion in exploring Canaan",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jephunneh 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Horma",
+      "texto": "O nome quer dizer \"anátema\", isto é, entregar à destruição total. Foi até ali que os amalecitas e os cananeus perseguiram os israelitas que subiram ao monte sem a arca e sem Moisés (14,44-45).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hormah",
+      "original": "Banning; i.e., placing under a “ban,” or devoting to utter destruction."
+    },
+    {
+      "titulo": "Sem cidade",
+      "texto": "Josefo põe na boca de Moisés que Deus os faria andar errantes pelo deserto quarenta anos, sem morada fixa e sem cidade (cf. 14,33-34).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.15.1",
+      "original": "would make them wander in the wilderness, and live without a fixed habitation, and without a city, for forty years together"
+    },
+    {
+      "titulo": "A derrota",
+      "texto": "Josefo conta que os inimigos não se assustaram com a multidão: muitos hebreus foram mortos, e os outros fugiram vergonhosamente para o acampamento (cf. 14,45).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.1.2",
+      "original": "Many of the Hebrews were slain; and the remainder of the army, upon the disorder of their troops, were pursued, and fled, after a shameful manner, to their camp."
+    }
+  ],
+  "revisado": false
+}

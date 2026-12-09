@@ -1,0 +1,104 @@
+{
+  "id": "NUM.11.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Incêndio",
+      "versos": [
+        "11:3"
+      ],
+      "ident": "within 50 km of Kibroth-hattaavah",
+      "lat": 28.788667,
+      "lon": 34.275439,
+      "fonte": "openbible:Taberah"
+    },
+    {
+      "nome": "Sepulcro da Concupiscência",
+      "versos": [
+        "11:34"
+      ],
+      "ident": "Erweis el Ebeirig",
+      "lat": 28.788667,
+      "lon": 34.275439,
+      "fonte": "openbible:Kibroth-hattaavah"
+    },
+    {
+      "nome": "Haseroth",
+      "versos": [
+        "11:34"
+      ],
+      "ident": "Ain el Khadra",
+      "lat": 28.896944,
+      "lon": 34.421667,
+      "fonte": "openbible:Hazeroth"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eldad",
+      "versos": [
+        "11:26",
+        "11:27"
+      ],
+      "resumo": "Um dos setenta anciãos escolhidos por Moisés (11,16-26). Com Medad profetizou no acampamento, em vez de ir com os outros ao tabernáculo. O nome quer dizer \"a quem Deus amou\".",
+      "original": "He, with Medad, prophesied in the camp instead of going with the rest to the tabernacle",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eldad"
+    },
+    {
+      "nome": "Medad",
+      "versos": [
+        "11:26",
+        "11:27"
+      ],
+      "resumo": "Um dos anciãos escolhidos para ajudar Moisés no governo do povo (11,16-17.26). O nome quer dizer \"amor\".",
+      "original": "Love, one of the elders nominated to assist Moses in the government of the people.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Medad"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "11:28"
+      ],
+      "resumo": "Filho de Nun, da tribo de Efraim. Tornou-se ministro, isto é, servidor de Moisés (11,28), e seria o seu sucessor à frente de Israel.",
+      "original": "He became Moses’ minister or servant",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "As codornizes",
+      "texto": "Voando a uns dois côvados do chão (11,31), as codornizes eram facilmente mortas ou apanhadas à mão. O povo espalhou-as à roda do acampamento (11,32) para as salgar e secar.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Quails",
+      "original": "the quails flew at this height, and were easily killed or caught by the hand"
+    },
+    {
+      "titulo": "Os melões do Egito",
+      "texto": "Os melões só aparecem em 11,5. O Easton cita Kitto: quem viajou pelas planícies quentes e secas do Oriente compreende bem a saudade com que os hebreus, no deserto da Arábia, se lembravam dos melões do Egito.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Melons",
+      "original": "will readily comprehend the regret with which the Hebrews in the Arabian desert looked back upon the melons of Egypt"
+    },
+    {
+      "titulo": "Haseroth",
+      "texto": "O nome quer dizer \"cercados\": recintos de um muro baixo de pedras com feixes de acácia espinhosa, que formavam uma sebe impenetrável à volta das tendas e do gado. Há muitos assim no deserto de Faran.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hazeroth",
+      "original": "Fenced enclosures consisting of “a low wall of stones in which thick bundles of thorny acacia are inserted"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o Sepulcro da Concupiscência fica a 40,4 km do monte Sinai.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Kibroth-hattaavah",
+        "openbible:Mount Sinai"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

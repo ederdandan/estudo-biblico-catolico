@@ -1,0 +1,202 @@
+{
+  "id": "NUM.13.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "deserto de Faran",
+      "versos": [
+        "13:1",
+        "13:4",
+        "13:27"
+      ],
+      "ident": "Paran",
+      "lat": 30.303218,
+      "lon": 34.776667,
+      "fonte": "openbible:Paran"
+    },
+    {
+      "nome": "deserto de Sin",
+      "versos": [
+        "13:22"
+      ],
+      "ident": "Zin Desert",
+      "lat": 30.971,
+      "lon": 35.325,
+      "fonte": "openbible:Zin 1"
+    },
+    {
+      "nome": "Roob",
+      "versos": [
+        "13:22"
+      ],
+      "ident": "another name for Beth-rehob",
+      "lat": 34.008889,
+      "lon": 36.145278,
+      "fonte": "openbible:Rehob 1"
+    },
+    {
+      "nome": "entrada de Emath",
+      "versos": [
+        "13:22"
+      ],
+      "ident": "Labweh",
+      "lat": 34.19491,
+      "lon": 36.34956,
+      "fonte": "openbible:Lebo-hamath"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "13:23"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Tanis",
+      "versos": [
+        "13:23"
+      ],
+      "ident": "Tanis",
+      "lat": 30.976944,
+      "lon": 31.88,
+      "fonte": "openbible:Zoan"
+    },
+    {
+      "nome": "Vale do Cacho",
+      "versos": [
+        "13:24",
+        "13:25"
+      ],
+      "ident": "within 5 km of Hebron",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Valley of Eshcol"
+    },
+    {
+      "nome": "Cades",
+      "versos": [
+        "13:27"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Caleb",
+      "versos": [
+        "13:7",
+        "13:31"
+      ],
+      "resumo": "Filho de Jefone, um dos chefes de família da tribo de Judá (13,7). Ele e Josué foram os únicos dos exploradores que animaram o povo a subir e tomar posse da terra (13,31; 14,6-9).",
+      "original": "He and Joshua the son of Nun were the only two of the whole number who encouraged the people to go up and possess the land",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caleb 3"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "13:9",
+        "13:17"
+      ],
+      "resumo": "Oséias, filho de Nun, a quem Moisés pôs o nome de Josué (13,9.17). O nome quer dizer \"o Senhor é o seu auxílio\" ou \"o Senhor salvador\".",
+      "original": "Jehovah is his help, or Jehovah the Saviour.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    },
+    {
+      "nome": "Samua",
+      "versos": [
+        "13:5"
+      ],
+      "resumo": "Um dos exploradores enviados por Moisés; representava a tribo de Ruben (13,5).",
+      "original": "He represented the tribe of Reuben.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shammua 1"
+    },
+    {
+      "nome": "Amiel",
+      "versos": [
+        "13:13"
+      ],
+      "resumo": "Explorador da tribo de Dan (13,13). Foi um dos dez que morreram da praga por causa do mau relatório (14,36-37).",
+      "original": "He was one of the ten who perished by the plague for their unfavourable report",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ammiel 1"
+    },
+    {
+      "nome": "Stur",
+      "versos": [
+        "13:14"
+      ],
+      "resumo": "Explorador da tribo de Aser (13,14). O nome quer dizer \"escondido\".",
+      "original": "Hidden, one of the spies sent to search the Promised Land.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sethur"
+    },
+    {
+      "nome": "Aquiman",
+      "versos": [
+        "13:23"
+      ],
+      "resumo": "Um dos três irmãos gigantes, da raça de Enac, que Caleb e os exploradores viram em Hebron (13,23). Mais tarde foram expulsos e mortos.",
+      "original": "One of the three giant Anakim brothers whom Caleb and the spies saw in Mount Hebron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahiman 1"
+    },
+    {
+      "nome": "Tolmai",
+      "versos": [
+        "13:23"
+      ],
+      "resumo": "Um dos filhos de Enac em Hebron (13,23), mortos mais tarde pelos homens de Judá sob o comando de Caleb.",
+      "original": "One of the Anakim of Hebron, who were slain by the men of Judah under Caleb",
+      "origem": "ia+fonte",
+      "fonte": "easton:Talmai 1"
+    },
+    {
+      "nome": "Enac",
+      "versos": [
+        "13:23",
+        "13:29",
+        "13:34"
+      ],
+      "resumo": "Pai dos enacins, a \"raça de Enac\" que os exploradores viram (13,29.34). O nome quer dizer \"de pescoço comprido\".",
+      "original": "Long-necked, the son of Arba, father of the Anakim",
+      "origem": "ia+fonte",
+      "fonte": "easton:Anak"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Tanis",
+      "texto": "Tanis é o nome que os gregos davam a Soan, cidade do braço tanítico do Nilo. Segundo 13,23, Hebron foi fundada sete anos antes dela.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zoan",
+      "original": "A city on the Tanitic branch of the Nile, called by the Greeks Tanis."
+    },
+    {
+      "titulo": "Quarenta dias",
+      "texto": "Josefo diz que os doze exploradores, um de cada tribo, percorreram toda a terra de Canaã, desde a fronteira do Egito até à cidade de Emat e ao monte Líbano, e voltaram ao fim de quarenta dias (cf. 13,22.26).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.14.2",
+      "original": "from the borders of Egypt, came to the city Hamath, and to Mount Lebanon"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Cades fica a 117,0 km de Hebron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Kadesh-barnea",
+        "openbible:Hebron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

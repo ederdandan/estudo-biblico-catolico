@@ -1,0 +1,42 @@
+{
+  "id": "NUM.9.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "deserto do Sinai",
+      "versos": [
+        "9:1",
+        "9:5"
+      ],
+      "ident": "about 50 km around Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Wilderness of Sinai"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A única Páscoa do deserto",
+      "texto": "O Easton nota que só há registro de uma celebração da Páscoa entre o Êxodo e a entrada em Canaã: a de 9,5.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Passover",
+      "original": "There is recorded only one celebration of this feast between the Exodus and the entrance into Canaan, namely, that mentioned in Num. 9:5."
+    },
+    {
+      "titulo": "A Páscoa no Deserto",
+      "texto": "Josefo chama-lhe \"a Páscoa no Deserto\", o primeiro desses sacrifícios que Moisés ofereceu depois da saída do Egito.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.12.6",
+      "original": "Moses offered that sacrifice which was called the Passover in the Wilderness, as the first he had offered after the departure out of Egypt"
+    },
+    {
+      "titulo": "A nuvem",
+      "texto": "A coluna de nuvem ia à frente do povo na marcha, pousada sobre a arca; de noite tornava-se coluna de fogo (cf. 9,15-23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Cloud",
+      "original": "This pillar preceded the people as they marched, resting on the ark (Ex. 13:21; 40:36). By night it became a pillar of fire"
+    }
+  ],
+  "revisado": false
+}

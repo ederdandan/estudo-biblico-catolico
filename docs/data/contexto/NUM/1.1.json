@@ -1,0 +1,106 @@
+{
+  "id": "NUM.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "deserto do Sinai",
+      "versos": [
+        "1:1",
+        "1:19"
+      ],
+      "ident": "about 50 km around Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Wilderness of Sinai"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Naasson",
+      "versos": [
+        "1:7"
+      ],
+      "resumo": "Filho de Aminadab e príncipe dos filhos de Judá no primeiro recenseamento das tribos no deserto (1,7).",
+      "original": "prince of the children of Judah at the time of the first numbering of the tribes in the wilderness",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nahshon"
+    },
+    {
+      "nome": "Natanael",
+      "versos": [
+        "1:8"
+      ],
+      "resumo": "Filho de Suar, chefe da tribo de Issacar no tempo do Êxodo (1,8).",
+      "original": "The son of Zuar, chief of the tribe of Issachar at the Exodus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nethaneel 1"
+    },
+    {
+      "nome": "Eliab",
+      "versos": [
+        "1:9"
+      ],
+      "resumo": "Filho de Helon, chefe da tribo de Zabulon no tempo do recenseamento no deserto (1,9).",
+      "original": "A son of Helon, and chief of the tribe of Zebulun at the time of the census in the wilderness",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliab 2"
+    },
+    {
+      "nome": "Gamaliel",
+      "versos": [
+        "1:10"
+      ],
+      "resumo": "Chefe da tribo de Manassés no recenseamento feito no Sinai (1,10).",
+      "original": "A chief of the tribe of Manasseh at the census at Sinai",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gamaliel 1"
+    },
+    {
+      "nome": "Abidan",
+      "versos": [
+        "1:11"
+      ],
+      "resumo": "Chefe da tribo de Benjamim no tempo do Êxodo (1,11). O nome quer dizer \"pai do julgamento\", \"juiz\".",
+      "original": "Father of judgment; judge, head of the tribe of Benjamin at the Exodus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abidan"
+    },
+    {
+      "nome": "Amisadai",
+      "versos": [
+        "1:12"
+      ],
+      "resumo": "Pai de Aiezer, chefe dos filhos de Dan (1,12). O nome quer dizer \"povo do Todo-Poderoso\": é um dos poucos nomes compostos com o nome divino Shaddai, \"Todo-Poderoso\".",
+      "original": "This is one of the few names compounded with the name of God, Shaddai, “Almighty.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ammishaddai"
+    },
+    {
+      "nome": "Aira",
+      "versos": [
+        "1:15"
+      ],
+      "resumo": "Chefe da tribo de Neftali no tempo do Êxodo (1,15). O nome pode querer dizer \"irmão do mal\" (isto é, infeliz) ou \"meu irmão é amigo\".",
+      "original": "Brother of evil = unlucky, or my brother is friend, chief of the tribe of Naphtali at the Exodus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahira"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O nome do livro",
+      "texto": "Em hebraico o livro chama-se be-midbar, \"no deserto\". O nome \"Números\" vem da versão grega dos Setenta: o livro traz o recenseamento do povo no deserto do Sinai (cap. 1–4) e, mais tarde, o das planícies de Moab (cap. 26).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Numbers, Book of",
+      "original": "It is so called because it contains a record of the numbering of the people in the wilderness of Sinai (1-4), and of their numbering afterwards on the plain of Moab (26)."
+    },
+    {
+      "titulo": "Efraim e Manassés",
+      "texto": "Josefo observa que, em lugar de Levi, Moisés pôs Manassés, filho de José, entre as cabeças das tribos, e Efraim em lugar de José (cf. 1,10.32-35.47).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.12.4",
+      "original": "Instead of Levi, Moses took Manasseh, the son of Joseph, among the heads of tribes; and Ephraim instead of Joseph."
+    }
+  ],
+  "revisado": false
+}

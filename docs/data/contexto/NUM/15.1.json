@@ -1,0 +1,23 @@
+{
+  "id": "NUM.15.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O hin",
+      "texto": "Josefo dá as mesmas medidas de 15,4-10: uma dízima de flor de farinha para o cordeiro, duas para o carneiro e três para o boi; de azeite, meio hin para o boi, um terço para o carneiro e um quarto para o cordeiro, e outro tanto de vinho. O hin, explica, é uma antiga medida hebraica que vale dois choes atenienses.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.9.4",
+      "original": "This hin is an ancient Hebrew measure, and is equivalent to two Athenian choas"
+    },
+    {
+      "titulo": "As franjas",
+      "texto": "Os judeus davam muita importância às guarnições das capas por causa do que se manda em 15,38-39; com o tempo, essas franjas foram aumentadas para chamar a atenção (cf. Mt 23,5).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hem",
+      "original": "The Jews attached much importance to these, because of the regulations in Num. 15:38, 39."
+    }
+  ],
+  "revisado": false
+}

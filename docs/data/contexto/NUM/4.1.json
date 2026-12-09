@@ -1,0 +1,58 @@
+{
+  "id": "NUM.4.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Caath",
+      "versos": [
+        "4:2",
+        "4:4",
+        "4:15"
+      ],
+      "resumo": "Os seus descendentes, os caatitas, formavam a primeira das três divisões dos levitas. Nas jornadas do deserto tinham a seu cargo a parte mais santa dos objetos do tabernáculo, incluindo a arca (4,4-15).",
+      "original": "In the journeyings of the Israelites they had the charge of the most holy portion of the vessels of the tabernacle, including the ark",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kohathites"
+    },
+    {
+      "nome": "Merari",
+      "versos": [
+        "4:29",
+        "4:33",
+        "4:42",
+        "4:45"
+      ],
+      "resumo": "Os seus descendentes, os meraritas, levavam as partes mais pesadas do tabernáculo: tábuas, travessas, bases e colunas (4,29-33).",
+      "original": "the former had to carry the heavier portion, as the boards, bars, sockets, pillars, etc.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merarites"
+    },
+    {
+      "nome": "Gerson",
+      "versos": [
+        "4:22",
+        "4:28",
+        "4:38",
+        "4:41"
+      ],
+      "resumo": "Os seus descendentes, os gersonitas, levavam só as peças mais leves do tabernáculo, como as cortinas e as coberturas (4,24-26).",
+      "original": "the latter had to carry only the lighter furniture of the tabernacle, such as the curtains, hangings, etc.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Merarites"
+    },
+    {
+      "nome": "Itamar",
+      "versos": [
+        "4:28",
+        "4:33"
+      ],
+      "resumo": "Filho mais novo de Aarão, que dirigia o serviço dos gersonitas e dos meraritas (4,28.33). Ele e a sua família ficaram na posição de simples sacerdotes até o sumo sacerdócio passar à sua casa na pessoa de Heli.",
+      "original": "He and his family occupied the position of common priest till the high priesthood passed into his family in the person of Eli",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ithamar"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

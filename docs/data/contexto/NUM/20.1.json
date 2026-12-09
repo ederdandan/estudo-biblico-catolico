@@ -1,0 +1,144 @@
+{
+  "id": "NUM.20.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cades",
+      "versos": [
+        "20:1",
+        "20:14",
+        "20:16",
+        "20:22"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "deserto de Sin",
+      "versos": [
+        "20:1"
+      ],
+      "ident": "Zin Desert",
+      "lat": 30.971,
+      "lon": 35.325,
+      "fonte": "openbible:Zin 1"
+    },
+    {
+      "nome": "água da contradição",
+      "versos": [
+        "20:13",
+        "20:24"
+      ],
+      "ident": "another name for Kadesh-barnea",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Meribah 1"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "20:18",
+        "20:20",
+        "20:22"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "monte Hor",
+      "versos": [
+        "20:22",
+        "20:23",
+        "20:25",
+        "20:27"
+      ],
+      "ident": "Har Zin",
+      "lat": 30.832057,
+      "lon": 35.056872,
+      "fonte": "openbible:Mount Hor 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "20:1"
+      ],
+      "resumo": "Morreu em Cades, perto do fim das peregrinações no deserto, e foi ali sepultada (20,1).",
+      "original": "She died at Kadesh during the second encampment at that place, toward the close of the wanderings in the wilderness, and was buried there",
+      "origem": "ia+fonte",
+      "fonte": "easton:Miriam 1"
+    },
+    {
+      "nome": "Aarão",
+      "versos": [
+        "20:2",
+        "20:6",
+        "20:8",
+        "20:10",
+        "20:12",
+        "20:23",
+        "20:24",
+        "20:25",
+        "20:26",
+        "20:28",
+        "20:29",
+        "20:30"
+      ],
+      "resumo": "Quando as tribos chegaram ao monte Hor, nos confins da terra de Edom, Moisés, por ordem de Deus, levou Aarão e o filho dele, Eleázaro, ao cimo do monte, à vista de todo o povo (20,22-27).",
+      "original": "at the command of God Moses led Aaron and his son Eleazar to the top of that mountain, in the sight of all the people",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    },
+    {
+      "nome": "Eleázaro",
+      "versos": [
+        "20:26",
+        "20:28",
+        "20:29"
+      ],
+      "resumo": "No monte Hor foi revestido das vestes sagradas que Moisés tirou a Aarão, e sucedeu ao pai no sumo sacerdócio (20,25-28).",
+      "original": "On Mount Hor he was clothed with the sacred vestments, which Moses took from off his brother Aaron and put upon him as successor to his father in the high priest’s office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O funeral de Maria",
+      "texto": "Josefo diz que Maria morreu ao completar quarenta anos desde a saída do Egito, no primeiro dia do mês Xântico (cf. 20,1: \"no primeiro mês\"), e que lhe fizeram um funeral público, com grande despesa.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.4.6",
+      "original": "They then made a public funeral for her, at a great expense."
+    },
+    {
+      "titulo": "Arce, ou Petra",
+      "texto": "Josefo situa a morte de Aarão num dos montes que cercam a cidade que os árabes tinham por capital, antes chamada Arce e agora Petra. Diz que Aarão morreu à vista da multidão, com cento e vinte e três anos (cf. 33,38-39).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.4.7",
+      "original": "which was formerly called Arce, but has now the name of Petra"
+    },
+    {
+      "titulo": "Monte Hor",
+      "texto": "Um dos montes da cadeia de Seir, ou Edom, nos confins da Idumeia. Os israelitas chegaram lá pelo caminho de rodeio que tiveram de fazer porque os idumeus lhes recusaram a passagem pela sua terra (20,21-22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hor 1",
+      "original": "which they reached in the circuitous route they were obliged to take because the Edomites refused them a passage through their territory"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte Hor fica a 64,0 km de Cades.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Hor 1",
+        "openbible:Kadesh-barnea"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

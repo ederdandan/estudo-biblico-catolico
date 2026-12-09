@@ -1,0 +1,45 @@
+{
+  "id": "NUM.12.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "12:1",
+        "12:4",
+        "12:5",
+        "12:10",
+        "12:15"
+      ],
+      "resumo": "Irmã de Moisés e de Aarão, chamada \"a profetisa\" (Ex 15,20). Foi ela quem conduziu o cântico de triunfo depois da passagem do mar Vermelho.",
+      "original": "She took the lead in the song of triumph after the passage of the Red Sea.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Miriam 1"
+    },
+    {
+      "nome": "Aarão",
+      "versos": [
+        "12:1",
+        "12:4",
+        "12:5",
+        "12:10",
+        "12:11"
+      ],
+      "resumo": "Quando Israel chegou a Haseroth, no deserto de Faran (11,34), juntou-se à irmã, Maria, para murmurar contra Moisés por causa da mulher etíope com quem este casara (12,1).",
+      "original": "When Israel had reached Hazeroth, in “the wilderness of Paran,” Aaron joined with his sister Miriam in murmuring against Moses",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A lepra",
+      "texto": "A lepra era tida como um castigo terrível do Senhor. Os leprosos tinham de viver fora do acampamento (5,1-4; cf. 12,14-15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Leprosy",
+      "original": "This disease was regarded as an awful punishment from the Lord"
+    }
+  ],
+  "revisado": false
+}

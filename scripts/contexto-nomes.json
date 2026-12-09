@@ -624,10 +624,14 @@
     "Caleb": "Caleb",
     "Achsah": "Axa",
     "Othniel": "Otoniel",
-    "Ahiman": "Aiman",
+    "Ahiman": [
+      "Aiman",
+      "Aquiman"
+    ],
     "Talmai": [
       "Tolmaí",
-      "Tolomai"
+      "Tolomai",
+      "Tolmai"
     ],
     "Zelophehad": "Salfaad",
     "Mahlah": "Maala",
@@ -925,7 +929,39 @@
     "Zephaniah": "Sofonias",
     "Gedaliah": "Godolias",
     "Ishmael": "Ismael",
-    "Evil-merodach": "Evilmerodac"
+    "Evil-merodach": "Evilmerodac",
+    "Nethaneel": "Natanael",
+    "Abidan": "Abidan",
+    "Ammishaddai": "Amisadai",
+    "Ahira": "Aira",
+    "Zurishaddai": [
+      "Surisadai",
+      "Surisedai"
+    ],
+    "Helon": [
+      "Helon",
+      "Elon"
+    ],
+    "Pedahzur": [
+      "Fadassur",
+      "Fadussur"
+    ],
+    "Pagiel": "Fegiel",
+    "Zuriel": "Suriel",
+    "Hobab": "Hobab",
+    "Eldad": "Eldad",
+    "Medad": "Medad",
+    "Shammua": "Samua",
+    "Sethur": "Stur",
+    "Jephunneh": "Jefone",
+    "Anak": "Enac",
+    "Dathan": "Datan",
+    "Abiram (son of Eliab)": "Abiron",
+    "Peleth": "Feleth",
+    "Izhar": [
+      "Isaar",
+      "Jesaar"
+    ]
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1503,7 +1539,10 @@
     "Timnath-heres": "Tamnatsare",
     "Mount Lebanon": "monte Líbano",
     "Mount Baalhermon": "monte de Baal-Hermon",
-    "Lebo-hamath": "entrada de Emat",
+    "Lebo-hamath": [
+      "entrada de Emat",
+      "entrada de Emath"
+    ],
     "Seirah": "Seirat",
     "Harosheth-hagoyim": "Haroset das gentes",
     "Kedesh-naphtali": "Cedes de Neftali",
@@ -1723,6 +1762,22 @@
     "Riblah": [
       "Rebla",
       "Reblata"
-    ]
+    ],
+    "Wilderness of Sinai": "deserto do Sinai",
+    "Taberah": "Incêndio",
+    "Kibroth-hattaavah": "Sepulcro da Concupiscência",
+    "Hazeroth": "Haseroth",
+    "Rehob": "Roob",
+    "Zin": "deserto de Sin",
+    "Zoan": "Tanis",
+    "Brook Eshcol": "Vale do Cacho",
+    "Valley of Eshcol": "Vale do Cacho",
+    "Hormah": "Horma",
+    "Way of the Red Sea": "caminho do mar Vermelho",
+    "Meribah (of Kadesh)": [
+      "água da contradição",
+      "águas da Contradição"
+    ],
+    "Mount Hor": "monte Hor"
   }
 }

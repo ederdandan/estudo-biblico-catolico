@@ -1,0 +1,110 @@
+{
+  "id": "NUM.16.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Coré",
+      "versos": [
+        "16:1",
+        "16:5",
+        "16:6",
+        "16:8",
+        "16:16",
+        "16:19",
+        "16:24",
+        "16:27",
+        "16:32",
+        "16:40",
+        "16:49"
+      ],
+      "resumo": "Levita, filho de Isaar, irmão de Amrão, pai de Moisés e de Aarão. À sua revolta juntaram-se duzentos e cinquenta príncipes, homens conhecidos das outras tribos (16,2).",
+      "original": "Two hundred and fifty princes, “men of renown” i.e., well-known men from among the other tribes, joined this conspiracy.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Korah 2"
+    },
+    {
+      "nome": "Datan",
+      "versos": [
+        "16:1",
+        "16:12",
+        "16:24",
+        "16:25",
+        "16:27"
+      ],
+      "resumo": "Filho de Eliab, rubenita. Juntou-se à conspiração de Coré e foi tragado pela terra com os seus cúmplices (16,31-33).",
+      "original": "a son of Eliab, a Reubenite, who joined Korah (q.v.) in his conspiracy",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dathan"
+    },
+    {
+      "nome": "Abiron",
+      "versos": [
+        "16:1",
+        "16:12",
+        "16:24",
+        "16:25",
+        "16:27"
+      ],
+      "resumo": "Filho de Eliab. Foi tragado pela terra com os conspiradores, as suas famílias e os seus bens, exceto os filhos de Coré.",
+      "original": "He and all the conspirators, with their families and possessions (except the children of Korah), were swallowed up",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abiram 1"
+    },
+    {
+      "nome": "Eliab",
+      "versos": [
+        "16:1",
+        "16:12"
+      ],
+      "resumo": "Rubenita, pai de Datan e Abiron (16,1.12).",
+      "original": "A Reubenite, son of Pallu",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliab 1"
+    },
+    {
+      "nome": "Feleth",
+      "versos": [
+        "16:1"
+      ],
+      "resumo": "Rubenita cujo filho, Hon, foi um dos conspiradores contra Moisés e Aarão (16,1).",
+      "original": "A Reubenite whose son was one of the conspirators against Moses and Aaron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peleth 1"
+    },
+    {
+      "nome": "Isaar",
+      "versos": [
+        "16:1"
+      ],
+      "resumo": "Filho de Caath e neto de Levi; pai de Coré (16,1; em 3,19 o MS escreve Jesaar). O nome quer dizer \"azeite\".",
+      "original": "Oil, one of the sons of Kohath, and grandson of Levi",
+      "origem": "ia+fonte",
+      "fonte": "easton:Izhar"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Coré em Josefo",
+      "texto": "Josefo descreve Coré como um hebreu de grande consideração pela família e pela riqueza, bom orador e capaz de persuadir o povo. Na sua queixa, dizia-se igual a Moisés pela família e superior a ele em riqueza e em idade.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.2.2",
+      "original": "I myself being equal to Moses by my family, and superior to him both in riches and in age"
+    },
+    {
+      "titulo": "Turíbulos de bronze",
+      "texto": "Os turíbulos de uso diário eram de bronze (16,39); os do dia da Expiação eram de ouro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Censer",
+      "original": "The censers in daily use were of brass (Num. 16:39)"
+    },
+    {
+      "titulo": "Um memorial",
+      "texto": "Josefo diz que Moisés mandou Eleázaro pôr os turíbulos junto do altar de bronze, como memorial para a posteridade (cf. 16,38-40).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.3.4",
+      "original": "he commanded Eleazar, the son of Aaron, to put their censers near the brazen altar, that they might be a memorial to posterity"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,37 @@
+{
+  "id": "NUM.17.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "17:3",
+        "17:6",
+        "17:8",
+        "17:10"
+      ],
+      "resumo": "Para dar nova prova de que Aarão fora escolhido por Deus para o sacerdócio, cada chefe de tribo teve de trazer a Moisés uma vara com o nome da sua tribo (17,2-3).",
+      "original": "That there might be further evidence of the divine appointment of Aaron to the priestly office, the chiefs of the tribes were each required to bring to Moses a rod bearing on it the name of his tribe.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A amendoeira",
+      "texto": "Em hebraico a amendoeira chama-se shaked, \"vigilante, apressada\", por florescer muito cedo, geralmente em fevereiro e às vezes até em janeiro. As flores aparecem antes das folhas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Almond",
+      "original": "Its Hebrew name, shaked, signifying “wakeful, hastening,” is given to it on account of its putting forth its blossoms so early, generally in February, and sometimes even in January."
+    },
+    {
+      "titulo": "As varas em Josefo",
+      "texto": "Josefo diz que Aarão escreveu na sua vara \"tribo de Levi\", e que a vara deu botões e ramos com frutos maduros, amêndoas, porque fora cortada dessa árvore (cf. 17,8).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.4.2",
+      "original": "they were almonds, the rod having been cut out of that tree"
+    }
+  ],
+  "revisado": false
+}

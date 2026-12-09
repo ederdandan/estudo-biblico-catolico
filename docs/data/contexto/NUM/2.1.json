@@ -1,0 +1,64 @@
+{
+  "id": "NUM.2.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Surisadai",
+      "versos": [
+        "2:12"
+      ],
+      "resumo": "Pai de Salamiel, chefe da tribo de Simeão quando Israel acampava no Sinai (2,12). O nome quer dizer \"rocha do Todo-Poderoso\".",
+      "original": "Rock of the Almighty, the father of Shelumiel, who was chief of the tribe of Simeon when Israel was encamped at Sinai",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zurishaddai"
+    },
+    {
+      "nome": "Elon",
+      "versos": [
+        "2:7"
+      ],
+      "resumo": "Pai de Eliab, chefe dos filhos de Zabulon (2,7; em 1,9 o MS escreve Helon). O nome quer dizer \"forte\".",
+      "original": "Strong, father of Eliab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Helon"
+    },
+    {
+      "nome": "Fadussur",
+      "versos": [
+        "2:20"
+      ],
+      "resumo": "Pai de Gamaliel, príncipe de Manassés no tempo do Êxodo (2,20; em 1,10 o MS escreve Fadassur). O nome quer dizer \"rocha da redenção\".",
+      "original": "Rock of redemption, the father of Gamaliel and prince of Manasseh at the time of the Exodus",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pedahzur"
+    },
+    {
+      "nome": "Fegiel",
+      "versos": [
+        "2:27"
+      ],
+      "resumo": "Príncipe da tribo de Aser no deserto (2,27). O nome quer dizer \"Deus reparte\".",
+      "original": "God allots, a prince of the tribe of Asher",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pagiel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Uma cidade que se move",
+      "texto": "Josefo descreve o acampamento com o tabernáculo no meio, três tribos de cada lado e ruas abertas entre as tendas: parecia um mercado bem arrumado, e nada se lhe assemelhava tanto como uma cidade, ora em movimento, ora parada.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.12.5",
+      "original": "it resembled nothing so much as a city that sometimes was movable, and sometimes fixed"
+    },
+    {
+      "titulo": "O tamanho do acampamento",
+      "texto": "Segundo o Easton, com as tribos dispostas como em 2,2-31, a área do acampamento seria ao todo de cerca de 3 milhas quadradas (uns 7,8 km²).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Camp",
+      "original": "The area of the camp would be in all about 3 square miles."
+    }
+  ],
+  "revisado": false
+}
