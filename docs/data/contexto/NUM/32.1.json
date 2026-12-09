@@ -1,0 +1,125 @@
+{
+  "id": "NUM.32.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Galaad",
+      "versos": [
+        "32:1",
+        "32:26",
+        "32:29",
+        "32:39",
+        "32:40",
+        "32:41"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Jazer",
+      "versos": [
+        "32:1",
+        "32:3",
+        "32:35"
+      ],
+      "ident": "Khirbet Sara",
+      "lat": 31.944471,
+      "lon": 35.830077,
+      "fonte": "openbible:Jazer"
+    },
+    {
+      "nome": "Hesebon",
+      "versos": [
+        "32:3",
+        "32:37"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    },
+    {
+      "nome": "Dibon",
+      "versos": [
+        "32:3",
+        "32:34"
+      ],
+      "ident": "Tall Dhiban",
+      "lat": 31.502236,
+      "lon": 35.776574,
+      "fonte": "openbible:Dibon 1"
+    },
+    {
+      "nome": "Aroer",
+      "versos": [
+        "32:34"
+      ],
+      "ident": "Khirbet Udena",
+      "lat": 31.97016,
+      "lon": 35.871319,
+      "fonte": "openbible:Aroer 2"
+    },
+    {
+      "nome": "Havoth-Jair",
+      "versos": [
+        "32:41"
+      ],
+      "ident": "Havvoth-jair",
+      "lat": 32.5876,
+      "lon": 35.7256,
+      "fonte": "openbible:Havvoth-jair"
+    },
+    {
+      "nome": "Canath",
+      "versos": [
+        "32:42"
+      ],
+      "ident": "Qanawat",
+      "lat": 32.75616,
+      "lon": 36.61899,
+      "fonte": "openbible:Kenath"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Maquir",
+      "versos": [
+        "32:39",
+        "32:40"
+      ],
+      "resumo": "Filho mais velho, ou provavelmente único, de Manassés. Os seus descendentes estabeleceram-se em terras tomadas aos amorreus (32,39-40).",
+      "original": "They settled in land taken from the Amorites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Machir 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A desconfiança de Moisés",
+      "texto": "Josefo conta que Moisés suspeitou que as tribos de Gad e de Ruben tinham medo de combater os cananeus e chamou-lhes covardes; elas explicaram que queriam deixar os bens em lugar seguro e edificar cidades para os filhos e as mulheres (cf. 32,6-27).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.7.3",
+      "original": "he called them arrant cowards"
+    },
+    {
+      "titulo": "Galaad",
+      "texto": "O nome quer dizer \"colina do testemunho\". Região montanhosa a leste do Jordão, que abrangia as terras de Gad, de Ruben e da parte sul de Manassés (32,33-40). Segundo o Easton, tinha cerca de 60 milhas de comprimento e 20 de largura (uns 97 por 32 km).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gilead",
+      "original": "which was about 60 miles in length and 20 in breadth"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Jazer fica a 16,1 km de Hesebon.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jazer",
+        "openbible:Heshbon"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

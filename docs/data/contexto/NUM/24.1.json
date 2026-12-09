@@ -1,0 +1,102 @@
+{
+  "id": "NUM.24.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Seir",
+      "versos": [
+        "24:18"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "24:18"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Citim",
+      "versos": [
+        "24:24"
+      ],
+      "ident": "another name for Cyprus",
+      "lat": 35,
+      "lon": 33,
+      "fonte": "openbible:Kittim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Balaão",
+      "versos": [
+        "24:1",
+        "24:2",
+        "24:3",
+        "24:10",
+        "24:12",
+        "24:15",
+        "24:25"
+      ],
+      "resumo": "Foi levado a pronunciar profecias sobre o futuro de Israel de grande magnificência e beleza de expressão (24,5-9.17).",
+      "original": "Balaam was constrained to utter prophecies regarding the future of Israel of wonderful magnificence and beauty of expression",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    },
+    {
+      "nome": "Agag",
+      "versos": [
+        "24:7"
+      ],
+      "resumo": "Rei dos amalecitas a que Balaão se refere (24,7); vivia no tempo do Êxodo.",
+      "original": "A king of the Amalekites referred to by Balaam (Num. 24:7). He lived at the time of the Exodus.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Agag 1"
+    },
+    {
+      "nome": "Amalec",
+      "versos": [
+        "24:20"
+      ],
+      "resumo": "Os amalecitas atacaram os israelitas em Rafidim: foram a \"primeira das nações\" a fazer guerra a Israel (24,20; cf. Ex 17,8).",
+      "original": "They were the “first of the nations” to make war against Israel (Num. 24:20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rephidim"
+    },
+    {
+      "nome": "Assur",
+      "versos": [
+        "24:22",
+        "24:24"
+      ],
+      "resumo": "Segundo filho de Sem. Provavelmente deu o nome à Assíria, que é a tradução habitual da palavra, embora às vezes se conserve a forma Assur (24,22; em 24,24 o MS diz \"os Assírios\").",
+      "original": "He probably gave his name to Assyria, which is the usual translation of the word, although the form Asshur is sometimes retained",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asshur"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os cineus",
+      "texto": "O nome quer dizer \"ferreiros\": tribo que vivia no deserto entre o sul da Palestina e os montes do Sinai (cf. 24,21-22). Mostraram-se amigos de Israel na travessia do deserto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kenites",
+      "original": "Smiths, the name of a tribe inhabiting the desert lying between southern Palestine and the mountains of Sinai."
+    },
+    {
+      "titulo": "Reis e cidades",
+      "texto": "Josefo diz que Balaão, prostrado com o rosto em terra, predisse as desgraças que viriam sobre vários reis das nações e sobre as cidades mais ilustres, algumas das quais ainda nem eram habitadas (cf. 24,17-24).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.6.5",
+      "original": "foretold what calamities would befall the several kings of the nations, and the most eminent cities, some of which of old were not so much as inhabited"
+    }
+  ],
+  "revisado": false
+}

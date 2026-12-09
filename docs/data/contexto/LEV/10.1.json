@@ -1,0 +1,81 @@
+{
+  "id": "LEV.10.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Nadab",
+      "versos": [
+        "10:1"
+      ],
+      "resumo": "O mais velho dos quatro filhos de Aarão (10,1).",
+      "original": "The eldest of Aaron’s four sons",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nadab 1"
+    },
+    {
+      "nome": "Abiu",
+      "versos": [
+        "10:1"
+      ],
+      "resumo": "O segundo dos filhos de Aarão (10,1). O nome quer dizer \"pai dele\", isto é, \"adorador de Deus\".",
+      "original": "Father of Him; i.e., “worshipper of God”, the second of the sons of Aaron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abihu"
+    },
+    {
+      "nome": "Misael",
+      "versos": [
+        "10:4"
+      ],
+      "resumo": "Levita, o mais velho dos três filhos de Oziel; com Elisafan, levou para fora do acampamento os corpos de Nadab e Abiu (10,4-5).",
+      "original": "A Levite; the eldest of the three sons of Uzziel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mishael 1"
+    },
+    {
+      "nome": "Oziel",
+      "versos": [
+        "10:4"
+      ],
+      "resumo": "Um dos filhos de Caath e tio de Aarão (10,4).",
+      "original": "One of the sons of Kohath, and uncle of Aaron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uzziel 1"
+    },
+    {
+      "nome": "Eleazar",
+      "versos": [
+        "10:6",
+        "10:12",
+        "10:16"
+      ],
+      "resumo": "Terceiro filho de Aarão. Depois da morte de Nadab e Abiu, ficou encarregado do santuário (10,12.16; cf. Nm 3,32).",
+      "original": "After the death of Nadab and Abihu (Lev. 10:12; Num. 3:4) he was appointed to the charge of the sanctuary",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 1"
+    },
+    {
+      "nome": "Itamar",
+      "versos": [
+        "10:6",
+        "10:12",
+        "10:16"
+      ],
+      "resumo": "O quarto e mais novo dos filhos de Aarão; o nome quer dizer \"ilha das palmeiras\". Depois da morte de Nadab e Abiu, só ele e Eleazar exerciam o sacerdócio (10,6.12.16).",
+      "original": "Palm isle, the fourth and youngest son of Aaron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ithamar"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Aarão em Josefo",
+      "texto": "Josefo diz que Aarão suportou a desgraça com verdadeira fortaleza, porque julgou que viera por vontade de Deus (cf. 10,3), e que ninguém pôde apagar o fogo que caiu sobre os dois filhos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.7",
+      "original": "Now when the fire rushed upon them, and began to burn them, nobody could quench it."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,34 @@
+{
+  "id": "LEV.24.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Dan",
+      "versos": [
+        "24:11"
+      ],
+      "resumo": "A mãe do blasfemo era da tribo de Dan (24,11). Na marcha pelo deserto, a tribo de Dan tinha o seu lugar ao norte do tabernáculo.",
+      "original": "The tribe of Dan had their place in the march through the wilderness on the north side of the tabernacle",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dan 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Doze pães",
+      "texto": "Os pães da proposição eram doze, de flor de farinha, chatos e finos, postos em duas filas de seis sobre uma mesa no lugar santo, diante do Senhor; eram renovados cada sábado, e os retirados só podiam ser comidos pelos sacerdotes, no lugar santo (24,5-9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shewbread",
+      "original": "They were flat and thin, and were placed in two rows of six each on a table in the holy place before the Lord."
+    },
+    {
+      "titulo": "Taças de incenso",
+      "texto": "Josefo diz que os pães eram cozidos na véspera do sábado e levados ao lugar santo na manhã do sábado; sobre eles punham-se duas taças de ouro cheias de incenso (cf. 24,5-8).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.7",
+      "original": "where two golden cups full of frankincense were also set upon them"
+    }
+  ],
+  "revisado": false
+}

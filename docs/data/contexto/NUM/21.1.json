@@ -1,0 +1,137 @@
+{
+  "id": "NUM.21.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Horma",
+      "versos": [
+        "21:3"
+      ],
+      "ident": "Tel Masos",
+      "lat": 31.212285,
+      "lon": 34.958277,
+      "fonte": "openbible:Hormah"
+    },
+    {
+      "nome": "torrente de Zared",
+      "versos": [
+        "21:12"
+      ],
+      "ident": "Wadi al Hasa",
+      "lat": 31.02701,
+      "lon": 35.48533,
+      "fonte": "openbible:Zered"
+    },
+    {
+      "nome": "Arnon",
+      "versos": [
+        "21:13",
+        "21:14",
+        "21:24",
+        "21:26",
+        "21:28"
+      ],
+      "ident": "Wadi Mujib",
+      "lat": 31.465833,
+      "lon": 35.573333,
+      "fonte": "openbible:Arnon"
+    },
+    {
+      "nome": "Jasa",
+      "versos": [
+        "21:23"
+      ],
+      "ident": "Khirbet el Medeiyineh",
+      "lat": 31.588347,
+      "lon": 35.907928,
+      "fonte": "openbible:Jahaz"
+    },
+    {
+      "nome": "Hesebon",
+      "versos": [
+        "21:25",
+        "21:26",
+        "21:27",
+        "21:28",
+        "21:30",
+        "21:34"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    },
+    {
+      "nome": "Edrai",
+      "versos": [
+        "21:33"
+      ],
+      "ident": "Daraa",
+      "lat": 32.625278,
+      "lon": 36.106111,
+      "fonte": "openbible:Edrei 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Seon",
+      "versos": [
+        "21:21",
+        "21:23",
+        "21:26",
+        "21:27",
+        "21:28",
+        "21:29",
+        "21:34"
+      ],
+      "resumo": "Rei dos amorreus, senhores de toda a terra a leste do Jordão, do Arnon ao Jaboc (no MS, Jeboc). Recusou a passagem aos israelitas e saiu a combatê-los (21,21-23); foi derrotado, e a sua terra ficou para Israel (21,24-25).",
+      "original": "The whole country on the east of Jordan, from the Arnon to the Jabbok, was possessed by the Amorites, whose king, Sihon, refused to permit the Israelites to pass through his territory, and put his army in array against them.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sihon"
+    },
+    {
+      "nome": "Og",
+      "versos": [
+        "21:33"
+      ],
+      "resumo": "Rei de Basan, derrotado por Moisés numa batalha campal em Edrai e morto com os filhos (21,33-35). O nome quer dizer \"gigantesco\".",
+      "original": "Gigantic, the king of Bashan, who was defeated by Moses in a pitched battle at Edrei, and was slain along with his sons",
+      "origem": "ia+fonte",
+      "fonte": "easton:Og"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A serpente de bronze",
+      "texto": "As \"serpentes ardentes\" de 21,6 seriam provavelmente a naja do Egito. A serpente de bronze foi guardada pelos israelitas até os dias de Ezequias, que a destruiu (2Rs 18,4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Serpent, Fiery",
+      "original": "This “brazen serpent” was preserved by the Israelites till the days of Hezekiah, when it was destroyed (2 Kings 18:4)."
+    },
+    {
+      "titulo": "Entre três rios",
+      "texto": "Josefo diz que a terra tomada aos amorreus ficava entre três rios e parecia naturalmente uma ilha: o Arnon ao sul, o Jaboc ao norte e o Jordão a oeste (cf. 21,24).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.5.2",
+      "original": "which is a country situate between three rivers, and naturally resembled an island"
+    },
+    {
+      "titulo": "Og em Josefo",
+      "texto": "Segundo Josefo, Og veio em socorro do amigo Seon e, encontrando-o já morto, resolveu mesmo assim combater os hebreus. Poucos se lhe igualavam no tamanho do corpo e na boa aparência (cf. 21,33).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.5.3",
+      "original": "Now Og had very few equals, either in the largeness of his body, or handsomeness of his appearance."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Jasa fica a 25,4 km de Hesebon.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jahaz",
+        "openbible:Heshbon"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

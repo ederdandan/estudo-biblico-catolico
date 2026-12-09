@@ -1,0 +1,89 @@
+{
+  "id": "NUM.31.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Madian",
+      "versos": [
+        "31:3",
+        "31:7",
+        "31:8",
+        "31:9"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Fineias",
+      "versos": [
+        "31:6"
+      ],
+      "resumo": "Comandou o exército enviado contra os madianitas (31,6-8).",
+      "original": "He afterwards commanded the army that went out against the Midianites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 1"
+    },
+    {
+      "nome": "Balaão",
+      "versos": [
+        "31:8",
+        "31:16"
+      ],
+      "resumo": "Embora não pudesse amaldiçoar Israel, sugeriu o meio de atrair sobre ele o castigo divino (31,16; cf. 25,1-3). Foi morto à espada com os reis de Madian (31,8).",
+      "original": "Though Balaam could not curse Israel, yet he suggested a mode by which the divine displeasure might be caused to descend upon them",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    },
+    {
+      "nome": "Recem",
+      "versos": [
+        "31:8"
+      ],
+      "resumo": "Um dos cinco reis madianitas que os israelitas destruíram (31,8).",
+      "original": "One of the five Midianite kings whom the Israelites destroyed",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rekem 1"
+    },
+    {
+      "nome": "Hur",
+      "versos": [
+        "31:8"
+      ],
+      "resumo": "Um dos cinco príncipes de Madian derrotados e mortos pelos israelitas sob o comando de Fineias (31,8).",
+      "original": "One of the five princes of Midian who were defeated and slain by the Israelites under the command of Phinehas",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hur 3"
+    },
+    {
+      "nome": "Rebe",
+      "versos": [
+        "31:8"
+      ],
+      "resumo": "Um dos chefes madianitas mortos pelos israelitas no deserto (31,8; cf. Js 13,21). O nome quer dizer \"quarto\".",
+      "original": "Fourth, one of the Midianite chiefs slain by the Israelites in the wilderness",
+      "origem": "ia+fonte",
+      "fonte": "easton:Reba"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Doze mil",
+      "texto": "Também Josefo diz que o exército mandado contra Madian tinha ao todo doze mil homens, igual número de cada tribo, sob o comando de Fineias (cf. 31,4-6).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.7.1",
+      "original": "in all twelve thousand, taking an equal number out of every tribe"
+    },
+    {
+      "titulo": "Recem e Petra",
+      "texto": "Segundo Josefo, o rei Recem tinha o mesmo nome de uma cidade, a principal de toda a Arábia, que os árabes ainda chamavam Arecem, do nome do rei que a construiu, e os gregos Petra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.7.1",
+      "original": "but is by the Greeks called—Petra"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,53 @@
+{
+  "id": "LEV.8.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "8:2",
+        "8:6",
+        "8:12",
+        "8:13",
+        "8:14",
+        "8:18",
+        "8:22",
+        "8:23",
+        "8:24",
+        "8:27",
+        "8:30",
+        "8:31",
+        "8:36"
+      ],
+      "resumo": "Segundo as instruções recebidas no monte sobre o culto, Aarão e os filhos foram consagrados para o ofício sacerdotal (Lv 8–9); como sumo sacerdote, passou a ocupar o lugar de destaque próprio desse cargo.",
+      "original": "in accordance therewith Aaron and his sons were consecrated to the priest’s office (Lev. 8; 9)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sete dias",
+      "texto": "Josefo diz que Moisés aspergiu as vestes de Aarão, a ele e aos filhos com o sangue das vítimas, purificou-os com águas de fonte e com o unguento, e assim os consagrou, a eles e às suas vestes, durante sete dias (cf. 8,30-35).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.6",
+      "original": "After this manner did he consecrate them and their garments for seven days together."
+    },
+    {
+      "titulo": "O éfode",
+      "texto": "O éfode (8,7) era uma veste sagrada de linho fino, de duas peças que pendiam do pescoço e cobriam as costas e o peito, por cima da túnica e do manto; as duas peças uniam-se sobre os ombros.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephod",
+      "original": "It was made of fine linen, and consisted of two pieces, which hung from the neck, and covered both the back and front"
+    },
+    {
+      "titulo": "A tiara",
+      "texto": "A tiara do sumo sacerdote (8,9) era uma faixa torcida de linho fino, de 8 jardas de comprimento (uns 7 m), enrolada em forma de barrete. Na frente tinha uma lâmina de ouro com a inscrição \"Santidade ao Senhor\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mitre",
+      "original": "It was a twisted band of fine linen, 8 yards in length, coiled into the form of a cap"
+    }
+  ],
+  "revisado": false
+}

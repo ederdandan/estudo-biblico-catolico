@@ -1,0 +1,30 @@
+{
+  "id": "NUM.35.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Seis cidades",
+      "texto": "As cidades de refúgio eram seis (35,6.13-14). O Easton enumera-as segundo Js 20,7-8: a oeste do Jordão, Cedes em Neftali, Siquem no monte de Efraim e Hebron em Judá; a leste, Gaulon em Basan, Ramot de Galaad em Gad e Bosor em Ruben.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Refuge, Cities of",
+      "original": "Were six in number (Num. 35)."
+    },
+    {
+      "titulo": "Até a morte do sumo sacerdote",
+      "texto": "Josefo resume a lei: o exílio de quem matava sem querer durava a vida do sumo sacerdote em cujo tempo se dera a morte e a fuga; depois da morte do sumo sacerdote, o homicida podia voltar para casa (cf. 35,25-28).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.7.4",
+      "original": "after which death of the high priest he permitted the slayer to return home"
+    },
+    {
+      "titulo": "Fora dos limites",
+      "texto": "Segundo Josefo, durante o exílio os parentes do morto podiam matar o homicida se o apanhassem fora dos limites da cidade para onde fugira, permissão que não se dava a mais ninguém (cf. 35,26-27).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.7.4",
+      "original": "if they caught him without the bounds of the city to which he fled"
+    }
+  ],
+  "revisado": false
+}

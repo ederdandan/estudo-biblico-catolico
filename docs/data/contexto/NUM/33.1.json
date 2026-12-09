@@ -1,0 +1,112 @@
+{
+  "id": "NUM.33.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ramessés",
+      "versos": [
+        "33:3",
+        "33:5"
+      ],
+      "ident": "Qantir",
+      "lat": 30.79937,
+      "lon": 31.834217,
+      "fonte": "openbible:Rameses"
+    },
+    {
+      "nome": "Elim",
+      "versos": [
+        "33:9",
+        "33:10"
+      ],
+      "ident": "along Wadi Gharandal",
+      "lat": 29.254722,
+      "lon": 32.915833,
+      "fonte": "openbible:Elim"
+    },
+    {
+      "nome": "Rafidim",
+      "versos": [
+        "33:14",
+        "33:15"
+      ],
+      "ident": "along Wadi Rufaiyil",
+      "lat": 28.623056,
+      "lon": 33.880278,
+      "fonte": "openbible:Rephidim"
+    },
+    {
+      "nome": "Asiongaber",
+      "versos": [
+        "33:35",
+        "33:36"
+      ],
+      "ident": "Jezirat Faraun",
+      "lat": 29.462839,
+      "lon": 34.86005,
+      "fonte": "openbible:Ezion-geber"
+    },
+    {
+      "nome": "Cades",
+      "versos": [
+        "33:36",
+        "33:37"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "monte Hor",
+      "versos": [
+        "33:37",
+        "33:38",
+        "33:39",
+        "33:41"
+      ],
+      "ident": "Har Zin",
+      "lat": 30.832057,
+      "lon": 35.056872,
+      "fonte": "openbible:Mount Hor 1"
+    },
+    {
+      "nome": "Abelsatim",
+      "versos": [
+        "33:49"
+      ],
+      "ident": "another name for Shittim",
+      "lat": 31.84018,
+      "lon": 35.67368,
+      "fonte": "openbible:Abel-shittim"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Elim",
+      "texto": "O nome quer dizer \"árvores\". Foi a segunda estação dos israelitas depois da passagem do mar Vermelho, com doze fontes de água e setenta palmeiras (33,9).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elim",
+      "original": "the name of the second station where the Israelites encamped after crossing the Red Sea"
+    },
+    {
+      "titulo": "Asiongaber",
+      "texto": "Cidade e porto antigos na extremidade nordeste do golfo de Ácaba, braço do mar Vermelho (33,35). Mais tarde Salomão construiu ali navios (1Rs 9,26).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ezion-geber",
+      "original": "an ancient city and harbour at the north-east end of the Elanitic branch of the Red Sea, the Gulf of Akabah"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Asiongaber fica a 138,4 km de Cades.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Ezion-geber",
+        "openbible:Kadesh-barnea"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

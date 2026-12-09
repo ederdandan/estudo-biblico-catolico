@@ -1,0 +1,95 @@
+{
+  "id": "NUM.25.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Setim",
+      "versos": [
+        "25:1"
+      ],
+      "ident": "Tall el Hammam",
+      "lat": 31.84018,
+      "lon": 35.67368,
+      "fonte": "openbible:Shittim"
+    },
+    {
+      "nome": "Madian",
+      "versos": [
+        "25:15",
+        "25:18"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Fineias",
+      "versos": [
+        "25:7",
+        "25:11"
+      ],
+      "resumo": "Filho de Eleázaro, que seria sumo sacerdote. Ainda jovem, distinguiu-se em Setim pelo seu zelo contra a imoralidade a que os moabitas tinham arrastado o povo, e assim deteve a praga que matou vinte e quatro mil (25,1-9).",
+      "original": "While yet a youth he distinguished himself at Shittim by his zeal against the immorality into which the Moabites had tempted the people",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 1"
+    },
+    {
+      "nome": "Zambri",
+      "versos": [
+        "25:14"
+      ],
+      "resumo": "Filho de Salu, morto por Fineias por ter levado uma madianita para a sua tenda (25,6-8.14).",
+      "original": "A son of Salu, slain by Phinehas, the son of Eleazar, because of his wickedness in bringing a Midianitish woman into his tent",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zimri 1"
+    },
+    {
+      "nome": "Cozbi",
+      "versos": [
+        "25:15",
+        "25:18"
+      ],
+      "resumo": "Madianita, filha de Sur, homem de autoridade na sua terra (25,15). Segundo Josefo, levou Zambri a desprezar as leis de Moisés e a seguir as dela.",
+      "original": "Cozbi, a Midianitish women, who was the daughter of Sur, a man of authority in that country",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.6.10"
+    },
+    {
+      "nome": "Sur",
+      "versos": [
+        "25:15"
+      ],
+      "resumo": "Pai de Cozbi (25,15). Foi um dos cinco reis madianitas que os israelitas derrotaram e mataram (31,8).",
+      "original": "One of the five Midianite kings whom the Israelites defeated and put to death",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zur 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O conselho de Balaão",
+      "texto": "Josefo conta que Balaão, antes de partir, aconselhou Balac e os madianitas a mandar as filhas mais formosas para perto do acampamento, para afastar os jovens hebreus das suas leis (cf. 31,16).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.6.6",
+      "original": "Do you therefore set out the handsomest of such of your daughters as are most eminent for beauty"
+    },
+    {
+      "titulo": "Beelfegor",
+      "texto": "Deus dos moabitas (25,3.5), cultuado com ritos obscenos. Chamava-se assim por causa do monte Fogor, onde se celebrava o seu culto: o Baal de Fogor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal-peor",
+      "original": "So called from Mount Peor, where this worship was celebrated, the Baal of Peor."
+    },
+    {
+      "titulo": "Setim",
+      "texto": "O nome quer dizer \"acácias\"; também se chama Abelsatim (33,49). Era uma planície ou vale de Moab onde os israelitas acamparam depois das vitórias sobre Seon e Og, no fim das peregrinações no deserto (25,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shittim",
+      "original": "a plain or valley in the land of Moab where the Israelites were encamped after their two victories over Sihon and Og"
+    }
+  ],
+  "revisado": false
+}

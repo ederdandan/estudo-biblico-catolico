@@ -1,0 +1,118 @@
+{
+  "id": "NUM.34.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Mar de Sal",
+      "versos": [
+        "34:3",
+        "34:12"
+      ],
+      "ident": "Dead Sea",
+      "lat": 31.5,
+      "lon": 35.5,
+      "fonte": "openbible:Salt Sea"
+    },
+    {
+      "nome": "Cadesbarne",
+      "versos": [
+        "34:4"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "torrente do Egito",
+      "versos": [
+        "34:5"
+      ],
+      "ident": "Wadi al Arish",
+      "lat": 31.145708,
+      "lon": 33.80649,
+      "fonte": "openbible:Brook of Egypt"
+    },
+    {
+      "nome": "Mar Grande",
+      "versos": [
+        "34:5",
+        "34:6",
+        "34:7"
+      ],
+      "ident": "Mediterranean Sea",
+      "lat": 31.804819,
+      "lon": 34.17035,
+      "fonte": "openbible:Great Sea"
+    },
+    {
+      "nome": "monte altíssimo",
+      "versos": [
+        "34:7",
+        "34:8"
+      ],
+      "ident": "another name for Mount Hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Mount Hor 2"
+    },
+    {
+      "nome": "Emath",
+      "versos": [
+        "34:8"
+      ],
+      "ident": "Labweh",
+      "lat": 34.19491,
+      "lon": 36.34956,
+      "fonte": "openbible:Lebo-hamath"
+    },
+    {
+      "nome": "Rebla",
+      "versos": [
+        "34:11"
+      ],
+      "ident": "Arbin",
+      "lat": 33.536944,
+      "lon": 36.366111,
+      "fonte": "openbible:Riblah 2"
+    },
+    {
+      "nome": "mar de Cenereth",
+      "versos": [
+        "34:11"
+      ],
+      "ident": "Sea of Galilee",
+      "lat": 32.818906,
+      "lon": 35.590033,
+      "fonte": "openbible:Sea of Galilee"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O monte altíssimo",
+      "texto": "Em 34,7-8 o MS diz \"monte altíssimo\"; o Theographic e o OpenBible ligam o versículo a um monte Hor do norte, marco da fronteira setentrional, que não é o da morte de Aarão. O Easton diz que não é mencionado em mais nenhum lugar e que talvez seja um dos picos do Líbano; o OpenBible identifica-o com o monte Hermon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hor 2",
+      "original": "Perhaps it is one of the peaks of Lebanon."
+    },
+    {
+      "titulo": "Mar de Cenereth",
+      "texto": "Cenereth quer dizer \"lira\". O mar de Cenereth (34,11) era o lago de Genesaré, ou mar de Tiberíades.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chinnereth",
+      "original": "The Sea of Chinnereth (Num. 34:11; Josh. 13:27), or of Chinneroth (Josh. 12: 3), was the “lake of Gennesaret” or “sea of Tiberias”"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Emath fica a 433,8 km de Cadesbarne.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lebo-hamath",
+        "openbible:Kadesh-barnea"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

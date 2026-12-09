@@ -1,0 +1,37 @@
+{
+  "id": "LEV.23.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Xântico, ou Nisan",
+      "texto": "Josefo diz que a Páscoa se celebrava no mês Xântico, que os judeus chamam Nisan e é o começo do ano, no dia catorze do mês lunar, quando o sol está em Áries (cf. 23,5).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.5",
+      "original": "In the month of Xanthicus, which is by us called Nisan, and is the beginning of our year"
+    },
+    {
+      "titulo": "Só depois das primícias",
+      "texto": "Segundo Josefo, só depois da oferta das primícias da cevada é que se podia fazer a colheita, em público ou em particular (cf. 23,10-14).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.5",
+      "original": "And after this it is that they may publicly or privately reap their harvest."
+    },
+    {
+      "titulo": "Asartha",
+      "texto": "Josefo diz que o quinquagésimo dia, passada uma semana de semanas, é o Pentecostes, que os hebreus chamam Asartha (cf. 23,15-16).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.6",
+      "original": "which is Pentecost, but is called by the Hebrews Asartha"
+    },
+    {
+      "titulo": "Os dois pães",
+      "texto": "O Pentecostes celebrava o fim da colheita dos cereais. O que o distinguia era a oferta de dois pães fermentados, feitos do trigo novo, apresentados ao Senhor com dois cordeiros (cf. 23,17-20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pentecost",
+      "original": "Its distinguishing feature was the offering of “two leavened loaves” made from the new corn of the completed harvest"
+    }
+  ],
+  "revisado": false
+}

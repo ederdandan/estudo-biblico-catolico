@@ -418,7 +418,10 @@
     "Balaam": "Balaão",
     "Balak": "Balac",
     "Barak": "Barac",
-    "Beor": "Bosor",
+    "Beor": [
+      "Bosor",
+      "Beor"
+    ],
     "Cain": "Caim",
     "Chloe": "Cloé",
     "Claudia": "Cláudia",
@@ -555,7 +558,10 @@
       "Elifás",
       "Efifás"
     ],
-    "Amalek": "Amalech",
+    "Amalek": [
+      "Amalech",
+      "Amalec"
+    ],
     "Ahuzzath": "Ocozath",
     "Aholibamah": "Oolibama",
     "Adah": "Ada",
@@ -593,7 +599,10 @@
       "Gersão",
       "Gersam"
     ],
-    "Amram": "Amrão",
+    "Amram": [
+      "Amrão",
+      "Amram"
+    ],
     "Elisheba": "Isabel",
     "Nadab": "Nadab",
     "Abihu": "Abiu",
@@ -823,7 +832,10 @@
     "Ethan": "Etan",
     "Queen of Sheba": "rainha de Sabá",
     "Ashtoreth": "Astarte",
-    "Molech": "Moloc",
+    "Molech": [
+      "Moloc",
+      "Moloch"
+    ],
     "Milcom": "Moloc",
     "Hadad": "Adad",
     "Rezon": "Razon",
@@ -961,7 +973,27 @@
     "Izhar": [
       "Isaar",
       "Jesaar"
-    ]
+    ],
+    "Asshur": "Assur",
+    "Zur": "Sur",
+    "Salu": "Salu",
+    "Cozbi": "Cozbi",
+    "Hoglah": "Hegla",
+    "Tirzah": "Tersa",
+    "Noah (daughter of Zelophehad)": "Noa",
+    "Milcah (daughter of Zelophehad)": "Melca",
+    "Jochebed": "Jocabed",
+    "Serah": "Sara",
+    "Rekem": "Recem",
+    "Reba": "Rebe",
+    "Evi": "Evi",
+    "Mishael": "Misael",
+    "Uzziel": "Oziel",
+    "Elizaphan": "Elisafan",
+    "Shelomith": "Salumite",
+    "Dibri": "Dabri",
+    "Nobah": "Nobe",
+    "Gilead": "Galaad"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1310,7 +1342,8 @@
     ],
     "Salt Sea": [
       "mar salgado",
-      "Mar Morto"
+      "Mar Morto",
+      "Mar de Sal"
     ],
     "Dan": "Dan",
     "Hobah": "Hoba",
@@ -1366,7 +1399,10 @@
       "monte Seir"
     ],
     "Edom": "Edom",
-    "Jabbok": "Jaboc",
+    "Jabbok": [
+      "Jaboc",
+      "Jeboc"
+    ],
     "Peniel": "Fanuel",
     "Penuel": "Fanuel",
     "Succoth": [
@@ -1429,7 +1465,10 @@
     "Rephidim": "Rafidim",
     "Massah": "Tentação",
     "Lebanon": "Líbano",
-    "Great Sea": "mar grande",
+    "Great Sea": [
+      "mar grande",
+      "Mar Grande"
+    ],
     "Shittim": "Setim",
     "Adam": "Adom",
     "Zarethan": "Sartan",
@@ -1525,7 +1564,10 @@
     "Ramoth": "Ramot",
     "Golan": "Gaulon",
     "Anathoth": "Anatot",
-    "Peor": "Beelfegor",
+    "Peor": [
+      "Beelfegor",
+      "Fogor"
+    ],
     "River": [
       "Eufrates",
       "rio"
@@ -1541,7 +1583,8 @@
     "Mount Baalhermon": "monte de Baal-Hermon",
     "Lebo-hamath": [
       "entrada de Emat",
-      "entrada de Emath"
+      "entrada de Emath",
+      "Emath"
     ],
     "Seirah": "Seirat",
     "Harosheth-hagoyim": "Haroset das gentes",
@@ -1696,7 +1739,8 @@
     "House of the Forest of Lebanon": "Casa do Bosque do Líbano",
     "Brook of Egypt": [
       "rio do Egipto",
-      "torrente do Egipto"
+      "torrente do Egipto",
+      "torrente do Egito"
     ],
     "Cabul": "terra de Cabul",
     "Lower Beth-horon": "Betoron-a-Baixa",
@@ -1778,6 +1822,20 @@
       "água da contradição",
       "águas da Contradição"
     ],
-    "Mount Hor": "monte Hor"
+    "Mount Hor": "monte Hor",
+    "Valley of Zered": "torrente de Zared",
+    "Bamoth-baal": "altos de Baal",
+    "Pisgah": "monte Fasga",
+    "Aram": "Aram",
+    "Kittim": "Citim",
+    "Abarim": [
+      "monte Abarim",
+      "montes de Abarim"
+    ],
+    "Dibon": "Dibon",
+    "Kenath": "Canath",
+    "Abel-shittim": "Abelsatim",
+    "Sea of Chinnereth": "mar de Cenereth",
+    "Oboth": "Oboth"
   }
 }

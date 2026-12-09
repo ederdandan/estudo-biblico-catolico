@@ -1,0 +1,23 @@
+{
+  "id": "LEV.25.23",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A terra volta ao dono",
+      "texto": "No ano do jubileu toda a propriedade de terras voltava ao seu dono original (25,23-28; cf. 27,16-24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jubilee",
+      "original": "All landed property during that year reverted to its original owner"
+    },
+    {
+      "titulo": "Casas dentro dos muros",
+      "texto": "Josefo resume a lei de 25,29-30: quem vendia uma casa na cidade podia resgatá-la devolvendo o dinheiro dentro de um ano; passado um ano inteiro, o comprador ficava com ela.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.12.3",
+      "original": "but in case a whole year had intervened, the purchaser was to enjoy what he had bought"
+    }
+  ],
+  "revisado": false
+}

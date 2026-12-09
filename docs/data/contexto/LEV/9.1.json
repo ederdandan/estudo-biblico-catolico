@@ -1,0 +1,23 @@
+{
+  "id": "LEV.9.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Como um relâmpago",
+      "texto": "Josefo conta que, estando as vítimas sobre o altar, um fogo se acendeu de repente por si mesmo no meio delas, parecido com o de um relâmpago, e consumiu tudo o que estava sobre o altar (cf. 9,24).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.8.6",
+      "original": "appeared to the sight like fire from a flash of lightning"
+    },
+    {
+      "titulo": "O holocausto",
+      "texto": "Em hebraico olah, \"o que sobe\": a vítima era toda consumida pelo fogo e tida como subindo a Deus enquanto ardia. Era a forma mais frequente de sacrifício (cf. 9,12-17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Burnt offering",
+      "original": "the whole being consumed by fire, and regarded as ascending to God while being consumed"
+    }
+  ],
+  "revisado": false
+}

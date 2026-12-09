@@ -1,0 +1,30 @@
+{
+  "id": "LEV.25.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O ano sabático",
+      "texto": "Em cada sétimo ano a terra ficava sem cultivo (25,2-7). Segundo o Easton, a história bíblica pouco fala da observância deste ano, que parece ter sido muito descuidada (cf. 2Cr 36,20-21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sabbatical year",
+      "original": "There is little notice of the observance of this year in Biblical history."
+    },
+    {
+      "titulo": "O jubileu",
+      "texto": "O nome quer dizer \"grito de alegria\" ou \"toque de trombetas\". Era a grande festa de cada cinquenta anos e durava um ano inteiro; o seu regresso era anunciado ao som das trombetas por toda a terra (25,9-10). Não há registro na Escritura da sua observância efetiva, mas há numerosas alusões.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jubilee",
+      "original": "There is no record in Scripture of the actual observance of this festival"
+    },
+    {
+      "titulo": "Liberdade",
+      "texto": "Josefo diz que o quinquagésimo ano se chama entre os hebreus Jubileu, nome que significa liberdade, e que no ano sabático o que a terra dava por si era de todos, sem distinção entre naturais e estrangeiros (cf. 25,6.10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.12.3",
+      "original": "When the Jubilee is come, which name denotes liberty"
+    }
+  ],
+  "revisado": false
+}

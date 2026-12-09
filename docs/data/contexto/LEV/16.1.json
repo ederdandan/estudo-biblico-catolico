@@ -1,0 +1,30 @@
+{
+  "id": "LEV.16.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "De um pôr do sol ao outro",
+      "texto": "O dia da Expiação era o grande dia anual de humilhação e de expiação pelos pecados da nação, e o único jejum mandado na lei de Moisés. Celebrava-se no décimo dia do mês de Tisri, cinco dias antes da festa dos Tabernáculos, e durava de um pôr do sol ao outro (16,29; 23,27-32).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Atonement, Day of",
+      "original": "It was kept on the tenth day of the month Tisri, i.e., five days before the feast of Tabernacles, and lasted from sunset to sunset."
+    },
+    {
+      "titulo": "O bode enviado",
+      "texto": "Josefo diz que nesse dia se jejuava até à tarde, e que um dos dois bodes era mandado vivo para fora dos limites do acampamento, para o deserto, como expiação pelos pecados de todo o povo (cf. 16,10.21-22).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.3",
+      "original": "the one of which is sent alive out of the limits of the camp into the wilderness for the scapegoat"
+    },
+    {
+      "titulo": "O monte Tzuk",
+      "texto": "Segundo um relato citado pelo Easton, em época posterior o bode era levado a um monte chamado Tzuk, a cerca de seis milhas e meia (uns 10 km) de Jerusalém, onde se supunha começar o deserto de Judá.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Scapegoat",
+      "original": "The goat was conducted to a mountain named Tzuk"
+    }
+  ],
+  "revisado": false
+}

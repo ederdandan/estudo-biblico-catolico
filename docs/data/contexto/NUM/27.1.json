@@ -1,0 +1,107 @@
+{
+  "id": "NUM.27.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte Abarim",
+      "versos": [
+        "27:12"
+      ],
+      "ident": "Abarim",
+      "lat": 31.7539,
+      "lon": 35.7152,
+      "fonte": "openbible:Abarim"
+    },
+    {
+      "nome": "Cades",
+      "versos": [
+        "27:14"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "águas da contradição",
+      "versos": [
+        "27:14"
+      ],
+      "ident": "another name for Kadesh-barnea",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Meribah 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salfaad",
+      "versos": [
+        "27:1",
+        "27:7"
+      ],
+      "resumo": "Como não deixou filhos, as filhas, receosas de que o nome do pai desaparecesse da família, apelaram a Moisés, que, por ordem divina, estabeleceu em Israel que as filhas herdariam a parte do pai quando não houvesse filhos (27,1-11).",
+      "original": "that daughters should inherit their father’s portion when no sons were left",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zelophehad"
+    },
+    {
+      "nome": "Maala",
+      "versos": [
+        "27:1"
+      ],
+      "resumo": "Uma das cinco filhas de Salfaad (27,1). O nome quer dizer \"doença\".",
+      "original": "Disease, one of the five daughters of Zelophehad",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mahlah"
+    },
+    {
+      "nome": "Hegla",
+      "versos": [
+        "27:1"
+      ],
+      "resumo": "Filha de Salfaad, o galaadita (27,1). O nome quer dizer \"perdiz\".",
+      "original": "Partridge, one of the daughters of Zelophehad the Gileadite",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hoglah"
+    },
+    {
+      "nome": "Tersa",
+      "versos": [
+        "27:1"
+      ],
+      "resumo": "A mais nova das cinco filhas de Salfaad (27,1).",
+      "original": "The youngest of Zelophehad’s five daughters",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tirza 2"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "27:18",
+        "27:22"
+      ],
+      "resumo": "Filho de Nun. Tornou-se ministro, ou servidor, de Moisés (Ex 32,17), e é agora escolhido para lhe suceder (27,18-23).",
+      "original": "He became Moses’ minister or servant",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Monte Abarim",
+      "texto": "O nome quer dizer \"regiões de além\", isto é, a leste do Jordão: um monte, ou antes uma cadeia de montes, defronte de Jericó, na terra de Moab. De um dos seus cumes Moisés contemplou a Terra Prometida (27,12; cf. Dt 34,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abarim",
+      "original": "a mountain, or rather a mountain-chain, over against Jericho"
+    },
+    {
+      "titulo": "Instruído por Moisés",
+      "texto": "Josefo diz que Josué fora instruído em todo o saber relativo às leis e a Deus, e que o seu mestre fora Moisés (cf. 27,18-23).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.7.2",
+      "original": "Moses had been his instructor"
+    }
+  ],
+  "revisado": false
+}

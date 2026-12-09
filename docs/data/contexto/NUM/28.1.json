@@ -1,0 +1,30 @@
+{
+  "id": "NUM.28.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Manhã e tarde",
+      "texto": "Josefo diz que a lei mandava matar todos os dias, à custa do tesouro público, um cordeiro de um ano no começo e outro no fim do dia; no sábado matavam-se dois (cf. 28,3-10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.1",
+      "original": "a lamb of the first year be killed every day, at the beginning and at the ending of the day"
+    },
+    {
+      "titulo": "O sétimo mês",
+      "texto": "O sétimo mês (29,1) é, segundo Josefo, o que os macedônios chamavam Hiperbereteu; nele acrescentavam-se aos outros sacrifícios um touro, um carneiro, sete cordeiros e um bode pelos pecados (cf. 29,2-5).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.2",
+      "original": "on the seventh month, which the Macedonians call Hyperberetaeus"
+    },
+    {
+      "titulo": "Um touro a menos por dia",
+      "texto": "Na festa dos Tabernáculos, diz Josefo, tirava-se cada dia um dos touros, até ficarem só sete (cf. 29,13-32: de treze bezerros no primeiro dia a sete no sétimo).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.4",
+      "original": "abating one of the bulls every day till they amounted to seven only"
+    }
+  ],
+  "revisado": false
+}

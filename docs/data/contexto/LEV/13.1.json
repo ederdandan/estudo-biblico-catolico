@@ -1,0 +1,30 @@
+{
+  "id": "LEV.13.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O nome da doença",
+      "texto": "Em hebraico tsara‘ath, \"golpe\", \"ferida\". \"Lepra\" vem do grego lepra, nome que os médicos gregos davam à doença por causa das escamas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Leprosy",
+      "original": "This name is from the Greek lepra, by which the Greek physicians designated the disease from its scaliness."
+    },
+    {
+      "titulo": "Seis casos",
+      "texto": "O Easton conta seis circunstâncias em que a doença podia aparecer: sem causa aparente (13,2-8), quando reaparecia (13,9-17), a partir de uma inflamação (13,18-28), na cabeça ou no queixo (13,29-37), em manchas brancas (13,38-39) e na parte de trás ou da frente da cabeça (13,40-44).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Leprosy",
+      "original": "There were reckoned six different circumstances under which it might develop itself"
+    },
+    {
+      "titulo": "Como mortos",
+      "texto": "Josefo diz que Moisés não deixava os leprosos entrar na cidade nem viver com os outros, como se fossem de fato mortos (cf. 13,45-46).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.11.3",
+      "original": "nor to live with any others, as if they were in effect dead persons"
+    }
+  ],
+  "revisado": false
+}

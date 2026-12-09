@@ -1,0 +1,50 @@
+{
+  "id": "NUM.36.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Salfaad",
+      "versos": [
+        "36:2",
+        "36:6",
+        "36:10",
+        "36:11"
+      ],
+      "resumo": "Para que a herança de Salfaad não passasse a outra tribo no ano do jubileu, Moisés ordenou que as filhas não casassem fora da tribo do pai; e isto tornou-se depois lei geral (36,1-9).",
+      "original": "and this afterwards became a general law",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zelophehad"
+    },
+    {
+      "nome": "Maquir",
+      "versos": [
+        "36:1"
+      ],
+      "resumo": "Filho de Manassés e pai de Galaad (36,1). Os seus descendentes ficaram com terras tomadas aos amorreus por uma disposição especial (36,1-3).",
+      "original": "by a special enactment",
+      "origem": "ia+fonte",
+      "fonte": "easton:Machir 1"
+    },
+    {
+      "nome": "Maala",
+      "versos": [
+        "36:11"
+      ],
+      "resumo": "Uma das cinco filhas de Salfaad, que ficaram com a herança do pai, alterada a seu favor a lei da herança (36,10-12).",
+      "original": "who had their father’s inheritance, the law of inheritance having been altered in their favour",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mahlah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dentro da tribo",
+      "texto": "Josefo resume a resposta de Moisés: se as filhas casassem dentro da própria tribo, levariam consigo a herança; se casassem com homens de outra tribo, deixá-la-iam na tribo do pai. Foi então que Moisés ordenou que a herança de cada um ficasse na sua tribo (cf. 36,6-9).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.7.5",
+      "original": "And then it was that Moses ordained, that every one's inheritance should continue in his own tribe."
+    }
+  ],
+  "revisado": false
+}

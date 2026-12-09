@@ -1,0 +1,71 @@
+{
+  "id": "NUM.26.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Coré",
+      "versos": [
+        "26:9",
+        "26:10",
+        "26:11"
+      ],
+      "resumo": "Os filhos de Coré não pereceram com ele (26,11). Os descendentes dos que não tomaram parte na rebelião vieram depois a distinguir-se no serviço levítico.",
+      "original": "The descendants of the sons of Korah who did not participate in the rebellion afterwards rose to eminence in the Levitical service.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Korah 2"
+    },
+    {
+      "nome": "Onan",
+      "versos": [
+        "26:19"
+      ],
+      "resumo": "Segundo filho de Judá; morreu antes de Jacob e a família descerem ao Egito (26,19: \"morreram na terra de Canaan\").",
+      "original": "He died before the going down of Jacob and his family into Egypt.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Onan"
+    },
+    {
+      "nome": "Salfaad",
+      "versos": [
+        "26:33"
+      ],
+      "resumo": "Da tribo de Manassés e da família de Galaad; morreu no deserto sem filhos varões, só com filhas (26,33). O nome quer dizer \"primogênito\".",
+      "original": "First-born, of the tribe of Manasseh, and of the family of Gilead; died in the wilderness.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zelophehad"
+    },
+    {
+      "nome": "Sara",
+      "versos": [
+        "26:46"
+      ],
+      "resumo": "Filha de Aser e neta de Jacob (26,46). O nome quer dizer \"abundância\" ou \"princesa\".",
+      "original": "Abundance; princess, the daughter of Asher and grand-daughter of Jacob",
+      "origem": "ia+fonte",
+      "fonte": "easton:Serah"
+    },
+    {
+      "nome": "Jocabed",
+      "versos": [
+        "26:59"
+      ],
+      "resumo": "Mulher de Amram e mãe de Maria, de Aarão e de Moisés (26,59). O nome quer dizer \"o Senhor é a sua glória\".",
+      "original": "Jehovah is her glory, the wife of Amram, and the mother of Miriam, Aaron, and Moses",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jochebed"
+    },
+    {
+      "nome": "Caleb",
+      "versos": [
+        "26:65"
+      ],
+      "resumo": "Todos os recenseados de vinte anos para cima no primeiro recenseamento morreram no deserto, exceto ele e Josué (26,64-65).",
+      "original": "All the people that had been numbered, from twenty years old and upward, perished in the wilderness except these two.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caleb 3"
+    }
+  ],
+  "curiosidades": [],
+  "revisado": false
+}

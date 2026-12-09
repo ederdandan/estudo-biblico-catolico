@@ -1,0 +1,117 @@
+{
+  "id": "NUM.23.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Aram",
+      "versos": [
+        "23:7"
+      ],
+      "ident": "Aram",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Aram"
+    },
+    {
+      "nome": "monte Fasga",
+      "versos": [
+        "23:14"
+      ],
+      "ident": "Rujm Siyaghah",
+      "lat": 31.767778,
+      "lon": 35.725556,
+      "fonte": "openbible:Pisgah"
+    },
+    {
+      "nome": "monte Fogor",
+      "versos": [
+        "23:28"
+      ],
+      "ident": "within 1 km of Beth-peor",
+      "lat": 31.777021,
+      "lon": 35.738498,
+      "fonte": "openbible:Peor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Balaão",
+      "versos": [
+        "23:1",
+        "23:2",
+        "23:3",
+        "23:4",
+        "23:5",
+        "23:11",
+        "23:16",
+        "23:25",
+        "23:26",
+        "23:27",
+        "23:28",
+        "23:29",
+        "23:30"
+      ],
+      "resumo": "Balac mandou buscá-lo \"de Aram, dos montes do Oriente\", para amaldiçoar Israel (23,7); mas, por uma intervenção notável de Deus, não pôde fazer o que Balac queria (23,8.11-12.25-26).",
+      "original": "by the remarkable interposition of God he was utterly unable to fulfil Balak’s wish",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    },
+    {
+      "nome": "Balac",
+      "versos": [
+        "23:1",
+        "23:2",
+        "23:3",
+        "23:5",
+        "23:7",
+        "23:11",
+        "23:13",
+        "23:15",
+        "23:16",
+        "23:17",
+        "23:18",
+        "23:25",
+        "23:26",
+        "23:27",
+        "23:28",
+        "23:29",
+        "23:30"
+      ],
+      "resumo": "Filho de Sefor (23,18) e rei dos moabitas (23,7).",
+      "original": "a son of Zippor, and king of the Moabites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balak"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sessenta estádios",
+      "texto": "Josefo diz que o monte a que Balac levou Balaão ficava a sessenta estádios (uns 11 km) do acampamento dos hebreus, e que Balaão pediu ao rei sete altares e outros tantos touros e carneiros (cf. 22,41–23,2).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.6.4",
+      "original": "This mountain lay over their heads, and was distant sixty furlongs from the camp."
+    },
+    {
+      "titulo": "O campo das sentinelas",
+      "texto": "O lugar elevado no cimo do monte Fasga de 23,14 é o campo de Sofim, \"campo das sentinelas\", um lugar de Moab na cadeia do Fasga.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zophim, Field of",
+      "original": "Field of watchers, a place in Moab on the range of Pisgah"
+    },
+    {
+      "titulo": "Fogor",
+      "texto": "Pico de monte aonde Balac levou Balaão como último esforço para o fazer amaldiçoar Israel (23,27-28).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Peor 1",
+      "original": "A mountain peak (Num. 23:28) to which Balak led Balaam as a last effort to induce him to pronounce a curse upon Israel."
+    },
+    {
+      "titulo": "Quando o Espírito se apodera",
+      "texto": "Josefo põe na boca de Balaão que não está no poder do profeta calar-se ou falar quando o Espírito de Deus se apodera dele (cf. 23,12.26).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.6.5",
+      "original": "canst thou suppose that it is in our power to be silent, or to say any thing, when the Spirit of God seizes upon us?"
+    }
+  ],
+  "revisado": false
+}

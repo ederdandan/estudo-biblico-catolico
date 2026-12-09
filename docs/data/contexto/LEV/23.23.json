@@ -1,0 +1,30 @@
+{
+  "id": "LEV.23.23",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As trombetas",
+      "texto": "A festa das Trombetas (23,24) celebrava-se no começo do mês de Tisri, o primeiro do ano civil: as trombetas que se tocavam no princípio de cada mês eram tocadas nesse dia com solenidade especial. O fim próprio desta festa não se conhece.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Trumpets, Feast of",
+      "original": "The special design of this feast, which is described in these verses, is not known."
+    },
+    {
+      "titulo": "Cabanas de ramos",
+      "texto": "Durante os dias da festa dos Tabernáculos o povo deixava as casas e vivia em cabanas feitas de ramos de árvores (23,40-42), em memória das peregrinações no deserto (23,43).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tabernacles, Feast of",
+      "original": "During that period the people left their homes and lived in booths formed of the branches of trees."
+    },
+    {
+      "titulo": "Mirto, salgueiro e palmeira",
+      "texto": "Josefo diz que na festa se levava na mão um ramo de mirto e de salgueiro e uma palma, com um cidrão (cf. 23,40).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.10.4",
+      "original": "a branch of myrtle, and willow, and a bough of the palm-tree, with the addition of the pome citron"
+    }
+  ],
+  "revisado": false
+}

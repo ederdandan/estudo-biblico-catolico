@@ -1,0 +1,146 @@
+{
+  "id": "NUM.22.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "22:1"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Arnon",
+      "versos": [
+        "22:36"
+      ],
+      "ident": "Wadi Mujib",
+      "lat": 31.465833,
+      "lon": 35.573333,
+      "fonte": "openbible:Arnon"
+    },
+    {
+      "nome": "altos de Baal",
+      "versos": [
+        "22:41"
+      ],
+      "ident": "another name for Bamoth",
+      "lat": 31.731791,
+      "lon": 35.740891,
+      "fonte": "openbible:Bamoth-baal"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Balaão",
+      "versos": [
+        "22:5",
+        "22:7",
+        "22:8",
+        "22:9",
+        "22:10",
+        "22:12",
+        "22:13",
+        "22:14",
+        "22:16",
+        "22:18",
+        "22:20",
+        "22:21",
+        "22:23",
+        "22:25",
+        "22:27",
+        "22:28",
+        "22:29",
+        "22:30",
+        "22:31",
+        "22:34",
+        "22:35",
+        "22:36",
+        "22:37",
+        "22:38",
+        "22:39",
+        "22:40",
+        "22:41"
+      ],
+      "resumo": "Filho de Beor (22,5). Tinha tal fama que se julgava abençoado aquele a quem ele abençoava e maldito aquele a quem amaldiçoava (cf. 22,6).",
+      "original": "was held in such reputation that it was supposed that he whom he blessed was blessed, and he whom he cursed was cursed",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    },
+    {
+      "nome": "Balac",
+      "versos": [
+        "22:2",
+        "22:4",
+        "22:7",
+        "22:10",
+        "22:13",
+        "22:14",
+        "22:15",
+        "22:16",
+        "22:18",
+        "22:35",
+        "22:36",
+        "22:37",
+        "22:38",
+        "22:39",
+        "22:40",
+        "22:41"
+      ],
+      "resumo": "Filho de Sefor e rei dos moabitas (22,2.4). Com medo dos israelitas, acampados perto das fronteiras do seu território, recorreu a Balaão para que os amaldiçoasse, mas em vão. O nome quer dizer \"vazio\".",
+      "original": "From fear of the Israelites, who were encamped near the confines of his territory, he applied to Balaam (q.v.) to curse them; but in vain",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balak"
+    },
+    {
+      "nome": "Sefor",
+      "versos": [
+        "22:2",
+        "22:4",
+        "22:10",
+        "22:16"
+      ],
+      "resumo": "Pai de Balac, rei de Moab (22,2.4.10.16). O nome quer dizer \"passarinho\".",
+      "original": "A little bird, the father of Balak, king of Moab",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zippor"
+    },
+    {
+      "nome": "Beor",
+      "versos": [
+        "22:5"
+      ],
+      "resumo": "Pai de Balaão (22,5; 24,3.15; 31,8). Em 2Pd 2,15 é chamado Bosor.",
+      "original": "In 2 Pet. 2:15 he is called Bosor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beor 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O maior profeta do seu tempo",
+      "texto": "Josefo diz que Balaão vivia junto do Eufrates, era o maior dos profetas daquele tempo e amigo dos madianitas, que mandaram alguns dos seus príncipes com os embaixadores de Balac (cf. 22,4-7).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.6.2",
+      "original": "who lived by Euphrates, and was the greatest of the prophets at that time"
+    },
+    {
+      "titulo": "A jumenta em Josefo",
+      "texto": "Josefo conta que o anjo saiu ao encontro de Balaão numa passagem estreita, com um muro de cada lado (cf. 22,24), e que a jumenta, entendendo que era um espírito divino, apertou Balaão contra um dos muros.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.6.3",
+      "original": "when he was in a narrow passage, and hedged in with a wall on both sides"
+    },
+    {
+      "titulo": "Altos de Baal",
+      "texto": "Lugar junto do rio Arnon, ou nas planícies por onde ele corre, a leste do Jordão (22,41). Já se supôs que seja o mesmo lugar que Bamoth (21,19-20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bamoth-baal",
+      "original": "It has been supposed to be the same place as Bamoth."
+    }
+  ],
+  "revisado": false
+}
