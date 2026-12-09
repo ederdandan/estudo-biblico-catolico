@@ -1,0 +1,23 @@
+{
+  "id": "DEU.17.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A causa difícil",
+      "texto": "Segundo Josefo, quando os juízes locais não conseguissem dar sentença justa, a causa seria enviada à cidade santa, para que o sumo sacerdote, o profeta e o sinédrio decidissem (cf. 17,8-9).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.14",
+      "original": "let them send the cause undetermined to the holy city, and there let the high priest, the prophet, and the sanhedrim, determine as it shall seem good to them"
+    },
+    {
+      "titulo": "A lei do rei em Josefo",
+      "texto": "Josefo prefere o governo dos melhores e das leis; mas, se o povo quisesse um rei, devia ser da própria nação, sem muitas mulheres, sem acumular riquezas nem muitos cavalos (cf. 17,14-17).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.17",
+      "original": "let him not have a great number of wives, nor pursue after abundance of riches, nor a multitude of horses"
+    }
+  ],
+  "revisado": false
+}

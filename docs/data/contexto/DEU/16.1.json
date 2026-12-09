@@ -1,0 +1,23 @@
+{
+  "id": "DEU.16.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Três vezes por ano",
+      "texto": "Para Josefo, as três peregrinações anuais (16,16) serviam também para que o povo, da mesma estirpe e sob as mesmas leis, se conhecesse e conservasse a amizade, encontrando-se e festejando junto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.7",
+      "original": "for it is a good thing for those that are of the same stock, and under the same institution of laws, not to be unacquainted with each other"
+    },
+    {
+      "titulo": "Juízes em cada cidade",
+      "texto": "Josefo diz que em cada cidade haveria sete juízes, escolhidos entre os mais zelosos da virtude e da justiça, cada um com dois oficiais da tribo de Levi (cf. 16,18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.14",
+      "original": "Let there be seven men to judge in every city, 20 and these such as have been before most zealous in the exercise of virtue and righteousness. Let every judge have two officers allotted him out of the tribe of Levi."
+    }
+  ],
+  "revisado": false
+}

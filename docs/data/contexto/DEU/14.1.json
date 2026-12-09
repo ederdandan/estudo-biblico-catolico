@@ -1,0 +1,23 @@
+{
+  "id": "DEU.14.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O dízimo do terceiro ano",
+      "texto": "Josefo fala de três dízimos: um anual para os levitas, outro anual para as festas e, a cada três anos, um terceiro para os necessitados, as viúvas e os órfãos (cf. 14,22-29).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.22",
+      "original": "you are to bring every third year a third tithe to be distributed to those that want"
+    },
+    {
+      "titulo": "O cabrito e o leite da mãe",
+      "texto": "A proibição de cozer o cabrito no leite da mãe (14,21) é repetida três vezes na Lei (Ex 23,19; 34,26).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kid",
+      "original": "The Mosaic law forbade to dress a kid in the milk of its dam, a law which is thrice repeated (Ex. 23:19; 34:26; Deut. 14:21)."
+    }
+  ],
+  "revisado": false
+}

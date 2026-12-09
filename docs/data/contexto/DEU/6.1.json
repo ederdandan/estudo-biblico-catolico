@@ -1,0 +1,41 @@
+{
+  "id": "DEU.6.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tentação",
+      "versos": [
+        "6:16"
+      ],
+      "ident": "another name for Meribah 2",
+      "lat": 28.623056,
+      "lon": 33.880278,
+      "fonte": "openbible:Massah"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A Tentação",
+      "texto": "Tentação (Massá) é o lugar onde os israelitas, murmurando por falta de água, provocaram a ira do Senhor (6,16; Ex 17,7). Chamou-se também Meribá, \"contradição\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Massah",
+      "original": "It is also called Meribah (Ex. 17:7; Deut. 6:16; Ps. 95:8, 9; Heb. 3:8)."
+    },
+    {
+      "titulo": "Sinal na mão e na fronte",
+      "texto": "Depois da volta de Babilônia os judeus passaram a cumprir à letra 6,8: escreviam trechos da Lei em tiras de pergaminho e traziam-nas consigo. Chamavam-nas tefilim, \"orações\". Um dos trechos assim copiados era 6,4-9.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Frontlets",
+      "original": "These they called tephillin, i.e., “prayers.”"
+    },
+    {
+      "titulo": "Duas vezes por dia",
+      "texto": "Josefo manda recordar diante de Deus, duas vezes por dia, ao começar o dia e na hora do sono, os benefícios da saída do Egito, e inscrever os principais deles nas portas e trazê-los no braço (cf. 6,7-9.12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.13",
+      "original": "this twice every day, both when the day begins and when the hour of sleep comes on"
+    }
+  ],
+  "revisado": false
+}

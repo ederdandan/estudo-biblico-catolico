@@ -1560,9 +1560,18 @@
     "Kedesh": "Cedes",
     "Leshem": "Lesem",
     "Timnath-serah": "Tamnat Saraa",
-    "Bezer": "Bosor",
-    "Ramoth": "Ramot",
-    "Golan": "Gaulon",
+    "Bezer": [
+      "Bosor",
+      "Bolsor"
+    ],
+    "Ramoth": [
+      "Ramot",
+      "Ramoth"
+    ],
+    "Golan": [
+      "Gaulon",
+      "Golan"
+    ],
     "Anathoth": "Anatot",
     "Peor": [
       "Beelfegor",
@@ -1808,11 +1817,20 @@
       "Reblata"
     ],
     "Wilderness of Sinai": "deserto do Sinai",
-    "Taberah": "Incêndio",
-    "Kibroth-hattaavah": "Sepulcro da Concupiscência",
+    "Taberah": [
+      "Incêndio",
+      "Lugar do Incêndio"
+    ],
+    "Kibroth-hattaavah": [
+      "Sepulcro da Concupiscência",
+      "Sepulcros da Concupiscência"
+    ],
     "Hazeroth": "Haseroth",
     "Rehob": "Roob",
-    "Zin": "deserto de Sin",
+    "Zin": [
+      "deserto de Sin",
+      "deserto de Sim"
+    ],
     "Zoan": "Tanis",
     "Brook Eshcol": "Vale do Cacho",
     "Valley of Eshcol": "Vale do Cacho",
@@ -1836,6 +1854,27 @@
     "Kenath": "Canath",
     "Abel-shittim": "Abelsatim",
     "Sea of Chinnereth": "mar de Cenereth",
-    "Oboth": "Oboth"
+    "Oboth": "Oboth",
+    "Ar": "Ar",
+    "Kedemoth": "Cademot",
+    "Beth-peor": [
+      "templo de Fogor",
+      "Fogor"
+    ],
+    "Mount Nebo": "monte Nebo",
+    "Moserah": "Mosera",
+    "Beeroth Bene-jaakan": "Boroth dos filhos de Jacan",
+    "Gudgodah": "Gadgad",
+    "Jotbathah": "Jetebata",
+    "Admah": "Adama",
+    "Zeboiim": "Seboim",
+    "Salecah": "Selca",
+    "Mount Paran": "monte Faran",
+    "Tophel": "Tofel",
+    "Laban": "Laban",
+    "Mount Seir": "monte Seir",
+    "Meribah-kadesh": "águas da Contradição",
+    "Meribah (of Horeb)": "águas da Contradição",
+    "Mount Sion": "monte Sião"
   }
 }

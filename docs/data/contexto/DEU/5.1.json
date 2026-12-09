@@ -1,0 +1,34 @@
+{
+  "id": "DEU.5.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Horeb",
+      "versos": [
+        "5:2"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A voz do alto",
+      "texto": "Josefo conta que Moisés levou o povo, com as mulheres e os filhos, para junto do monte, e que todos ouviram uma voz que vinha do alto, sem que nenhuma das palavras lhes escapasse (cf. 5,4.22-24).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.4",
+      "original": "And they all heard a voice that came to all of them from above, insomuch that no one of these words escaped them, which Moses wrote on two tables"
+    },
+    {
+      "titulo": "Cinco em cada tábua",
+      "texto": "Segundo Josefo, as duas tábuas tinham os dez mandamentos gravados, cinco em cada tábua, escritos pela mão de Deus (cf. 5,22).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 3.5.8",
+      "original": "he showed them the two tables, with the ten commandments engraven upon them, five upon each table; and the writing was by the hand of God"
+    }
+  ],
+  "revisado": false
+}

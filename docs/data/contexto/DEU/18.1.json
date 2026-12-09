@@ -1,0 +1,34 @@
+{
+  "id": "DEU.18.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Levi",
+      "versos": [
+        "18:1"
+      ],
+      "resumo": "Terceiro filho de Jacó e de Lia, pai da tribo sacerdotal (18,1). Desceu com os três filhos ao Egito, onde morreu aos cento e trinta e sete anos.",
+      "original": "He and his three sons went down with Jacob (46:11) into Egypt, where he died at the age of one hundred and thirty-seven years (Ex. 6:16).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levi 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Indagar dos mortos",
+      "texto": "A última prática proibida em 18,11, \"indagar dos mortos a verdade\", é a do necromante: o que interroga os mortos para descobrir os segredos do futuro (cf. 1Sm 28,7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Necromancer",
+      "original": "“one who interrogates the dead,” as the word literally means, with the view of discovering the secrets of futurity"
+    },
+    {
+      "titulo": "Os que consultam espíritos",
+      "texto": "Dos que diziam chamar os mortos para lhes responder dizia-se que tinham um \"espírito familiar\" (18,11). Os hebreus chamavam a essa pessoa ob, palavra que quer dizer propriamente \"odre de couro\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Familiar spirit",
+      "original": "Such a person was called by the Hebrews an ’ob, which properly means a leathern bottle"
+    }
+  ],
+  "revisado": false
+}

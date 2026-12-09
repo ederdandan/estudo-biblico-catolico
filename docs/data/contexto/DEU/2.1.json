@@ -1,0 +1,137 @@
+{
+  "id": "DEU.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Seir",
+      "versos": [
+        "2:1",
+        "2:4",
+        "2:5",
+        "2:8",
+        "2:12",
+        "2:22",
+        "2:29"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Elath",
+      "versos": [
+        "2:8"
+      ],
+      "ident": "Aqaba",
+      "lat": 29.530676,
+      "lon": 34.999999,
+      "fonte": "openbible:Elath"
+    },
+    {
+      "nome": "Asiongaber",
+      "versos": [
+        "2:8"
+      ],
+      "ident": "Jezirat Faraun",
+      "lat": 29.462839,
+      "lon": 34.86005,
+      "fonte": "openbible:Ezion-geber"
+    },
+    {
+      "nome": "Ar",
+      "versos": [
+        "2:9",
+        "2:18",
+        "2:29"
+      ],
+      "ident": "Khirbet al Balua",
+      "lat": 31.359913,
+      "lon": 35.782764,
+      "fonte": "openbible:Ar"
+    },
+    {
+      "versos": [
+        "2:13",
+        "2:14"
+      ],
+      "ident": "Wadi al Hasa",
+      "lat": 31.02701,
+      "lon": 35.48533,
+      "fonte": "openbible:Zered",
+      "nome": "torrente de Zared"
+    },
+    {
+      "nome": "Hesebon",
+      "versos": [
+        "2:24",
+        "2:26",
+        "2:30"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    },
+    {
+      "nome": "Jasa",
+      "versos": [
+        "2:32"
+      ],
+      "ident": "Khirbet el Medeiyineh",
+      "lat": 31.588347,
+      "lon": 35.907928,
+      "fonte": "openbible:Jahaz"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Seon",
+      "versos": [
+        "2:24",
+        "2:26",
+        "2:30",
+        "2:31",
+        "2:32"
+      ],
+      "resumo": "Rei dos amorreus, que habitava em Hesebon (2,26). Recusou a passagem aos israelitas e saiu a combatê-los em Jasa, onde foi derrotado (2,30-33).",
+      "original": "The whole country on the east of Jordan, from the Arnon to the Jabbok, was possessed by the Amorites, whose king, Sihon, refused to permit the Israelites to pass through his territory, and put his army in array against them.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sihon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Emins e Zomzomins",
+      "texto": "Os Emins eram uma tribo guerreira de gigantes que, no tempo de Abraão, ocupava a terra a leste do Jordão, depois terra dos moabitas. Como os Enacins, eram contados entre os refaim; os amonitas chamavam Zomzomins aos gigantes da sua terra (2,10-11.20-21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Emims",
+      "original": "In the time of Abraham they occupied the country east of Jordan, afterwards the land of the Moabites (Gen. 14:5; Deut. 2:10)."
+    },
+    {
+      "titulo": "Os Horreus",
+      "texto": "O nome Horreus quer dizer \"homens das cavernas\": habitavam as grutas de calcário de Edom. Foram desalojados pelos descendentes de Esaú e acabaram por se extinguir como povo (2,12.22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Horites",
+      "original": "They were dispossessed by the descendants of Esau, and as a people gradually became extinct (Deut. 2:12-22)."
+    },
+    {
+      "titulo": "A proposta a Seon",
+      "texto": "Segundo Josefo, Moisés prometeu a Seon que o país não sofreria dano e que compraria os víveres a bom preço, ainda que ele quisesse vender-lhes a própria água (cf. 2,27-29).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.5.1",
+      "original": "he would buy his provisions at such a price as should be to their advantage, even though he should desire to sell them their very water"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Jasa fica a 25,4 km de Hesebon.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Jahaz",
+        "openbible:Heshbon"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

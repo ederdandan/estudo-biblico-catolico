@@ -1,0 +1,63 @@
+{
+  "id": "DEU.27.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte Hebal",
+      "versos": [
+        "27:4",
+        "27:13"
+      ],
+      "ident": "Mount Ebal",
+      "lat": 32.234,
+      "lon": 35.2733,
+      "fonte": "openbible:Mount Ebal"
+    },
+    {
+      "nome": "monte Garizim",
+      "versos": [
+        "27:12"
+      ],
+      "ident": "Mount Gerizim",
+      "lat": 32.199444,
+      "lon": 35.272778,
+      "fonte": "openbible:Mount Gerizim"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O altar perto de Siquém",
+      "texto": "Josefo diz que o altar devia ficar voltado para o nascente, não longe de Siquém, entre os dois montes, o Garizim à direita e o Hebal à esquerda, com seis tribos em cada monte (cf. 27,4-5.12-13).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "they should erect an altar that should face the rising sun, not far from the city of Shechem, between the two mountains, that of Gerizzim, situate on the right hand, and that called Ebal, on the left"
+    },
+    {
+      "titulo": "O primeiro grande altar",
+      "texto": "O Hebal ergue-se 3.076 pés (uns 940 m) acima do nível do mar. Nele se levantou o primeiro grande altar ao Senhor (27,5-8; Js 8,30-35); depois disso o nome do Hebal não volta a aparecer na história judaica.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ebal 1",
+      "original": "After this the name of Ebal does not again occur in Jewish history."
+    },
+    {
+      "titulo": "A cal",
+      "texto": "A palavra hebraica traduzida por \"cal\" quer dizer \"que ferve\" ou \"que efervesce\"; a cal fazia-se num forno aceso com espinhos (Is 33,12). O calcário é o principal componente dos montes da Síria.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Lime",
+      "original": "The Hebrew word so rendered means “boiling” or “effervescing.”"
+    },
+    {
+      "titulo": "Entre os dois montes",
+      "texto": "O Easton dá cerca de 2 milhas (uns 3 km) entre os cumes do Garizim e do Hebal. Pelas coordenadas do OpenBible, o monte Garizim fica a 3,8 km do monte Hebal.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Gerizim",
+        "openbible:Mount Gerizim",
+        "openbible:Mount Ebal"
+      ],
+      "original": "the summits of these mountains being distant from each other about 2 miles"
+    }
+  ],
+  "revisado": false
+}

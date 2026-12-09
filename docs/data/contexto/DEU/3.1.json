@@ -1,0 +1,129 @@
+{
+  "id": "DEU.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Basan",
+      "versos": [
+        "3:1",
+        "3:3",
+        "3:4",
+        "3:6",
+        "3:10",
+        "3:11",
+        "3:13",
+        "3:14"
+      ],
+      "ident": "Bashan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Bashan"
+    },
+    {
+      "nome": "Edrai",
+      "versos": [
+        "3:1",
+        "3:10"
+      ],
+      "ident": "Daraa",
+      "lat": 32.625278,
+      "lon": 36.106111,
+      "fonte": "openbible:Edrei 1"
+    },
+    {
+      "nome": "Argob",
+      "versos": [
+        "3:4",
+        "3:13",
+        "3:14"
+      ],
+      "ident": "Argob",
+      "lat": 32.9695,
+      "lon": 36.455383,
+      "fonte": "openbible:Argob"
+    },
+    {
+      "nome": "monte Hermon",
+      "versos": [
+        "3:8",
+        "3:9"
+      ],
+      "ident": "Mount Hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Mount Hermon"
+    },
+    {
+      "nome": "Rabath",
+      "versos": [
+        "3:11"
+      ],
+      "ident": "Amman",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Rabbah 1"
+    },
+    {
+      "nome": "monte Fasga",
+      "versos": [
+        "3:17",
+        "3:27"
+      ],
+      "ident": "Rujm Siyaghah",
+      "lat": 31.767778,
+      "lon": 35.725556,
+      "fonte": "openbible:Pisgah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Og",
+      "versos": [
+        "3:1",
+        "3:3",
+        "3:4",
+        "3:10",
+        "3:11",
+        "3:13"
+      ],
+      "resumo": "Rei de Basan, derrotado por Moisés numa batalha campal em Edrai (3,1-3). O nome quer dizer \"gigantesco\".",
+      "original": "Gigantic, the king of Bashan, who was defeated by Moses in a pitched battle at Edrei, and was slain along with his sons",
+      "origem": "ia+fonte",
+      "fonte": "easton:Og"
+    },
+    {
+      "nome": "Jair",
+      "versos": [
+        "3:14"
+      ],
+      "resumo": "Da descendência de Manassés (3,14). Às pequenas cidades que tomou na região de Argob deu-se o nome de Havoth-Jair, \"aldeias de Jair\".",
+      "original": "The small towns taken by him there are called Havoth-jair, i.e., “Jair’s villages”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jair 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O leito de Og",
+      "texto": "Josefo também fala do leito de ferro de Og em Rabath, a cidade real dos amonitas: quatro côvados de largura e de comprimento um côvado mais que o dobro, isto é, nove (cf. 3,11). Diz ainda que poucos se lhe igualavam no tamanho do corpo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.5.3",
+      "original": "its structure was of iron, its breadth four cubits, and its length a cubit more than double thereto"
+    },
+    {
+      "titulo": "Sessenta cidades",
+      "texto": "Argob era uma região de rochas e despenhadeiros que se erguia acima do planalto de Basan; nela ficavam as sessenta cidades muradas governadas por Og (3,4-5). No Novo Testamento chama-se Traconítide (Lc 3,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Argob",
+      "original": "On this “island” stood sixty walled cities, ruled over by Og. It is called Trachonitis (“the rugged region”) in the New Testament (Luke 3:1)."
+    },
+    {
+      "titulo": "Os nomes do Hermon",
+      "texto": "O Hermon, prolongamento oriental do Antilíbano, com cerca de 9.200 pés (uns 2.800 m), marcava a fronteira norte. Os sidônios chamavam-lhe Sarion e os amorreus Sanir (3,9; no MS, \"Sartion\").",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hermon",
+      "original": "The Sidonians called it Sirion, and the Amorites Shenir (Deut. 3:9; Cant. 4:8)."
+    }
+  ],
+  "revisado": false
+}

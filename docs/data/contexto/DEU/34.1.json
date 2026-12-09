@@ -1,0 +1,134 @@
+{
+  "id": "DEU.34.1",
+  "quando": {
+    "ano": -1450,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Death of Moses"
+  },
+  "lugares": [
+    {
+      "nome": "monte Nebo",
+      "versos": [
+        "34:1"
+      ],
+      "ident": "Jabal al Naba",
+      "lat": 31.766667,
+      "lon": 35.75,
+      "fonte": "openbible:Mount Nebo"
+    },
+    {
+      "nome": "Fasga",
+      "versos": [
+        "34:1"
+      ],
+      "ident": "Rujm Siyaghah",
+      "lat": 31.767778,
+      "lon": 35.725556,
+      "fonte": "openbible:Pisgah"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "34:1",
+        "34:3"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "34:1"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Segor",
+      "versos": [
+        "34:3"
+      ],
+      "ident": "Al Safi",
+      "lat": 31.036904,
+      "lon": 35.487657,
+      "fonte": "openbible:Zoar"
+    },
+    {
+      "nome": "Fogor",
+      "versos": [
+        "34:6"
+      ],
+      "ident": "Khirbet Ayun Musa",
+      "lat": 31.777021,
+      "lon": 35.738498,
+      "fonte": "openbible:Beth-peor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Moisés",
+      "versos": [
+        "34:1",
+        "34:5",
+        "34:7",
+        "34:8",
+        "34:9",
+        "34:10",
+        "34:12"
+      ],
+      "resumo": "Do cume do Fasga, defronte de Jericó, contemplou a terra prometida e ali morreu, aos cento e vinte anos, segundo a palavra do Senhor; foi sepultado num vale da terra de Moab, defronte de Fogor (34,1-7). O povo chorou-o trinta dias (34,8).",
+      "original": "there he died, being one hundred and twenty years old, according to the word of the Lord",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moses"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "34:9"
+      ],
+      "resumo": "Filho de Nun (34,9). Por ordem de Deus, Moisés, antes de morrer, investiu-o publicamente e solenemente da autoridade sobre o povo como seu sucessor.",
+      "original": "Under the direction of God, Moses, before his death, invested Joshua in a public and solemn manner with authority over the people as his successor (Deut. 31:23)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O monte Nebo",
+      "texto": "O Nebo, cume da cadeia do Fasga, tem cerca de 2.643 pés (uns 805 m), mas pela sua posição domina a vista da Palestina ocidental. Logo abaixo ficam as planícies de Moab (34,1.8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nebo 2",
+      "original": "It is about 2,643 feet in height, but from its position it commands a view of Western Palestine."
+    },
+    {
+      "titulo": "A despedida em Josefo",
+      "texto": "Josefo conta que acompanharam Moisés o senado, o sumo sacerdote Eleazar e Josué, e que no monte Abarim, defronte de Jericó, de onde se avista a maior parte da terra de Canaã, ele despediu o senado.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "All those who accompanied him were the senate, and Eleazar the high priest, and Joshua their commander."
+    },
+    {
+      "titulo": "O dia da morte",
+      "texto": "Segundo Josefo, Moisés governou o povo quarenta anos menos um mês e morreu no primeiro dia do último mês do ano, que os macedônios chamam Distro e os judeus Adar. O povo chorou-o trinta dias (cf. 34,7-8).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "he died on the last month of the year, which is called by the Macedonians Dystrus, but by us Adar, on the first day of the month"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte Nebo fica a 31,1 km de Jericó.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Nebo",
+        "openbible:Jericho 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

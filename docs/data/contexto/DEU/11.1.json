@@ -1,0 +1,98 @@
+{
+  "id": "DEU.11.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte Garizim",
+      "versos": [
+        "11:29"
+      ],
+      "ident": "Mount Gerizim",
+      "lat": 32.199444,
+      "lon": 35.272778,
+      "fonte": "openbible:Mount Gerizim"
+    },
+    {
+      "nome": "monte Hebal",
+      "versos": [
+        "11:29"
+      ],
+      "ident": "Mount Ebal",
+      "lat": 32.234,
+      "lon": 35.2733,
+      "fonte": "openbible:Mount Ebal"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "11:30"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Moré",
+      "versos": [
+        "11:30"
+      ],
+      "ident": "within 1 km of Shechem",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Moreh 1"
+    },
+    {
+      "nome": "Líbano",
+      "versos": [
+        "11:24"
+      ],
+      "ident": "Lebanon",
+      "lat": 33.54,
+      "lon": 35.583611,
+      "fonte": "openbible:Lebanon"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "11:24"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Datan",
+      "versos": [
+        "11:6"
+      ],
+      "resumo": "Filho de Eliab, rubenita (11,6). Juntou-se à conspiração de Coré e foi tragado pela terra com os seus cúmplices (Nm 16,31-33).",
+      "original": "a son of Eliab, a Reubenite, who joined Korah (q.v.) in his conspiracy",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dathan"
+    },
+    {
+      "nome": "Abiron",
+      "versos": [
+        "11:6"
+      ],
+      "resumo": "Filho de Eliab, irmão de Datan (11,6). Foi tragado pela terra com os conspiradores, as suas famílias e os seus bens, exceto os filhos de Coré.",
+      "original": "He and all the conspirators, with their families and possessions (except the children of Korah), were swallowed up",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abiram 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Moré",
+      "texto": "Junto de Moré, entre o Hebal e o Garizim, ao sul de Siquém, Abraão levantou o seu primeiro altar na terra de Canaã, e ali o Senhor lhe apareceu (Gn 12,6-7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moreh 1",
+      "original": "Abraham built his first altar in the land of Palestine; and here the Lord appeared unto him"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,37 @@
+{
+  "id": "DEU.31.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Josué",
+      "versos": [
+        "31:3",
+        "31:7",
+        "31:14",
+        "31:23"
+      ],
+      "resumo": "Filho de Nun (31,23). Por ordem de Deus, Moisés, antes de morrer, investiu-o publicamente e solenemente da autoridade sobre o povo como seu sucessor (31,7-8.14.23).",
+      "original": "Under the direction of God, Moses, before his death, invested Joshua in a public and solemn manner with authority over the people as his successor (Deut. 31:23)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A leitura de sete em sete anos",
+      "texto": "Josefo diz que na festa dos Tabernáculos do sétimo ano o sumo sacerdote, de pé num estrado alto, lia as leis a todo o povo, sem excluir mulheres, crianças nem servos (cf. 31,10-12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.12",
+      "original": "let the high priest stand upon a high desk, whence he may be heard, and let him read the laws to all the people"
+    },
+    {
+      "titulo": "O livro junto da arca",
+      "texto": "Segundo Josefo, Moisés entregou os livros ao sacerdote com a arca, na qual pôs também os dez mandamentos escritos em duas tábuas (cf. 31,9.24-26).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "he delivered these books to the priest, 34 with the ark; into which he also put the ten commandments, written on two tables"
+    }
+  ],
+  "revisado": false
+}

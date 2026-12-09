@@ -1,0 +1,109 @@
+{
+  "id": "DEU.4.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Horeb",
+      "versos": [
+        "4:10",
+        "4:15"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    },
+    {
+      "nome": "Bolsor",
+      "versos": [
+        "4:43"
+      ],
+      "ident": "Umm el Amad",
+      "lat": 31.78603,
+      "lon": 35.90168,
+      "fonte": "openbible:Bezer"
+    },
+    {
+      "nome": "Ramoth",
+      "versos": [
+        "4:43"
+      ],
+      "ident": "another name for Ramoth-gilead",
+      "lat": 32.499852,
+      "lon": 36.014988,
+      "fonte": "openbible:Ramoth 3"
+    },
+    {
+      "nome": "Golan",
+      "versos": [
+        "4:43"
+      ],
+      "ident": "Saham al Jawlan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Golan"
+    },
+    {
+      "nome": "templo de Fogor",
+      "versos": [
+        "4:46"
+      ],
+      "ident": "Khirbet Ayun Musa",
+      "lat": 31.777021,
+      "lon": 35.738498,
+      "fonte": "openbible:Beth-peor"
+    },
+    {
+      "nome": "monte Sião (Hermon)",
+      "versos": [
+        "4:48"
+      ],
+      "ident": "Mount Hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Mount Hermon"
+    },
+    {
+      "nome": "monte Fasga",
+      "versos": [
+        "4:49"
+      ],
+      "ident": "Rujm Siyaghah",
+      "lat": 31.767778,
+      "lon": 35.725556,
+      "fonte": "openbible:Pisgah"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As cidades de refúgio",
+      "texto": "As cidades de refúgio foram seis: três a oeste do Jordão (Cedes, Siquém e Hebron) e três a leste, as que Moisés separa aqui: Golan em Basan, Ramoth de Galaad em Gad e Bosor em Ruben (4,41-43; Js 20,7-8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Refuge, Cities of",
+      "original": "On the east of Jordan were, (1) Golan, in Bashan; (2) Ramoth-Gilead, in Gad; and (3) Bezer, in Reuben."
+    },
+    {
+      "titulo": "Golan",
+      "texto": "Golan ficava a umas 12 milhas (uns 19 km) a nordeste do mar da Galileia. Depois do exílio deu nome à Gaulanítide, uma das quatro províncias em que se dividiu Basan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Golan",
+      "original": "It became the head of the province of Gaulanitis, one of the four provinces into which Bashan was divided after the Babylonish captivity"
+    },
+    {
+      "titulo": "Ramoth de Galaad",
+      "texto": "Foi em Ramoth de Galaad que Acab, aliado de Josafá, foi ferido de morte ao tentar retomá-la ao rei da Síria (1Rs 22).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ramoth-gilead",
+      "original": "Here Ahab, who joined Jehoshaphat in an endeavour to rescue it from the hands of the king of Syria, was mortally wounded (1 Kings 22:1-36)."
+    },
+    {
+      "titulo": "Sião, outro nome do Hermon",
+      "texto": "O \"monte Sião\" de 4,48 não é o de Jerusalém: é um dos nomes do Hermon, que também se chamava Baal-Hermon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hermon",
+      "original": "It is also called Baal-hermon (Judg. 3:3; 1 Chr. 5:23) and Sion (Deut. 4:48)."
+    }
+  ],
+  "revisado": false
+}

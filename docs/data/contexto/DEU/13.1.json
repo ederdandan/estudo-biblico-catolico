@@ -1,0 +1,23 @@
+{
+  "id": "DEU.13.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As testemunhas lançam a primeira pedra",
+      "texto": "Nos casos de crime exigia-se mais de uma testemunha, e eram as testemunhas as primeiras a executar a sentença (13,9; 17,7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Witness",
+      "original": "They were the first to execute the sentence on the condemned (Deut. 13:9; 17:7; 1 Kings 21:13; Matt. 27:1; Acts 7:57, 58)."
+    },
+    {
+      "titulo": "A cidade que se afastasse",
+      "texto": "Josefo conta que o povo jurou castigar qualquer parente ou cidade que tentasse desfazer a sua constituição e, vencida a cidade, arrasá-la até os alicerces (cf. 13,12-16).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "should overturn their city to the very foundations"
+    }
+  ],
+  "revisado": false
+}

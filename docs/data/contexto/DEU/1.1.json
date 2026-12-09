@@ -1,0 +1,126 @@
+{
+  "id": "DEU.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Horeb",
+      "versos": [
+        "1:2",
+        "1:6",
+        "1:19"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    },
+    {
+      "nome": "Cadesbarne",
+      "versos": [
+        "1:2",
+        "1:19",
+        "1:46"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "Tofel",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Tafila",
+      "lat": 30.8375,
+      "lon": 35.604167,
+      "fonte": "openbible:Tophel"
+    },
+    {
+      "nome": "Laban",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "another name for Libnah 2",
+      "lat": 29.99321,
+      "lon": 34.704,
+      "fonte": "openbible:Laban"
+    },
+    {
+      "nome": "Astaroth",
+      "versos": [
+        "1:4"
+      ],
+      "ident": "Tell Ashtara",
+      "lat": 32.804167,
+      "lon": 36.015833,
+      "fonte": "openbible:Ashtaroth"
+    },
+    {
+      "nome": "Horma",
+      "versos": [
+        "1:44"
+      ],
+      "ident": "Tel Masos",
+      "lat": 31.212285,
+      "lon": 34.958277,
+      "fonte": "openbible:Hormah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Caleb",
+      "versos": [
+        "1:36"
+      ],
+      "resumo": "Filho de Jefone (1,36). Ele e Josué foram os únicos dos exploradores que animaram o povo a subir e tomar posse da terra (Nm 13,31; 14,6-9).",
+      "original": "He and Joshua the son of Nun were the only two of the whole number who encouraged the people to go up and possess the land",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caleb 3"
+    },
+    {
+      "nome": "Josué",
+      "versos": [
+        "1:38"
+      ],
+      "resumo": "Filho de Nun (1,38), da tribo de Efraim. Tornou-se ministro, isto é, servidor de Moisés, e seria o seu sucessor à frente de Israel.",
+      "original": "He became Moses’ minister or servant",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joshua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O nome do livro",
+      "texto": "O nome Deuteronômio vem do grego e quer dizer \"segunda lei\", isto é, uma segunda exposição das leis já promulgadas. Os judeus chamam o livro pelas suas primeiras palavras hebraicas, que querem dizer \"Estas são as palavras\" (cf. 1,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Deuteronomy",
+      "original": "i.e., the second law, hence our name Deuteronomy, or a second statement of the laws already promulgated"
+    },
+    {
+      "titulo": "\"Onde há muitíssimo ouro\"",
+      "texto": "Em 1,1 o MS traduz como \"onde há muitíssimo ouro\" o nome de lugar que o Easton chama Dizahab, \"região de ouro\", um lugar do deserto do Sinai, na margem ocidental do golfo Elanítico.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dizahab",
+      "original": "Region of gold, a place in the desert of Sinai, on the western shore of the Elanitic gulf (Deut. 1:1)."
+    },
+    {
+      "titulo": "Onde Moisés falou",
+      "texto": "Josefo diz que, completados os quarenta anos menos trinta dias, Moisés reuniu o povo junto ao Jordão, onde no seu tempo estava a cidade de Abila, um lugar cheio de palmeiras (cf. 1,1.3).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.1",
+      "original": "When forty years were completed, within thirty days, Moses gathered the congregation together near Jordan, where the city Abila now stands, a place full of palm-trees"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Horeb fica a 238,4 km de Cadesbarne.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Horeb",
+        "openbible:Kadesh-barnea"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

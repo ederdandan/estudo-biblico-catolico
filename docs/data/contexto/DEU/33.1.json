@@ -1,0 +1,54 @@
+{
+  "id": "DEU.33.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Sinai",
+      "versos": [
+        "33:2"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    },
+    {
+      "nome": "Seir",
+      "versos": [
+        "33:2"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Basan",
+      "versos": [
+        "33:22"
+      ],
+      "ident": "Bashan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Bashan"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "A bênção das tribos",
+      "texto": "Josefo diz que, no fim da vida, Moisés predisse o que aconteceria a cada uma das tribos e acrescentou-lhe uma bênção, e que o povo caiu em pranto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "had foretold what would befall to every one of their tribes 36 afterward, with the addition of a blessing to them, the multitude fell into tears"
+    },
+    {
+      "titulo": "O monte Faran",
+      "texto": "O monte Faran (33,2) seria provavelmente a região montanhosa ao norte do deserto de Faran, que formava a fronteira sul da Terra Prometida (cf. Hab 3,3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Paran, Mount",
+      "original": "Probably the hilly region or upland wilderness on the north of the desert of Paran forming the southern boundary of the Promised Land (Deut. 33:2; Hab. 3:3)."
+    }
+  ],
+  "revisado": false
+}

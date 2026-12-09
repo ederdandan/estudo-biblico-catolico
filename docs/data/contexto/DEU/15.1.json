@@ -1,0 +1,23 @@
+{
+  "id": "DEU.15.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O ano sabático",
+      "texto": "No sétimo ano, além do descanso da terra (Lv 25), perdoavam-se as dívidas, exceto as dos estrangeiros (15,1-3). A Bíblia quase não fala da observância deste ano, que parece ter sido muito descuidada (2Cr 36,20-21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sabbatical year",
+      "original": "There is little notice of the observance of this year in Biblical history. It appears to have been much neglected (2 Chr. 36:20, 21)."
+    },
+    {
+      "titulo": "Seis anos de serviço",
+      "texto": "Josefo resume a lei do hebreu vendido a outro da sua nação: serve seis anos e no sétimo sai livre (cf. 15,12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.28",
+      "original": "If any one be sold to one of his own nation, let him serve him six years, and on the seventh let him go free."
+    }
+  ],
+  "revisado": false
+}

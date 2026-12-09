@@ -1,0 +1,102 @@
+{
+  "id": "DEU.32.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "montanha de Abarim",
+      "versos": [
+        "32:49"
+      ],
+      "ident": "Abarim",
+      "lat": 31.7539,
+      "lon": 35.7152,
+      "fonte": "openbible:Abarim"
+    },
+    {
+      "nome": "monte Nebo",
+      "versos": [
+        "32:49"
+      ],
+      "ident": "Jabal al Naba",
+      "lat": 31.766667,
+      "lon": 35.75,
+      "fonte": "openbible:Mount Nebo"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "32:49"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "monte Hor",
+      "versos": [
+        "32:50"
+      ],
+      "ident": "Har Zin",
+      "lat": 30.832057,
+      "lon": 35.056872,
+      "fonte": "openbible:Mount Hor 1"
+    },
+    {
+      "nome": "águas da Contradição",
+      "versos": [
+        "32:51"
+      ],
+      "ident": "another name for Kadesh-barnea",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Meribah 1"
+    },
+    {
+      "nome": "deserto de Sim",
+      "versos": [
+        "32:51"
+      ],
+      "ident": "Zin Desert",
+      "lat": 30.971,
+      "lon": 35.325,
+      "fonte": "openbible:Zin 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "32:50"
+      ],
+      "resumo": "Irmão de Moisés (32,50). No monte Hor, Moisés tirou-lhe as vestes sacerdotais e pô-las em Eleazar; ali Aarão morreu, aos 123 anos (Nm 20,25-28).",
+      "original": "there Aaron died on the top of the mount, being 123 years old",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um cântico em versos",
+      "texto": "Josefo diz que Moisés leu ao povo um cântico poético, composto em hexâmetros, e o deixou escrito no livro santo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "he read to them a poetic song, which was composed in hexameter verse, and left it to them in the holy book"
+    },
+    {
+      "titulo": "Jesurun",
+      "texto": "Jesurun (32,15; também 33,5.26) é um nome poético e afetuoso de Israel, que quer dizer \"o povo querido e reto\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeshurun",
+      "original": "A poetical name for the people of Israel, used in token of affection, meaning, “the dear upright people”"
+    },
+    {
+      "titulo": "A cadeia de Abarim",
+      "texto": "Abarim, \"regiões de além\", é uma cadeia de montes defronte de Jericó, a leste e sudeste do mar Morto, na terra de Moab. O monte Nebo é um dos seus cumes (32,49).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abarim",
+      "original": "Regions beyond; i.e., on the east of Jordan, a mountain, or rather a mountain-chain, over against Jericho"
+    }
+  ],
+  "revisado": false
+}

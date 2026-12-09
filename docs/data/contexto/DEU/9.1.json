@@ -1,0 +1,96 @@
+{
+  "id": "DEU.9.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Horeb",
+      "versos": [
+        "9:8"
+      ],
+      "ident": "another name for Mount Sinai",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Horeb"
+    },
+    {
+      "nome": "Lugar do Incêndio",
+      "versos": [
+        "9:22"
+      ],
+      "ident": "within 50 km of Kibroth-hattaavah",
+      "lat": 28.788667,
+      "lon": 34.275439,
+      "fonte": "openbible:Taberah"
+    },
+    {
+      "nome": "Sepulcros da Concupiscência",
+      "versos": [
+        "9:22"
+      ],
+      "ident": "Erweis el Ebeirig",
+      "lat": 28.788667,
+      "lon": 34.275439,
+      "fonte": "openbible:Kibroth-hattaavah"
+    },
+    {
+      "nome": "Mosera",
+      "versos": [
+        "10:6"
+      ],
+      "ident": "within 50 km of Mount Hor 1",
+      "lat": 30.832057,
+      "lon": 35.056872,
+      "fonte": "openbible:Moseroth"
+    },
+    {
+      "nome": "Jetebata",
+      "versos": [
+        "10:7"
+      ],
+      "ident": "Taba",
+      "lat": 29.492468,
+      "lon": 34.896882,
+      "fonte": "openbible:Jotbathah"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aarão",
+      "versos": [
+        "9:20",
+        "10:6"
+      ],
+      "resumo": "Irmão de Moisés (9,20). Morreu no alto do monte Hor, aos 123 anos, depois que Moisés lhe tirou as vestes sacerdotais e as pôs no filho Eleazar (Nm 20,25-28; em 10,6, Mosera).",
+      "original": "there Aaron died on the top of the mount, being 123 years old",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aaron"
+    },
+    {
+      "nome": "Eleázaro",
+      "versos": [
+        "10:6"
+      ],
+      "resumo": "Filho de Aarão, sucedeu ao pai no sacerdócio (10,6). No monte Hor foi revestido das vestes sagradas que Moisés tirou a Aarão.",
+      "original": "On Mount Hor he was clothed with the sacred vestments, which Moses took from off his brother Aaron and put upon him as successor to his father in the high priest’s office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mosera e o monte Hor",
+      "texto": "Mosera, onde 10,6 situa a morte de Aarão, era uma das estações dos israelitas no deserto, ao pé do monte Hor, onde Nm 20,22-28 e 33,37-38 situam a mesma morte. O OpenBible só localiza Mosera de modo aproximado, a menos de 50 km do monte Hor.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mosera",
+      "original": "one of the stations of the Israelites in the wilderness (Deut. 10:6), at the foot of Mount Hor."
+    },
+    {
+      "titulo": "As tábuas na arca",
+      "texto": "As segundas tábuas foram guardadas na arca da aliança (10,5; 1Rs 8,9). O que lhes aconteceu depois não se sabe.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Commandments, the Ten",
+      "original": "These tables were afterwards placed in the ark of the covenant (Deut. 10:5; 1 Kings 8:9). Their subsequent history is unknown."
+    }
+  ],
+  "revisado": false
+}

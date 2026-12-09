@@ -1,0 +1,42 @@
+{
+  "id": "DEU.25.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Amalec",
+      "versos": [
+        "25:17",
+        "25:19"
+      ],
+      "resumo": "Os amalecitas eram uma tribo nômade de pastores que habitava a Arábia Pétrea, entre o mar Morto e o mar Vermelho. Tentaram deter os israelitas quando passavam pelo seu território (25,17-18).",
+      "original": "A tribe that dwelt in Arabia Petraea, between the Dead Sea and the Red Sea.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amalekite"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O levirato",
+      "texto": "A lei de 25,5-10 chama-se levirato, do latim levir, \"irmão do marido\": morto um israelita sem filhos, o irmão sobrevivente casava com a viúva para continuar a família do falecido (cf. Gn 38,8; Rt 4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Levirate Law",
+      "original": "From Latin levir, “a husband’s brother,”"
+    },
+    {
+      "titulo": "Quarenta açoites",
+      "texto": "Por causa do limite de quarenta açoites (25,3) surgiu o costume de dar só trinta e nove (2Cor 11,24).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Stripes",
+      "original": "As a punishment were not to exceed forty (Deut. 25:1-3), and hence arose the custom of limiting them to thirty-nine (2 Cor. 11:24)."
+    },
+    {
+      "titulo": "O boi na eira",
+      "texto": "O grão era debulhado espalhando os feixes na eira e fazendo passar bois por cima; o boi não podia ser açaimado e comia do grão e da palha (25,4).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Muzzle",
+      "original": "Moses ordained that the ox was not to be muzzled while thrashing."
+    }
+  ],
+  "revisado": false
+}

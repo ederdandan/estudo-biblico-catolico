@@ -1,0 +1,30 @@
+{
+  "id": "DEU.19.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Os marcos",
+      "texto": "Josefo proíbe mudar os marcos, tanto os próprios como os dos vizinhos em paz, porque mover os limites e ganhar terreno aos outros é ocasião de guerras e sedições (cf. 19,14).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.18",
+      "original": "since this going beyond limits, and gaining ground upon others, is the occasion of wars and seditions"
+    },
+    {
+      "titulo": "A falsa testemunha",
+      "texto": "Josefo pede duas ou três testemunhas, de boa vida, e manda que a falsa testemunha, convicta, sofra a mesma pena que caberia ao acusado (cf. 19,15-19).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.15",
+      "original": "But if any one be believed to have borne false witness, let him, when he is convicted, suffer all the very same punishments which he against whom he bore witness was to have suffered."
+    },
+    {
+      "titulo": "Mais seis cidades",
+      "texto": "O Easton enumera as seis cidades de refúgio: a oeste do Jordão, Cedes em Neftali, Siquém no monte de Efraim e Hebron em Judá (19,2-3); a leste, Golan, Ramoth de Galaad e Bosor (4,41-43).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Refuge, Cities of",
+      "original": "On the west of Jordan were (1) Kadesh, in Naphtali; (2) Shechem, in Mount Ephraim; (3) Hebron, in Judah."
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "DEU.21.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O homicídio sem autor",
+      "texto": "Josefo acrescenta que antes do rito se fizesse uma busca diligente do assassino, com recompensa a quem o denunciasse; só então os magistrados mediriam a distância até as cidades vizinhas (cf. 21,1-2).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.16",
+      "original": "let there be a very diligent inquiry made after the man, and rewards proposed to any one who will discover him"
+    },
+    {
+      "titulo": "O filho rebelde",
+      "texto": "Segundo Josefo, os pais deviam primeiro admoestar o filho com palavras, lembrando-lhe com que cuidado o criaram; só se a admoestação fosse inútil a lei seria aplicada (cf. 21,18-21).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.24",
+      "original": "in the first place, let their parents admonish them in words"
+    }
+  ],
+  "revisado": false
+}

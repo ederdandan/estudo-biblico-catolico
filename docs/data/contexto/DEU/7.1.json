@@ -1,0 +1,23 @@
+{
+  "id": "DEU.7.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As vespas",
+      "texto": "A palavra hebraica de 7,20 quer dizer \"que pica\" (no MS, \"vespas\"; Ex 23,28 e Js 24,12 falam do mesmo). Na Palestina há quatro espécies de vespões, maiores que os da Europa e muito abundantes.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hornet",
+      "original": "In Palestine there are four species of hornets, differing from our hornets, being larger in size, and they are very abundant."
+    },
+    {
+      "titulo": "Os Ascherim",
+      "texto": "Ascherim (7,5) é o plural de aschera: uma imagem de madeira ou coluna que representava Astarot, deusa cananeia, geralmente posta num bosque.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Grove 1",
+      "original": "properly a wooden image, or a pillar representing Ashtoreth"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "DEU.12.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Uma só cidade, um só altar",
+      "texto": "Josefo resume esta lei assim: uma só cidade, escolhida por Deus, com um só templo e um só altar, e nenhum altar nem templo em outra cidade, \"porque Deus é um só, e a nação dos hebreus é uma só\" (cf. 12,5.13-14).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.5",
+      "original": "And let there be neither an altar nor a temple in any other city; for God is but one, and the nation of the Hebrews is but one."
+    },
+    {
+      "titulo": "O dízimo das festas",
+      "texto": "Segundo Josefo, além do que se dava aos sacerdotes e levitas, separava-se outro dízimo dos frutos, que podia ser vendido no campo, mas devia ser gasto nas festas e sacrifícios da cidade santa (cf. 12,17-18).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.8",
+      "original": "This you may indeed sell in the country, but it is to be used in those feasts and sacrifices that are to be celebrated in the holy city"
+    }
+  ],
+  "revisado": false
+}

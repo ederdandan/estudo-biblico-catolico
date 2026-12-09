@@ -1,0 +1,23 @@
+{
+  "id": "DEU.26.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "As primícias no templo",
+      "texto": "Josefo descreve o rito de 26,1-11: os primeiros frutos são levados ao templo e dados aos sacerdotes, depois de bendizer a Deus pela terra que os produziu.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.22",
+      "original": "But as to the ripe fruits, let them carry that which is ripe first of all into the temple"
+    },
+    {
+      "titulo": "A declaração do dízimo",
+      "texto": "Segundo Josefo, quem pagou o dízimo, antes de voltar a casa, de pé diante do santuário agradece a Deus pela libertação do Egito e pela terra, declara ter pago tudo segundo a Lei e pede que Deus continue propício a ele e a todos os hebreus (cf. 26,12-15).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.22",
+      "original": "let him stand before the holy house, and return thanks to God, that he hath delivered them from the injurious treatment they had in Egypt"
+    }
+  ],
+  "revisado": false
+}

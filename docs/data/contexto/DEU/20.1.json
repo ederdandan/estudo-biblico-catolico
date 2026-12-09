@@ -1,0 +1,23 @@
+{
+  "id": "DEU.20.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "Falar antes de lutar",
+      "texto": "Josefo manda enviar embaixadores e arautos ao inimigo antes da guerra, \"porque é justo usar as palavras antes de chegar às armas\" (cf. 20,10).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.41",
+      "original": "for it is a right thing to make use of words to them before you come to your weapons of war"
+    },
+    {
+      "titulo": "As árvores de fruto",
+      "texto": "Sobre 20,19, Josefo diz que as árvores de fruto foram feitas para benefício dos homens e que, se pudessem falar, teriam justa queixa contra quem as cortasse, porque não são causa da guerra.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "and that if they could speak, they would have a just plea against you, because, though they are not occasions of the war, they are unjustly treated"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,34 @@
+{
+  "id": "DEU.24.1",
+  "quando": null,
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Maria",
+      "versos": [
+        "24:9"
+      ],
+      "resumo": "Irmã de Moisés e de Aarão, chamada \"a profetisa\" (Ex 15,20); 24,9 lembra a lepra com que foi castigada (Nm 12). Foi ela quem conduziu o cântico de triunfo depois da passagem do mar Vermelho.",
+      "original": "She took the lead in the song of triumph after the passage of the Red Sea.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Miriam 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O penhor",
+      "texto": "Josefo manda devolver antes do pôr do sol o penhor do pobre, sobretudo se for uma veste, para que se cubra ao dormir, e proíbe tomar em penhor a mó ou os seus utensílios (cf. 24,6.12-13).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.26",
+      "original": "It is also not lawful to take a millstone, nor any utensil thereto belonging, for a pledge"
+    },
+    {
+      "titulo": "O que fica para o pobre",
+      "texto": "Josefo estende a lei de 24,19-21: na colheita do trigo, das uvas e das azeitonas deixa-se uma parte para os necessitados, porque a gratidão dos pobres vale mais que a colheita exata de tudo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.21",
+      "original": "for the advantage arising from the exact collection of all, will not be so considerable to the owners as will arise from the gratitude of the poor"
+    }
+  ],
+  "revisado": false
+}

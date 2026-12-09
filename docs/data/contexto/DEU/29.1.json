@@ -1,0 +1,95 @@
+{
+  "id": "DEU.29.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Hesebon",
+      "versos": [
+        "29:7"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    },
+    {
+      "nome": "Basan",
+      "versos": [
+        "29:7"
+      ],
+      "ident": "Bashan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Bashan"
+    },
+    {
+      "nome": "Sodoma",
+      "versos": [
+        "29:23"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Sodom"
+    },
+    {
+      "nome": "Gomorra",
+      "versos": [
+        "29:23"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Gomorrah"
+    },
+    {
+      "nome": "Adama",
+      "versos": [
+        "29:23"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Admah"
+    },
+    {
+      "nome": "Seboim",
+      "versos": [
+        "29:23"
+      ],
+      "ident": "in the Valley of Siddim",
+      "lat": 31.20849,
+      "lon": 35.449223,
+      "fonte": "openbible:Zeboiim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Seon",
+      "versos": [
+        "29:7"
+      ],
+      "resumo": "Rei de Hesebon (29,7), dos amorreus, senhores da terra a leste do Jordão, do Arnon ao Jaboc. Recusou a passagem aos israelitas e saiu a combatê-los.",
+      "original": "The whole country on the east of Jordan, from the Arnon to the Jabbok, was possessed by the Amorites, whose king, Sihon, refused to permit the Israelites to pass through his territory, and put his army in array against them.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sihon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Todos no juramento",
+      "texto": "Josefo conta que Moisés reuniu o povo com as mulheres e os filhos, e até os escravos, para que se obrigassem por juramento a observar as leis (cf. 29,10-12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.42",
+      "original": "Moses called the people together, with the women and children, to a congregation, so as the very slaves were present also, that they might engage themselves to the observation of these laws by oath"
+    },
+    {
+      "titulo": "Seboim",
+      "texto": "Seboim era uma das cinco cidades da planície de Sodoma, geralmente nomeada com Adama (29,23; Os 11,8). Tinha rei próprio, Semeber (Gn 14,2), e foi destruída com as outras cidades da planície.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zeboim 1",
+      "original": "It had a king of its own (Shemeber), and was therefore a place of some importance."
+    }
+  ],
+  "revisado": false
+}

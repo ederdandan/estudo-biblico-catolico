@@ -1,0 +1,46 @@
+{
+  "id": "DEU.23.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Mesopotâmia",
+      "versos": [
+        "23:4"
+      ],
+      "ident": "Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Mesopotamia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Balaão",
+      "versos": [
+        "23:4",
+        "23:5"
+      ],
+      "resumo": "Filho de Beor (23,4). Tinha tal fama que se julgava abençoado aquele a quem ele abençoava e maldito aquele a quem amaldiçoava (cf. Nm 22,6).",
+      "original": "was held in such reputation that it was supposed that he whom he blessed was blessed, and he whom he cursed was cursed",
+      "origem": "ia+fonte",
+      "fonte": "easton:Balaam"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O salário de um cão",
+      "texto": "Josefo entende o \"salário de um cão\" de 23,18 como o preço da cobrição de uma cadela, de caça ou de pastoreio, que não podia ser oferecido a Deus, como o ganho da prostituição.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 4.8.9",
+      "original": "In like manner no one may take the price of the covering of a bitch, either of one that is used in hunting, or in keeping of sheep, and thence sacrifice to God."
+    },
+    {
+      "titulo": "A usura",
+      "texto": "A usura de 23,19 é qualquer juro, não só o juro excessivo de hoje. Era proibida só entre os próprios judeus (23,20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Usury",
+      "original": "The sum paid for the use of money, hence interest; not, as in the modern sense, exorbitant interest."
+    }
+  ],
+  "revisado": false
+}
