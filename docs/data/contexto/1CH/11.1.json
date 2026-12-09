@@ -1,0 +1,105 @@
+{
+  "id": "1CH.11.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "11:1",
+        "11:3"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "11:4"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Jebus",
+      "versos": [
+        "11:4",
+        "11:5"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jebus"
+    },
+    {
+      "nome": "Sião",
+      "versos": [
+        "11:5"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Zion"
+    },
+    {
+      "nome": "Melo",
+      "versos": [
+        "11:8"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Millo"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Joab",
+      "versos": [
+        "11:6",
+        "11:8"
+      ],
+      "resumo": "Filho de Sarvia, irmã de Davide (11,6). Foi o primeiro a subir contra os jebuseus e ficou chefe; comandou o exército durante todo o reinado de Davide.",
+      "original": "“captain of the host” during the whole of David’s reign",
+      "origem": "ia+fonte",
+      "fonte": "easton:Joab 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Jebus",
+      "texto": "Jebus era a cidade cananeia que ficava sobre o monte Sião, identificada com Jerusalém (11,4). Era muito forte por natureza, e tomá-la foi um dos feitos mais brilhantes de Davide.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jebus",
+      "original": "It was a place of great natural strength, and its capture was one of David’s most brilliant achievements"
+    },
+    {
+      "titulo": "O primeiro a subir",
+      "texto": "Josefo diz que Davide prometeu o comando de todo o povo a quem primeiro passasse os fossos ao pé da cidadela e a tomasse; Joab adiantou-se a todos e, chegado acima, reclamou o comando (cf. 11,6).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.3.1",
+      "original": "However, Joab, the son of Zeruiah, prevented the rest; and as soon as he was got up to the citadel, cried out to the king, and claimed the chief command."
+    },
+    {
+      "titulo": "Melo",
+      "texto": "Os Setenta traduzem sempre Melo por Acra, \"a cidadela\". Davide estendeu essa fortificação para um e outro lado, completando a defesa da cidade (cf. 11,8).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Millo 1",
+      "original": "He extended it to the right and left, thus completing the defence of the city."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Hebron fica a 30,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Hebron",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

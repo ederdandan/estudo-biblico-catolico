@@ -1,0 +1,72 @@
+{
+  "id": "1CH.16.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "16:39"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Asaf",
+      "versos": [
+        "16:5",
+        "16:7",
+        "16:37"
+      ],
+      "resumo": "Feito chefe e primeiro cantor por Davide (16,5.7). Os \"filhos de Asaf\" eram os seus descendentes ou, mais provavelmente, uma classe de cantores que o tinha por mestre.",
+      "original": "were his descendants, or more probably a class of poets or singers who recognized him as their master",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asaph 1"
+    },
+    {
+      "nome": "Iditun",
+      "versos": [
+        "16:38",
+        "16:41",
+        "16:42"
+      ],
+      "resumo": "Levita da família de Merari, um dos três mestres de música nomeados por Davide (16,41-42; 25,1-6). Em 2Cr 35,15 é chamado \"vidente do rei\".",
+      "original": "a Levite of the family of Merari, and one of the three masters of music appointed by David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeduthun"
+    },
+    {
+      "nome": "Hosa",
+      "versos": [
+        "16:38"
+      ],
+      "resumo": "Levita da família de Merari, posto como porteiro com Obededom (16,38).",
+      "original": "A Levite of the family of Merari (1 Chr. 16:38).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hosah 2"
+    },
+    {
+      "nome": "Sadoc",
+      "versos": [
+        "16:39"
+      ],
+      "resumo": "Sacerdote posto diante do tabernáculo do Senhor no lugar alto de Gabaon (16,39). Foi sumo sacerdote no tempo de Davide e de Salomão.",
+      "original": "high priest in the time of David (2 Sam. 20:25) and Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zadok 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O tabernáculo em Gabaon",
+      "texto": "O tabernáculo foi armado em Gabaon depois da destruição de Nob e ali ficou muitos anos, até Salomão construir o templo (16,39; 21,29).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gibeon",
+      "original": "Here the tabernacle was set up after the destruction of Nob, and here it remained many years till the temple was built by Solomon."
+    }
+  ],
+  "revisado": false
+}

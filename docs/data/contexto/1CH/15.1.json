@@ -1,0 +1,101 @@
+{
+  "id": "1CH.15.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "15:1",
+        "15:29"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "15:3",
+        "15:25"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Heman",
+      "versos": [
+        "15:17",
+        "15:19"
+      ],
+      "resumo": "Filho de Joel (15,17), neto de Samuel, um dos chefes dos cantores. Teve parte principal na administração dos serviços sagrados.",
+      "original": "took a leading part in the administration of the sacred services",
+      "origem": "ia+fonte",
+      "fonte": "easton:Heman 2"
+    },
+    {
+      "nome": "Asaf",
+      "versos": [
+        "15:17",
+        "15:19"
+      ],
+      "resumo": "Filho de Baraquias (15,17), levita, um dos chefes do coro de Davide.",
+      "original": "A Levite; one of the leaders of David’s choir (1 Chr. 6:39).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asaph 1"
+    },
+    {
+      "nome": "Etan",
+      "versos": [
+        "15:17",
+        "15:19"
+      ],
+      "resumo": "Filho de Cusala, da família de Merari (15,17). Era provavelmente o mesmo que Iditun.",
+      "original": "He was probably the same as Jeduthun.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ethan 2"
+    },
+    {
+      "nome": "Conenias",
+      "versos": [
+        "15:22",
+        "15:27"
+      ],
+      "resumo": "Chefe dos levitas que presidia ao canto (15,22.27), provavelmente da família de Caat.",
+      "original": "“Chief of the Levites,” probably a Kohathite (1 Chr. 15:22)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chenaiah"
+    },
+    {
+      "nome": "Micol",
+      "versos": [
+        "15:29"
+      ],
+      "resumo": "Filha de Saul (15,29), a mais nova das duas filhas que ele teve de Aquinoam. Apaixonou-se por Davide e tornou-se sua mulher (1Sm 18,20-28).",
+      "original": "the younger of Saul’s two daughters by his wife Ahinoam",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michal"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O éfode de linho",
+      "texto": "O éfode (15,27) era uma veste sagrada, a princípio do sumo sacerdote, depois também dos sacerdotes comuns. Usou-o Samuel e também Davide. Era de linho fino, em duas peças que pendiam do pescoço sobre as costas e o peito.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephod",
+      "original": "It was worn by Samuel, and also by David (2 Sam. 6:14)."
+    },
+    {
+      "titulo": "A censura de Micol",
+      "texto": "Josefo diz que Micol censurou Davide por, sendo tão grande rei, dançar de modo pouco decoroso diante dos servos e das servas (cf. 15,29).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.3",
+      "original": "yet did she blame him, that so great a king as he was should dance after an unseemly manner"
+    }
+  ],
+  "revisado": false
+}

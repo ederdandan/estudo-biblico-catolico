@@ -1,0 +1,99 @@
+{
+  "id": "1CH.12.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Siceleg",
+      "versos": [
+        "12:1",
+        "12:20"
+      ],
+      "ident": "Tell esh Sharia",
+      "lat": 31.3912,
+      "lon": 34.6816,
+      "fonte": "openbible:Ziklag"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "12:15",
+        "12:37"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "12:23",
+        "12:38"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saul",
+      "versos": [
+        "12:1",
+        "12:2",
+        "12:19",
+        "12:23",
+        "12:29"
+      ],
+      "resumo": "Filho de Cis (12,1), da tribo de Benjamim, o primeiro rei da nação. Os primeiros que se juntaram a Davide em Siceleg eram parentes dele (12,2).",
+      "original": "of the tribe of Benjamin, the first king of the Jewish nation",
+      "origem": "ia+fonte",
+      "fonte": "easton:Saul 2"
+    },
+    {
+      "nome": "Amasai",
+      "versos": [
+        "12:18"
+      ],
+      "resumo": "Chefe de um grupo que se juntou a Davide na fortaleza (12,16-18), provavelmente a de Odolão.",
+      "original": "The leader of a body of men who joined David in the “stronghold,” probably of Adullam (1 Chr. 12:18).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amasai 2"
+    },
+    {
+      "nome": "Sadoc",
+      "versos": [
+        "12:28"
+      ],
+      "resumo": "Jovem que veio com a casa de seu pai e vinte e dois chefes (12,28). Filho de Aquitob, da linhagem de Eleazar, foi sumo sacerdote no tempo de Davide e de Salomão.",
+      "original": "A son of Ahitub, of the line of Eleazer",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zadok 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Siceleg",
+      "texto": "Siceleg fora dada a Davide por Aquis, rei de Get, quando ele fugia de Saul; ali viveu mais de um ano e quatro meses (1Sm 27,6-7).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ziklag",
+      "original": "Achish, the king, assigned him Ziklag as his place of residence. There he dwelt for over a year and four months."
+    },
+    {
+      "titulo": "Os de Issacar",
+      "texto": "Josefo também diz que da tribo de Issacar vieram duzentos que conheciam de antemão o que havia de acontecer (cf. 12,32).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.2.2",
+      "original": "Out of the tribe of Issachar came two hundred, who foreknew what was to come hereafter"
+    },
+    {
+      "titulo": "Três dias em Hebron",
+      "texto": "Segundo Josefo, depois de o povo se alegrar três dias em Hebron, Davide e todo o povo partiram para Jerusalém (cf. 12,39).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.2.2",
+      "original": "And when the people had rejoiced for three days in Hebron, David and all the people removed and came to Jerusalem."
+    }
+  ],
+  "revisado": false
+}

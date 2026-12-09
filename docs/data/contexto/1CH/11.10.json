@@ -1,0 +1,119 @@
+{
+  "id": "1CH.11.10",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Fesdomim",
+      "versos": [
+        "11:13"
+      ],
+      "ident": "Khirbet Damun",
+      "lat": 31.684489,
+      "lon": 35.052238,
+      "fonte": "openbible:Ephes-dammim"
+    },
+    {
+      "nome": "caverna de Odolão",
+      "versos": [
+        "11:15"
+      ],
+      "ident": "Khirbet esh Sheikh Madhkur",
+      "lat": 31.651667,
+      "lon": 35.001667,
+      "fonte": "openbible:Adullam"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "11:16",
+        "11:17",
+        "11:18",
+        "11:26"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Cabseel",
+      "versos": [
+        "11:22"
+      ],
+      "ident": "Khirbet Hora",
+      "lat": 31.28619,
+      "lon": 34.93235,
+      "fonte": "openbible:Kabzeel"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jesbaão",
+      "versos": [
+        "11:11"
+      ],
+      "resumo": "Filho de Hacamoni, chefe dos trinta (11,11). Foi um dos principais heróis de Davide e juntou-se a ele em Siceleg (12,6).",
+      "original": "one of David’s chief heroes who joined him at Ziklag (12:6)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jashobeam"
+    },
+    {
+      "nome": "Eleazar",
+      "versos": [
+        "11:12"
+      ],
+      "resumo": "Eleazar Aoíta, filho de Dodo, um dos três valentes (11,12). Com os outros dois atravessou o acampamento filisteu e trouxe a Davide água da cisterna de Belém (11,18).",
+      "original": "who broke through the Philistine host and brought him water from the well of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eleazar 3"
+    },
+    {
+      "nome": "Banaias",
+      "versos": [
+        "11:22",
+        "11:24"
+      ],
+      "resumo": "Filho de Jojada, natural de Cabseel (11,22). Os seus feitos contam-se aqui e em 2Sm 23,20-22; Davide fê-lo seu conselheiro íntimo (11,25).",
+      "original": "His exploits are enumerated in 2 Sam. 23:20, 21, 22; 1 Chr. 11:22.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benaiah 1"
+    },
+    {
+      "nome": "Asael",
+      "versos": [
+        "11:26"
+      ],
+      "resumo": "Irmão de Joab (11,26), o mais novo dos filhos de Sarvia. Era célebre pela ligeireza dos pés.",
+      "original": "He was celebrated for his swiftness of foot.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asahel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Fesdomim",
+      "texto": "Fesdomim (11,13) é o mesmo lugar que Efes-Domim, \"o limite do sangue\", entre Soco e Azeca, onde os filisteus acamparam no tempo de Golias (1Sm 17,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pas-dammim",
+      "original": "The border of blood = Ephes-dammim (q.v.), between Shochoh and Azekah"
+    },
+    {
+      "titulo": "A espada pegada à mão",
+      "texto": "Josefo conta que Eleazar, filho de Dodo, ficou sozinho diante dos filisteus e matou tantos que a espada se lhe pegou à mão com o sangue (cf. 11,12-14).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.12.4",
+      "original": "till his sword clung to his hand by the blood he had shed"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Belém fica a 20,4 km de Odolão.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Bethlehem 1",
+        "openbible:Adullam"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

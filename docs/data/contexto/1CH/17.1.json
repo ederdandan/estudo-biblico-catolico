@@ -1,0 +1,66 @@
+{
+  "id": "1CH.17.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "17:5",
+        "17:21"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Natan",
+      "versos": [
+        "17:1",
+        "17:2",
+        "17:3",
+        "17:15"
+      ],
+      "resumo": "Profeta no reinado de Davide e no de Salomão (17,1-15). Aparece pela primeira vez a propósito dos planos de Davide para o templo; depois repreendeu-o pelo pecado com Betsabé.",
+      "original": "He is first spoken of in connection with the arrangements David made for the building of the temple",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nathan 1"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "17:1",
+        "17:2",
+        "17:4",
+        "17:7",
+        "17:15",
+        "17:16",
+        "17:18",
+        "17:24"
+      ],
+      "resumo": "Josefo diz que Davide julgava ofender a Deus se morasse em casas de cedro, altas e de arquitetura trabalhada, enquanto a arca ficava numa tenda (cf. 17,1).",
+      "original": "if, while he himself continued in houses made of cedar, such as were of a great height, and had the most curious works of architecture in them, he should overlook the ark while it was laid in a tabernacle",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A razão da recusa",
+      "texto": "Na profecia de Natan, tal como Josefo a conta, Deus já dá aqui a razão que Davide repetirá em 22,8: não lhe permitia edificar o templo porque fizera muitas guerras e estava manchado com o sangue dos inimigos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.4",
+      "original": "because he had made many wars, and was defiled with the slaughter of his enemies"
+    },
+    {
+      "titulo": "De pastor a rei",
+      "texto": "Josefo diz que Davide, prostrado diante da arca, agradeceu a Deus por tê-lo tirado do ofício de pastor e levado a tão grande poder e glória (cf. 17,7.16).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.4",
+      "original": "from the employment of a shepherd, to so great dignity of dominion and glory"
+    }
+  ],
+  "revisado": false
+}

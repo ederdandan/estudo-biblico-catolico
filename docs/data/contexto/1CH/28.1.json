@@ -1,0 +1,56 @@
+{
+  "id": "1CH.28.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "28:1"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salomão",
+      "versos": [
+        "28:5",
+        "28:6",
+        "28:9",
+        "28:11",
+        "28:20"
+      ],
+      "resumo": "Filho de Davide, escolhido por Deus para lhe suceder e edificar a sua casa (28,5-6). O pai preferiu-o aos filhos mais velhos.",
+      "original": "His father chose him as his successor, passing over the claims of his elder sons",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De pé num estrado",
+      "texto": "Josefo diz que Davide reuniu os chefes das tribos e os oficiais e falou à multidão de pé num estrado alto (cf. 28,1-2).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.8",
+      "original": "and standing upon a high pulpit, he said to the multitude as follows"
+    },
+    {
+      "titulo": "Preferido aos irmãos",
+      "texto": "Na fala de Davide, Josefo lembra que dos doze filhos de Jacó foi Judá o escolhido para reinar, e que Davide foi preferido aos seus seis irmãos (cf. 28,4).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.8",
+      "original": "and that I was preferred before my six brethren"
+    },
+    {
+      "titulo": "O modelo do templo",
+      "texto": "Josefo diz que Davide entregou a Salomão, à vista de todos, a descrição e o modelo do edifício: os alicerces e as câmaras de baixo e de cima, quantas seriam e de que altura e largura (cf. 28,11-12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.9",
+      "original": "gave the description and pattern of the building of the temple in the sight of them all to Solomon"
+    }
+  ],
+  "revisado": false
+}

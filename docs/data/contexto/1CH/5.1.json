@@ -1,0 +1,108 @@
+{
+  "id": "1CH.5.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Aroer",
+      "versos": [
+        "5:8"
+      ],
+      "ident": "Arair",
+      "lat": 31.4708,
+      "lon": 35.819389,
+      "fonte": "openbible:Aroer 1"
+    },
+    {
+      "nome": "Basan",
+      "versos": [
+        "5:11",
+        "5:12",
+        "5:16",
+        "5:23"
+      ],
+      "ident": "Bashan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Bashan"
+    },
+    {
+      "nome": "monte de Hermon",
+      "versos": [
+        "5:23"
+      ],
+      "ident": "Mount Hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Mount Hermon"
+    },
+    {
+      "nome": "Habor",
+      "versos": [
+        "5:26"
+      ],
+      "ident": "Khabur River",
+      "lat": 35.130298,
+      "lon": 40.427284,
+      "fonte": "openbible:Habor"
+    },
+    {
+      "nome": "rio Gozan",
+      "versos": [
+        "5:26"
+      ],
+      "ident": "Tell Halaf",
+      "lat": 36.826785,
+      "lon": 40.03967,
+      "fonte": "openbible:Gozan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Ruben",
+      "versos": [
+        "5:1",
+        "5:3",
+        "5:18"
+      ],
+      "resumo": "Primogênito de Israel; por ter manchado o leito do pai perdeu a primogenitura, dada aos filhos de José (5,1). Foi ele quem salvou a vida de José quando os outros irmãos o queriam matar (Gn 37,21-22).",
+      "original": "He showed kindness to Joseph, and was the means of saving his life when his other brothers would have put him to death",
+      "origem": "ia+fonte",
+      "fonte": "easton:Reuben"
+    },
+    {
+      "nome": "Telgatfalnasar",
+      "versos": [
+        "5:6",
+        "5:26"
+      ],
+      "resumo": "Rei dos assírios que levou cativo Beera, príncipe da tribo de Ruben (5,6), e transportou as tribos de além do Jordão (5,26). Foi o fundador do chamado segundo império assírio.",
+      "original": "He was the founder of what is called the second Assyrian empire.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pul 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Ful e Telgatfalnasar",
+      "texto": "Em 5,26 aparecem Ful e Telgatfalnasar. Para o Easton, o peso das provas favorece que sejam o mesmo rei: Ful seria o nome de trono como rei de Babilônia, e Teglatfalasar como rei da Assíria.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pul 1",
+      "original": "Pul was the throne-name he bore in Babylonia as king of Babylon, and Tiglath-pileser the throne-name he bore as king of Assyria."
+    },
+    {
+      "titulo": "O rio Habor",
+      "texto": "O Habor de 5,26 é, quase sem dúvida, o rio Cabóras, que depois de umas 200 milhas (uns 320 km) de curso deságua no Eufrates, junto da antiga Circésio.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Habor",
+      "original": "There is another river of the same name (the Chaboras) which, after a course of about 200 miles, flows into the Euphrates at Karkesia, the ancient Circesium."
+    },
+    {
+      "titulo": "Basan",
+      "texto": "Basan, \"terra leve\", ia de Galaad, ao sul, até o Hermon, ao norte, e do Jordão, a oeste, até Selca, a leste (cf. 5,11.23). Com metade de Galaad foi dada à meia tribo de Manassés.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bashan",
+      "original": "This country extended from Gilead in the south to Hermon in the north, and from the Jordan on the west to Salcah on the east."
+    }
+  ],
+  "revisado": false
+}

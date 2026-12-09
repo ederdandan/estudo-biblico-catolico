@@ -1,0 +1,85 @@
+{
+  "id": "1CH.29.20",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "29:27"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "29:27"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Sadoc",
+      "versos": [
+        "29:22"
+      ],
+      "resumo": "Ungido pontífice no mesmo dia em que Salomão foi ungido rei pela segunda vez (29,22). Era filho de Aquitob, da linhagem de Eleazar.",
+      "original": "A son of Ahitub, of the line of Eleazer",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zadok 1"
+    },
+    {
+      "nome": "Natan",
+      "versos": [
+        "29:29"
+      ],
+      "resumo": "Profeta (29,29). Foi encarregado da educação de Salomão e teve parte principal na sua subida ao trono (1Rs 1).",
+      "original": "He was charged with the education of Solomon (12:25), at whose inauguration to the throne he took a prominent part",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nathan 1"
+    },
+    {
+      "nome": "Gad",
+      "versos": [
+        "29:29"
+      ],
+      "resumo": "O vidente (29,29). Escreveu um livro chamado \"Atos de Davide\" e ajudou a ordenar a música da casa de Deus (2Cr 29,25).",
+      "original": "He wrote a book called the “Acts of David” (1 Chr. 29:29)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gad 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A segunda unção",
+      "texto": "Josefo diz que ungiram Salomão segunda vez com o óleo e o fizeram rei, e Sadoc sumo sacerdote de todo o povo (cf. 29,22).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.10",
+      "original": "and they anointed Solomon a second time with the oil, and appointed him to be king, and Zadok to be the high priest of the whole multitude"
+    },
+    {
+      "titulo": "O tesouro do sepulcro",
+      "texto": "Josefo conta que Davide foi sepultado em Jerusalém com grande magnificência e muitas riquezas, e que, séculos depois, o sumo sacerdote Hircano, cercado por Antíoco, abriu uma câmara do sepulcro e tirou dela três mil talentos.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.15.3",
+      "original": "opened one room of David's sepulcher, and took out three thousand talents"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Hebron fica a 30,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Hebron",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

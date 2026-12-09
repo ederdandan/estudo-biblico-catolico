@@ -1,0 +1,109 @@
+{
+  "id": "1CH.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gessur",
+      "versos": [
+        "2:23"
+      ],
+      "ident": "Geshur",
+      "lat": 32.766667,
+      "lon": 35.7,
+      "fonte": "openbible:Geshur"
+    },
+    {
+      "nome": "Canat",
+      "versos": [
+        "2:23"
+      ],
+      "ident": "Qanawat",
+      "lat": 32.75616,
+      "lon": 36.61899,
+      "fonte": "openbible:Kenath"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "2:51",
+        "2:54"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Cariatiarim",
+      "versos": [
+        "2:50",
+        "2:52",
+        "2:53"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Acar",
+      "versos": [
+        "2:7"
+      ],
+      "resumo": "Filho de Carmi (2,7). O nome Acar, \"o que perturba\", lembra o seu crime: na tomada de Jericó guardou para si o que fora votado ao anátema e foi apedrejado no vale de Acor (Js 7).",
+      "original": "Called also Achar, i.e., one who troubles (1 Chr. 2:7), in commemoration of his crime",
+      "origem": "ia+fonte",
+      "fonte": "easton:Achan"
+    },
+    {
+      "nome": "Booz",
+      "versos": [
+        "2:11",
+        "2:12"
+      ],
+      "resumo": "Descendente de Salma e avô de Isaí (2,11-12). Rico betlemita, marido de Rute: pela lei do levirato coube-lhe casar com ela, a moabita.",
+      "original": "By the “levirate law” the duty devolved on him of marrying Ruth the Moabitess",
+      "origem": "ia+fonte",
+      "fonte": "easton:Boaz 1"
+    },
+    {
+      "nome": "Sarvia",
+      "versos": [
+        "2:16"
+      ],
+      "resumo": "Irmã de Davide e mãe de Abisai, Joab e Asael (2,16), os três principais heróis do exército de Davide. Por serem seus sobrinhos, viviam na maior intimidade com ele.",
+      "original": "who were the three leading heroes of David’s army",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zeruiah"
+    },
+    {
+      "nome": "Bezeleel",
+      "versos": [
+        "2:20"
+      ],
+      "resumo": "Filho de Uri e neto de Hur, da tribo de Judá (2,20). Foi o artífice que executou as obras de arte do tabernáculo no deserto (Ex 31,2).",
+      "original": "the artificer who executed the work of art in connection with the tabernacle in the wilderness",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bezaleel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Canat",
+      "texto": "Canat (2,23) era uma cidade de Galaad. Foi tomada por Noba, que lhe deu o seu próprio nome (Nm 32,42).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kenath",
+      "original": "It was captured by Nobah, who called it by his own name (Num. 32:42)."
+    },
+    {
+      "titulo": "Gessur",
+      "texto": "Gessur, \"ponte\", era um distrito ou principado da Síria perto de Galaad, entre o monte Hermon e o lago de Tiberíades (2,23).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Geshur",
+      "original": "the name of a district or principality of Syria near Gilead, between Mount Hermon and the Lake of Tiberias"
+    }
+  ],
+  "revisado": false
+}

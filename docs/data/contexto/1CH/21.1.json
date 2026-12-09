@@ -1,0 +1,140 @@
+{
+  "id": "1CH.21.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "21:2"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "21:2"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "21:4",
+        "21:15",
+        "21:16"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "21:29"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Satanás",
+      "versos": [
+        "21:1"
+      ],
+      "resumo": "O nome quer dizer \"adversário\", \"acusador\" (21,1).",
+      "original": "Adversary; accuser.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Satan"
+    },
+    {
+      "nome": "Joab",
+      "versos": [
+        "21:2",
+        "21:3",
+        "21:4",
+        "21:5",
+        "21:6"
+      ],
+      "resumo": "Chefe do exército (21,2). Josefo diz que respondeu que não havia necessidade de tal contagem, mas o rei não se deixou persuadir (cf. 21,3-4).",
+      "original": "but when he said there was no necessity for such a numeration",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.13.1"
+    },
+    {
+      "nome": "Gad",
+      "versos": [
+        "21:9",
+        "21:11",
+        "21:13",
+        "21:18",
+        "21:19"
+      ],
+      "resumo": "Profeta, \"vidente de Davide\" (21,9). Juntara-se a Davide no tempo da fuga e escreveu um livro dos atos de Davide (29,29).",
+      "original": "He bore the title of “the king’s seer”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gad 2"
+    },
+    {
+      "nome": "Ornan",
+      "versos": [
+        "21:15",
+        "21:18",
+        "21:20",
+        "21:21",
+        "21:22",
+        "21:23",
+        "21:24",
+        "21:25",
+        "21:28"
+      ],
+      "resumo": "Jebuseu (21,15), chamado Areuna em 2Sm 24. Ofereceu de graça a eira, com os bois e os trilhos, mas o rei quis pagá-la pelo justo preço (21,23-25).",
+      "original": "Araunah offered it to David as a free gift, together with the oxen and the threshing instruments; but the king insisted on purchasing it at its full price",
+      "origem": "ia+fonte",
+      "fonte": "easton:Araunah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "No monte Moriá",
+      "texto": "A eira de Ornan, junto da qual o anjo exterminador parou (21,15), ficava no monte Moriá.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Araunah",
+      "original": "was stayed in his work of destruction near a threshing-floor belonging to Araunah which was situated on Mount Moriah"
+    },
+    {
+      "titulo": "Nove meses e vinte dias",
+      "texto": "Josefo diz que Joab percorreu o país com os chefes das tribos e os escribas e voltou a Jerusalém ao fim de nove meses e vinte dias (cf. 21,4).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.13.1",
+      "original": "returned to Jerusalem to the king, after nine months and twenty days"
+    },
+    {
+      "titulo": "O altar de todo o povo",
+      "texto": "Josefo diz que Davide resolveu chamar àquele lugar \"Altar de todo o Povo\" e construir ali um templo a Deus (cf. 22,1).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.13.4",
+      "original": "he resolved to call that entire place The Altar of all the People, and to build a temple to God there"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Dan fica a 235,6 km de Bersabé.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Dan",
+        "openbible:Beersheba 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

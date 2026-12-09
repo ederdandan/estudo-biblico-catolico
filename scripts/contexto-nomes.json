@@ -46,7 +46,10 @@
     "Barabbas": "Barrabás",
     "Bartholomew": "Bartolomeu",
     "Bartimaeus": "Bartimeu",
-    "Bezaleel": "Beseleel",
+    "Bezaleel": [
+      "Beseleel",
+      "Bezeleel"
+    ],
     "Boaz": "Booz",
     "Caiaphas": "Caifás",
     "Cainan (antediluvian patriarch)": "Cainan",
@@ -527,7 +530,10 @@
     "Japheth": "Jafeth",
     "Javan": "Javan",
     "Madai": "Madai",
-    "Nimrod": "Nemrod",
+    "Nimrod": [
+      "Nemrod",
+      "Neinrod"
+    ],
     "Nahor (brother of Abraham)": "Nacor",
     "Haran (brother of Abraham)": "Aran",
     "Pharaoh (during Abraham's Journey)": "Faraó",
@@ -621,7 +627,8 @@
     "Og": "Og",
     "Achan": [
       "Achan",
-      "Acan"
+      "Acan",
+      "Acar"
     ],
     "Carmi": "Charmi",
     "Zabdi": "Zabdi",
@@ -728,7 +735,8 @@
     "Adriel": "Hadriel",
     "Ahimelech": [
       "Aquimelec",
-      "Aquias"
+      "Aquias",
+      "Aimelec"
     ],
     "Doeg": "Doeg",
     "Achish": "Aquis",
@@ -754,15 +762,24 @@
     "Rizpah": "Resfa",
     "Baanah": "Baana",
     "Rechab": "Recab",
-    "Mephibosheth": "Mifiboset",
+    "Mephibosheth": [
+      "Mifiboset",
+      "Meribaal"
+    ],
     "Hiram": [
       "Hiram",
       "Hirão"
     ],
     "Uzzah": "Oza",
-    "Hadarezer": "Adadezer",
+    "Hadarezer": [
+      "Adadezer",
+      "Adarezer"
+    ],
     "Toi": "Tou",
-    "Joram": "Jorão",
+    "Joram": [
+      "Jorão",
+      "Adorão"
+    ],
     "Zadok": "Sadoc",
     "Benaiah": [
       "Banaias",
@@ -770,11 +787,15 @@
     ],
     "Shavsha": [
       "Saraias",
-      "Siva"
+      "Siva",
+      "Susa"
     ],
     "Ziba": "Siba",
     "Hanun": "Hanon",
-    "Shobach": "Sobac",
+    "Shobach": [
+      "Sobac",
+      "Sofac"
+    ],
     "Bathsheba": "Betsabé",
     "Eliam": "Elião",
     "Jerubbesheth": "Jerobaal",
@@ -789,7 +810,10 @@
       "Etai",
       "Itai"
     ],
-    "Hushai": "Chusai",
+    "Hushai": [
+      "Chusai",
+      "Ousai"
+    ],
     "Shimei": "Semei",
     "Gera": "Gera",
     "Amasa": "Amasa",
@@ -817,12 +841,18 @@
       "Sobocai",
       "Mobonai"
     ],
-    "Sippai": "Saf",
+    "Sippai": [
+      "Saf",
+      "Safai"
+    ],
     "Elhanan": [
       "Adeodato",
       "Eleanan"
     ],
-    "Ornan": "Areuna",
+    "Ornan": [
+      "Areuna",
+      "Ornan"
+    ],
     "Dodo": "Dodo",
     "Abishag": "Abisag",
     "Haggith": "Hagit",
@@ -903,7 +933,8 @@
     "Menahem": "Manaem",
     "Tilgath-pilneser": [
       "Ful",
-      "Teglatfalasar"
+      "Teglatfalasar",
+      "Telgatfalnasar"
     ],
     "Pekahiah": "Faceias",
     "Pekah": "Faceia",
@@ -993,7 +1024,28 @@
     "Shelomith": "Salumite",
     "Dibri": "Dabri",
     "Nobah": "Nobe",
-    "Gilead": "Galaad"
+    "Gilead": "Galaad",
+    "Jashobeam": [
+      "Jesbaão",
+      "Jesboão"
+    ],
+    "Asaph (Levite)": [
+      "Asaf",
+      "Azaf"
+    ],
+    "Asaph": "Asaf",
+    "Heman": "Heman",
+    "Jeduthun (Ethan)": [
+      "Iditun",
+      "Etan"
+    ],
+    "Jeduthun": "Iditun",
+    "Chenaniah": [
+      "Conenias",
+      "Conénias"
+    ],
+    "Amasai": "Amasai",
+    "Jabez": "Jabes"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1181,7 +1233,10 @@
     "Lydda": "Lida",
     "Saron": "Saron",
     "Joppa": "Jope",
-    "Lod": "Lida",
+    "Lod": [
+      "Lida",
+      "Lod"
+    ],
     "Sharon": "Saron",
     "Phenicia": [
       "Fenícia",
@@ -1398,7 +1453,10 @@
       "Seir",
       "monte Seir"
     ],
-    "Edom": "Edom",
+    "Edom": [
+      "Edom",
+      "Iduméa"
+    ],
     "Jabbok": [
       "Jaboc",
       "Jeboc"
@@ -1424,7 +1482,8 @@
     "Rehoboth": [
       "Largura",
       "Rooboth",
-      "Rechoboth-Ir"
+      "Rechoboth-Ir",
+      "Roobot"
     ],
     "Shibah": "Abundância",
     "El-bethel": "casa de Deus",
@@ -1523,7 +1582,8 @@
     "Hermon": "Hermon",
     "Mount Hermon": [
       "Hermon",
-      "monte Hermon"
+      "monte Hermon",
+      "monte de Hermon"
     ],
     "Merom": "águas de Merom",
     "Misrephoth-maim": "águas de Maserefot",
@@ -1675,7 +1735,10 @@
     "Migron": "Magron",
     "Bozez": "Boses",
     "Seneh": "Sene",
-    "Aijalon": "Ajalon",
+    "Aijalon": [
+      "Ajalon",
+      "Aialon"
+    ],
     "Zobah": "Soba",
     "Amalek": "Amalec",
     "Carmel": "Carmelo",
@@ -1714,12 +1777,20 @@
     "Millo": "Melo",
     "Valley of Rephaim": [
       "vale dos Refains",
-      "vale dos Gigantes"
+      "vale dos Gigantes",
+      "vale de Refain",
+      "vale de Refaim"
     ],
-    "Baal-perazim": "Baal Farasim",
+    "Baal-perazim": [
+      "Baal Farasim",
+      "Baalfarasim"
+    ],
     "Betah": "Bete",
     "Tibhath": "Bete",
-    "Hamath": "Emat",
+    "Hamath": [
+      "Emat",
+      "Hemat"
+    ],
     "Valley of Salt": "vale das Salinas",
     "Lo-debar": "Lodabar",
     "Maacah": "Maaca",
@@ -1851,7 +1922,10 @@
       "montes de Abarim"
     ],
     "Dibon": "Dibon",
-    "Kenath": "Canath",
+    "Kenath": [
+      "Canath",
+      "Canat"
+    ],
     "Abel-shittim": "Abelsatim",
     "Sea of Chinnereth": "mar de Cenereth",
     "Oboth": "Oboth",
@@ -1872,9 +1946,16 @@
     "Mount Paran": "monte Faran",
     "Tophel": "Tofel",
     "Laban": "Laban",
-    "Mount Seir": "monte Seir",
+    "Mount Seir": [
+      "monte Seir",
+      "monte de Seir"
+    ],
     "Meribah-kadesh": "águas da Contradição",
     "Meribah (of Horeb)": "águas da Contradição",
-    "Mount Sion": "monte Sião"
+    "Mount Sion": "monte Sião",
+    "Pas-dammim": "Fesdomim",
+    "Shihor": "rio Sior",
+    "Perez-uzza": "Divisão de Oza",
+    "Cun": "Cun"
   }
 }

@@ -1,0 +1,192 @@
+{
+  "id": "1CH.19.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jericó",
+      "versos": [
+        "19:5"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Mesopotâmia",
+      "versos": [
+        "19:6"
+      ],
+      "ident": "Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Mesopotamia"
+    },
+    {
+      "versos": [
+        "19:6",
+        "19:7"
+      ],
+      "ident": "Maacah",
+      "lat": 33.258051,
+      "lon": 35.581007,
+      "fonte": "openbible:Maacah",
+      "nome": "Maaca"
+    },
+    {
+      "nome": "Soba",
+      "versos": [
+        "19:6"
+      ],
+      "ident": "Zobah",
+      "lat": 33.935278,
+      "lon": 36.150833,
+      "fonte": "openbible:Zobah"
+    },
+    {
+      "nome": "Medaba",
+      "versos": [
+        "19:7"
+      ],
+      "ident": "Madaba",
+      "lat": 31.716107,
+      "lon": 35.79548,
+      "fonte": "openbible:Medeba"
+    },
+    {
+      "nome": "Raba",
+      "versos": [
+        "20:1",
+        "20:2",
+        "20:3"
+      ],
+      "ident": "Amman",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Rabbah 1"
+    },
+    {
+      "nome": "Gazer",
+      "versos": [
+        "20:4"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "20:5",
+        "20:6",
+        "20:7"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Naas",
+      "versos": [
+        "19:1",
+        "19:2"
+      ],
+      "resumo": "Rei dos amonitas (19,1). Josefo diz que era amigo de Davide.",
+      "original": "About this time died Nahash, the king of the Ammonites, who was a friend of David's",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.6.1"
+    },
+    {
+      "nome": "Hanon",
+      "versos": [
+        "19:2",
+        "19:3",
+        "19:4",
+        "19:6"
+      ],
+      "resumo": "Filho de Naas (19,2). Josefo diz que os príncipes amonitas o convenceram de que Davide mandara os enviados para espiar o país e as suas forças.",
+      "original": "said that David had sent men to spy out the country, and what strength it had, under the pretense of humanity and kindness",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.6.1"
+    },
+    {
+      "nome": "Sofac",
+      "versos": [
+        "19:16",
+        "19:18"
+      ],
+      "resumo": "General do exército de Adarezer, que comandava os sírios de além do Eufrates (19,16.18).",
+      "original": "the “captain of the host of Hadarezer” when he mustered his vassals and tributaries from beyond “the river Euphrates”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shobach"
+    },
+    {
+      "nome": "Sobocai",
+      "versos": [
+        "20:4"
+      ],
+      "resumo": "Sobocai de Husat, um dos valentes de Davide (11,29). Matou Safai, da raça dos Refaim, na batalha de Gazer (20,4).",
+      "original": "one of David’s heroes (1 Chr. 11:29), general of the eighth division of the army (27:11)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sibbecai"
+    },
+    {
+      "nome": "Adeodato",
+      "versos": [
+        "20:5"
+      ],
+      "resumo": "Guerreiro do tempo de Davide, famoso pelos seus feitos (20,5).",
+      "original": "A warrior of the time of David famed for his exploits.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Elhanan 1"
+    },
+    {
+      "nome": "Jonatan",
+      "versos": [
+        "20:7"
+      ],
+      "resumo": "Filho de Samaa, irmão de Davide: sobrinho do rei e um dos seus principais guerreiros (20,7).",
+      "original": "Son of Shammah, and David’s nephew, and also one of his chief warriors",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A batalha de Medaba",
+      "texto": "Medaba era uma antiga cidade moabita, dada à tribo de Ruben (Js 13,16). Junto dela se deu a grande batalha em que Joab venceu os amonitas e os seus aliados (19,7-15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Medeba",
+      "original": "Here was fought the great battle in which Joab defeated the Ammonites and their allies"
+    },
+    {
+      "titulo": "Mil talentos",
+      "texto": "Josefo também fala dos mil talentos que os amonitas mandaram ao rei sírio da Mesopotâmia para que viesse ajudá-los (cf. 19,6).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.6.1",
+      "original": "they also sent a thousand talents to the Syrian king of Mesopotamia"
+    },
+    {
+      "titulo": "O cerco de Raba",
+      "texto": "Raba, a capital dos amonitas, ficava nos montes do oriente, umas 20 milhas (uns 32 km) a leste do Jordão. Resistiu dois anos ao cerco de Joab (cf. 20,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rabbah 1",
+      "original": "For two years it held out against its assailants."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Medaba fica a 29,6 km de Raba.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Medeba",
+        "openbible:Rabbah 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

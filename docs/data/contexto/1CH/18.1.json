@@ -1,0 +1,203 @@
+{
+  "id": "1CH.18.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Get",
+      "versos": [
+        "18:1"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "versos": [
+        "18:3",
+        "18:5",
+        "18:9"
+      ],
+      "ident": "Zobah",
+      "lat": 33.935278,
+      "lon": 36.150833,
+      "fonte": "openbible:Zobah",
+      "nome": "Soba"
+    },
+    {
+      "nome": "Hemat",
+      "versos": [
+        "18:9"
+      ],
+      "ident": "Hama",
+      "lat": 35.1365,
+      "lon": 36.75,
+      "fonte": "openbible:Hamath 1"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "18:3"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "18:5",
+        "18:6"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Cun",
+      "versos": [
+        "18:8"
+      ],
+      "ident": "Ras Baalbek",
+      "lat": 34.259722,
+      "lon": 36.423611,
+      "fonte": "openbible:Cun"
+    },
+    {
+      "nome": "Iduméa",
+      "versos": [
+        "18:11",
+        "18:12",
+        "18:13"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "vale das Salinas",
+      "versos": [
+        "18:12"
+      ],
+      "ident": "Es Sebkha",
+      "lat": 31.050508,
+      "lon": 35.406271,
+      "fonte": "openbible:Valley of Salt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Adarezer",
+      "versos": [
+        "18:3",
+        "18:5",
+        "18:7",
+        "18:8",
+        "18:9",
+        "18:10"
+      ],
+      "resumo": "Rei de Soba (18,3). O nome quer dizer \"Hadad é socorro\".",
+      "original": "Hadad is help; called also Hadarezer, Adod is his help, the king of Zobah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadadezer"
+    },
+    {
+      "nome": "Tou",
+      "versos": [
+        "18:9",
+        "18:10"
+      ],
+      "resumo": "Rei de Hemat, inimigo de Adarezer (18,9-10). Mandou o filho saudar Davide pela vitória.",
+      "original": "A king of Hamath, who sent “Joram his son unto King David to salute him,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Toi"
+    },
+    {
+      "nome": "Adorão",
+      "versos": [
+        "18:10"
+      ],
+      "resumo": "Filho de Tou, rei de Hemat, mandado pelo pai a dar os parabéns a Davide pela vitória sobre Adarezer (18,10).",
+      "original": "The son of Tou, king of Hamath, sent by his father to congratulate David on his victory over Hadarezer",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadoram 1"
+    },
+    {
+      "nome": "Abisai",
+      "versos": [
+        "18:12"
+      ],
+      "resumo": "Filho de Sarvia (18,12), irmão de Joab e de Asael. Foi o único que acompanhou Davide quando entrou no acampamento de Saul e lhe tirou a lança (1Sm 26,5-12).",
+      "original": "Abishai was the only one who accompanied David when he went to the camp of Saul",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abishai"
+    },
+    {
+      "nome": "Josafat",
+      "versos": [
+        "18:15"
+      ],
+      "resumo": "Filho de Ailud, arquivista (18,15): o cronista dos reinados de Davide e de Salomão, alto oficial do reino.",
+      "original": "“recorder” or annalist under David and Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoshaphat 3"
+    },
+    {
+      "nome": "Susa",
+      "versos": [
+        "18:16"
+      ],
+      "resumo": "Um dos secretários de Davide (18,16).",
+      "original": "one of David’s secretaries",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shavsha"
+    },
+    {
+      "nome": "Banaias",
+      "versos": [
+        "18:17"
+      ],
+      "resumo": "Filho de Jojada (18,17). Davide pô-lo à frente da sua guarda de cereteus e feleteus.",
+      "original": "He was set by David over his body-guard of Cherethites and Pelethites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benaiah 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Cun",
+      "texto": "Cun, cidade de Adarezer donde Davide tirou o bronze que serviria ao templo (18,8), chama-se Berotai em 2Sm 8,8.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chun",
+      "original": "It is called Berothai in 2 Sam. 8:8"
+    },
+    {
+      "titulo": "Um bronze precioso",
+      "texto": "Josefo diz que nas cidades de Adadezer se achou muito ouro e prata, além de um bronze que se dizia mais valioso do que o ouro, e que dele Salomão fez o mar de bronze (cf. 18,8).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.5.3",
+      "original": "besides that sort of brass which is said to be more valuable than gold"
+    },
+    {
+      "titulo": "O vale das Salinas",
+      "texto": "O vale das Salinas (18,12), onde Abisai derrotou os idumeus, fica entre Judá e Edom, ao sul do mar Morto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Salt, Valley of",
+      "original": "is between Judah and Edom on the south of the Dead Sea"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Cun fica a 44,0 km de Soba.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Cun",
+        "openbible:Zobah"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

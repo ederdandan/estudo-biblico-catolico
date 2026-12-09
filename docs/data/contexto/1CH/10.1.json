@@ -1,0 +1,106 @@
+{
+  "id": "1CH.10.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "monte de Gelboé",
+      "versos": [
+        "10:1",
+        "10:8"
+      ],
+      "ident": "Mount Gilboa",
+      "lat": 32.433889,
+      "lon": 35.414444,
+      "fonte": "openbible:Mount Gilboa"
+    },
+    {
+      "nome": "Jabes de Galaad",
+      "versos": [
+        "10:11",
+        "10:12"
+      ],
+      "ident": "Tell el Maqlub",
+      "lat": 32.40237,
+      "lon": 35.6823,
+      "fonte": "openbible:Jabesh-gilead"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saul",
+      "versos": [
+        "10:2",
+        "10:3",
+        "10:4",
+        "10:5",
+        "10:6",
+        "10:7",
+        "10:8",
+        "10:11",
+        "10:12",
+        "10:13"
+      ],
+      "resumo": "Primeiro rei de Israel. Josefo diz que combateu com grande bravura até que, coberto de feridas, já não se podia aguentar nem resistir (cf. 10,3-4).",
+      "original": "As for himself, he fought with great bravery; and when he had received so many wounds, that he was not able to bear up nor to oppose any longer",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.7"
+    },
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "10:2"
+      ],
+      "resumo": "O filho mais velho de Saul (10,2). Como o pai, era homem de grande força e destreza, hábil no arco e na funda.",
+      "original": "Like his father, he was a man of great strength and activity",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 2"
+    },
+    {
+      "nome": "Abinadab",
+      "versos": [
+        "10:2"
+      ],
+      "resumo": "Um dos filhos de Saul, que morreu com o pai na batalha de Gelboé (10,2).",
+      "original": "One of Saul’s sons, who peristed with his father in the battle of Gilboa",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abinadab 3"
+    },
+    {
+      "nome": "Melquisua",
+      "versos": [
+        "10:2"
+      ],
+      "resumo": "O nome quer dizer \"rei de socorro\". Um dos filhos de Saul (8,33), morto com o pai no Gelboé (10,2).",
+      "original": "King of help, one of the four sons of Saul (1 Chr. 8:33).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Malchi-shua"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dagon",
+      "texto": "Dagon, o deus em cujo templo pregaram a cabeça de Saul (10,10), era o deus nacional dos filisteus. O ídolo tinha corpo de peixe, com cabeça e mãos de homem; os seus templos mais famosos ficavam em Gaza e em Azoto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dagon",
+      "original": "This idol had the body of a fish with the head and hands of a man."
+    },
+    {
+      "titulo": "Sete dias de luto",
+      "texto": "Josefo conta que os de Jabes fizeram por Saul e pelos filhos um luto público de sete dias, com as mulheres e as crianças, batendo no peito (cf. 10,12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 6.14.8",
+      "original": "they observed a public mourning for them seven days, with their wives and children, beating their breasts"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte de Gelboé fica a 25,4 km de Jabes de Galaad.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Gilboa",
+        "openbible:Jabesh-gilead"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

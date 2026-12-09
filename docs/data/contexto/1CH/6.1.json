@@ -1,0 +1,106 @@
+{
+  "id": "1CH.6.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "6:55",
+        "6:57"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "6:67"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Gaulon",
+      "versos": [
+        "6:71"
+      ],
+      "ident": "Saham al Jawlan",
+      "lat": 32.781111,
+      "lon": 35.934722,
+      "fonte": "openbible:Golan"
+    },
+    {
+      "nome": "Bosor",
+      "versos": [
+        "6:78"
+      ],
+      "ident": "Umm el Amad",
+      "lat": 31.78603,
+      "lon": 35.90168,
+      "fonte": "openbible:Bezer"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Heman",
+      "versos": [
+        "6:33"
+      ],
+      "resumo": "Cantor, filho de Joel, filho de Samuel (6,33): era neto do profeta. Um dos chefes dos cantores que Davide pôs na casa do Senhor (6,31-33).",
+      "original": "Grandson of Samuel (1 Chr. 6:33; 15:17)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Heman 2"
+    },
+    {
+      "nome": "Asaf",
+      "versos": [
+        "6:39"
+      ],
+      "resumo": "Levita, filho de Baraquias, que estava à direita de Heman (6,39). É lembrado com Davide como hábil na música e \"vidente\" (2Cr 29,30).",
+      "original": "He is mentioned along with David as skilled in music, and a “seer” (2 Chr. 29:30).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asaph 1"
+    },
+    {
+      "nome": "Etan",
+      "versos": [
+        "6:44"
+      ],
+      "resumo": "Levita da família de Merari, filho de Cusi, que estava à esquerda (6,44). Foi um dos chefes da música do templo.",
+      "original": "A Levite of the family of Merari, one of the leaders of the temple music (1 Chr. 6:44; 15:17, 19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ethan 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "As cidades de refúgio",
+      "texto": "Entre as cidades dos levitas, 1Cr 6 nomeia as seis de refúgio: Hebron (6,57), Siquem (6,67), Gaulon em Basan (6,71), Cedes na Galileia (6,76), Bosor (6,78) e Ramot de Galaad (6,80). A oeste do Jordão ficavam Cedes em Neftali, Siquém no monte de Efraim e Hebron em Judá.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Refuge, Cities of",
+      "original": "On the west of Jordan were (1) Kadesh, in Naphtali; (2) Shechem, in Mount Ephraim; (3) Hebron, in Judah."
+    },
+    {
+      "titulo": "Gaulon",
+      "texto": "Gaulon (6,71), cidade de refúgio de Basan, ficava a umas 12 milhas (uns 19 km) a nordeste do mar da Galileia. Depois do cativeiro deu nome à Gaulanítide, uma das quatro províncias de Basan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Golan",
+      "original": "It became the head of the province of Gaulanitis, one of the four provinces into which Bashan was divided after the Babylonish captivity"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Siquem fica a 78,4 km de Hebron.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Shechem",
+        "openbible:Hebron"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

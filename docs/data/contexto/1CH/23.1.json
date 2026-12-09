@@ -1,0 +1,81 @@
+{
+  "id": "1CH.23.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "23:25"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gerson",
+      "versos": [
+        "23:6"
+      ],
+      "resumo": "O mais velho dos três filhos de Levi (23,6). No deserto, os seus filhos cuidavam dos panos do tabernáculo quando ele era mudado de lugar (Nm 3,21-26).",
+      "original": "In the wilderness the sons of Gershon had charge of the fabrics of the tabernacle when it was moved from place to place",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gershon"
+    },
+    {
+      "nome": "Caat",
+      "versos": [
+        "23:6",
+        "23:12"
+      ],
+      "resumo": "Segundo filho de Levi e pai de Amrão (23,6.12). Desceu ao Egito com Jacó e viveu cento e trinta e três anos.",
+      "original": "He came down to Egypt with Jacob, and lived to the age of one hundred and thirty-three years",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kohath"
+    },
+    {
+      "nome": "Itamar",
+      "versos": [
+        "24:1",
+        "24:2",
+        "24:3",
+        "24:4",
+        "24:5",
+        "24:6"
+      ],
+      "resumo": "O mais novo dos filhos de Aarão (24,1). Mortos Nadab e Abiu, só ele e Eleazar exerceram o sacerdócio (24,2).",
+      "original": "after the death of Nadab and Abihu, he and Eleazar alone discharged the functions of that office",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ithamar"
+    },
+    {
+      "nome": "Abia",
+      "versos": [
+        "24:10"
+      ],
+      "resumo": "Descendente de Eleazar, chefe da oitava das vinte e quatro classes de sacerdotes (24,10). A sua classe foi uma das que não voltaram do cativeiro.",
+      "original": "The order of Abijah was one of those which did not return from the Captivity",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abijah 4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De sábado a sábado",
+      "texto": "Josefo diz que cada classe de sacerdotes servia oito dias, de sábado a sábado, e que esta divisão ainda durava no seu tempo (cf. 24,1-19).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.7",
+      "original": "and he ordained that one course should minister to God eight days, from sabbath to sabbath"
+    },
+    {
+      "titulo": "A sorte na presença de Davide",
+      "texto": "Segundo Josefo, as classes foram tiradas à sorte na presença de Davide, de Sadoc, de Abiatar e de todos os chefes, e cada uma foi escrita pela ordem em que saiu (cf. 24,5-6).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.7",
+      "original": "And thus were the courses distributed by lot, in the presence of David, and Zadok and Abiathar the high priests, and of all the rulers"
+    }
+  ],
+  "revisado": false
+}

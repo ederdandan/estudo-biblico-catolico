@@ -1,0 +1,113 @@
+{
+  "id": "1CH.1.1",
+  "quando": {
+    "ano": -3873,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao nascimento de Set (1,1).",
+    "fonte": "theographic:event/Birth of Seth"
+  },
+  "lugares": [
+    {
+      "nome": "Edom",
+      "versos": [
+        "1:43",
+        "1:51",
+        "1:54"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Bosra",
+      "versos": [
+        "1:44"
+      ],
+      "ident": "Buseira",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Bozrah 1"
+    },
+    {
+      "nome": "Roobot",
+      "versos": [
+        "1:48"
+      ],
+      "ident": "Ras Rihab",
+      "lat": 30.93318,
+      "lon": 35.610889,
+      "fonte": "openbible:Rehoboth 2"
+    },
+    {
+      "nome": "rio (Eufrates)",
+      "versos": [
+        "1:48"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Neinrod",
+      "versos": [
+        "1:10"
+      ],
+      "resumo": "Descendente de Cus, filho de Cam (1,10). Foi o primeiro que pretendeu ser \"poderoso na terra\"; o começo do seu reino foi Babel (Gn 10,8-10).",
+      "original": "He was the first who claimed to be a “mighty one in the earth.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nimrod"
+    },
+    {
+      "nome": "Cetura",
+      "versos": [
+        "1:32",
+        "1:33"
+      ],
+      "resumo": "Mulher de Abraão, com quem ele casou provavelmente depois da morte de Sara; aqui é chamada \"mulher de segunda ordem\" (1,32). Dela teve Abraão seis filhos, que mandou para as terras do oriente.",
+      "original": "She is styled “Abraham’s concubine” (1 Chr. 1:32).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Keturah"
+    },
+    {
+      "nome": "Esaú",
+      "versos": [
+        "1:34",
+        "1:35",
+        "1:51",
+        "1:54"
+      ],
+      "resumo": "Filho de Isaac e irmão de Israel (1,34). Chamou-se também Edom, \"vermelho\", por causa do guisado de lentilhas vermelhas pelo qual vendeu a primogenitura (Gn 25,30-31).",
+      "original": "The name of Edom, “red”, was also given to him from his conduct in connection with the red lentil “pottage” for which he sold his birthright",
+      "origem": "ia+fonte",
+      "fonte": "easton:Esau"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A terra de Edom",
+      "texto": "A terra dos reis de Edom (1,43) era montanhosa: os ásperos montes de Seir, a leste da Arabá, desde o golfo de Ácaba até o extremo do mar Morto. Entre as suas cidades estava Sela, mais conhecida pelo nome grego de Petra.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Edom 2",
+      "original": "It was called the land, or “the mountain of Seir,” the rough hills on the east side of the Arabah."
+    },
+    {
+      "titulo": "Bosra",
+      "texto": "Bosra, terra de Jobab, um dos primeiros reis de Edom (1,44), volta a ser nomeada pelos profetas (Is 34,6; Jr 49,13). Ficava na região montanhosa de Petra, a 20 milhas (uns 32 km) a sudeste do mar Morto.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bozrah 1",
+      "original": "It lies in the mountain district of Petra, 20 miles to the south-east of the Dead Sea."
+    },
+    {
+      "titulo": "Roobot junto ao rio",
+      "texto": "Roobot, a terra do rei Saul de 1,48, era uma cidade antiga junto do Eufrates, \"Roobot do rio\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rehoboth 2",
+      "original": "An ancient city on the Euphrates (Gen. 36:37; 1 Chr. 1:48)"
+    }
+  ],
+  "revisado": false
+}

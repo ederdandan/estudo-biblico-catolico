@@ -1,0 +1,142 @@
+{
+  "id": "1CH.27.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Anatot",
+      "versos": [
+        "27:12"
+      ],
+      "ident": "Ras el Kharruba",
+      "lat": 31.80752,
+      "lon": 35.25758,
+      "fonte": "openbible:Anathoth"
+    },
+    {
+      "nome": "Netofat",
+      "versos": [
+        "27:13",
+        "27:15"
+      ],
+      "ident": "Khirbet Badd Faluh",
+      "lat": 31.66765,
+      "lon": 35.22103,
+      "fonte": "openbible:Netophah"
+    },
+    {
+      "nome": "Faraton",
+      "versos": [
+        "27:14"
+      ],
+      "ident": "Farata",
+      "lat": 32.190556,
+      "lon": 35.165833,
+      "fonte": "openbible:Pirathon"
+    },
+    {
+      "nome": "Saron",
+      "versos": [
+        "27:29"
+      ],
+      "ident": "Sharon Plain",
+      "lat": 32.4,
+      "lon": 34.883,
+      "fonte": "openbible:Sharon 1"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "27:21"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Banaias",
+      "versos": [
+        "27:5",
+        "27:6"
+      ],
+      "resumo": "O sacerdote Banaias, filho de Jojada, chefe da divisão do terceiro mês (27,5-6). Salomão elevou-o a general do exército (1Rs 2,35).",
+      "original": "by whom he was raised to the rank of commander-in-chief",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benaiah 1"
+    },
+    {
+      "nome": "Asael",
+      "versos": [
+        "27:7"
+      ],
+      "resumo": "Irmão de Joab, chefe da divisão do quarto mês (27,7). Foi morto por Abner, a quem perseguia depois da batalha de Gabaon (2Sm 2,18-23).",
+      "original": "When fighting against Ish-bosheth at Gibeon, in the army of his brother Joab, he was put to death by Abner",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asahel"
+    },
+    {
+      "nome": "Sobocai",
+      "versos": [
+        "27:11"
+      ],
+      "resumo": "Sobocai de Husat, chefe da divisão do oitavo mês (27,11). Matou o gigante Saf na batalha de Gob (2Sm 21,18).",
+      "original": "He slew the giant Saph in the battle of Gob",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sibbecai"
+    },
+    {
+      "nome": "Aquitofel",
+      "versos": [
+        "27:33",
+        "27:34"
+      ],
+      "resumo": "Conselheiro do rei (27,33), muito afamado pela sua sagacidade. Na revolta de Absalão abandonou Davide e passou-se para o filho (2Sm 15,12).",
+      "original": "a man greatly renowned for his sagacity among the Jews",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ahithophel"
+    },
+    {
+      "nome": "Ousai",
+      "versos": [
+        "27:33"
+      ],
+      "resumo": "Ousai Araquita, \"amigo do rei\" (27,33). Na fuga de Jerusalém, Davide mandou-o de volta à cidade para desfazer o conselho de Aquitofel (2Sm 15,32-37).",
+      "original": "whom he sent back to Jerusalem for the purpose of counteracting the influence of Ahithophel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hushai"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Doze divisões",
+      "texto": "Josefo diz que Davide repartiu o exército em doze partes de vinte e quatro mil homens, que serviam por turnos de trinta dias (cf. 27,1-15).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.8",
+      "original": "Now every part had twenty-four thousand, which were ordered to wait on Solomon, by thirty days at a time"
+    },
+    {
+      "titulo": "A planície de Saron",
+      "texto": "A planície de Saron (27,29), entre o Mediterrâneo e a região montanhosa, tinha umas 30 milhas (uns 48 km) de comprimento e era célebre pela beleza e fertilidade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sharon, Saron",
+      "original": "about 30 miles long and from 8 to 15 miles broad, celebrated for its beauty and fertility"
+    },
+    {
+      "titulo": "Netofat",
+      "texto": "Netofat era uma cidade de Judá, provavelmente perto de Belém. Dois dos chefes de divisão de Davide eram netofatitas (27,13.15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Netophah",
+      "original": "Two of David’s guards were Netophathites (1 Chr. 27:13, 15)."
+    },
+    {
+      "titulo": "Anatot",
+      "texto": "Anatot, cidade de Benjamim, era a terra de Abiezer, um dos \"trinta\" de Davide (27,12), e sobretudo de Jeremias (Jr 1,1).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Anathoth",
+      "original": "It was the native place of Abiezer, one of David’s “thirty”"
+    }
+  ],
+  "revisado": false
+}

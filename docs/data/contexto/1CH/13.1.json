@@ -1,0 +1,116 @@
+{
+  "id": "1CH.13.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Cariatiarim",
+      "versos": [
+        "13:5",
+        "13:6"
+      ],
+      "ident": "Deir el Azar",
+      "lat": 31.808957,
+      "lon": 35.10378,
+      "fonte": "openbible:Kiriath-jearim"
+    },
+    {
+      "nome": "rio Sior",
+      "versos": [
+        "13:5"
+      ],
+      "ident": "Pelusiac branch of the Nile",
+      "lat": 31.042512,
+      "lon": 32.546139,
+      "fonte": "openbible:Shihor 1"
+    },
+    {
+      "nome": "entrada de Emat",
+      "versos": [
+        "13:5"
+      ],
+      "ident": "Hama",
+      "lat": 35.1365,
+      "lon": 36.75,
+      "fonte": "openbible:Hamath 1"
+    },
+    {
+      "nome": "Divisão de Oza",
+      "versos": [
+        "13:11"
+      ],
+      "ident": "within 1 km of Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Perez-uzzah"
+    },
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "13:13"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abinadab",
+      "versos": [
+        "13:7"
+      ],
+      "resumo": "Levita em cuja casa estava a arca desde que voltara da terra dos filisteus (13,7; 1Sm 7,1).",
+      "original": "in whose house the ark of the covenant was deposited after having been brought back from the land of the Philistines",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abinadab 1"
+    },
+    {
+      "nome": "Oza",
+      "versos": [
+        "13:7",
+        "13:9",
+        "13:10",
+        "13:11"
+      ],
+      "resumo": "Filho de Abinadab. Com o irmão guiava o carro novo em que ia a arca (13,7).",
+      "original": "He with his brother Ahio drove the cart on which the ark was placed when David sought to bring it up to Jerusalem.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uzzah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A eira de Quidon",
+      "texto": "Quidon, \"dardo\", é o nome da eira onde morreu Oza (13,9). Na passagem paralela de Samuel chama-se eira de Nacon (2Sm 6,6). Ficava não muito longe de Jerusalém, a noroeste.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chidon",
+      "original": "In the parallel passage in Samuel (2 Sam. 6:6) it is called “Nachon’s threshing-floor.”"
+    },
+    {
+      "titulo": "O rio Sior",
+      "texto": "O rio Sior do Egito (13,5) marcava a fronteira sudoeste de Canaã; a entrada de Emat, a fronteira norte.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shihor",
+      "original": "(1 Chr. 13:5), the southwestern boundary of Canaan"
+    },
+    {
+      "titulo": "Obededom, levita",
+      "texto": "Josefo diz que Obededom, em cuja casa ficou a arca, era um homem justo e levita de família (cf. 13,13-14).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.2",
+      "original": "whose name was Obededom, who was by his family a Levite"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Cariatiarim fica a 13,1 km de a cidade de Davide.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Kiriath-jearim",
+        "openbible:City of David"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,89 @@
+{
+  "id": "1CH.9.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Babilônia",
+      "versos": [
+        "9:1"
+      ],
+      "ident": "Babylon",
+      "lat": 32.543333,
+      "lon": 44.422222,
+      "fonte": "openbible:Babylon 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "9:3",
+        "9:34",
+        "9:38"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "9:35"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Selum",
+      "versos": [
+        "9:17",
+        "9:19",
+        "9:31"
+      ],
+      "resumo": "O principal dos porteiros (9,17), filho de Coré, da família dos coritas (9,19). Guardava a porta no reinado de Davide.",
+      "original": "A keeper of the gate in the reign of David (1 Chr. 9:17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shallum 7"
+    },
+    {
+      "nome": "Fineias",
+      "versos": [
+        "9:20"
+      ],
+      "resumo": "Filho de Eleázaro, chefe dos porteiros diante do Senhor (9,20). Ainda jovem, distinguiu-se em Setim pelo zelo contra a imoralidade a que os moabitas tinham arrastado o povo (Nm 25,1-13).",
+      "original": "While yet a youth he distinguished himself at Shittim by his zeal against the immorality into which the Moabites had tempted the people",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phinehas 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os Natineus",
+      "texto": "Natineus (9,2) era o nome dos servidores hereditários do templo. A palavra quer dizer \"dados\", isto é, separados para os serviços humildes do santuário, em ajuda dos levitas. Segundo a tradição, os primeiros foram os gabaonitas (Js 9,27).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nethinim",
+      "original": "The tradition is that the Gibeonites (Josh. 9:27) were the original caste, afterwards called Nethinim."
+    },
+    {
+      "titulo": "Os porteiros",
+      "texto": "Os porteiros eram guardas das portas. Davide destinou a esse ofício quatro mil levitas (23,5), repartidos por famílias para guardar as portas do templo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Porter",
+      "original": "Of the Levites, 4,000 were appointed as porters by David (1 Chr. 23:5)"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Gabaon fica a 9,2 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gibeon",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

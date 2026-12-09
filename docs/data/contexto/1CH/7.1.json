@@ -1,0 +1,113 @@
+{
+  "id": "1CH.7.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Betel",
+      "versos": [
+        "7:28"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Gazer",
+      "versos": [
+        "7:28"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    },
+    {
+      "nome": "Betsan",
+      "versos": [
+        "7:29"
+      ],
+      "ident": "Tel Bet Shean",
+      "lat": 32.503611,
+      "lon": 35.503056,
+      "fonte": "openbible:Beth-shan"
+    },
+    {
+      "nome": "Magedo",
+      "versos": [
+        "7:29"
+      ],
+      "ident": "Tel Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Megiddo"
+    },
+    {
+      "nome": "Dor",
+      "versos": [
+        "7:29"
+      ],
+      "ident": "Tel Dor",
+      "lat": 32.617428,
+      "lon": 34.916364,
+      "fonte": "openbible:Dor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tola",
+      "versos": [
+        "7:1",
+        "7:2"
+      ],
+      "resumo": "Primogênito de Issacar (7,1). No tempo de Davide, a sua linhagem contava vinte e dois mil e seiscentos homens valorosos (7,2).",
+      "original": "Eldest son of Issachar (Gen. 46:13).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tola 1"
+    },
+    {
+      "nome": "Salfaad",
+      "versos": [
+        "7:15"
+      ],
+      "resumo": "Da tribo de Manassés e da família de Galaad; só teve filhas (7,15). Elas pediram a Moisés a herança do pai, e daí veio a lei de que as filhas herdam quando não há filhos (Nm 27,1-11).",
+      "original": "Having left no sons, his daughters, concerned lest their father’s name should be “done away from among his family,” made an appeal to Moses",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zelophehad"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dor",
+      "texto": "Dor, antiga cidade real dos cananeus, era o povoado fenício mais ao sul na costa da Síria. Os seus habitantes parece que nunca foram expulsos, mas Davide tornou-os tributários.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dor",
+      "original": "The original inhabitants seem never to have been expelled, although they were made tributary by David."
+    },
+    {
+      "titulo": "Magedo",
+      "texto": "Magedo pertencia a Manassés (7,29), mas parece que os israelitas só a ocuparam por inteiro no tempo de Salomão (1Rs 9,15).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Megiddo",
+      "original": "belonged to the tribe of Manasseh (Judg. 1:27), but does not seem to have been fully occupied by the Israelites till the time of Solomon"
+    },
+    {
+      "titulo": "Betsan",
+      "texto": "Em Betsan, cidade de Manassés (7,29), os filisteus prenderam aos muros os corpos de Saul e dos filhos (1Sm 31,10). Depois do cativeiro chamou-se Citópolis.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beth-shean",
+      "original": "The bodies of Saul and his sons were fastened to its walls."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Dor fica a 25,4 km de Magedo.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Dor",
+        "openbible:Megiddo"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,116 @@
+{
+  "id": "1CH.14.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Tiro",
+      "versos": [
+        "14:1"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "14:3",
+        "14:4"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "vale de Refaim",
+      "versos": [
+        "14:9"
+      ],
+      "ident": "Valley of Rephaim",
+      "lat": 31.763203,
+      "lon": 35.219122,
+      "fonte": "openbible:Valley of Rephaim"
+    },
+    {
+      "nome": "Baalfarasim",
+      "versos": [
+        "14:11"
+      ],
+      "ident": "Ez Zuhur",
+      "lat": 31.741854,
+      "lon": 35.183317,
+      "fonte": "openbible:Baal-perazim"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "14:16"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    },
+    {
+      "nome": "Gazer",
+      "versos": [
+        "14:16"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Hirão",
+      "versos": [
+        "14:1"
+      ],
+      "resumo": "Rei de Tiro, aliado de Davide (14,1). Depois da morte de Davide fez aliança semelhante com Salomão e ajudou-o muito na construção do templo.",
+      "original": "After the death of David he entered into a similar alliance with Solomon, and assisted him greatly in building the temple",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 2"
+    },
+    {
+      "nome": "Natan",
+      "versos": [
+        "14:4"
+      ],
+      "resumo": "Filho de Davide nascido em Jerusalém (14,4), de Betsabé (3,5).",
+      "original": "A son of David, by Bathsheba (2 Sam. 5:14)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nathan 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Baalfarasim",
+      "texto": "Baalfarasim (14,11), lugar da vitória de Davide sobre os filisteus, ficava perto do vale de Refaim, a oeste de Jerusalém. Isaías chama-lhe monte Farasim (Is 28,21).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal-perazim",
+      "original": "It was near the valley of Rephaim, west of Jerusalem."
+    },
+    {
+      "titulo": "Os bosques do Pranto",
+      "texto": "Josefo chama \"bosques do Pranto\" ao lugar dos balsameiros e diz que o sinal seria as árvores se moverem sem que soprasse vento (cf. 14,14-15).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.1",
+      "original": "till the trees of the grove should be in motion without the wind's blowing"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Gabaon fica a 25,0 km de Gazer.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gibeon",
+        "openbible:Gezer"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,118 @@
+{
+  "id": "1CH.3.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "3:1",
+        "3:4"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "3:4",
+        "3:5"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Gessur",
+      "versos": [
+        "3:2"
+      ],
+      "ident": "Geshur",
+      "lat": 32.766667,
+      "lon": 35.7,
+      "fonte": "openbible:Geshur"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Amnon",
+      "versos": [
+        "3:1"
+      ],
+      "resumo": "O primogênito de Davide, filho de Aquinoam Jezraelita (3,1). Absalão mandou-o matar pelo crime contra Tamar (2Sm 13,28-29).",
+      "original": "Absalom caused him to be put to death for his great crime in the matter of Tamar",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amnon 2"
+    },
+    {
+      "nome": "Absalão",
+      "versos": [
+        "3:2"
+      ],
+      "resumo": "Terceiro filho de Davide, de Maaca, filha de Tolmai, rei de Gessur (3,2). Era notado pela beleza e pela extraordinária abundância do cabelo (2Sm 14,25-26).",
+      "original": "He was noted for his personal beauty and for the extra-ordinary profusion of the hair of his head",
+      "origem": "ia+fonte",
+      "fonte": "easton:Absalom"
+    },
+    {
+      "nome": "Betsabé",
+      "versos": [
+        "3:5"
+      ],
+      "resumo": "Filha de Amiel (3,5), mulher de Urias Heteu; depois casou com Davide e foi mãe de Salomão. Teve papel importante para assegurar a Salomão a sucessão no trono (1Rs 1,11-21).",
+      "original": "She took a prominent part in securing the succession of Solomon to the throne",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bath-sheba"
+    },
+    {
+      "nome": "Jeconias",
+      "versos": [
+        "3:16",
+        "3:17"
+      ],
+      "resumo": "Filho de Joaquim (3,16). Foi levado cativo para Babilônia por Nabucodonosor, com a flor da nobreza e os principais de Jerusalém (2Rs 24,12-16).",
+      "original": "He was carried captive to Babylon by Nebuchadnezzar, along with the flower of the nobility",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jehoiachin"
+    },
+    {
+      "nome": "Zorobabel",
+      "versos": [
+        "3:19"
+      ],
+      "resumo": "Filho de Fadaia (3,19), da descendência de Salatiel. No primeiro ano de Ciro, rei da Pérsia, guiou o primeiro grupo de judeus que voltou do cativeiro (Esd 2).",
+      "original": "In the first year of Cyrus, king of Persia, he led the first band of Jews",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zerubbabel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Sete anos e seis meses",
+      "texto": "Josefo dá o mesmo tempo de 3,4: Davide reinou sete anos e seis meses em Hebron, só sobre a tribo de Judá.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.3.2",
+      "original": "but for the time that he reigned over the tribe of Judah only in Hebron, it was seven years and six months"
+    },
+    {
+      "titulo": "O rei de Gessur",
+      "texto": "No tempo de Davide, Gessur era governada por Tolmai, cuja filha Davide desposou: foi a mãe de Absalão (3,2), que depois de matar Amnon fugiu para junto do avô (2Sm 13,37).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Geshur",
+      "original": "In the time of David it was ruled by Talmai, whose daughter he married"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Hebron fica a 30,6 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Hebron",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

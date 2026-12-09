@@ -1,0 +1,123 @@
+{
+  "id": "1CH.25.1",
+  "quando": null,
+  "lugares": [
+    {
+      "versos": [
+        "26:16"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Shallecheth",
+      "nome": "porta da estrada da subida"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "26:30",
+        "26:32"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "26:31"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Jazer",
+      "versos": [
+        "26:31"
+      ],
+      "ident": "Khirbet Sara",
+      "lat": 31.944471,
+      "lon": 35.830077,
+      "fonte": "openbible:Jazer"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Asaf",
+      "versos": [
+        "25:1",
+        "25:2",
+        "25:6",
+        "25:9"
+      ],
+      "resumo": "Um dos três chefes dos cantores (25,1). Os \"filhos de Asaf\" de 25,1-2 eram seus descendentes ou uma classe de cantores que o tinha por mestre.",
+      "original": "The “sons of Asaph,” mentioned in 1 Chr. 25:1, 2 Chr. 20:14, and Ezra 2:41, were his descendants",
+      "origem": "ia+fonte",
+      "fonte": "easton:Asaph 1"
+    },
+    {
+      "nome": "Heman",
+      "versos": [
+        "25:1",
+        "25:4",
+        "25:5",
+        "25:6"
+      ],
+      "resumo": "\"Vidente do rei\" (25,5), neto de Samuel. Teve parte principal nos serviços sagrados e é contado entre os \"videntes\" de 2Cr 29.",
+      "original": "He was one of the “seers” named in 2 Chr. 29:14, 30",
+      "origem": "ia+fonte",
+      "fonte": "easton:Heman 2"
+    },
+    {
+      "nome": "Iditun",
+      "versos": [
+        "25:1",
+        "25:3",
+        "25:6"
+      ],
+      "resumo": "Levita da família de Merari, um dos três mestres de música de Davide (25,1.3.6). Os seus descendentes aparecem como cantores e tocadores (Ne 11,17).",
+      "original": "His descendants are mentioned as singers and players on instruments (Neh. 11:17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jeduthun"
+    },
+    {
+      "nome": "Hosa",
+      "versos": [
+        "26:10",
+        "26:11",
+        "26:16"
+      ],
+      "resumo": "Levita da família de Merari (26,10), porteiro a quem coube a porta do ocidente (26,16).",
+      "original": "A Levite of the family of Merari (1 Chr. 16:38).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hosah 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A porta Salequet",
+      "texto": "No hebraico, a porta \"que dá para a estrada da subida\" (26,16) chama-se Salequet, \"porta do despejo\"; a calçada subia do vale do Tiropeon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shallecheth, The gate of",
+      "original": "I.e., “the gate of casting out,” hence supposed to be the refuse gate"
+    },
+    {
+      "titulo": "Porteiros por famílias",
+      "texto": "Os quatro mil porteiros levitas (23,5) foram repartidos por famílias para guardar as portas do templo (26,1-19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Porter",
+      "original": "who were arranged according to their families (26:1-19) to take charge of the doors and gates of the temple"
+    },
+    {
+      "titulo": "Jazer de Galaad",
+      "texto": "Jazer, cidade dos amorreus dada a Gad e depois aos levitas meraritas, era ocupada no tempo de Davide pelos hebronitas, descendentes de Caat (26,31).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jaazer",
+      "original": "In David’s time it was occupied by the Hebronites, i.e., the descendants of Kohath (1 Chr. 26:31)."
+    }
+  ],
+  "revisado": false
+}

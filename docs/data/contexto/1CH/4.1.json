@@ -1,0 +1,106 @@
+{
+  "id": "1CH.4.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Bersabé",
+      "versos": [
+        "4:28"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Horma",
+      "versos": [
+        "4:30"
+      ],
+      "ident": "Tel Masos",
+      "lat": 31.212285,
+      "lon": 34.958277,
+      "fonte": "openbible:Hormah"
+    },
+    {
+      "nome": "Siceleg",
+      "versos": [
+        "4:30"
+      ],
+      "ident": "Tell esh Sharia",
+      "lat": 31.3912,
+      "lon": 34.6816,
+      "fonte": "openbible:Ziklag"
+    },
+    {
+      "nome": "monte de Seir",
+      "versos": [
+        "4:42"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jabes",
+      "versos": [
+        "4:9",
+        "4:10"
+      ],
+      "resumo": "Descendente de Judá, mais ilustre que os seus irmãos (4,9). Dele se diz que Deus lhe concedeu o que pediu (4,10).",
+      "original": "“God granted him that which he requested”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jabez 1"
+    },
+    {
+      "nome": "Otoniel",
+      "versos": [
+        "4:13"
+      ],
+      "resumo": "Filho de Cenez (4,13). O nome quer dizer \"leão de Deus\". Foi o primeiro dos juízes e o único ligado à tribo de Judá (Jz 3,9-11).",
+      "original": "He is the only judge mentioned connected with the tribe of Judah.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Othniel"
+    },
+    {
+      "nome": "Caleb",
+      "versos": [
+        "4:15"
+      ],
+      "resumo": "Filho de Jefone (4,15). Ele e Josué foram os únicos exploradores que animaram o povo a subir e tomar posse da terra (Nm 13,31; 14,6-9).",
+      "original": "He and Joshua the son of Nun were the only two of the whole number who encouraged the people to go up and possess the land",
+      "origem": "ia+fonte",
+      "fonte": "easton:Caleb 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Horma",
+      "texto": "O nome Horma quer dizer \"interdição\", isto é, pôr sob anátema, votar à destruição completa. Foi até Horma que os amalecitas e os cananeus derrotaram os israelitas que quiseram subir sem a arca e sem Moisés (Nm 14,45).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hormah",
+      "original": "Banning; i.e., placing under a “ban,” or devoting to utter destruction."
+    },
+    {
+      "titulo": "Siceleg",
+      "texto": "Siceleg (4,30) ficava no Negueb, o sul de Judá. Desde que o rei de Get a deu a Davide para morar, passou a pertencer aos reis de Judá (1Sm 27,6).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ziklag",
+      "original": "From this time it pertained to the kings of Judah (1 Sam. 27:6)."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Bersabé fica a 22,2 km de Siceleg.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Beersheba 1",
+        "openbible:Ziklag"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

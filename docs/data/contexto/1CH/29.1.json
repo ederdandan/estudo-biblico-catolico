@@ -1,0 +1,60 @@
+{
+  "id": "1CH.29.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Ofir",
+      "versos": [
+        "29:4"
+      ],
+      "ident": "southwestern Arabia",
+      "lat": 18.216667,
+      "lon": 42.5,
+      "fonte": "openbible:Ophir"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salomão",
+      "versos": [
+        "29:1",
+        "29:19"
+      ],
+      "resumo": "Filho de Davide, ainda \"jovem e tenro\" (29,1). Sucedeu ao pai no início da idade adulta, provavelmente com dezesseis ou dezoito anos.",
+      "original": "He succeeded his father on the throne in early manhood, probably about sixteen or eighteen years of age.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os dáricos",
+      "texto": "Os \"dáricos\" de 29,7 eram uma moeda persa de ouro, cunhada pela primeira vez por Dario, filho de Histaspes, e que circulou na Ásia ocidental muito depois da queda do império persa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Dram",
+      "original": "which was first struck by Darius, the son of Hystaspes, and was current in Western Asia long after the fall of the Persian empire"
+    },
+    {
+      "titulo": "O ouro de Ofir",
+      "texto": "Ofir (29,4) era uma região famosa pelo ouro, mas não se sabe ao certo onde ficava: Josefo identificou-a com o Quersoneso Áureo (a península malaia), e há boas razões para a pôr na Arábia.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ophir 2",
+      "original": "Much may be said, however, in favour of the opinion that it was somewhere in Arabia."
+    },
+    {
+      "titulo": "As ofertas em Josefo",
+      "texto": "Josefo dá as mesmas ofertas dos chefes: cinco mil talentos de ouro e dez mil dracmas, dez mil talentos de prata e muitas dezenas de milhares de talentos de ferro (cf. 29,6-7).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.9",
+      "original": "for they undertook to bring of gold five thousand talents, and ten thousand drams, and of silver ten thousand talents"
+    },
+    {
+      "titulo": "Pai do universo",
+      "texto": "Josefo diz que Davide bendisse a Deus em alta voz, chamando-lhe Pai e Criador do universo (cf. 29,10-13).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.14.10",
+      "original": "calling him the Father and Parent of the universe"
+    }
+  ],
+  "revisado": false
+}

@@ -1,0 +1,109 @@
+{
+  "id": "1CH.8.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Gabaa",
+      "versos": [
+        "8:6"
+      ],
+      "ident": "Jaba",
+      "lat": 31.8575,
+      "lon": 35.261111,
+      "fonte": "openbible:Geba 1"
+    },
+    {
+      "nome": "Lod",
+      "versos": [
+        "8:12"
+      ],
+      "ident": "Lod",
+      "lat": 31.95,
+      "lon": 34.9,
+      "fonte": "openbible:Lod"
+    },
+    {
+      "nome": "Aialon",
+      "versos": [
+        "8:13"
+      ],
+      "ident": "Yalo",
+      "lat": 31.841111,
+      "lon": 35.023611,
+      "fonte": "openbible:Aijalon 1"
+    },
+    {
+      "nome": "Get",
+      "versos": [
+        "8:13"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "8:29"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Aod",
+      "versos": [
+        "8:6"
+      ],
+      "resumo": "Filho de Gera, da tribo de Benjamim (8,3-6; Jz 3,15). Libertou Israel de Moab: com um estratagema matou o rei Eglon com um punhal de dois gumes.",
+      "original": "Ehud, by a stratagem, put Eglon to death with a two-edged dagger a cubit long",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ehud 2"
+    },
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "8:33",
+        "8:34"
+      ],
+      "resumo": "Filho de Saul (8,33) e pai de Meribaal (8,34). Era o filho mais velho do rei e amigo íntimo de Davide.",
+      "original": "The eldest son of king Saul, and the bosom friend of David.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 2"
+    },
+    {
+      "nome": "Meribaal",
+      "versos": [
+        "8:34"
+      ],
+      "resumo": "Filho de Jónatas e neto de Saul (8,34); em 2 Samuel chama-se Mifiboset. Tinha cinco anos quando o pai e o avô caíram no monte Gelboé; a ama, fugindo, deixou-o cair e ele ficou aleijado dos dois pés (2Sm 4,4).",
+      "original": "He was but five years old when his father and grandfather fell on Mount Gilboa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mephibosheth 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Gabaon",
+      "texto": "Gabaon, a \"cidade da colina\" onde habitou o pai dos gabaonitas (8,29), ficava a cerca de 5 milhas e meia (uns 9 km) a norte-noroeste de Jerusalém. Os seus habitantes eram heveus (Js 11,19).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gibeon",
+      "original": "about 5 1/2 miles north-north-west of Jerusalem"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Lod fica a 16,8 km de Aialon.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Lod",
+        "openbible:Aijalon 1"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}
