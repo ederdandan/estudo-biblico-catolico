@@ -1,0 +1,100 @@
+{
+  "id": "JDG.2.6",
+  "quando": {
+    "ano": -1423,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à morte de Josué (2,8).",
+    "fonte": "theographic:event/Death of Joshua"
+  },
+  "lugares": [
+    {
+      "nome": "Tamnatsare",
+      "versos": [
+        "2:9"
+      ],
+      "ident": "Khirbet Tibnah",
+      "lat": 32.00806,
+      "lon": 35.10729,
+      "fonte": "openbible:Timnath-heres"
+    },
+    {
+      "nome": "monte Gaas",
+      "versos": [
+        "2:9"
+      ],
+      "ident": "within 10 km of Timnath-heres",
+      "lat": 32.00806,
+      "lon": 35.10729,
+      "fonte": "openbible:Gaash"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "2:12"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "monte Líbano",
+      "versos": [
+        "3:3"
+      ],
+      "ident": "Mount Lebanon",
+      "lat": 34.299722,
+      "lon": 36.116389,
+      "fonte": "openbible:Mount Lebanon"
+    },
+    {
+      "nome": "monte de Baal-Hermon",
+      "versos": [
+        "3:3"
+      ],
+      "ident": "another name for Mount Hermon",
+      "lat": 33.4,
+      "lon": 35.85,
+      "fonte": "openbible:Mount Baal-hermon"
+    },
+    {
+      "nome": "entrada de Emat",
+      "versos": [
+        "3:3"
+      ],
+      "ident": "Labweh",
+      "lat": 34.19491,
+      "lon": 36.34956,
+      "fonte": "openbible:Lebo-hamath"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Baal",
+      "versos": [
+        "2:13"
+      ],
+      "resumo": "Nome do principal deus masculino dos fenícios. Aparece várias vezes no plural, os Baalins (2,11).",
+      "original": "The name appropriated to the principal male god of the Phoenicians. It is found in several places in the plural BAALIM (Judg. 2:11;",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Porção do sol",
+      "texto": "Tamnatsare, onde Josué foi sepultado, quer dizer \"porção do sol\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Timnath-heres",
+      "original": "Portion of the sun, where Joshua was buried (Judg. 2:9)."
+    },
+    {
+      "titulo": "Emat",
+      "texto": "Emat (\"fortaleza\") era a capital de um reino da Síria superior, junto do rio Orontes, no limite norte da Palestina.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hamath",
+      "original": "Fortress, the capital of one of the kingdoms of Upper Syria of the same name, on the Orontes, in the valley of Lebanon, at the northern boundary of Palestine"
+    }
+  ],
+  "revisado": false
+}

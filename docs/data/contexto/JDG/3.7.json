@@ -1,0 +1,69 @@
+{
+  "id": "JDG.3.7",
+  "quando": {
+    "ano": -1409,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à libertação por Otoniel (3,9-11); o Theographic põe o início da sujeição a Chusan Basataim (3,8) em c. 1417 a.C.",
+    "fonte": "theographic:event/Deliverance by Othniel"
+  },
+  "lugares": [
+    {
+      "nome": "Mesopotâmia",
+      "versos": [
+        "3:8",
+        "3:10"
+      ],
+      "ident": "Aram-naharaim",
+      "lat": 36.864444,
+      "lon": 39.032778,
+      "fonte": "openbible:Mesopotamia"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Chusan Basataim",
+      "versos": [
+        "3:8",
+        "3:10"
+      ],
+      "resumo": "Rei da Mesopotâmia que oprimiu Israel na geração seguinte à de Josué.",
+      "original": "the king of Mesopotamia who oppressed Israel in the generation immediately following Joshua (Judg. 3:8)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chushan-rishathaim"
+    },
+    {
+      "nome": "Otoniel",
+      "versos": [
+        "3:9",
+        "3:11"
+      ],
+      "resumo": "O único dos juízes ligado à tribo de Judá. No seu tempo a terra teve paz quarenta anos.",
+      "original": "He is the only judge mentioned connected with the tribe of Judah. Under him the land had rest forty years.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Othniel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os nomes",
+      "texto": "Chusan Basataim quer dizer \"Cus da dupla maldade\" ou \"governador de duas províncias\"; Otoniel quer dizer \"leão de Deus\".",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Chushan-rishathaim",
+        "easton:Othniel"
+      ],
+      "original": "Cush of double wickedness, or governor of two presidencies"
+    },
+    {
+      "titulo": "Primeiro a guarnição",
+      "texto": "Josefo chama a Chusan rei dos assírios e conta que Otoniel, com poucos companheiros, destruiu primeiro a guarnição que Chusan pusera sobre os israelitas; depois, com mais gente, expulsou os assírios para além do Eufrates.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "josefo:Ant 5.3.2",
+        "josefo:Ant 5.3.3"
+      ],
+      "original": "he first of all destroyed that garrison which Chushan had set over them"
+    }
+  ],
+  "revisado": false
+}

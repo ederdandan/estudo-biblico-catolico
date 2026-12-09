@@ -1,0 +1,126 @@
+{
+  "id": "JDG.7.9",
+  "quando": {
+    "ano": -1250,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Deliverance by Gideon"
+  },
+  "lugares": [
+    {
+      "nome": "Betseta",
+      "versos": [
+        "7:23"
+      ],
+      "ident": "Tel Salwim",
+      "lat": 32.53918,
+      "lon": 35.4072,
+      "fonte": "openbible:Beth-shittah"
+    },
+    {
+      "nome": "Abelmehula",
+      "versos": [
+        "7:23"
+      ],
+      "ident": "Tell Abu Sus",
+      "lat": 32.3743,
+      "lon": 35.56089,
+      "fonte": "openbible:Abel-meholah"
+    },
+    {
+      "nome": "Tebat",
+      "versos": [
+        "7:23"
+      ],
+      "ident": "Ras Abu Tabat",
+      "lat": 32.286841,
+      "lon": 35.618929,
+      "fonte": "openbible:Tabbath"
+    },
+    {
+      "nome": "Betbera",
+      "versos": [
+        "7:24"
+      ],
+      "ident": "Wadi al Fara",
+      "lat": 32.1,
+      "lon": 35.52,
+      "fonte": "openbible:Beth-barah"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "7:24",
+        "7:25"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Fara",
+      "versos": [
+        "7:10",
+        "7:11"
+      ],
+      "resumo": "Criado de Gedeão. Josefo conta que foi com ele até junto das tendas dos madianitas, onde ouviram um soldado contar um sonho.",
+      "original": "went and took his servant Phurah with him",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.6.4"
+    },
+    {
+      "nome": "Oreb",
+      "versos": [
+        "7:25"
+      ],
+      "resumo": "Príncipe de Madian. O nome quer dizer \"corvo\".",
+      "original": "Raven, a prince of Midian",
+      "origem": "ia+fonte",
+      "fonte": "easton:Oreb"
+    },
+    {
+      "nome": "Zeb",
+      "versos": [
+        "7:25"
+      ],
+      "resumo": "Um dos dois chefes do grande exército madianita. O nome quer dizer \"o lobo\".",
+      "original": "The wolf, one of the two leaders of the great Midianite host",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zeeb"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O pão de cevada",
+      "texto": "Josefo explica o sonho: a cevada era tida como o mais vil dos grãos, e os israelitas, diz o soldado, eram tidos como o mais vil dos povos da Ásia; o pão que derrubava as tendas era Gedeão e o seu exército.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.6.4",
+      "original": "That the seed called barley was all of it allowed to be of the vilest sort of seed"
+    },
+    {
+      "titulo": "Tochas, cântaros e trombetas",
+      "texto": "Os trezentos, armados de modo estranho com tochas, cântaros e trombetas, atacaram o acampamento de Madian por três pontos, à meia-noite.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gideon",
+      "original": "These, strangely armed with torches and pitchers and trumpets, rushed in from three different points on the camp of Midian at midnight"
+    },
+    {
+      "titulo": "Abelmehula",
+      "texto": "Abelmehula quer dizer \"prado da dança\". Foi depois a terra natal e a residência do profeta Eliseu, não longe de Betsan.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abel-meholah",
+      "original": "Meadow of dancing, or the dancing-meadow, the birth-place and residence of the prophet Elisha, not far from Beth-shean"
+    },
+    {
+      "titulo": "Betbera",
+      "texto": "Betbera quer dizer \"casa da passagem\". Era provavelmente o principal vau do Jordão naquela região.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beth-barah",
+      "original": "House of crossing, a place south of the scene of Gideon’s victory (Judg. 7:24). It was probably the chief ford of the Jordan in that district"
+    }
+  ],
+  "revisado": false
+}

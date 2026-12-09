@@ -1,0 +1,91 @@
+{
+  "id": "JDG.7.1",
+  "quando": {
+    "ano": -1250,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Deliverance by Gideon"
+  },
+  "lugares": [
+    {
+      "nome": "fonte Harad",
+      "versos": [
+        "7:1"
+      ],
+      "ident": "Well of Harod",
+      "lat": 32.548611,
+      "lon": 35.355833,
+      "fonte": "openbible:Harod 1"
+    },
+    {
+      "nome": "colina de Moré",
+      "versos": [
+        "7:1"
+      ],
+      "ident": "Givat HaMoreh",
+      "lat": 32.61764,
+      "lon": 35.34873,
+      "fonte": "openbible:Moreh 2"
+    },
+    {
+      "nome": "monte de Galaad",
+      "versos": [
+        "7:3"
+      ],
+      "ident": "another name for Mount Gilboa",
+      "lat": 32.433889,
+      "lon": 35.414444,
+      "fonte": "openbible:Mount Gilead"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gedeão",
+      "versos": [
+        "7:1",
+        "7:2",
+        "7:4",
+        "7:5",
+        "7:7"
+      ],
+      "resumo": "Os homens que acorreram ao seu chamado foram reduzidos a apenas trezentos.",
+      "original": "These were, however, reduced to only three hundred.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gideon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A fonte Harad",
+      "texto": "Harad quer dizer \"palpitação\". A fonte ficava ao sul da colina de Moré; é provavelmente a atual ‘Ain Jalud, a \"fonte de Golias\", ao sul de Jezrael (identificação provável).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Harod",
+      "original": "The present ‘Ain Jalud (“Goliath’s Fountain”), south of Jezreel and nearly opposite Shunem, is probably the fountain here referred to (7:4, 5)."
+    },
+    {
+      "titulo": "A colina de Moré",
+      "texto": "A colina de Moré é provavelmente o chamado \"pequeno Hermon\", uma serra cinzenta paralela ao Gelboé, ao norte; entre as duas fica a planície de Jezrael (identificação provável).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Moreh, the Hill of",
+      "original": "Probably identical with “little Hermon,” the modern Jebel ed-Duhy"
+    },
+    {
+      "titulo": "Para que a vitória fosse de Deus",
+      "texto": "Josefo diz que Deus mandou levar o exército ao rio ao meio-dia, no maior calor, e escolher os trezentos que beberam a água com as mãos, às pressas, para que a vitória não fosse atribuída ao número dos combatentes.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.6.3",
+      "original": "there were found three hundred men that took water with their hands tumultuously; so God bid him take these men, and attack the enemy"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, a fonte Harad fica a 7,7 km de a colina de Moré.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Harod 1",
+        "openbible:Moreh 2"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

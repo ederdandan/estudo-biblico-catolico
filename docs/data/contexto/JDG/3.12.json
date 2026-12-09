@@ -1,0 +1,122 @@
+{
+  "id": "JDG.3.12",
+  "quando": {
+    "ano": -1359,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à libertação por Aod (3,15-30); o Theographic põe o início da sujeição a Eglon (3,12-14) em c. 1377 a.C.",
+    "fonte": "theographic:event/Deliverance by Ehud"
+  },
+  "lugares": [
+    {
+      "nome": "cidade das Palmeiras",
+      "versos": [
+        "3:13"
+      ],
+      "ident": "another name for Jericho 1",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:City of Palms 1"
+    },
+    {
+      "nome": "Galgala",
+      "versos": [
+        "3:19"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "Seirat",
+      "versos": [
+        "3:26"
+      ],
+      "ident": "in the hills of Ephraim",
+      "lat": 31.9878,
+      "lon": 35.3332,
+      "fonte": "openbible:Seirah"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "3:28"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Eglon",
+      "versos": [
+        "3:12",
+        "3:14",
+        "3:15",
+        "3:17"
+      ],
+      "resumo": "Rei moabita. Aliado aos amonitas e aos amalecitas, atravessou o Jordão e tomou Jericó, a \"cidade das palmeiras\"; fez dela a sua capital e manteve Israel sujeito dezoito anos.",
+      "original": "He made this city his capital, and kept Israel in subjection for eighteen years.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eglon 1"
+    },
+    {
+      "nome": "Aod",
+      "versos": [
+        "3:15",
+        "3:16",
+        "3:20",
+        "3:21",
+        "3:23",
+        "3:26"
+      ],
+      "resumo": "Filho de Gera, da tribo de Benjamim. Matou Eglon com um punhal de dois gumes, de um côvado, e derrotou os moabitas nos vaus do Jordão, matando dez mil.",
+      "original": "At length Ehud, by a stratagem, put Eglon to death with a two-edged dagger a cubit long, and routed the Moabites at the fords of the Jordan, putting 10,000 of them to death.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ehud 2"
+    },
+    {
+      "nome": "Samgar",
+      "versos": [
+        "3:31"
+      ],
+      "resumo": "Filho de Anat. Os filisteus da planície costeira faziam incursões na região montanhosa para saquear, e ele chefiou um levantamento para livrar a terra dessa opressão.",
+      "original": "headed a rising for the purpose of freeing the land from this oppression",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shamgar"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um sonho para o rei",
+      "texto": "Josefo conta que Aod disse ao rei que tinha um sonho para lhe contar por ordem de Deus, e que Eglon saltou do trono de alegria. Era verão, ao meio-dia, e os guardas tinham ido comer.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.4.2",
+      "original": "said he had a dream to impart to him by the command of God; upon which the king leaped out of his throne for joy of the dream"
+    },
+    {
+      "titulo": "Trombetas de chifre",
+      "texto": "Segundo Josefo, Aod mandou mensageiros pela região a tocar trombetas de chifre de carneiro, que era o modo costumado de convocar o povo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.4.3",
+      "original": "sent messengers over the country, that should sound trumpets of rams' horns; for it was our custom to call the people together by them"
+    },
+    {
+      "titulo": "Seirat",
+      "texto": "Seirat quer dizer \"região de bosque\"; ficava nas montanhas de Efraim, na fronteira de Benjamim.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Seirath",
+      "original": "Woody district; shaggy, a place among the mountains of Ephraim, bordering on Benjamin"
+    },
+    {
+      "titulo": "Samgar",
+      "texto": "Josefo diz que Samgar foi escolhido para governar depois de Aod, mas morreu no primeiro ano do seu governo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.4.3",
+      "original": "After him Shamgat, the son of Anath, was elected for their governor, but died in the first year of his government."
+    }
+  ],
+  "revisado": false
+}

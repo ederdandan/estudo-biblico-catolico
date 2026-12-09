@@ -1,0 +1,114 @@
+{
+  "id": "JDG.12.1",
+  "quando": {
+    "ano": -1151,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à guerra de Jefté com Efraim (12,1-7); o Theographic põe os governos de Abesan, Aialon e Abdon (12,8-15) em c. 1145, 1138 e 1128 a.C.",
+    "fonte": "theographic:event/Deliverance by Jephthah"
+  },
+  "lugares": [
+    {
+      "nome": "Galaad",
+      "versos": [
+        "12:4",
+        "12:5",
+        "12:7"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "12:5",
+        "12:6"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Belém",
+      "versos": [
+        "12:8",
+        "12:10"
+      ],
+      "ident": "Bethlehem",
+      "lat": 31.704306,
+      "lon": 35.207639,
+      "fonte": "openbible:Bethlehem 1"
+    },
+    {
+      "nome": "Faraton",
+      "versos": [
+        "12:13",
+        "12:15"
+      ],
+      "ident": "Farata",
+      "lat": 32.190556,
+      "lon": 35.165833,
+      "fonte": "openbible:Pirathon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abesan",
+      "versos": [
+        "12:8",
+        "12:10"
+      ],
+      "resumo": "Josefo diz que era da tribo de Judá e da cidade de Belém, e que governou sete anos.",
+      "original": "being of the tribe of Judah, and of the city of Bethlehem",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.13"
+    },
+    {
+      "nome": "Abdon",
+      "versos": [
+        "12:13",
+        "12:15"
+      ],
+      "resumo": "Juiz de Israel, natural de Faraton. Provavelmente é o \"Badan\" de 1 Sm 12,11.",
+      "original": "He is probably the Bedan of 1 Sam. 12:11.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abdon 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Chibolet",
+      "texto": "A palavra quer dizer \"rio\" ou \"espiga\". Os galaaditas ocuparam os vaus do Jordão e não deixavam passar quem não pronunciasse \"chibolet\" com aspiração forte; os de Efraim diziam \"sibolet\" e assim eram reconhecidos.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shibboleth",
+      "original": "would allow none to pass who could not pronounce “shibboleth” with a strong aspirate"
+    },
+    {
+      "titulo": "O castigo de Efraim",
+      "texto": "Josefo, ao contar a queixa de Efraim contra Gedeão (8,1), anuncia que esta tribo sofreria mais tarde o castigo dessa afronta.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.6.6",
+      "original": "yet did this tribe afterwards suffer the punishment of this their injurious treatment of Gideon"
+    },
+    {
+      "titulo": "Sebee",
+      "texto": "Josefo diz que Jefté governou seis anos e foi sepultado na sua terra, Sebee, lugar da terra de Galaad.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.12",
+      "original": "he died, and was buried in his own country, Sebee, which is a place in the land of Gilead."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Faraton fica a 11,2 km de Siquém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Pirathon",
+        "openbible:Shechem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

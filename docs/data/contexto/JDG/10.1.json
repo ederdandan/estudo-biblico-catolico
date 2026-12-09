@@ -1,0 +1,123 @@
+{
+  "id": "JDG.10.1",
+  "quando": {
+    "ano": -1214,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao governo de Tola (10,1-2); o Theographic põe o de Jair (10,3-5) em c. 1191 a.C. e o início da opressão dos amonitas e dos filisteus (10,6-18) em c. 1169 a.C.",
+    "fonte": "theographic:event/Judgeship of Tola"
+  },
+  "lugares": [
+    {
+      "nome": "Samir",
+      "versos": [
+        "10:1",
+        "10:2"
+      ],
+      "ident": "another name for Samaria 1",
+      "lat": 32.276111,
+      "lon": 35.195,
+      "fonte": "openbible:Shamir 2"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "10:3",
+        "10:4",
+        "10:8",
+        "10:17",
+        "10:18"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Havot Jair",
+      "versos": [
+        "10:4"
+      ],
+      "ident": "Havvoth-jair",
+      "lat": 32.5876,
+      "lon": 35.7256,
+      "fonte": "openbible:Havvoth-jair"
+    },
+    {
+      "nome": "Camon",
+      "versos": [
+        "10:5"
+      ],
+      "ident": "Qamm",
+      "lat": 32.5876,
+      "lon": 35.7256,
+      "fonte": "openbible:Kamon"
+    },
+    {
+      "nome": "Sidónia",
+      "versos": [
+        "10:6"
+      ],
+      "ident": "Sandikli archaeological site in Sidon",
+      "lat": 33.560985,
+      "lon": 35.371944,
+      "fonte": "openbible:Sidon"
+    },
+    {
+      "nome": "Masfa",
+      "versos": [
+        "10:17"
+      ],
+      "ident": "Jel‘ad",
+      "lat": 32.118511,
+      "lon": 35.77702,
+      "fonte": "openbible:Mizpah 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Tola",
+      "versos": [
+        "10:1"
+      ],
+      "resumo": "Juiz da tribo de Issacar. Julgou Israel vinte e três anos, morreu e foi sepultado em Samir.",
+      "original": "A judge of the tribe of Issachar who “judged” Israel twenty-three years (Judg. 10:1, 2), when he died, and was buried in Shamir.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tola 2"
+    },
+    {
+      "nome": "Jair",
+      "versos": [
+        "10:3",
+        "10:5"
+      ],
+      "resumo": "Julgou Israel vinte e dois anos. Os seus trinta filhos, cada um montado num jumentinho, possuíam trinta das sessenta cidades que formavam a antiga Havot Jair.",
+      "original": "They had possession of thirty of the sixty cities (1 Kings 4:13; 1 Chr. 2:23) which formed the ancient Havoth-jair.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jair 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Havot Jair",
+      "texto": "Havot Jair era uma região a leste do Jordão.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Havoth-jair",
+      "original": "Hamlets of the enlightener a district in the east of Jordan."
+    },
+    {
+      "titulo": "Jair Galaadita",
+      "texto": "Josefo diz que Jair era galaadita, da tribo de Manassés, e que os seus filhos governavam as cidades de Galaad.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.6",
+      "original": "Now it was that Jair the Gileadite, 16 of the tribe of Manasseh, took the government."
+    },
+    {
+      "titulo": "Toda a Pereia",
+      "texto": "Segundo Josefo, os amonitas e os filisteus devastaram a região, tomaram toda a Pereia (a terra a leste do Jordão) e tentaram apoderar-se do resto.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.7",
+      "original": "when they had taken all Perea, they were so insolent as to attempt to gain the possession of all the rest"
+    }
+  ],
+  "revisado": false
+}

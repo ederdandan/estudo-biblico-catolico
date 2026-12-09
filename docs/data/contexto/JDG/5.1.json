@@ -1,0 +1,151 @@
+{
+  "id": "JDG.5.1",
+  "quando": {
+    "ano": -1277,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Deliverance by Barak And Deborah"
+  },
+  "lugares": [
+    {
+      "nome": "Seir",
+      "versos": [
+        "5:4"
+      ],
+      "ident": "region around Jebel esh Shera",
+      "lat": 30.1843,
+      "lon": 35.3166,
+      "fonte": "openbible:Mount Seir 1"
+    },
+    {
+      "nome": "Edom",
+      "versos": [
+        "5:4"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "Sinai",
+      "versos": [
+        "5:5"
+      ],
+      "ident": "Jebel Musa",
+      "lat": 28.539722,
+      "lon": 33.973333,
+      "fonte": "openbible:Mount Sinai"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "5:17"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Tanac",
+      "versos": [
+        "5:19"
+      ],
+      "ident": "Tell Ta’anakh",
+      "lat": 32.521526,
+      "lon": 35.219122,
+      "fonte": "openbible:Taanach"
+    },
+    {
+      "nome": "Magedo",
+      "versos": [
+        "5:19"
+      ],
+      "ident": "Tel Megiddo",
+      "lat": 32.585278,
+      "lon": 35.184444,
+      "fonte": "openbible:Megiddo"
+    },
+    {
+      "nome": "torrente de Cison",
+      "versos": [
+        "5:21"
+      ],
+      "ident": "Kishon River",
+      "lat": 32.816667,
+      "lon": 35.033333,
+      "fonte": "openbible:Kishon"
+    },
+    {
+      "nome": "Meroz",
+      "versos": [
+        "5:23"
+      ],
+      "ident": "Khirbet Marus",
+      "lat": 33.032197,
+      "lon": 35.529871,
+      "fonte": "openbible:Meroz"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Débora",
+      "versos": [
+        "5:1",
+        "5:7",
+        "5:12",
+        "5:15"
+      ],
+      "resumo": "A sua fama espalhou-se por toda a parte, e ela tornou-se \"mãe em Israel\" (5,7).",
+      "original": "Her fame spread far and wide. She became a “mother in Israel”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Deborah 2"
+    },
+    {
+      "nome": "Jael",
+      "versos": [
+        "5:6",
+        "5:24"
+      ],
+      "resumo": "Mulher de Haber Cineu. O nome quer dizer \"cabra-montês\".",
+      "original": "Mountain-goat, the wife of Heber the Kenite",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jael"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Meroz",
+      "texto": "De Meroz nada se sabe ao certo: só é mencionada na Escritura por causa da maldição que aqui se lança sobre ela.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Meroz",
+      "original": "but nothing certainly is known of it. Like Chorazin, it is only mentioned in Scripture in connection with the curse pronounced upon it."
+    },
+    {
+      "titulo": "A torrente de Cison",
+      "texto": "O Cison é uma torrente de inverno que nasce junto do Tabor e do Gelboé, atravessa a planície de Esdrelon e desagua no Mediterrâneo, ao pé do Carmelo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Kishon",
+      "original": "Winding, a winter torrent of Central Palestine, which rises about the roots of Tabor and Gilboa, and passing in a northerly direction through the plains of Esdraelon and Acre, falls into the Mediterranean"
+    },
+    {
+      "titulo": "O martelo",
+      "texto": "A palavra hebraica do \"martelo\" de 5,26 é poética e só aparece aqui: designa o maço com que os nómadas cravavam no chão as estacas da tenda.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hammer 3",
+      "original": "a poetical word for a workman’s hammer, found only in Judg. 5:26, where it denotes the mallet with which the pins of the tent of the nomad are driven into the ground."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Tanac fica a 7,8 km de Magedo.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Taanach",
+        "openbible:Megiddo"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

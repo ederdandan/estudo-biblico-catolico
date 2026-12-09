@@ -1,0 +1,75 @@
+{
+  "id": "JDG.6.25",
+  "quando": {
+    "ano": -1250,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Deliverance by Gideon"
+  },
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "6:33"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "vale de Jezrael",
+      "versos": [
+        "6:33"
+      ],
+      "ident": "Jezreel Valley",
+      "lat": 32.596389,
+      "lon": 35.241944,
+      "fonte": "openbible:Valley of Jezreel"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gedeão",
+      "versos": [
+        "6:27",
+        "6:29",
+        "6:32",
+        "6:34",
+        "6:36",
+        "6:39"
+      ],
+      "resumo": "Com dez dos seus servos derrubou o altar de Baal e cortou o bosque que estava junto dele; depois tocou a trombeta de alarme.",
+      "original": "First, with ten of his servants, he overthrew the altars of Baal and cut down the asherah which was upon it, and then blew the trumpet of alarm",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gideon"
+    },
+    {
+      "nome": "Abiezer",
+      "versos": [
+        "6:34"
+      ],
+      "resumo": "Neto de Manassés. Da sua família vinha Gedeão.",
+      "original": "He was the grandson of Manasseh (1 Chr. 7:18). From his family Gideon sprang",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abieezer 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Jerobaal",
+      "texto": "Jerobaal quer dizer \"que Baal se defenda\" ou \"o que luta contra Baal\": foi o sobrenome dado a Gedeão por ter destruído o altar de Baal (6,32).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jerubbaal",
+      "original": "Contender with Baal; or, let Baal plead, a surname of Gideon; a name given to him because he destroyed the altar of Baal"
+    },
+    {
+      "titulo": "O vale de Jezrael",
+      "texto": "O vale de Jezrael fica entre as serras do Gelboé e de Moré e desce para leste até ao Jordão. Foi o lugar da vitória de Gedeão sobre os madianitas, os amalecitas e os povos do oriente.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jezreel, Valley of",
+      "original": "between the ridges of Gilboa and Moreh, an offshoot of Esdraelon, running east to the Jordan"
+    }
+  ],
+  "revisado": false
+}

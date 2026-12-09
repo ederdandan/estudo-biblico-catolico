@@ -87,7 +87,10 @@
     "Esli": "Hesli",
     "Gabriel": "Gabriel",
     "God": "Deus",
-    "Heber": "Heber",
+    "Heber": [
+      "Heber",
+      "Haber"
+    ],
     "Heli": "Heli",
     "Herod": "Herodes",
     "Herod Antipas": "Herodes",
@@ -272,7 +275,10 @@
       "Siquem",
       "Siquiem"
     ],
-    "Hamor": "Hemor",
+    "Hamor": [
+      "Hemor",
+      "Emor"
+    ],
     "Pharaoh (of the Exodus)": "Faraó",
     "Daughter of Pharaoh": [
       "Filha de Faraó",
@@ -407,7 +413,10 @@
       "Caio",
       "Gaio"
     ],
-    "Gideon": "Gedeão",
+    "Gideon": [
+      "Gedeão",
+      "Jerobaal"
+    ],
     "Gog": "Gog",
     "Hagar": "Agar",
     "Hermas": "Hermas",
@@ -529,7 +538,8 @@
     "Beeri": "Beeri",
     "Elon": [
       "Elon",
-      "Elom"
+      "Elom",
+      "Aialon"
     ],
     "Reuel": "Rauel",
     "Teman": "Teman",
@@ -591,7 +601,29 @@
     "Mahlah": "Maala",
     "Gershon": "Gerson",
     "Merari": "Merari",
-    "Zippor": "Sefor"
+    "Zippor": "Sefor",
+    "Adoni-bezek": "Adonibezec",
+    "Chushan-rishathaim": "Chusan Basataim",
+    "Eglon": "Eglon",
+    "Ehud": "Aod",
+    "Shamgar": "Samgar",
+    "Sisera (army captain)": "Sisara",
+    "Jael": "Jael",
+    "Abiezer": "Abiezer",
+    "Phurah": "Fara",
+    "Oreb": "Oreb",
+    "Zeeb": "Zeb",
+    "Zebah": "Zebee",
+    "Zalmunna": "Salmana",
+    "Jether": "Jeter",
+    "Abimelech": "Abimelec",
+    "Gaal": "Gaal",
+    "Zebul": "Zebul",
+    "Tola": "Tola",
+    "Jair": "Jair",
+    "Chemosh": "Camos",
+    "Ibzan": "Abesan",
+    "Abdon": "Abdon"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -989,7 +1021,10 @@
     "Jabbok": "Jaboc",
     "Peniel": "Fanuel",
     "Penuel": "Fanuel",
-    "Succoth": "Socoth",
+    "Succoth": [
+      "Socoth",
+      "Socot"
+    ],
     "Ephrath": "Efrata",
     "Eder": "Torre do rebanho",
     "Kiriath-arba": [
@@ -1125,6 +1160,51 @@
       "Eufrates",
       "rio"
     ],
-    "Gaash": "monte Gaas"
+    "Gaash": "monte Gaas",
+    "Bezek": "Bezec",
+    "Zephath": "Safat",
+    "Ashkelon": "Ascalon",
+    "Acco": "Aço",
+    "Bochim": "lugar dos Chorosos",
+    "Timnath-heres": "Tamnatsare",
+    "Mount Lebanon": "monte Líbano",
+    "Mount Baalhermon": "monte de Baal-Hermon",
+    "Lebo-hamath": "entrada de Emat",
+    "Seirah": "Seirat",
+    "Harosheth-hagoyim": "Haroset das gentes",
+    "Kedesh-naphtali": "Cedes de Neftali",
+    "Mount Tabor": "monte Tabor",
+    "Kishon": "torrente de Cison",
+    "Zaanannim": "Senim",
+    "Meroz": "Meroz",
+    "Ophrah": "Efra",
+    "Valley of Jezreel": "vale de Jezrael",
+    "Harod": "fonte Harad",
+    "Moreh (little Hermon)": "colina de Moré",
+    "Beth-shittah": "Betseta",
+    "Abel-meholah": "Abelmehula",
+    "Tabbath": "Tebat",
+    "Beth-barah": "Betbera",
+    "Nobah": "Nobe",
+    "Jogbehah": "Jegbaa",
+    "Heres": "subida de Hares",
+    "Beth-millo": "casa de Melo",
+    "Beer": "Bera",
+    "Diviners' Oak": "Carvalho dos Adivinhos",
+    "Arumah": "Ruma",
+    "Shechem (tower)": "torre de Siquém",
+    "Mount Zalmon": "monte Selmon",
+    "Thebez": "Tebes",
+    "Shamir": "Samir",
+    "Havvoth-jair": "Havot Jair",
+    "Kamon": "Camon",
+    "Tob": "terra de Tob",
+    "Arnon": "Arnon",
+    "Jahaz": "Jasa",
+    "Aroer": "Aroer",
+    "Minnith": "Menit",
+    "Abel-keramim": "Abel-Keramin",
+    "Pirathon": "Faraton",
+    "Mizpah": "Masfa"
   }
 }

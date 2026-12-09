@@ -1,0 +1,163 @@
+{
+  "id": "JDG.11.1",
+  "quando": {
+    "ano": -1151,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Deliverance by Jephthah"
+  },
+  "lugares": [
+    {
+      "nome": "terra de Tob",
+      "versos": [
+        "11:3",
+        "11:5"
+      ],
+      "ident": "Et Tayibeh",
+      "lat": 32.563333,
+      "lon": 36.243889,
+      "fonte": "openbible:Tob"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "11:5",
+        "11:7",
+        "11:8",
+        "11:9",
+        "11:10",
+        "11:11"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Masfa",
+      "versos": [
+        "11:11"
+      ],
+      "ident": "Jel‘ad",
+      "lat": 32.118511,
+      "lon": 35.77702,
+      "fonte": "openbible:Mizpah 1"
+    },
+    {
+      "nome": "Arnon",
+      "versos": [
+        "11:13",
+        "11:18",
+        "11:22",
+        "11:26"
+      ],
+      "ident": "Wadi Mujib",
+      "lat": 31.465833,
+      "lon": 35.573333,
+      "fonte": "openbible:Arnon"
+    },
+    {
+      "nome": "Jaboc",
+      "versos": [
+        "11:13",
+        "11:22"
+      ],
+      "ident": "Zarqa River",
+      "lat": 32.11525,
+      "lon": 35.543056,
+      "fonte": "openbible:Jabbok"
+    },
+    {
+      "nome": "Cades",
+      "versos": [
+        "11:16",
+        "11:17"
+      ],
+      "ident": "Ain el Qudeirat",
+      "lat": 30.648333,
+      "lon": 34.422222,
+      "fonte": "openbible:Kadesh-barnea"
+    },
+    {
+      "nome": "Hesebon",
+      "versos": [
+        "11:19",
+        "11:26"
+      ],
+      "ident": "Tell Hesban",
+      "lat": 31.800811,
+      "lon": 35.809062,
+      "fonte": "openbible:Heshbon"
+    },
+    {
+      "nome": "Jasa",
+      "versos": [
+        "11:20"
+      ],
+      "ident": "Khirbet el Medeiyineh",
+      "lat": 31.588347,
+      "lon": 35.907928,
+      "fonte": "openbible:Jahaz"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jefté",
+      "versos": [
+        "11:1",
+        "11:2",
+        "11:3",
+        "11:5",
+        "11:6",
+        "11:7",
+        "11:8",
+        "11:9",
+        "11:10",
+        "11:11",
+        "11:12",
+        "11:13",
+        "11:14",
+        "11:15",
+        "11:28"
+      ],
+      "resumo": "Homem valente que livrou Israel da opressão dos amonitas e julgou Israel seis anos (12,7).",
+      "original": "a “mighty man of valour” who delivered Israel from the oppression of the Ammonites (Judg. 11:1-33), and judged Israel six years (12:7)",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jephthah"
+    },
+    {
+      "nome": "Camos",
+      "versos": [
+        "11:24"
+      ],
+      "resumo": "Deus dos moabitas. Na \"Pedra Moabita\", o rei Mesa atribui-lhe as vitórias sobre o rei de Israel.",
+      "original": "On the “Moabite Stone” (q.v.), Mesha (2 Kings 3:5) ascribes his victories over the king of Israel to this god",
+      "origem": "ia+fonte",
+      "fonte": "easton:Chemosh"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A terra de Tob",
+      "texto": "A terra de Tob, para onde Jefté fugiu, ficava a leste do Jordão, no limite norte da Pereia, entre a Síria e a terra de Amon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Tob, The land of",
+      "original": "It was on the northern boundary of Perea, between Syria and the land of Ammon (2 Sam. 10:6, 8)."
+    },
+    {
+      "titulo": "Um exército à sua custa",
+      "texto": "Josefo diz que Jefté era poderoso tanto pela virtude do pai como pelo exército que mantinha à sua custa, pagando o soldo a todos os que vinham ter com ele.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.8",
+      "original": "on account of that army which he maintained at his own expenses, was a potent man"
+    },
+    {
+      "titulo": "Jasa",
+      "texto": "Em Jasa se travou a batalha decisiva em que Seon foi completamente derrotado e o seu território passou para Israel.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jahaz",
+      "original": "Here was fought the decisive battle in which Sihon (q.v.) was completely routed"
+    }
+  ],
+  "revisado": false
+}

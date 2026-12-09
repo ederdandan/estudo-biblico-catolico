@@ -1,0 +1,55 @@
+{
+  "id": "JDG.2.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Galgala",
+      "versos": [
+        "2:1"
+      ],
+      "ident": "Khirbet el Mefjir",
+      "lat": 31.881883,
+      "lon": 35.459969,
+      "fonte": "openbible:Gilgal 1"
+    },
+    {
+      "nome": "lugar dos Chorosos",
+      "versos": [
+        "2:1",
+        "2:5"
+      ],
+      "ident": "another name for Bethel 1",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bochim"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "2:1"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [],
+  "curiosidades": [
+    {
+      "titulo": "O lugar dos Chorosos",
+      "texto": "O nome hebraico do lugar, Boquim, quer dizer \"os que choram\". Ficava provavelmente na cabeceira de um dos vales entre Galgala e Silo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bochim",
+      "original": "It lay probably at the head of one of the valleys between Gilgal and Shiloh."
+    },
+    {
+      "titulo": "A advertência",
+      "texto": "Josefo conta que os israelitas, entregues à lavoura e à riqueza, deixaram de combater, e que Deus lhes lembrou que tinham poupado os cananeus contra as suas ordens.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.2.7",
+      "original": "put them in mind, first, how, contrary to his directions, they had spared the Canaanites"
+    }
+  ],
+  "revisado": false
+}

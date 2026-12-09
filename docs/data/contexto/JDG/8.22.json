@@ -1,0 +1,80 @@
+{
+  "id": "JDG.8.22",
+  "quando": {
+    "ano": -1250,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à libertação por Gedeão (8,22-28); o Theographic põe a usurpação de Abimelec, que se prepara a partir de 8,29, em c. 1217 a.C.",
+    "fonte": "theographic:event/Deliverance by Gideon"
+  },
+  "lugares": [
+    {
+      "nome": "Efra",
+      "versos": [
+        "8:27",
+        "8:32"
+      ],
+      "ident": "Afula",
+      "lat": 32.6057,
+      "lon": 35.29,
+      "fonte": "openbible:Ophrah 2"
+    },
+    {
+      "nome": "Siquem",
+      "versos": [
+        "8:31"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gedeão",
+      "versos": [
+        "8:22",
+        "8:23",
+        "8:24",
+        "8:27",
+        "8:28",
+        "8:29",
+        "8:30",
+        "8:32",
+        "8:33",
+        "8:35"
+      ],
+      "resumo": "Depois da vitória a terra teve paz quarenta anos. Gedeão morreu em boa velhice e foi sepultado no sepulcro dos pais.",
+      "original": "The land had now rest for forty years. Gideon died in a good old age, and was buried in the sepulchre of his fathers.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gideon"
+    },
+    {
+      "nome": "Abimelec",
+      "versos": [
+        "8:31"
+      ],
+      "resumo": "Filho de Gedeão, proclamado rei depois da morte do pai.",
+      "original": "A son of Gideon (Judg. 9:1), who was proclaimed king after the death of his father",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abimelech 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O éfode",
+      "texto": "O éfode era uma veste sagrada, usada primeiro pelo sumo sacerdote e depois também pelos sacerdotes comuns.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ephod",
+      "original": "Something girt, a sacred vestment worn originally by the high priest (Ex. 28:4), afterwards by the ordinary priest"
+    },
+    {
+      "titulo": "Druma",
+      "texto": "Josefo dá o nome da mulher secundária de Gedeão, mãe de Abimelec: chamava-se Druma.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.1",
+      "original": "by his concubine Drumah, whose name was Abimelech"
+    }
+  ],
+  "revisado": false
+}

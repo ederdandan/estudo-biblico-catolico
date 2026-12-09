@@ -1,0 +1,191 @@
+{
+  "id": "JDG.9.22",
+  "quando": {
+    "ano": -1217,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Usurpation by Abimelech"
+  },
+  "lugares": [
+    {
+      "nome": "Siquém",
+      "versos": [
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27",
+        "9:28",
+        "9:31",
+        "9:34",
+        "9:39",
+        "9:40",
+        "9:41",
+        "9:42",
+        "9:44",
+        "9:46",
+        "9:47",
+        "9:49",
+        "9:57"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Carvalho dos Adivinhos",
+      "versos": [
+        "9:37"
+      ],
+      "ident": "within 200 m of Shechem",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Diviners’ Oak"
+    },
+    {
+      "nome": "Ruma",
+      "versos": [
+        "9:41"
+      ],
+      "ident": "Khirbet Urmah",
+      "lat": 32.147556,
+      "lon": 35.321583,
+      "fonte": "openbible:Arumah"
+    },
+    {
+      "nome": "torre de Siquém",
+      "versos": [
+        "9:46",
+        "9:47",
+        "9:49"
+      ],
+      "ident": "in Shechem",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Tower of Shechem"
+    },
+    {
+      "nome": "monte Selmon",
+      "versos": [
+        "9:48"
+      ],
+      "ident": "another name for Mount Ebal",
+      "lat": 32.234,
+      "lon": 35.2733,
+      "fonte": "openbible:Mount Zalmon"
+    },
+    {
+      "nome": "Tebes",
+      "versos": [
+        "9:50"
+      ],
+      "ident": "Tubas",
+      "lat": 32.322222,
+      "lon": 35.368611,
+      "fonte": "openbible:Thebez"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gaal",
+      "versos": [
+        "9:26",
+        "9:28",
+        "9:30",
+        "9:31",
+        "9:35",
+        "9:36",
+        "9:37",
+        "9:39",
+        "9:41"
+      ],
+      "resumo": "Filho de Obed. Os de Siquém, descontentes com Abimelec, puseram nele a sua confiança; chefiou a revolta e saiu com eles contra Abimelec, mas foi vencido.",
+      "original": "the son of Ebed, in whom the Shechemites “placed their confidence” when they became discontented with Abimelech. He headed the revolution",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gaal"
+    },
+    {
+      "nome": "Zebul",
+      "versos": [
+        "9:28",
+        "9:30",
+        "9:36",
+        "9:38",
+        "9:41"
+      ],
+      "resumo": "Governador de Siquém em nome de Abimelec.",
+      "original": "the governor of Shechem under Abimelech",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebul"
+    },
+    {
+      "nome": "Abimelec",
+      "versos": [
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:27",
+        "9:28",
+        "9:29",
+        "9:31",
+        "9:34",
+        "9:35",
+        "9:38",
+        "9:39",
+        "9:40",
+        "9:41",
+        "9:42",
+        "9:44",
+        "9:45",
+        "9:47",
+        "9:48",
+        "9:49",
+        "9:50",
+        "9:52",
+        "9:53",
+        "9:55",
+        "9:56"
+      ],
+      "resumo": "Quando atacava Tebes, que se tinha revoltado, foi ferido de morte na cabeça por uma mó que uma mulher lançou do alto do muro.",
+      "original": "When engaged in reducing the town of Thebez, which had revolted, he was struck mortally on his head by a mill-stone, thrown by the hand of a woman from the wall above.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abimelech 3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A mó",
+      "texto": "Cada família tinha o seu moinho de mão, de duas pedras redondas; foi com a pedra de cima, a que gira, que a mulher de Tebes partiu o crânio a Abimelec.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mill",
+      "original": "It was with the upper stone of a hand-mill that “a certain woman” at Thebez broke Abimelech’s skull"
+    },
+    {
+      "titulo": "O Carvalho dos Adivinhos",
+      "texto": "O nome quer dizer propriamente \"dos adivinhos\" ou \"dos feiticeiros\". Pode ser o carvalho de Siquém junto do qual Abrão armou a tenda.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Meonenim",
+      "original": "This may be the oak at Shechem under which Abram pitched his tent"
+    },
+    {
+      "titulo": "No tempo da vindima",
+      "texto": "Josefo conta que os de Siquém tinham medo de sair a vindimar por causa de Abimelec e pediram a Gaal, que chegara com homens armados, que os guardasse durante a vindima.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.3",
+      "original": "the Shechemites desired that he would allow them a guard during their vintage"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Tebes fica a 14,6 km de Siquém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Thebez",
+        "openbible:Shechem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

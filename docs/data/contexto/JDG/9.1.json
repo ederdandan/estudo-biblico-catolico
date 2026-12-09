@@ -1,0 +1,144 @@
+{
+  "id": "JDG.9.1",
+  "quando": {
+    "ano": -1217,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Usurpation by Abimelech"
+  },
+  "lugares": [
+    {
+      "nome": "Siquém",
+      "versos": [
+        "9:1",
+        "9:2",
+        "9:3",
+        "9:6",
+        "9:7",
+        "9:18",
+        "9:20"
+      ],
+      "ident": "Tell Balatah",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Shechem"
+    },
+    {
+      "nome": "Efra",
+      "versos": [
+        "9:5"
+      ],
+      "ident": "Afula",
+      "lat": 32.6057,
+      "lon": 35.29,
+      "fonte": "openbible:Ophrah 2"
+    },
+    {
+      "nome": "casa de Melo",
+      "versos": [
+        "9:6",
+        "9:20"
+      ],
+      "ident": "in Shechem",
+      "lat": 32.213611,
+      "lon": 35.281944,
+      "fonte": "openbible:Beth-millo"
+    },
+    {
+      "nome": "monte Garizim",
+      "versos": [
+        "9:7"
+      ],
+      "ident": "Mount Gerizim",
+      "lat": 32.199444,
+      "lon": 35.272778,
+      "fonte": "openbible:Mount Gerizim"
+    },
+    {
+      "nome": "Líbano",
+      "versos": [
+        "9:15"
+      ],
+      "ident": "Lebanon",
+      "lat": 33.54,
+      "lon": 35.583611,
+      "fonte": "openbible:Lebanon"
+    },
+    {
+      "nome": "Bera",
+      "versos": [
+        "9:21"
+      ],
+      "ident": "another name for Beer-elim",
+      "lat": 31.571944,
+      "lon": 35.893333,
+      "fonte": "openbible:Beer 1"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abimelec",
+      "versos": [
+        "9:1",
+        "9:3",
+        "9:4",
+        "9:6",
+        "9:16",
+        "9:18",
+        "9:19",
+        "9:20",
+        "9:21"
+      ],
+      "resumo": "Um dos seus primeiros atos foi matar os irmãos, setenta, \"sobre uma só pedra\", em Efra; só escapou Joatão.",
+      "original": "One of his first acts was to murder his brothers, seventy in number, “on one stone,” at Ophrah. Only one named Jotham escaped.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abimelech 3"
+    },
+    {
+      "nome": "Joatão",
+      "versos": [
+        "9:5",
+        "9:7",
+        "9:21"
+      ],
+      "resumo": "O mais novo dos setenta filhos de Gedeão; escapou quando os outros foram mortos por ordem de Abimelec.",
+      "original": "The youngest of Gideon’s seventy sons. He escaped when the rest were put to death by the order of Abimelech",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jotham 1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A primeira parábola",
+      "texto": "Do alto do monte Garizim, Joatão protestou contra a eleição de Abimelec com a mais antiga das parábolas, a do espinheiro feito rei.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jotham 1",
+      "original": "from one of the heights of Mount Gerizim he protested against their doing so in the earliest parable, that of the bramble-king"
+    },
+    {
+      "titulo": "Baalberit",
+      "texto": "Baalberit, de cujo templo saiu a prata dada a Abimelec (9,4), quer dizer \"senhor da aliança\"; era o deus adorado em Siquém depois da morte de Gedeão. Em 9,46 é chamado só \"deus Berit\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baal-berith",
+      "original": "Covenant lord, the name of the god worshipped in Shechem after the death of Gideon (Judg. 8:33; 9:4)."
+    },
+    {
+      "titulo": "Numa festa",
+      "texto": "Josefo diz que Joatão falou num dia de festa pública em Siquém, com todo o povo reunido, e que depois viveu escondido nas montanhas três anos, por medo de Abimelec.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.7.2",
+      "original": "lived privately in the mountains for three years, out of fear of Abimelech"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte Garizim fica a 1,8 km de Siquém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Gerizim",
+        "openbible:Shechem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

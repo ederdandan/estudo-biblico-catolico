@@ -1,0 +1,158 @@
+{
+  "id": "JDG.8.1",
+  "quando": {
+    "ano": -1250,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Deliverance by Gideon"
+  },
+  "lugares": [
+    {
+      "nome": "Jordão",
+      "versos": [
+        "8:4"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    },
+    {
+      "nome": "Socot",
+      "versos": [
+        "8:5",
+        "8:6",
+        "8:8",
+        "8:14",
+        "8:15",
+        "8:16"
+      ],
+      "ident": "Tell Deir Alla",
+      "lat": 32.1966,
+      "lon": 35.62118,
+      "fonte": "openbible:Succoth 1"
+    },
+    {
+      "nome": "Fanuel",
+      "versos": [
+        "8:8",
+        "8:9",
+        "8:17"
+      ],
+      "ident": "Tell edh Dhahab esh Sherqiyeh",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Penuel"
+    },
+    {
+      "nome": "Nobe",
+      "versos": [
+        "8:11"
+      ],
+      "ident": "another name for Kenath",
+      "lat": 32.75616,
+      "lon": 36.61899,
+      "fonte": "openbible:Nobah 1"
+    },
+    {
+      "nome": "Jegbaa",
+      "versos": [
+        "8:11"
+      ],
+      "ident": "Khirbet Jubeiha",
+      "lat": 32.013531,
+      "lon": 35.855751,
+      "fonte": "openbible:Jogbehah"
+    },
+    {
+      "nome": "Tabor",
+      "versos": [
+        "8:18"
+      ],
+      "ident": "Jebel et Tur",
+      "lat": 32.68625,
+      "lon": 35.392917,
+      "fonte": "openbible:Mount Tabor"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Zebee",
+      "versos": [
+        "8:5",
+        "8:6",
+        "8:7",
+        "8:10",
+        "8:12",
+        "8:15",
+        "8:18",
+        "8:21"
+      ],
+      "resumo": "Um dos dois reis que conduziram o enorme exército dos madianitas. O nome quer dizer \"matador\" ou \"sacrifício\".",
+      "original": "Man-killer, or sacrifice, one of the two kings who led the vast host of the Midianites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zebah"
+    },
+    {
+      "nome": "Salmana",
+      "versos": [
+        "8:5",
+        "8:6",
+        "8:7",
+        "8:10",
+        "8:12",
+        "8:15",
+        "8:18",
+        "8:21"
+      ],
+      "resumo": "Um dos dois reis de Madian que o Senhor entregou nas mãos de Gedeão.",
+      "original": "One of the two kings of Midian whom the “Lord delivered” into the hands of Gideon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zalmunna"
+    },
+    {
+      "nome": "Jeter",
+      "versos": [
+        "8:20"
+      ],
+      "resumo": "O mais velho dos setenta filhos de Gedeão.",
+      "original": "The oldest of Gideon’s seventy sons (Judg. 8:20).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jether 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A queixa de Efraim",
+      "texto": "Josefo diz que Gedeão, ao acalmar os de Efraim, fez mais bem aos hebreus do que com a vitória sobre os inimigos, porque os livrou de uma guerra civil.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.6.6",
+      "original": "by this method of cooling their passions, he brought more advantage to the Hebrews, than by the success he had against these enemies"
+    },
+    {
+      "titulo": "Socot",
+      "texto": "Socot ficava a leste do Jordão, ao norte do Jaboc. Ali Jacob, ao voltar da Mesopotâmia, construiu uma casa e cabanas para o gado (Gn 33,17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Succoth 2",
+      "original": "Here Jacob (Gen. 32:17, 30; 33:17), on his return from Padan-aram after his interview with Esau, built a house for himself and made booths for his cattle."
+    },
+    {
+      "titulo": "Fanuel",
+      "texto": "Fanuel quer dizer \"rosto de Deus\". Ficava perto de Socot, a leste do Jordão e ao norte do Jaboc; foi ali que Jacob lutou com o anjo (Gn 32).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Penuel",
+      "original": "Face of God, a place not far from Succoth, on the east of the Jordan and north of the river Jabbok."
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Socot fica a 6,8 km de Fanuel.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Succoth 1",
+        "openbible:Penuel"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

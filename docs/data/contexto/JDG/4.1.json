@@ -1,0 +1,183 @@
+{
+  "id": "JDG.4.1",
+  "quando": {
+    "ano": -1277,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à libertação por Débora e Barac (4,4-24); o Theographic põe o início da sujeição a Jabin (4,1-3) em c. 1297 a.C.",
+    "fonte": "theographic:event/Deliverance by Barak And Deborah"
+  },
+  "lugares": [
+    {
+      "nome": "Asor",
+      "versos": [
+        "4:2",
+        "4:17"
+      ],
+      "ident": "Tel Hazor",
+      "lat": 33.018333,
+      "lon": 35.569167,
+      "fonte": "openbible:Hazor 1"
+    },
+    {
+      "nome": "Rama",
+      "versos": [
+        "4:5"
+      ],
+      "ident": "Al Ram",
+      "lat": 31.85434,
+      "lon": 35.23161,
+      "fonte": "openbible:Ramah 1"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "4:5"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Cedes de Neftali",
+      "versos": [
+        "4:6"
+      ],
+      "ident": "Khirbet Qedish",
+      "lat": 32.735,
+      "lon": 35.55555,
+      "fonte": "openbible:Kedesh-naphtali"
+    },
+    {
+      "nome": "monte Tabor",
+      "versos": [
+        "4:6",
+        "4:12",
+        "4:14"
+      ],
+      "ident": "Jebel et Tur",
+      "lat": 32.68625,
+      "lon": 35.392917,
+      "fonte": "openbible:Mount Tabor"
+    },
+    {
+      "nome": "torrente de Cison",
+      "versos": [
+        "4:7",
+        "4:13"
+      ],
+      "ident": "Kishon River",
+      "lat": 32.816667,
+      "lon": 35.033333,
+      "fonte": "openbible:Kishon"
+    },
+    {
+      "nome": "Senim",
+      "versos": [
+        "4:11"
+      ],
+      "ident": "Hanot Taggarim",
+      "lat": 32.72113,
+      "lon": 35.41064,
+      "fonte": "openbible:Zaanannim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Débora",
+      "versos": [
+        "4:4",
+        "4:5",
+        "4:9",
+        "4:10",
+        "4:14"
+      ],
+      "resumo": "Profetisa. Depois de vinte anos de sujeição a Jabin, quando o ânimo do povo parecia apagado, foi ela quem o tirou do abatimento.",
+      "original": "In this emergency Deborah roused the people from their lethargy.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Deborah 2"
+    },
+    {
+      "nome": "Barac",
+      "versos": [
+        "4:6",
+        "4:8",
+        "4:9",
+        "4:10",
+        "4:12",
+        "4:14",
+        "4:15",
+        "4:16",
+        "4:22"
+      ],
+      "resumo": "Filho de Abinoem. Débora acompanhou-o na batalha e deu o sinal do ataque, e o exército de Jabin foi completamente desbaratado.",
+      "original": "She accompanied him into the battle, and gave the signal for the little army to make the attack; in which the host of Jabin was completely routed.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Barak"
+    },
+    {
+      "nome": "Sisara",
+      "versos": [
+        "4:2",
+        "4:7",
+        "4:9",
+        "4:12",
+        "4:13",
+        "4:14",
+        "4:15",
+        "4:16",
+        "4:17",
+        "4:18",
+        "4:22"
+      ],
+      "resumo": "General do exército de Jabin, desbaratado pelo exército de Barac na planície de Esdrelon.",
+      "original": "The captain of Jabin’s army (Judg. 4:2), which was routed and destroyed by the army of Barak on the plain of Esdraelon.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sisera 1"
+    },
+    {
+      "nome": "Jael",
+      "versos": [
+        "4:17",
+        "4:18",
+        "4:21",
+        "4:22"
+      ],
+      "resumo": "Mulher de Haber Cineu. Com a mão esquerda pegou numa das grandes estacas de madeira que prendiam as cordas da tenda (o \"prego\") e com a direita no maço usado para as cravar.",
+      "original": "She then took in her left hand one of the great wooden pins (“nail”) which fastened down the cords of the tent, and in her right hand the mallet",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jael"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Abelha e relâmpago",
+      "texto": "Josefo explica que Débora, em hebraico, quer dizer \"abelha\", e Barac, \"relâmpago\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.5.2",
+      "original": "Now Barak, in the Hebrew tongue, signifies Lightning."
+    },
+    {
+      "titulo": "A forja das nações",
+      "texto": "Em hebraico, Haroset das gentes é Harosheth ha-Goim, \"a forja das nações\"; supõe-se que o nome venha de ali se fazerem os carros de ferro de Jabin.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Harosheth of the Gentiles",
+      "original": "The name in the Hebrew is Harosheth ha Gojim, i.e., “the smithy of the nations;” probably, as is supposed, so called because here Jabin’s iron war-chariots, armed with scythes, were made."
+    },
+    {
+      "titulo": "A tempestade",
+      "texto": "Josefo conta que, no meio do combate, desabou do céu uma grande tempestade de chuva e granizo, e o vento atirava a chuva ao rosto dos cananeus.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.5.4",
+      "original": "there came down from heaven a great storm, with a vast quantity of rain and hail, and the wind blew the rain in the face of the Canaanites"
+    },
+    {
+      "titulo": "O leite",
+      "texto": "O \"leite\" que Jael deu a Sisara era leite coalhado, o lében.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Sisera 1",
+      "original": "“gave him butter” (i.e., lebben, or curdled milk) “in a lordly dish.”"
+    }
+  ],
+  "revisado": false
+}

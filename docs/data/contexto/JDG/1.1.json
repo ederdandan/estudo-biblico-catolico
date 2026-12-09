@@ -1,0 +1,146 @@
+{
+  "id": "JDG.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Bezec",
+      "versos": [
+        "1:4",
+        "1:5"
+      ],
+      "ident": "another name for Bezek 2",
+      "lat": 32.36884,
+      "lon": 35.39736,
+      "fonte": "openbible:Bezek 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "1:7",
+        "1:8",
+        "1:21"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Hebron",
+      "versos": [
+        "1:10",
+        "1:20"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Safat",
+      "versos": [
+        "1:17"
+      ],
+      "ident": "another name for Hormah",
+      "lat": 31.212285,
+      "lon": 34.958277,
+      "fonte": "openbible:Zephath"
+    },
+    {
+      "nome": "Ascalon",
+      "versos": [
+        "1:18"
+      ],
+      "ident": "Tel Ashkelon",
+      "lat": 31.663889,
+      "lon": 34.545833,
+      "fonte": "openbible:Ashkelon"
+    },
+    {
+      "nome": "Betel",
+      "versos": [
+        "1:22",
+        "1:23"
+      ],
+      "ident": "Beitin",
+      "lat": 31.922778,
+      "lon": 35.241389,
+      "fonte": "openbible:Bethel 1"
+    },
+    {
+      "nome": "Luza",
+      "versos": [
+        "1:26"
+      ],
+      "ident": "Luweizeh",
+      "lat": 33.46028,
+      "lon": 35.53556,
+      "fonte": "openbible:Luz 2"
+    },
+    {
+      "nome": "Aço",
+      "versos": [
+        "1:31"
+      ],
+      "ident": "Tel Akko",
+      "lat": 32.921111,
+      "lon": 35.088333,
+      "fonte": "openbible:Acco"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Adonibezec",
+      "versos": [
+        "1:5",
+        "1:6",
+        "1:7"
+      ],
+      "resumo": "Chefe dos cananeus em Bezec. Josefo conta que, já preso e mutilado, reconheceu que tinha feito o mesmo a setenta e dois reis.",
+      "original": "I have not been ashamed to do the same to seventy-two kings",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.2.2"
+    },
+    {
+      "nome": "Otoniel",
+      "versos": [
+        "1:13"
+      ],
+      "resumo": "Primeiro dos juízes. Ganhou por mulher Axa, filha de Caleb, como prémio da sua bravura ao conduzir a expedição que tomou Dabir.",
+      "original": "He gained her hand as a reward for his bravery in leading a successful expedition against Debir (q.v.).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Othniel"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Senhor de Bezec",
+      "texto": "Josefo explica que Adonibezec quer dizer \"senhor de Bezec\", porque Adoni, em hebraico, significa \"senhor\".",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.2.2",
+      "original": "which name denotes the Lord of Bezek, for Adoni in the Hebrew tongue signifies Lord"
+    },
+    {
+      "titulo": "Safat",
+      "texto": "Safat quer dizer \"farol\" ou \"torre de vigia\"; era uma cidade cananeia, chamada também Horma (1,17).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zephath",
+      "original": "Beacon; watch-tower, a Canaanite town; called also Hormah (q.v.), Judg. 1:17."
+    },
+    {
+      "titulo": "Ascalon",
+      "texto": "Ascalon, uma das cinco cidades dos filisteus, ficava à beira do Mediterrâneo, cerca de 12 milhas (uns 19 km) ao norte de Gaza.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ashkelon",
+      "original": "It stood on the shore of the Mediterranean, 12 miles north of Gaza."
+    },
+    {
+      "titulo": "Aço",
+      "texto": "Aço era cidade e porto da Fenícia, no território de Aser, mas a tribo nunca a chegou a possuir (1,31).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Accho",
+      "original": "a town and harbour of Phoenicia, in the tribe of Asher, but never acquired by them (Judg. 1:31)"
+    }
+  ],
+  "revisado": false
+}

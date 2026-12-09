@@ -1,0 +1,112 @@
+{
+  "id": "JDG.11.29",
+  "quando": {
+    "ano": -1151,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada.",
+    "fonte": "theographic:event/Deliverance by Jephthah"
+  },
+  "lugares": [
+    {
+      "nome": "Masfa",
+      "versos": [
+        "11:29",
+        "11:34"
+      ],
+      "ident": "Jel‘ad",
+      "lat": 32.118511,
+      "lon": 35.77702,
+      "fonte": "openbible:Mizpah 1"
+    },
+    {
+      "nome": "Galaad",
+      "versos": [
+        "11:29"
+      ],
+      "ident": "Gilead 1",
+      "lat": 32.187016,
+      "lon": 35.69211,
+      "fonte": "openbible:Gilead 1"
+    },
+    {
+      "nome": "Aroer",
+      "versos": [
+        "11:33"
+      ],
+      "ident": "Khirbet Udena",
+      "lat": 31.97016,
+      "lon": 35.871319,
+      "fonte": "openbible:Aroer 2"
+    },
+    {
+      "nome": "Menit",
+      "versos": [
+        "11:33"
+      ],
+      "ident": "Umm el Hanafish",
+      "lat": 31.820214,
+      "lon": 35.874681,
+      "fonte": "openbible:Minnith"
+    },
+    {
+      "nome": "Abel-Keramin",
+      "versos": [
+        "11:33"
+      ],
+      "ident": "Sahab",
+      "lat": 31.87561,
+      "lon": 36.00486,
+      "fonte": "openbible:Abel-keramim"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jefté",
+      "versos": [
+        "11:29",
+        "11:30",
+        "11:32",
+        "11:34",
+        "11:40"
+      ],
+      "resumo": "Derrotou por completo os amonitas, de Aroer até Menit, vinte cidades, e até Abel-Keramin (11,33).",
+      "original": "The defeat of the Ammonites was complete.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jephthah"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Masfa de Galaad",
+      "texto": "Masfa era a cidade de Galaad onde Jefté morava e onde assumiu o comando de Israel num tempo de perigo para todo o povo.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mizpah 2",
+      "original": "A town in Gilead, where Jephthah resided, and where he assumed the command of the Israelites in a time of national danger."
+    },
+    {
+      "titulo": "Aroer",
+      "texto": "Esta Aroer era uma das cidades construídas pela tribo de Gad, \"defronte de Rabá\", a capital dos amonitas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Aroer 2",
+      "original": "One of the towns built by the tribe of Gad (Num. 32:34) “before Rabbah” (Josh. 13:25), the Ammonite capital."
+    },
+    {
+      "titulo": "Menit",
+      "texto": "Menit era uma cidade amonita; Ezequiel (27,17) fala do trigo de Menit vendido em Tiro.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Minnith",
+      "original": "an Ammonitish town (Judg. 11:33) from which wheat was exported to Tyre (Ezek. 27:17)"
+    },
+    {
+      "titulo": "Abel-Keramin",
+      "texto": "Abel, em hebraico, quer dizer \"prado\" ou \"planície de erva\"; Abel-Keramin era uma aldeia dos amonitas, até onde Jefté perseguiu os inimigos.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Plain 1",
+        "easton:Abel-cheramim"
+      ],
+      "original": "a “grassy plain” or “meadow.”"
+    }
+  ],
+  "revisado": false
+}

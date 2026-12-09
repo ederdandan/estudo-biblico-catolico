@@ -1,0 +1,108 @@
+{
+  "id": "JDG.6.1",
+  "quando": {
+    "ano": -1250,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se à libertação por Gedeão, a partir de 6,11; o Theographic põe o início da sujeição a Madian (6,1-10) em c. 1257 a.C.",
+    "fonte": "theographic:event/Deliverance by Gideon"
+  },
+  "lugares": [
+    {
+      "nome": "Madian",
+      "versos": [
+        "6:1",
+        "6:2",
+        "6:3",
+        "6:6",
+        "6:7",
+        "6:13",
+        "6:14",
+        "6:16"
+      ],
+      "ident": "Midian",
+      "lat": 28.4947,
+      "lon": 35.0122,
+      "fonte": "openbible:Midian"
+    },
+    {
+      "nome": "Gaza",
+      "versos": [
+        "6:4"
+      ],
+      "ident": "Tell Harube",
+      "lat": 31.504,
+      "lon": 34.4644,
+      "fonte": "openbible:Gaza"
+    },
+    {
+      "nome": "Egipto",
+      "versos": [
+        "6:8",
+        "6:9",
+        "6:13"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    },
+    {
+      "nome": "Efra",
+      "versos": [
+        "6:11",
+        "6:24"
+      ],
+      "ident": "Afula",
+      "lat": 32.6057,
+      "lon": 35.29,
+      "fonte": "openbible:Ophrah 2"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Gedeão",
+      "versos": [
+        "6:11",
+        "6:13",
+        "6:19",
+        "6:22",
+        "6:24"
+      ],
+      "resumo": "Era da família de Abiezer e da pequena povoação de Efra.",
+      "original": "He was of the family of Abiezer (Josh. 17:2; 1 Chr. 7:18), and of the little township of Ophrah (Judg. 6:11).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gideon"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os madianitas",
+      "texto": "Os madianitas eram uma tribo árabe nómada, descendente de Madian, que habitava sobretudo o deserto ao norte da península arábica.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Midianite",
+      "original": "An Arabian tribe descended from Midian. They inhabited principally the desert north of the peninsula of Arabia."
+    },
+    {
+      "titulo": "Os povos do oriente",
+      "texto": "Os \"povos do oriente\" (6,3) são os árabes em geral, tribos nómadas.",
+      "origem": "ia+fonte",
+      "fonte": "easton:East, Children of the",
+      "original": "The Arabs as a whole, known as the Nabateans or Kedarenes, nomad tribes (Judg. 6:3, 33; 7:12; 8:10)."
+    },
+    {
+      "titulo": "No tempo da colheita",
+      "texto": "Josefo conta que os madianitas deixavam os israelitas lavrar a terra no inverno e vinham no tempo da colheita, para levar os frutos do trabalho alheio.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.6.1",
+      "original": "for the Midianites made expeditions in harvest- time, but permitted them to plough the land in winter"
+    },
+    {
+      "titulo": "O lagar em vez da eira",
+      "texto": "Segundo Josefo, Gedeão respondeu ao anjo: \"Grande sinal do favor de Deus para comigo, ser obrigado a usar este lagar em vez da eira!\"",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 5.6.2",
+      "original": "A mighty indication of God's favor to me, that I am forced to use this wine-press instead of a thrashing-floor!"
+    }
+  ],
+  "revisado": false
+}
