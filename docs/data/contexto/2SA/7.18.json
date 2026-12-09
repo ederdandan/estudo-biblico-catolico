@@ -1,0 +1,45 @@
+{
+  "id": "2SA.7.18",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "7:23"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Davide",
+      "versos": [
+        "7:18",
+        "7:20",
+        "7:26"
+      ],
+      "resumo": "Josefo diz que Davide se prostrou diante da arca e deu graças a Deus por o ter tirado do ofício de pastor para tão grande dignidade e glória.",
+      "original": "as well for those that he had already bestowed upon him in raising him from a low state, and from the employment of a shepherd, to so great dignity of dominion and glory",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um hino",
+      "texto": "Josefo diz que, acabada a oração, Davide cantou um hino de louvor a Deus e foi-se embora.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.4",
+      "original": "and had sung a hymn of praise to God, he went his way"
+    }
+  ],
+  "revisado": false
+}

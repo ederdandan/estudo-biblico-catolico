@@ -1,0 +1,171 @@
+{
+  "id": "2SA.5.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "5:1",
+        "5:3",
+        "5:5",
+        "5:13"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "5:5",
+        "5:6",
+        "5:7",
+        "5:13",
+        "5:14"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Sião",
+      "versos": [
+        "5:7"
+      ],
+      "ident": "another name for Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Zion"
+    },
+    {
+      "nome": "Melo",
+      "versos": [
+        "5:9"
+      ],
+      "ident": "in Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Millo"
+    },
+    {
+      "nome": "Tiro",
+      "versos": [
+        "5:11"
+      ],
+      "ident": "Tyre",
+      "lat": 33.270833,
+      "lon": 35.196111,
+      "fonte": "openbible:Tyre"
+    },
+    {
+      "nome": "vale dos Refains",
+      "versos": [
+        "5:18",
+        "5:22"
+      ],
+      "ident": "Valley of Rephaim",
+      "lat": 31.763203,
+      "lon": 35.219122,
+      "fonte": "openbible:Valley of Rephaim"
+    },
+    {
+      "nome": "Baal Farasim",
+      "versos": [
+        "5:20"
+      ],
+      "ident": "Ez Zuhur",
+      "lat": 31.741854,
+      "lon": 35.183317,
+      "fonte": "openbible:Baal-perazim"
+    },
+    {
+      "nome": "Gezer",
+      "versos": [
+        "5:25"
+      ],
+      "ident": "Tel Gezer",
+      "lat": 31.859167,
+      "lon": 34.919167,
+      "fonte": "openbible:Gezer"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Davide",
+      "versos": [
+        "5:1",
+        "5:3",
+        "5:4",
+        "5:6",
+        "5:7",
+        "5:8",
+        "5:9",
+        "5:10",
+        "5:11",
+        "5:12",
+        "5:13",
+        "5:17",
+        "5:19",
+        "5:20",
+        "5:21",
+        "5:23",
+        "5:25"
+      ],
+      "resumo": "Josefo diz que reinou sete anos e seis meses só sobre a tribo de Judá, em Hebron, e depois escolheu Jerusalém para cidade real.",
+      "original": "but for the time that he reigned over the tribe of Judah only in Hebron, it was seven years and six months",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.3.2"
+    },
+    {
+      "nome": "Hiram",
+      "versos": [
+        "5:11"
+      ],
+      "resumo": "Rei de Tiro. Fez aliança com Davide e ajudou-o a construir o palácio, mandando-lhe bons operários e cedros e abetos do Líbano. Mais tarde ajudou também Salomão a construir o templo.",
+      "original": "He entered into an alliance with David, and assisted him in building his palace by sending him able workmen, and also cedar-trees and fir-trees from Lebanon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hiram 2"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Os cegos e os coxos",
+      "texto": "Josefo diz que os jebuseus puseram sobre a muralha os cegos, os coxos e os aleijados, para zombar do rei, dizendo que até os coxos o impediriam de entrar.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.3.1",
+      "original": "placed the blind, and the lame, and all their maimed persons, upon the wall, in way of derision of the king"
+    },
+    {
+      "titulo": "Sião",
+      "texto": "Era uma das colinas sobre as quais Jerusalém foi construída, a do sudeste. Quando Davide a tomou aos jebuseus, construiu nela uma cidadela e um palácio, e ela passou a ser a \"cidade de Davide\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zion",
+      "original": "When David took it from the Jebusites (Josh. 15:63; 2 Sam. 5:7) he built on it a citadel and a palace, and it became “the city of David”"
+    },
+    {
+      "titulo": "Melo",
+      "texto": "Provavelmente o nome cananeu de uma fortificação de muros cheios de terra e pedras, que protegia Jerusalém pelo norte. Já existia quando Davide conquistou a cidade.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Millo 1",
+      "original": "Probably the Canaanite name of some fortification, consisting of walls filled in with earth and stones"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Baal Farasim fica a 6,2 km de Jerusalém.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Baal-perazim",
+        "openbible:Jerusalem"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

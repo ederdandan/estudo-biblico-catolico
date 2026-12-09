@@ -646,7 +646,10 @@
       "Dagão",
       "Dagon"
     ],
-    "Micah": "Micas",
+    "Micah": [
+      "Micas",
+      "Mica"
+    ],
     "Jonathan": [
       "Jonatan",
       "Jónatas"
@@ -674,7 +677,10 @@
     "Aphiah": "Afia",
     "Saul": "Saul",
     "Matri": "Metri",
-    "Nahash": "Naás",
+    "Nahash": [
+      "Naás",
+      "Naas"
+    ],
     "Bedan": "Badan",
     "Ahitub": "Aquitob",
     "Ichabod": "Icabod",
@@ -699,12 +705,38 @@
     "Achish": "Aquis",
     "Nabal": "Nabal",
     "Abigail": "Abigail",
-    "Phaltiel": "Falti",
+    "Phaltiel": [
+      "Falti",
+      "Faltiel"
+    ],
     "Abishai": "Abisai",
     "Zeruiah": "Sarvia",
     "Joab": "Joab",
     "Maachah": "Maoque",
-    "Malchi-shua": "Melquisua"
+    "Malchi-shua": "Melquisua",
+    "Ish-bosheth": "Isboset",
+    "Asahel": "Asael",
+    "Amnon": "Amnon",
+    "Absalom": "Absalão",
+    "Adonijah": "Adonias",
+    "Rizpah": "Resfa",
+    "Baanah": "Baana",
+    "Rechab": "Recab",
+    "Mephibosheth": "Mifiboset",
+    "Hiram": "Hiram",
+    "Uzzah": "Oza",
+    "Hadarezer": "Adadezer",
+    "Toi": "Tou",
+    "Joram": "Jorão",
+    "Zadok": "Sadoc",
+    "Benaiah": "Banaias",
+    "Shavsha": "Saraias",
+    "Ziba": "Siba",
+    "Hanun": "Hanon",
+    "Shobach": "Sobac",
+    "Bathsheba": "Betsabé",
+    "Eliam": "Elião",
+    "Jerubbesheth": "Jerobaal"
   },
   "lugares": {
     "Abilene": "Abilina",
@@ -1196,7 +1228,10 @@
     "Azekah": "Azeca",
     "Makkedah": "Maceda",
     "Libnah": "Lebna",
-    "Gezer": "Gazer",
+    "Gezer": [
+      "Gazer",
+      "Gezer"
+    ],
     "Eglon": "Eglon",
     "Debir": "Dabir",
     "Kadesh-barnea": "Cadesbarne",
@@ -1374,6 +1409,24 @@
     "Jattir": "Jeter",
     "Eshtemoa": "Estamo",
     "Beth-shan": "Betsan",
-    "Bethel (of Judah)": "Betel"
+    "Bethel (of Judah)": "Betel",
+    "Helkath-hazzurim": "Campo dos valentes de Gabaon",
+    "Ammah": "outeiro do aqueduto",
+    "Geshur": "Gessur",
+    "Bahurim": "Baurim",
+    "Sirah": "cisterna de Sira",
+    "Gittaim": "Getaim",
+    "Millo": "Melo",
+    "Valley of Rephaim": "vale dos Refains",
+    "Baal-perazim": "Baal Farasim",
+    "Betah": "Bete",
+    "Tibhath": "Bete",
+    "Hamath": "Emat",
+    "Valley of Salt": "vale das Salinas",
+    "Lo-debar": "Lodabar",
+    "Maacah": "Maaca",
+    "Helam": "Helam",
+    "Rabbah": "Raba",
+    "City of David": "cidade de Davide"
   }
 }

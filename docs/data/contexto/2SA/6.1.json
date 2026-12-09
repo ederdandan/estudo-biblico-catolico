@@ -1,0 +1,86 @@
+{
+  "id": "2SA.6.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "cidade de Davide",
+      "versos": [
+        "6:10",
+        "6:12",
+        "6:16"
+      ],
+      "ident": "City of David",
+      "lat": 31.773611,
+      "lon": 35.235556,
+      "fonte": "openbible:City of David"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Abinadab",
+      "versos": [
+        "6:3",
+        "6:4"
+      ],
+      "resumo": "Levita em cuja casa foi depositada a arca da aliança quando voltou da terra dos filisteus. Ali ficou vinte anos, até que Davide a levou (1Sm 7,1-2).",
+      "original": "in whose house the ark of the covenant was deposited after having been brought back from the land of the Philistines",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abinadab 1"
+    },
+    {
+      "nome": "Oza",
+      "versos": [
+        "6:3",
+        "6:6",
+        "6:7",
+        "6:8"
+      ],
+      "resumo": "Filho de Abinadab. Com o irmão Ahio conduzia o carro em que ia a arca quando Davide a quis levar para Jerusalém.",
+      "original": "He with his brother Ahio drove the cart on which the ark was placed when David sought to bring it up to Jerusalem.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uzzah"
+    },
+    {
+      "nome": "Micol",
+      "versos": [
+        "6:16",
+        "6:20",
+        "6:21",
+        "6:23"
+      ],
+      "resumo": "No dia em que a arca foi levada para a cidade, ela viu no procedimento de Davide apenas uma humilhação desnecessária da dignidade real.",
+      "original": "In David’s conduct on that occasion she saw nothing but a needless humiliation of the royal dignity",
+      "origem": "ia+fonte",
+      "fonte": "easton:Michal"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "De pobre a invejado",
+      "texto": "Josefo diz que Obededom, de homem pobre e humilde, se tornou tão feliz que era invejado por todos os que viam a sua casa (6,11-12).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.2",
+      "original": "how he was become, of a poor man in a low estate, exceeding happy, and the object of envy to all those that saw or inquired after his house"
+    },
+    {
+      "titulo": "O banquete da arca",
+      "texto": "Josefo diz que Davide deu a homens, mulheres e crianças um pão e um bolo, outro bolo cozido na sertã e uma porção do sacrifício.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.2",
+      "original": "dealt both to the women, and the men, and the infants a loaf of bread and a cake, and another cake baked in a pan, with the portion of the sacrifice"
+    },
+    {
+      "titulo": "Castigo de Oza",
+      "texto": "O lugar onde Deus \"irrompeu\" contra Oza, quando ele pegou na arca, não ficava longe de Cariatiarim, de onde a arca vinha.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Perez-uzzah",
+      "original": "It was not far from Kirjath-jearim"
+    }
+  ],
+  "revisado": false
+}

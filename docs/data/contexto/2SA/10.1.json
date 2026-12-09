@@ -1,0 +1,183 @@
+{
+  "id": "2SA.10.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Amon",
+      "versos": [
+        "10:1",
+        "10:2",
+        "10:3",
+        "10:6",
+        "10:8",
+        "10:10",
+        "10:11",
+        "10:14",
+        "10:19"
+      ],
+      "ident": "Ammon",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Ammon"
+    },
+    {
+      "nome": "Jericó",
+      "versos": [
+        "10:5"
+      ],
+      "ident": "Tell es Sultan",
+      "lat": 31.871719,
+      "lon": 35.444564,
+      "fonte": "openbible:Jericho 1"
+    },
+    {
+      "nome": "Roob",
+      "versos": [
+        "10:6",
+        "10:8"
+      ],
+      "ident": "in the Beqaa Valley",
+      "lat": 34.008889,
+      "lon": 36.145278,
+      "fonte": "openbible:Beth-rehob"
+    },
+    {
+      "nome": "Soba",
+      "versos": [
+        "10:6",
+        "10:8"
+      ],
+      "ident": "Zobah",
+      "lat": 33.935278,
+      "lon": 36.150833,
+      "fonte": "openbible:Zobah"
+    },
+    {
+      "nome": "Maaca",
+      "versos": [
+        "10:6",
+        "10:8"
+      ],
+      "ident": "Maacah",
+      "lat": 33.258051,
+      "lon": 35.581007,
+      "fonte": "openbible:Maacah"
+    },
+    {
+      "nome": "Tob",
+      "versos": [
+        "10:6",
+        "10:8"
+      ],
+      "ident": "Et Tayibeh",
+      "lat": 32.563333,
+      "lon": 36.243889,
+      "fonte": "openbible:Tob"
+    },
+    {
+      "nome": "Helam",
+      "versos": [
+        "10:16",
+        "10:17"
+      ],
+      "ident": "Alma",
+      "lat": 32.75,
+      "lon": 36.240833,
+      "fonte": "openbible:Helam"
+    },
+    {
+      "nome": "Jordão",
+      "versos": [
+        "10:17"
+      ],
+      "ident": "Jordan River",
+      "lat": 31.761389,
+      "lon": 35.558333,
+      "fonte": "openbible:Jordan"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Naas",
+      "versos": [
+        "10:2"
+      ],
+      "resumo": "Rei dos amonitas. Josefo diz que era amigo de Davide.",
+      "original": "About this time died Nahash, the king of the Ammonites, who was a friend of David's",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.6.1"
+    },
+    {
+      "nome": "Hanon",
+      "versos": [
+        "10:1",
+        "10:2",
+        "10:3",
+        "10:4"
+      ],
+      "resumo": "Filho de Naas. Josefo diz que os príncipes amonitas o convenceram de que Davide mandara os enviados para espiar o país e as suas forças, a pretexto de o consolar.",
+      "original": "said that David had sent men to spy out the country, and what strength it had, under the pretense of humanity and kindness",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.6.1"
+    },
+    {
+      "nome": "Joab",
+      "versos": [
+        "10:7",
+        "10:9",
+        "10:13",
+        "10:14"
+      ],
+      "resumo": "Josefo diz que, vendo o inimigo em dois corpos, Joab opôs um estratagema a outro: escolheu os mais valentes contra os sírios e deu o resto ao irmão Abisai, contra os amonitas.",
+      "original": "When Joab saw this, he opposed one stratagem against another, and chose out the most hardy part of his men",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.6.2"
+    },
+    {
+      "nome": "Sobac",
+      "versos": [
+        "10:16",
+        "10:18"
+      ],
+      "resumo": "Chefe do exército de Adadezer quando este reuniu os seus vassalos e tributários de além do rio Eufrates.",
+      "original": "the “captain of the host of Hadarezer” when he mustered his vassals and tributaries from beyond “the river Euphrates”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shobach"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Mil talentos",
+      "texto": "Josefo diz que os amonitas mandaram mil talentos ao rei sírio da Mesopotâmia para que os ajudasse por esse preço.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.6.1",
+      "original": "they also sent a thousand talents to the Syrian king of Mesopotamia, and endeavored to prevail with him to assist them for that pay"
+    },
+    {
+      "titulo": "Tob e Istob",
+      "texto": "Tob era um distrito a leste do Jordão, entre a Síria e a terra de Amon. O nome Istob, que o MS usa em 10,8, quer dizer \"homem de Tob\": era um dos pequenos reinos sírios.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Tob, The land of",
+        "easton:Ishtob"
+      ],
+      "original": "Man of Tob, one of the small Syrian kingdoms which together constituted Aram"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Roob fica a 8,2 km de Soba.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Beth-rehob",
+        "openbible:Zobah"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

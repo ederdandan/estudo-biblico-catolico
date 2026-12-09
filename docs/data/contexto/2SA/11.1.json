@@ -1,0 +1,127 @@
+{
+  "id": "2SA.11.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Raba",
+      "versos": [
+        "11:1"
+      ],
+      "ident": "Amman",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Rabbah 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "11:1",
+        "11:12",
+        "11:22"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    },
+    {
+      "nome": "Tebes",
+      "versos": [
+        "11:21"
+      ],
+      "ident": "Tubas",
+      "lat": 32.322222,
+      "lon": 35.368611,
+      "fonte": "openbible:Thebez"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Betsabé",
+      "versos": [
+        "11:3"
+      ],
+      "resumo": "O nome quer dizer \"filha do juramento\" ou \"do sete\". Era filha de Elião e mulher de Urias Heteu. Depois da morte do marido casou com Davide e foi mãe de Salomão.",
+      "original": "Daughter of the oath, or of seven",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bath-sheba"
+    },
+    {
+      "nome": "Elião",
+      "versos": [
+        "11:3"
+      ],
+      "resumo": "Pai de Betsabé, mulher de Urias.",
+      "original": "The father of Bathsheba, the wife of Uriah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Eliam 1"
+    },
+    {
+      "nome": "Urias",
+      "versos": [
+        "11:3",
+        "11:6",
+        "11:7",
+        "11:8",
+        "11:9",
+        "11:10",
+        "11:11",
+        "11:12",
+        "11:14",
+        "11:15",
+        "11:16",
+        "11:17",
+        "11:21",
+        "11:24",
+        "11:26"
+      ],
+      "resumo": "Heteu, marido de Betsabé. Era um dos valentes de Davide (23,39).",
+      "original": "He was one of the band of David’s “mighty men.”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Uriah 1"
+    },
+    {
+      "nome": "Jerobaal",
+      "versos": [
+        "11:21"
+      ],
+      "resumo": "Outro nome de Gedeão. Quer dizer \"o que luta contra a vergonha\", isto é, contra o ídolo.",
+      "original": "Contender with the shame; i.e., idol, a surname also of Gideon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jerubbesheth"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Escudeiro de Joab",
+      "texto": "Josefo diz que Urias era escudeiro de Joab, e que Davide o mandou vir do cerco.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.1",
+      "original": "So the king sent for Joab's armor-bearer from the siege, who was the woman's husband, and his name was Uriah."
+    },
+    {
+      "titulo": "A pedra de Tebes",
+      "texto": "Josefo põe na boca de Davide o exemplo de Abimeleque, filho de Gedeão, que quis tomar à força a torre de Tebes e foi morto por uma grande pedra atirada por uma velha.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.2",
+      "original": "who would needs take the tower in Thebes by force, and was killed by a large stone thrown at him by an old woman"
+    },
+    {
+      "titulo": "Raba",
+      "texto": "Era a principal cidade dos amonitas, nos montes do leste, a umas 20 milhas (uns 32 km) a leste do Jordão. Pelas coordenadas do OpenBible, Raba fica a 69,0 km de Jerusalém.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Rabbah 1",
+        "openbible:Rabbah 1",
+        "openbible:Jerusalem"
+      ],
+      "original": "the chief city of the Ammonites, among the eastern hills, some 20 miles east of the Jordan"
+    }
+  ],
+  "revisado": false
+}

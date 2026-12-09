@@ -1,0 +1,50 @@
+{
+  "id": "2SA.12.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [],
+  "pessoas": [
+    {
+      "nome": "Natan",
+      "versos": [
+        "12:1",
+        "12:5",
+        "12:7",
+        "12:13",
+        "12:15"
+      ],
+      "resumo": "Josefo diz que Natan era homem bom e prudente e que, sabendo que os reis em fúria se guiam mais pela paixão do que pela justiça, escondeu primeiro as ameaças de Deus e falou ao rei com brandura.",
+      "original": "Now Nathan was a fair and prudent man; and considering that kings, when they fall into a passion, are guided more by that passion than they are by justice, he resolved to conceal the threatenings that proceeded from God",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.3"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "12:1",
+        "12:5",
+        "12:7",
+        "12:13",
+        "12:15"
+      ],
+      "resumo": "Josefo diz que, ao ouvir a parábola, Davide declarou que o homem devia restituir a ovelha quatro vezes e ainda ser punido com a morte (12,5-6).",
+      "original": "it was but just that he should restore the lamb fourfold, and be punished with death for it also",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.3"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Reconciliado",
+      "texto": "Josefo diz que, vendo Davide arrependido, Deus teve compaixão dele e prometeu conservar-lhe a vida e o reino.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.3",
+      "original": "God had compassion on him, and was reconciled to him, and promised that he would preserve to him both his life and his kingdom"
+    }
+  ],
+  "revisado": false
+}

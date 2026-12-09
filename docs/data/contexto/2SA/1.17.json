@@ -1,0 +1,90 @@
+{
+  "id": "2SA.1.17",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Get",
+      "versos": [
+        "1:20"
+      ],
+      "ident": "Tell es Safi",
+      "lat": 31.69972,
+      "lon": 34.84694,
+      "fonte": "openbible:Gath 1"
+    },
+    {
+      "nome": "Ascalon",
+      "versos": [
+        "1:20"
+      ],
+      "ident": "Tel Ashkelon",
+      "lat": 31.663889,
+      "lon": 34.545833,
+      "fonte": "openbible:Ashkelon"
+    },
+    {
+      "nome": "Gelboé",
+      "versos": [
+        "1:21"
+      ],
+      "ident": "Mount Gilboa",
+      "lat": 32.433889,
+      "lon": 35.414444,
+      "fonte": "openbible:Mount Gilboa"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "1:17",
+        "1:22",
+        "1:23",
+        "1:25",
+        "1:26"
+      ],
+      "resumo": "Como o pai, era homem de grande força e agilidade, e distinguia-se no tiro com o arco e com a funda (1,22-23).",
+      "original": "Like his father, he was a man of great strength and activity (2 Sam. 1:23), and excelled in archery and slinging",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jonathan 2"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "1:17"
+      ],
+      "resumo": "Josefo diz que Davide escreveu lamentações e elogios fúnebres de Saul e de Jónatas, que ainda existiam no tempo dele.",
+      "original": "He also committed to writing some lamentations and funeral commendations of Saul and Jonathan, which have continued to my own age.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.1.1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "O livro do Justo",
+      "texto": "O MS diz \"livro do Justo\" (1,18). Era provavelmente uma espécie de cancioneiro nacional, uma coleção de cânticos em louvor dos heróis de Israel. Só se conhecem dois trechos dele: as palavras de Josué na batalha de Bet-horon (Js 10,12-13) e este \"Cântico do Arco\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Jasher",
+      "original": "was probably a kind of national sacred song-book, a collection of songs in praise of the heroes of Israel"
+    },
+    {
+      "titulo": "Os montes de Gelboé",
+      "texto": "Cadeia de montes baixos e áridos onde Saul foi derrotado pelos filisteus. Foi ao receber a notícia dessa derrota que Davide pronunciou o \"Cântico do Arco\".",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gilboa",
+      "original": "When the tidings of this defeat were conveyed to David, he gave utterance to those pathetic words in the “Song of the Bow”"
+    },
+    {
+      "titulo": "Get e Ascalon",
+      "texto": "Ascalon era uma das cinco cidades dos filisteus, à beira do Mediterrâneo. Pelas coordenadas do OpenBible, Get fica a 28,8 km de Ascalon.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Ashkelon",
+        "openbible:Gath 1",
+        "openbible:Ashkelon"
+      ],
+      "original": "was one of the five cities of the Philistines"
+    }
+  ],
+  "revisado": false
+}

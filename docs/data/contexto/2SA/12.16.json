@@ -1,0 +1,92 @@
+{
+  "id": "2SA.12.16",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Raba",
+      "versos": [
+        "12:26",
+        "12:27",
+        "12:29",
+        "12:31"
+      ],
+      "ident": "Amman",
+      "lat": 31.9547,
+      "lon": 35.9343,
+      "fonte": "openbible:Rabbah 1"
+    },
+    {
+      "nome": "Jerusalém",
+      "versos": [
+        "12:31"
+      ],
+      "ident": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "fonte": "openbible:Jerusalem"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Salomão",
+      "versos": [
+        "12:24",
+        "12:25"
+      ],
+      "resumo": "Segundo filho de Davide e de Betsabé, o primeiro depois do casamento legítimo. Natan, a quem foi confiada a sua educação, deu-lhe o nome de Jedidias, \"amado do Senhor\"; o MS traduz o nome: \"Amável ao Senhor\" (12,25).",
+      "original": "Nathan, to whom his education was intrusted, called him Jedidiah, i.e., “beloved of the Lord”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Solomon"
+    },
+    {
+      "nome": "Betsabé",
+      "versos": [
+        "12:24"
+      ],
+      "resumo": "Josefo diz que Davide amava muito a mãe do menino, e por isso pedia a Deus a cura dele.",
+      "original": "entrusting God for the recovery of the child, for he vehemently loved the child's mother",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.4"
+    },
+    {
+      "nome": "Joab",
+      "versos": [
+        "12:26",
+        "12:27"
+      ],
+      "resumo": "Josefo diz que apertou os amonitas no cerco cortando-lhes as águas, até ficarem só com um pequeno poço, de que nem ousavam beber à vontade.",
+      "original": "for they depended only on one small well of water, and this they durst not drink of too freely, lest the fountain should entirely fail them",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Veste branca",
+      "texto": "Josefo diz que, morto o menino, Davide se lavou, vestiu uma roupa branca e foi ao tabernáculo de Deus (12,20).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.4",
+      "original": "he arose up and washed himself, and took a white garment, and came into the tabernacle of God"
+    },
+    {
+      "titulo": "A cidade das Águas",
+      "texto": "A \"cidade das Águas\" que Joab tomou (12,27) era a cidade baixa, junto do rio, distinta da cidadela.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rabbah 1",
+      "original": "the lower city on the river, as distinguished from the citadel"
+    },
+    {
+      "titulo": "A coroa do rei amonita",
+      "texto": "Josefo diz que Davide usou sempre, dali em diante, a coroa do rei dos amonitas, que pesava um talento de ouro.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.7.5",
+      "original": "which crown David ever after wore on his own head"
+    }
+  ],
+  "revisado": false
+}

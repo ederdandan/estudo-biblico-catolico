@@ -1,0 +1,224 @@
+{
+  "id": "2SA.3.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "3:2",
+        "3:5",
+        "3:12",
+        "3:19",
+        "3:20",
+        "3:22",
+        "3:27",
+        "3:32"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Gessur",
+      "versos": [
+        "3:3"
+      ],
+      "ident": "Geshur",
+      "lat": 32.766667,
+      "lon": 35.7,
+      "fonte": "openbible:Geshur"
+    },
+    {
+      "nome": "Dan",
+      "versos": [
+        "3:10"
+      ],
+      "ident": "Tel Dan",
+      "lat": 33.249,
+      "lon": 35.652,
+      "fonte": "openbible:Dan"
+    },
+    {
+      "nome": "Bersabee",
+      "versos": [
+        "3:10"
+      ],
+      "ident": "Tel Beer Sheva",
+      "lat": 31.244722,
+      "lon": 34.840833,
+      "fonte": "openbible:Beersheba 1"
+    },
+    {
+      "nome": "Baurim",
+      "versos": [
+        "3:16"
+      ],
+      "ident": "Ras Tumeim",
+      "lat": 31.7912,
+      "lon": 35.25694,
+      "fonte": "openbible:Bahurim"
+    },
+    {
+      "nome": "cisterna de Sira",
+      "versos": [
+        "3:26"
+      ],
+      "ident": "Ain Sarah",
+      "lat": 31.541919,
+      "lon": 35.098819,
+      "fonte": "openbible:Sirah"
+    },
+    {
+      "nome": "Gabaon",
+      "versos": [
+        "3:30"
+      ],
+      "ident": "El Jib",
+      "lat": 31.847451,
+      "lon": 35.183351,
+      "fonte": "openbible:Gibeon"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Amnon",
+      "versos": [
+        "3:2"
+      ],
+      "resumo": "O primogênito de Davide, filho de Aquinoão de Jezrael. Mais tarde Absalão mandou matá-lo pelo crime que cometeu contra Tamar (13,28-29).",
+      "original": "The eldest son of David, by Ahinoam of Jezreel",
+      "origem": "ia+fonte",
+      "fonte": "easton:Amnon 2"
+    },
+    {
+      "nome": "Absalão",
+      "versos": [
+        "3:3"
+      ],
+      "resumo": "Filho de Davide e de Maaca. Era notado pela beleza e pela extraordinária abundância do cabelo (14,25-26).",
+      "original": "He was noted for his personal beauty and for the extra-ordinary profusion of the hair of his head",
+      "origem": "ia+fonte",
+      "fonte": "easton:Absalom"
+    },
+    {
+      "nome": "Adonias",
+      "versos": [
+        "3:4"
+      ],
+      "resumo": "O quarto filho de Davide. Depois da morte dos irmãos mais velhos, Amnon e Absalão, ficou herdeiro do trono, mas foi-lhe preferido Salomão, irmão mais novo (1Rs 1).",
+      "original": "After the death of his elder brothers, Amnon and Absalom, he became heir-apparent to the throne. But Solomon, a younger brother, was preferred to him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Adonijah 1"
+    },
+    {
+      "nome": "Resfa",
+      "versos": [
+        "3:7"
+      ],
+      "resumo": "Filha de Aia e uma das concubinas de Saul. Foi mãe de Armoni e de Mifiboset (21,8).",
+      "original": "the daughter of Aiah, and one of Saul’s concubines",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rizpah"
+    },
+    {
+      "nome": "Faltiel",
+      "versos": [
+        "3:15"
+      ],
+      "resumo": "Filho de Lais, de Galim. Micol, mulher de Davide, tinha-lhe sido dada por mulher (1Sm 25,44).",
+      "original": "Michal, David’s wife, was given to him.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Phalti"
+    },
+    {
+      "nome": "Abner",
+      "versos": [
+        "3:6",
+        "3:7",
+        "3:8",
+        "3:9",
+        "3:11",
+        "3:12",
+        "3:16",
+        "3:17",
+        "3:19",
+        "3:20",
+        "3:21",
+        "3:22",
+        "3:23",
+        "3:24",
+        "3:25",
+        "3:26",
+        "3:27",
+        "3:28",
+        "3:30",
+        "3:31",
+        "3:32",
+        "3:33",
+        "3:37"
+      ],
+      "resumo": "Repreendido por Isboset por ter tomado Resfa, que fora concubina de Saul, passou para o lado de Davide.",
+      "original": "Being rebuked by Ish-bosheth for the impropriety of taking to wife Rizpah, who had been a concubine of King Saul, he found an excuse for going over to the side of David",
+      "origem": "ia+fonte",
+      "fonte": "easton:Abner"
+    },
+    {
+      "nome": "Joab",
+      "versos": [
+        "3:22",
+        "3:23",
+        "3:24",
+        "3:26",
+        "3:27",
+        "3:29",
+        "3:30",
+        "3:31"
+      ],
+      "resumo": "Josefo diz que matou Abner, na verdade, com medo de perder o comando do exército e a sua dignidade junto do rei.",
+      "original": "but as the truth was, out of his fear of losing his command of the army, and his dignity with the king",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.1.5"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "A cisterna de Sira",
+      "texto": "Era um poço a cerca de uma milha (uns 1,6 km) de Hebron, na estrada para o norte. Pelas coordenadas do OpenBible, fica a 1,9 km de Hebron.",
+      "origem": "ia+fonte",
+      "fonte": [
+        "easton:Sirah",
+        "openbible:Sirah",
+        "openbible:Hebron"
+      ],
+      "original": "situated about a mile from Hebron, on the road to the north"
+    },
+    {
+      "titulo": "Baurim",
+      "texto": "O nome quer dizer \"jovens\". Era um lugar a leste de Jerusalém, no caminho do vale do Jordão; dali era Semei, que mais tarde amaldiçoou Davide (16,5).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Bahurim",
+      "original": "a place east of Jerusalem (2 Sam. 3:16; 19:16), on the road to the Jordan valley"
+    },
+    {
+      "titulo": "Gessur",
+      "texto": "Era um distrito ou principado da Síria junto de Galaad, entre o monte Hermon e o lago de Tiberíades.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Geshur",
+      "original": "the name of a district or principality of Syria near Gilead, between Mount Hermon and the Lake of Tiberias"
+    },
+    {
+      "titulo": "Jejum até o pôr do sol",
+      "texto": "Josefo diz que Davide sepultou Abner em Hebron com grande pompa e jurou não provar nada até o sol se pôr (3,35).",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.1.6",
+      "original": "he affirmed with an oath that he would taste nothing till the sun was set"
+    }
+  ],
+  "revisado": false
+}

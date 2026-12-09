@@ -1,0 +1,58 @@
+{
+  "id": "2SA.7.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Egipto",
+      "versos": [
+        "7:6"
+      ],
+      "ident": "Egypt",
+      "lat": 30.129444,
+      "lon": 31.3075,
+      "fonte": "openbible:Egypt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Natan",
+      "versos": [
+        "7:2",
+        "7:3",
+        "7:4",
+        "7:17"
+      ],
+      "resumo": "Profeta nos reinados de Davide e de Salomão. Aparece pela primeira vez a propósito dos planos de Davide para construir o templo, e depois a repreendê-lo pelo pecado com Betsabé (12,1-14).",
+      "original": "He is first spoken of in connection with the arrangements David made for the building of the temple",
+      "origem": "ia+fonte",
+      "fonte": "easton:Nathan 1"
+    },
+    {
+      "nome": "Davide",
+      "versos": [
+        "7:5",
+        "7:8",
+        "7:17"
+      ],
+      "resumo": "Josefo diz que Davide julgava ofender a Deus se morasse em casas de cedro, altas e de arquitetura muito trabalhada, enquanto a arca ficava numa tenda.",
+      "original": "if, while he himself continued in houses made of cedar, such as were of a great height, and had the most curious works of architecture in them, he should overlook the ark while it was laid in a tabernacle",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.4"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Um filho chamado Salomão",
+      "texto": "Na profecia de Natan, tal como Josefo a conta, Deus diz já que o templo será construído por um filho de Davide que reinará depois dele e se chamará Salomão.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.4.4",
+      "original": "there should be a temple built by a son of his, who should take the kingdom after him, and should be called Solomon"
+    }
+  ],
+  "revisado": false
+}

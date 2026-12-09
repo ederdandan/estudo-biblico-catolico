@@ -1,0 +1,82 @@
+{
+  "id": "2SA.1.1",
+  "quando": null,
+  "lugares": [
+    {
+      "nome": "Siceleg",
+      "versos": [
+        "1:1"
+      ],
+      "ident": "Tell esh Sharia",
+      "lat": 31.3912,
+      "lon": 34.6816,
+      "fonte": "openbible:Ziklag"
+    },
+    {
+      "nome": "monte de Gelboé",
+      "versos": [
+        "1:6"
+      ],
+      "ident": "Mount Gilboa",
+      "lat": 32.433889,
+      "lon": 35.414444,
+      "fonte": "openbible:Mount Gilboa"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Saul",
+      "versos": [
+        "1:1",
+        "1:2",
+        "1:4",
+        "1:5",
+        "1:6",
+        "1:12"
+      ],
+      "resumo": "Josefo diz que o mensageiro trouxe como prova os braceletes de ouro que o rei tinha nos braços e a coroa, tirados do cadáver de Saul.",
+      "original": "which were the golden bracelets that had been on the king's arms, and his crown, which he had taken away from Saul's dead body",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.1.1"
+    },
+    {
+      "nome": "Jónatas",
+      "versos": [
+        "1:4",
+        "1:5",
+        "1:12"
+      ],
+      "resumo": "Josefo diz que a dor de Davide aumentou ao pensar em Jónatas, que fora o seu amigo mais fiel e a causa da sua salvação.",
+      "original": "This grief was augmented by the consideration of Jonathan; the son of Saul, who had been his most faithful friend, and the occasion of his own deliverance.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.1.1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Dois dias em Siceleg",
+      "texto": "Davide recebeu a notícia da derrota de Gelboé e da morte de Saul dois dias depois de voltar da expedição contra os amalecitas. Depois deixou Siceleg e voltou para Hebron.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Ziklag",
+      "original": "Two days after his return from this expedition, David received tidings of the disastrous battle of Gilboa and of the death of Saul (2 Sam. 1:1-16). He now left Ziklag and returned to Hebron"
+    },
+    {
+      "titulo": "Filho de um amalecita",
+      "texto": "Josefo diz que Davide mandou matar o homem quando soube que era filho de um amalecita, porque ele próprio se acusara de ter matado o rei.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.1.1",
+      "original": "and when he had understood that he was the son of an Amalekite, he commanded him to be slain"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, o monte de Gelboé fica a 135,0 km de Siceleg.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Mount Gilboa",
+        "openbible:Ziklag"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

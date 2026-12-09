@@ -1,0 +1,200 @@
+{
+  "id": "2SA.8.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Moab",
+      "versos": [
+        "8:2",
+        "8:12"
+      ],
+      "ident": "Moab 1",
+      "lat": 31.180556,
+      "lon": 35.701389,
+      "fonte": "openbible:Moab 1"
+    },
+    {
+      "nome": "Soba",
+      "versos": [
+        "8:3",
+        "8:5",
+        "8:12"
+      ],
+      "ident": "Zobah",
+      "lat": 33.935278,
+      "lon": 36.150833,
+      "fonte": "openbible:Zobah"
+    },
+    {
+      "nome": "Eufrates",
+      "versos": [
+        "8:3"
+      ],
+      "ident": "Euphrates River",
+      "lat": 31.0043,
+      "lon": 47.442,
+      "fonte": "openbible:Euphrates"
+    },
+    {
+      "nome": "Damasco",
+      "versos": [
+        "8:5",
+        "8:6"
+      ],
+      "ident": "Damascus",
+      "lat": 33.511112,
+      "lon": 36.30639,
+      "fonte": "openbible:Damascus"
+    },
+    {
+      "nome": "Bete",
+      "versos": [
+        "8:8"
+      ],
+      "ident": "in the region between Baalbek and Kadesh",
+      "lat": 34.363889,
+      "lon": 36.415556,
+      "fonte": "openbible:Tibhath"
+    },
+    {
+      "nome": "Emat",
+      "versos": [
+        "8:9"
+      ],
+      "ident": "Hama",
+      "lat": 35.1365,
+      "lon": 36.75,
+      "fonte": "openbible:Hamath 1"
+    },
+    {
+      "nome": "Idumeia",
+      "versos": [
+        "8:12",
+        "8:13",
+        "8:14"
+      ],
+      "ident": "Edom",
+      "lat": 30.745843,
+      "lon": 35.603919,
+      "fonte": "openbible:Edom"
+    },
+    {
+      "nome": "vale das Salinas",
+      "versos": [
+        "8:13"
+      ],
+      "ident": "Es Sebkha",
+      "lat": 31.050508,
+      "lon": 35.406271,
+      "fonte": "openbible:Valley of Salt"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Adadezer",
+      "versos": [
+        "8:3",
+        "8:5",
+        "8:7",
+        "8:8",
+        "8:9",
+        "8:10",
+        "8:12"
+      ],
+      "resumo": "Rei de Soba. O nome quer dizer \"Hadad é socorro\".",
+      "original": "Hadad is help; called also Hadarezer, Adod is his help, the king of Zobah",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadadezer"
+    },
+    {
+      "nome": "Tou",
+      "versos": [
+        "8:9",
+        "8:10"
+      ],
+      "resumo": "Rei de Emat. Mandou o filho Jorão saudar o rei Davide quando soube que ele tinha derrotado todo o exército de Adadezer.",
+      "original": "A king of Hamath, who sent “Joram his son unto King David to salute him,”",
+      "origem": "ia+fonte",
+      "fonte": "easton:Toi"
+    },
+    {
+      "nome": "Jorão",
+      "versos": [
+        "8:10"
+      ],
+      "resumo": "Filho de Tou, rei de Emat, mandado pelo pai a felicitar Davide pela vitória sobre Adadezer.",
+      "original": "The son of Tou, king of Hamath, sent by his father to congratulate David on his victory over Hadarezer",
+      "origem": "ia+fonte",
+      "fonte": "easton:Hadoram 1"
+    },
+    {
+      "nome": "Sadoc",
+      "versos": [
+        "8:17"
+      ],
+      "resumo": "Filho de Aquitob, da linhagem de Eleazar. Foi sumo sacerdote no tempo de Davide e de Salomão.",
+      "original": "A son of Ahitub, of the line of Eleazer (2 Sam. 8:17; 1 Chr. 24:3), high priest in the time of David (2 Sam. 20:25) and Solomon",
+      "origem": "ia+fonte",
+      "fonte": "easton:Zadok 1"
+    },
+    {
+      "nome": "Banaias",
+      "versos": [
+        "8:18"
+      ],
+      "resumo": "Filho de Jojada. Davide pô-lo à frente da sua guarda de cereteus e feleteus.",
+      "original": "He was set by David over his body-guard of Cherethites and Pelethites",
+      "origem": "ia+fonte",
+      "fonte": "easton:Benaiah 1"
+    },
+    {
+      "nome": "Saraias",
+      "versos": [
+        "8:17"
+      ],
+      "resumo": "Um dos secretários de Davide.",
+      "original": "one of David’s secretaries",
+      "origem": "ia+fonte",
+      "fonte": "easton:Shavsha"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Nicolau de Damasco",
+      "texto": "Josefo cita o historiador Nicolau de Damasco, que fala de um Hadad, rei de Damasco e da Síria, vencido por Davide na última batalha junto do Eufrates.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.5.2",
+      "original": "He made war against David, the king of Judea, and tried his fortune in many battles, and particularly in the last battle at Euphrates, wherein he was beaten."
+    },
+    {
+      "titulo": "O cobre de Adadezer",
+      "texto": "Josefo diz que nas cidades de Adadezer se achou um cobre que se dizia mais precioso do que o ouro, e que dele Salomão fez o grande \"mar\" de bronze e as bacias do templo.",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.5.3",
+      "original": "besides that sort of brass which is said to be more valuable than gold; of which brass Solomon made that large vessel which was called The [Brazen] Sea"
+    },
+    {
+      "titulo": "Cereteus e feleteus",
+      "texto": "\"Feleteus\" quer provavelmente dizer \"corredores\" ou \"correios\": faziam parte da guarda de Davide e às vezes serviam também de mensageiros.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Pelethites",
+      "original": "The word probably means “runners” or “couriers,” and may denote that while forming part of David’s bodyguard, they were also sometimes employed as couriers"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Soba fica a 49,3 km de Damasco.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Zobah",
+        "openbible:Damascus"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}

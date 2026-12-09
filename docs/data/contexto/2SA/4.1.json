@@ -1,0 +1,142 @@
+{
+  "id": "2SA.4.1",
+  "quando": {
+    "ano": -1054,
+    "aprox": true,
+    "nota": "Cronologia tradicional usada pelo Theographic; data estimada. Refere-se ao reinado de Davide, a que o Theographic dá quarenta anos.",
+    "fonte": "theographic:event/Reign of David"
+  },
+  "lugares": [
+    {
+      "nome": "Hebron",
+      "versos": [
+        "4:1",
+        "4:8",
+        "4:12"
+      ],
+      "ident": "Tel Rumeida",
+      "lat": 31.525087,
+      "lon": 35.10222,
+      "fonte": "openbible:Hebron"
+    },
+    {
+      "nome": "Berot",
+      "versos": [
+        "4:2",
+        "4:3",
+        "4:5"
+      ],
+      "ident": "Khirbet el Burj",
+      "lat": 31.82383,
+      "lon": 35.1872,
+      "fonte": "openbible:Beeroth"
+    },
+    {
+      "nome": "Getaim",
+      "versos": [
+        "4:3"
+      ],
+      "ident": "Ras Abu Hamid",
+      "lat": 31.90302,
+      "lon": 34.88994,
+      "fonte": "openbible:Gittaim"
+    },
+    {
+      "nome": "Jezrael",
+      "versos": [
+        "4:4"
+      ],
+      "ident": "Tel Yizre’el",
+      "lat": 32.557853,
+      "lon": 35.327953,
+      "fonte": "openbible:Jezreel 2"
+    },
+    {
+      "nome": "Siceleg",
+      "versos": [
+        "4:10"
+      ],
+      "ident": "Tell esh Sharia",
+      "lat": 31.3912,
+      "lon": 34.6816,
+      "fonte": "openbible:Ziklag"
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "Baana",
+      "versos": [
+        "4:2",
+        "4:5",
+        "4:6",
+        "4:9"
+      ],
+      "resumo": "Filho de Remon, de Berot, capitão no exército de Saul. Com o irmão Recab assassinou Isboset; por isso Davide mandou matá-los, e os seus corpos mutilados foram pendurados junto da piscina de Hebron.",
+      "original": "He and his brother Rechab assassinated Ishbosheth (2 Sam. 4:2), and were on this account slain by David, and their mutilated bodies suspended over the pool at Hebron",
+      "origem": "ia+fonte",
+      "fonte": "easton:Baanah 1"
+    },
+    {
+      "nome": "Recab",
+      "versos": [
+        "4:2",
+        "4:5",
+        "4:6",
+        "4:9"
+      ],
+      "resumo": "Um dos \"chefes de bandos\" de Isboset, isto é, capitães de tropas de saque; o MS diz \"capitães de ladrões\" (4,2).",
+      "original": "One of Ishbosheth’s “captains of bands” or leaders of predatory troops",
+      "origem": "ia+fonte",
+      "fonte": "easton:Rechab 1"
+    },
+    {
+      "nome": "Mifiboset",
+      "versos": [
+        "4:4"
+      ],
+      "resumo": "Filho de Jónatas e neto de Saul. Tinha só cinco anos quando o pai e o avô caíram no monte Gelboé.",
+      "original": "He was but five years old when his father and grandfather fell on Mount Gilboa.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Mephibosheth 2"
+    },
+    {
+      "nome": "Isboset",
+      "versos": [
+        "4:5",
+        "4:8",
+        "4:12"
+      ],
+      "resumo": "Josefo diz que o encontraram sozinho, a dormir ao meio-dia num quarto de cima, sem guardas, e que a mulher que guardava a porta também adormecera, por causa do trabalho e do calor do dia.",
+      "original": "when the woman that kept the door was not watching, but was fallen asleep also, partly on account of the labor she had undergone, and partly on account of the heat of the day",
+      "origem": "ia+fonte",
+      "fonte": "josefo:Ant 7.2.1"
+    }
+  ],
+  "curiosidades": [
+    {
+      "titulo": "Getaim",
+      "texto": "O nome quer dizer \"dois lagares\". Era uma cidade, provavelmente de Benjamim, para onde fugiram os de Berot (4,3).",
+      "origem": "ia+fonte",
+      "fonte": "easton:Gittaim",
+      "original": "Two wine-presses, (2 Sam. 4:3; Neh. 11:33), a town probably in Benjamin to which the Beerothites fled"
+    },
+    {
+      "titulo": "Berot",
+      "texto": "Era uma das quatro cidades dos heveus que fizeram aliança com Josué por engano, e pertencia a Benjamim.",
+      "origem": "ia+fonte",
+      "fonte": "easton:Beeroth",
+      "original": "one of the four cities of the Hivites which entered by fraud into a league with Joshua. It belonged to Benjamin"
+    },
+    {
+      "titulo": "Distância",
+      "texto": "Pelas coordenadas do OpenBible, Getaim fica a 29,4 km de Berot.",
+      "origem": "calculo",
+      "fonte": [
+        "openbible:Gittaim",
+        "openbible:Beeroth"
+      ],
+      "original": null
+    }
+  ],
+  "revisado": false
+}
